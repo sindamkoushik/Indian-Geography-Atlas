@@ -1,0 +1,1547 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Varṣa &amp; Vāyu — Unit 6: Climate of India &amp; Indian Monsoon | భారతదేశ శీతోష్ణస్థితి &amp; రుతుపవనాలు</title>
+<meta name="description" content="Bilingual English-Telugu study atlas for Indian Geography Unit 6: Climate factors, Tibetan Plateau, ITCZ, Jet Streams, SW & NE Monsoon, El Nino, La Nina, IOD, MJO, Western Disturbances, Cyclones, Local Winds, Rainfall, Koppen regions, IMD heatwaves, UHI & glaciers.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — monsoon slate-blue, tropical rain cyan, summer amber, cyclone coral, cloud indigo ═════════ */
+:root{
+  --bg:#f2f4f8; --bg2:#e3e8f0; --surface:#fcfdff; --surface2:#eaf0f6; --overlay:rgba(252,253,255,.93);
+  --ink:#17222d; --ink-soft:#4a5a6a; --ink-faint:#7b8a99; --line:rgba(23,34,45,.15);
+  --sky:#1b5ca8; --rain:#0e7a8c; --amber:#cf7714; --storm:#b8384e; --indigo:#3c3f94; --teal:#157a62;
+  --success:#157a62; --warn:#b87012; --danger:#bd3b28; --info:#1b5ca8;
+  --c-1:#1b5ca8; --c-2:#0e7a8c; --c-3:#b8384e; --c-4:#cf7714;
+  --c-5:#3c3f94; --c-6:#157a62; --c-7:#7a5638; --c-8:#4c6175;
+  --shadow:0 10px 28px rgba(23,34,45,.10); --shadow-lg:0 26px 62px rgba(23,34,45,.17);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#121c3a 0%,#3c3f94 26%,#1b5ca8 54%,#0e7a8c 78%,#cf7714 100%);
+  --grad-fire:linear-gradient(120deg,#b8384e,#cf7714);
+  --grad-cool:linear-gradient(120deg,#1b5ca8,#0e7a8c);
+  --grad-dawn:linear-gradient(120deg,#3c3f94,#1b5ca8 60%,#0e7a8c);
+  --grain:.04;
+}
+[data-theme="night"]{
+  --bg:#09101c; --bg2:#050911; --surface:#111c2e; --surface2:#0c1523; --overlay:rgba(17,28,46,.94);
+  --ink:#ebf2fa; --ink-soft:#9fb2c7; --ink-faint:#708499; --line:rgba(235,242,250,.16);
+  --sky:#58a2ff; --rain:#4fd0e6; --amber:#ffc24f; --storm:#ff788e; --indigo:#9397ff; --teal:#55d6b1;
+  --success:#55d6b1; --warn:#ffc24f; --danger:#ff8161; --info:#58a2ff;
+  --c-1:#58a2ff; --c-2:#4fd0e6; --c-3:#ff788e; --c-4:#ffc24f;
+  --c-5:#9397ff; --c-6:#55d6b1; --c-7:#d1a375; --c-8:#98adc2;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#070c17 0%,#232663 28%,#0e427c 56%,#095866 80%,#8a500e 100%);
+  --grain:.07;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--sky)}
+a{color:var(--sky)}
+::selection{background:var(--amber);color:#17222d}
+:focus-visible{outline:3px solid var(--amber);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--indigo),var(--sky),var(--rain));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--sky) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.26;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--sky),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--indigo),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--rain),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--amber),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--indigo),var(--sky),var(--rain),var(--amber),var(--storm));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-cool)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--sky);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--sky);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-cool);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--sky);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-fire);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--sky);background:color-mix(in srgb,var(--sky) 12%,transparent);border:1px solid color-mix(in srgb,var(--sky) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--indigo),var(--sky) 38%,var(--rain) 68%,var(--amber));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--sky);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--sky) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--storm) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--sky);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--sky) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--amber) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--indigo);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--rain);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--storm);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--amber);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-cool)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.fire i{background:var(--grad-fire)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--sky);color:var(--sky)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--amber);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-cool))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--amber),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-cool));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--amber);color:var(--amber)}
+.tstar[aria-pressed="true"]{background:var(--amber);border-color:var(--amber);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"🌦️";position:absolute;left:0;top:8px;font-size:.62rem}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--amber) 15%,transparent);border:1px dashed color-mix(in srgb,var(--amber) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--storm)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--sky);color:var(--ink)}
+.chip.active{background:var(--grad-cool);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--sky));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--sky));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.rd-cols.two{grid-template-columns:1fr 1fr}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--amber);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--sky));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--sky));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (MONSOON TELECONNECTION & SEASONAL CANVAS) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--sky);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--indigo),var(--sky),var(--rain),var(--amber),var(--storm));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--sky);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--sky)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.05rem;line-height:1.25;color:var(--sky)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0a182d;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.verdict.warn{border-left-color:var(--danger)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:165px 1fr 82px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.88rem;color:var(--cc);text-align:right}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--indigo),var(--sky),var(--rain));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--sky);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--amber)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--sky),var(--rain),var(--success));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-cool)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--sky)}
+.fcd.cur{background:var(--sky);color:#fff;border-color:var(--sky)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-cool);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--amber) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--amber) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--storm);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-cool);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--sky)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:108px 1fr 68px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Varsa and Vayu — home">
+      <span class="bmark">🌦️</span>
+      <span><b>Varṣa &amp; Vāyu</b><small>Unit 6 · Climate &amp; Monsoon</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#factors" data-spy="factors">Factors</a>
+      <a href="#monsoon" data-spy="monsoon">Monsoon</a>
+      <a href="#drivers" data-spy="drivers">ENSO &amp; Winds</a>
+      <a href="#regions" data-spy="regions">Köppen &amp; Hazards</a>
+      <a href="#studio" data-spy="studio">Monsoon Studio</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain">
+        <span class="si">🔍</span>
+        <input id="sMain" type="search" placeholder="Search 18 cards…" aria-label="Search topics">
+        <button class="sc" id="cMain" aria-label="Clear search">✕</button>
+        <span class="scount" id="nMain"></span>
+      </div>
+      <div class="lseg" role="group" aria-label="Language">
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false" class="te-font">తె</button>
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-pressed="true" aria-label="Mute or unmute chime" title="Sound on/off">🔔</button>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle day / night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+<div class="srow" id="sRow">
+  <div class="sbox" id="sbMob">
+    <span class="si">🔍</span>
+    <input id="sMob" type="search" placeholder="Search 18 cards…" aria-label="Search topics">
+    <button class="sc" id="cMob" aria-label="Clear search">✕</button>
+    <span class="scount" id="nMob"></span>
+  </div>
+</div>
+<div class="mpanel" id="mPanel">
+  <nav aria-label="Mobile">
+    <a href="#maps">🧠 Mind Maps · మైండ్ మ్యాప్‌లు</a>
+    <a href="#factors">🧭 Factors, Himalayas, Tibet &amp; ITCZ · కారకాలు</a>
+    <a href="#monsoon">🌧️ SW &amp; NE Monsoon Mechanism · రుతుపవనాలు</a>
+    <a href="#drivers">🌊 El Niño, IOD, MJO, Cyclones &amp; Winds · తుఫాన్లు</a>
+    <a href="#regions">🌡️ Köppen Regions, IMD Heatwaves &amp; Glaciers · కొప్పెన్</a>
+    <a href="#studio">🌀 Live Monsoon &amp; ENSO Studio · రుతుపవన శాల</a>
+    <a href="#practice">📝 Quiz · క్విజ్</a>
+    <a href="#cards">🃏 Flashcards · ఫ్లాష్‌కార్డ్‌లు</a>
+    <a href="#revision">⚡ Revision · పునశ్చరణ</a>
+  </nav>
+</div>
+
+<main id="top">
+<!-- ═════════ HERO ═════════ -->
+<div class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 2 · Physical Geography · Unit 06 · Climate &amp; Monsoon</span>
+        <h1 class="rv" style="--d:.08s"><span class="gr">Climate of India</span> &amp; Indian Monsoon</h1>
+        <div class="tl te rv" style="--d:.14s">యూనిట్ 6: భారతదేశ శీతోష్ణస్థితి &amp; రుతుపవనాలు · ITCZ · జెట్ స్ట్రీమ్స్ · ఎల్ నినో · IOD · తుఫాన్లు · కొప్పెన్ వర్గీకరణ</div>
+        <p class="lede rv" style="--d:.2s">
+          <span class="en">Complete mastery of all 27 syllabus topics: climate factors, Tibetan engine, ITCZ, STWJ/TEJ/Somali jets, SW &amp; NE monsoons, monsoon burst &amp; breaks, ENSO, IOD, MJO, Western Disturbances, cyclones, local winds, rainfall distribution, Köppen's 8 climate types, IMD heatwave criteria, urban heat islands &amp; glacial melt.</span>
+          <span class="te">సిలబస్‌లోని మొత్తం 27 అంశాలు: శీతోష్ణస్థితి కారకాలు, టిబెట్ పీఠభూమి, ITCZ, జెట్ స్ట్రీమ్స్, నైరుతి &amp; ఈశాన్య రుతుపవనాలు, ఎల్ నినో/లా నినా, IOD, MJO, పశ్చిమ అవాంతరాలు, తుఫాన్లు, స్థానిక గాలులు, కొప్పెన్ వర్గీకరణ, వడగాలులు, అర్బన్ హీట్ ఐలాండ్ &amp; హిమానీనద మార్పులు.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">🌀 Open Monsoon Studio <span class="te">రుతుపవన శాల</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>27</b>Syllabus Topics</span>
+          <span class="chip-s"><b>Jun 1</b>Kerala Onset</span>
+          <span class="chip-s"><b>8</b>Köppen Types</span>
+          <span class="chip-s"><b>~118 cm</b>Avg Rain</span>
+          <span class="chip-s"><b>18</b>Cards + Quiz</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Atmospheric circulation over India showing Tibetan thermal engine, ITCZ, TEJ, Somali Jet and SW Monsoon winds">
+            <text x="150" y="22" text-anchor="middle" font-size="11" font-weight="900" fill="#1b5ca8" letter-spacing="1.4">MONSOON ENGINE · రుతుపవన యంత్రం</text>
+            <!-- Tibet High & TEJ -->
+            <ellipse cx="185" cy="64" rx="68" ry="20" fill="#cf7714" opacity=".25" stroke="#cf7714" stroke-width="1.8"/>
+            <text x="185" y="68" text-anchor="middle" font-size="8.8" font-weight="900" fill="#b87012">TIBET HEAT ENGINE (LOW SFC)</text>
+            <path d="M245,96 Q150,104 45,98" fill="none" stroke="#3c3f94" stroke-width="2.6" stroke-dasharray="5 3"/>
+            <text x="148" y="92" text-anchor="middle" font-size="8" font-weight="800" fill="#3c3f94">← Tropical Easterly Jet (TEJ ~14°N)</text>
+            <!-- ITCZ / Monsoon Trough -->
+            <rect x="44" y="132" width="212" height="18" rx="9" fill="#b8384e" opacity=".18" stroke="#b8384e" stroke-width="1.5" stroke-dasharray="4 3"/>
+            <text x="150" y="145" text-anchor="middle" font-size="8.5" font-weight="900" fill="#b8384e">ITCZ / MONSOON TROUGH (20°–25°N)</text>
+            <!-- SW Monsoon Arrows -->
+            <path d="M36,248 Q75,204 114,164" fill="none" stroke="#0e7a8c" stroke-width="4" stroke-linecap="round"/>
+            <path d="M168,256 Q204,205 222,158" fill="none" stroke="#1b5ca8" stroke-width="4" stroke-linecap="round"/>
+            <path d="M108,266 Q128,220 144,162" fill="none" stroke="#157a62" stroke-width="3" stroke-dasharray="4 3"/>
+            <text x="68" y="226" font-size="8" font-weight="800" fill="#0e7a8c">Arabian Sea Branch</text>
+            <text x="208" y="218" font-size="8" font-weight="800" fill="#1b5ca8">Bay Branch</text>
+            <text x="150" y="286" text-anchor="middle" font-size="9" font-weight="800" fill="#4a5e68">SOMALI JET · CROSS-EQUATORIAL FLOW</text>
+          </svg>
+        </div>
+        <span class="ftag f1">Tibetan Engine + TEJ</span>
+        <span class="ftag f2">ITCZ Shift (20°–25°N)</span>
+        <span class="ftag f3">ENSO · IOD · MJO</span>
+        <span class="ftag f4">Köppen Amw · Cwg · Aw</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b5ca8"/><stop offset="1" stop-color="#0e7a8c"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 18</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--indigo),var(--sky))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Climate Controls, Himalayas, Tibetan Engine, ITCZ, Jet Streams &amp; SW/NE Monsoon Dynamics. Right: Global Teleconnections (ENSO/IOD/MJO), Cyclones, Local Winds, Köppen Regions &amp; Climate Change. Click any node to jump.</span>
+      <span class="te">ఎడమ: శీతోష్ణస్థితి కారకాలు, హిమాలయాలు, టిబెట్, ITCZ, జెట్ స్ట్రీమ్స్ &amp; రుతుపవనాలు. కుడి: ఎల్ నినో, IOD, MJO, తుఫాన్లు, స్థానిక గాలులు, కొప్పెన్ &amp; వాతావరణ మార్పు.</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Monsoon Mechanism &amp; Seasons <span class="te">రుతుపవన యంత్రం &amp; ఋతువులు</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Monsoon mechanism and factors mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Teleconnections, Cyclones &amp; Köppen <span class="te">ఎల్ నినో, తుఫాన్లు &amp; కొప్పెన్</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Climate drivers and Koppen classification mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → explorer / topic · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ CLIMATE FACTORS & UPPER-AIR ENGINE ═════════ -->
+<section id="factors">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 34%,transparent)">Concepts 1–4 &amp; 8–11 · కారకాలు, హిమాలయాలు &amp; ITCZ</span>
+      <h2>Factors Influencing Climate, Himalayas, Tibet &amp; Jet Streams <span class="te">శీతోష్ణస్థితి కారకాలు, టిబెట్ పీఠభూమి &amp; జెట్ స్ట్రీమ్స్</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="mRail" role="tablist" aria-label="Monsoon mechanism pillars"></div>
+    <div class="rdetail rv" id="mDetail" style="--d:.06s"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 18 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridFactors"></div>
+  </div>
+</section>
+
+<!-- ═════════ MONSOON MECHANISM, BRANCHES & SEASONS ═════════ -->
+<section id="monsoon">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--rain);background:color-mix(in srgb,var(--rain) 12%,transparent);border-color:color-mix(in srgb,var(--rain) 34%,transparent)">Topics 5–7 &amp; 15–19 · నైరుతి &amp; ఈశాన్య రుతుపవనాలు</span>
+      <h2>Southwest &amp; Northeast Monsoons, Onset, Breaks &amp; Seasons <span class="te">నైరుతి &amp; ఈశాన్య రుతుపవనాలు, విరామం &amp; ఋతువులు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="shead rv" style="margin-bottom:12px"><h2 style="font-size:1.26rem">🔄 Flowchart: Annual Indian Monsoon &amp; Seasonal Cycle <span class="te">భారత వార్షిక ఋతుపవన చక్రం</span></h2></div>
+    <div class="flow rv" id="onsetFlow"></div>
+
+    <div class="tgrid" id="gridMonsoon" style="margin-top:24px"></div>
+  </div>
+</section>
+
+<!-- ═════════ GLOBAL DRIVERS, CYCLONES, LOCAL WINDS & RAINFALL ═════════ -->
+<section id="drivers">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--storm);background:color-mix(in srgb,var(--storm) 12%,transparent);border-color:color-mix(in srgb,var(--storm) 34%,transparent)">Topics 12–18 &amp; 22 · ఎల్ నినో, IOD, MJO, తుఫాన్లు &amp; గాలులు</span>
+      <h2>ENSO, IOD, MJO, Cyclones, Local Winds &amp; Rainfall Distribution <span class="te">ఎల్ నినో, IOD, MJO, తుఫాన్లు, స్థానిక గాలులు &amp; వర్షపాతం</span></h2>
+      <div class="rule fire" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="shead rv" style="margin-bottom:12px"><h2 style="font-size:1.26rem">💨 Pre-Monsoon Local Winds &amp; Atmospheric Disturbances <span class="te">భారతదేశ స్థానిక గాలులు &amp; అవాంతరాలు</span></h2></div>
+    <div class="termgrid rv" id="windGrid"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🌧️ Annual Rainfall Spectrum Across India (cm) <span class="te">భారతదేశంలో వార్షిక వర్షపాత వైవిధ్యం (సెం.మీ)</span></h2></div>
+    <div class="chart rv" id="rainChart"></div>
+
+    <div class="tgrid" id="gridDrivers" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🌐 Global Teleconnections Shaping the Indian Monsoon <span class="te">భారత రుతుపవనాలను ప్రభావితం చేసే అంతర్జాతీయ వ్యవస్థలు</span></h2></div>
+    <div class="tw rv"><table id="driverTable"><thead><tr><th>Phenomenon · వ్యవస్థ</th><th>Mechanism · యంత్రాంగం</th><th>Monsoon Impact · రుతుపవన ప్రభావం</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ KOPPEN CLASSIFICATION, HAZARDS, UHI & GLACIERS ═════════ -->
+<section id="regions">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,transparent);border-color:color-mix(in srgb,var(--teal) 34%,transparent)">Topics 20–27 · కొప్పెన్ వర్గీకరణ, వడగాలులు, UHI &amp; హిమానీనదాలు</span>
+      <h2>Köppen Climate Regions, Extremes, Heat Islands &amp; Glaciers <span class="te">కొప్పెన్ శీతోష్ణస్థితి, వడగాలులు, అర్బన్ హీట్ ఐలాండ్ &amp; హిమానీనదాలు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any Köppen climatic zone on the schematic map to inspect temperature rules, seasons &amp; Indian geography.</span>
+      <span class="te">పటంపై ఏ కొప్పెన్ శీతోష్ణస్థితి విభాగాన్నైనా క్లిక్ చేసి దాని లక్షణాలు &amp; భారత ప్రాంతాలను చూడండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="koppenSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive Koppen climatic regions schematic map of India"></svg></div>
+      <div class="expinfo rv" id="koppenInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="tgrid" id="gridRegions" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🗺️ Köppen's 8 Climatic Regions of India (NCERT Master Table) <span class="te">కొప్పెన్ భారత శీతోష్ణస్థితి వర్గీకరణ</span></h2></div>
+    <div class="tw rv"><table id="koppenTable"><thead><tr><th>Code · కోడ్</th><th>Climate Type · శీతోష్ణస్థితి రకం</th><th>Indian Region · భారత ప్రాంతం</th><th>Key Diagnostic Rule · లక్షణం</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🚨 IMD Criteria: Heatwaves, Cold Waves &amp; Droughts <span class="te">IMD వడగాలి, చలిగాలి &amp; కరువు ప్రమాణాలు</span></h2></div>
+    <div class="tw rv"><table id="imdTable"><thead><tr><th>Hazard · విపత్తు</th><th>Base Threshold · కనీస ఉష్ణోగ్రత / లోటు</th><th>Normal / Severe Rule · సాధారణ / తీవ్ర నియమం</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ LIVE MONSOON & TELECONNECTION STUDIO ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Interactive Lab · ప్రత్యక్ష ప్రయోగశాల</span>
+      <h2>🌀 Live Monsoon Circulation &amp; ENSO–IOD Simulator <span class="te">ప్రత్యక్ష రుతుపవన &amp; ఎల్ నినో–IOD ప్రయోగశాల</span></h2>
+      <p><span class="en">Switch seasons to watch the <b>ITCZ</b>, <b>Subtropical Westerly Jet (STWJ)</b>, <b>Tropical Easterly Jet (TEJ)</b>, and surface winds reorganize across the Himalayas. Test how a <b>Positive IOD (+IOD)</b> can rescue India's monsoon even during a strong <b>El Niño</b>!</span>
+      <span class="te">ఋతువు మార్చి ITCZ, పశ్చిమ/తూర్పు జెట్ స్ట్రీమ్స్ ఎలా మారతాయో చూడండి. బలమైన <b>ఎల్ నినో</b> సమయంలోనూ <b>పాజిటివ్ IOD (+IOD)</b> భారత రుతుపవనాలను ఎలా కాపాడుతుందో పరీక్షించండి!</span></p>
+    </div>
+    <div class="lab">
+      <div class="lab-ctrl rv">
+        <h3>Atmosphere controls · నియంత్రణలు</h3>
+        <p><span class="en">Couple upper-air jets with Pacific &amp; Indian oceans</span><span class="te">జెట్ స్ట్రీమ్స్, ఎల్ నినో &amp; IOD లను సర్దుబాటు చేయండి</span></p>
+        <div class="ctrl"><label for="cSeason">Indian Climate Season · ఋతువు</label>
+          <select id="cSeason">
+            <option value="winter">Jan–Feb: Cold Weather (STWJ + WD)</option>
+            <option value="summer">Mar–May: Hot Weather (Tibet Heating + Loo)</option>
+            <option value="sw">Jun–Sep: SW Monsoon (ITCZ + TEJ + Somali)</option>
+            <option value="retreat">Oct–Nov: Retreating NE Monsoon &amp; Cyclones</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="cEnso">ENSO Index (Niño 3.4) <span class="val" id="vEnso">0.0 (Neutral)</span></label><input type="range" id="cEnso" min="-2" max="2" step="0.5" value="0"></div>
+        <div class="ctrl"><label for="cIod">Indian Ocean Dipole (IOD) <span class="val" id="vIod">0.0 (Neutral)</span></label><input type="range" id="cIod" min="-2" max="2" step="0.5" value="0"></div>
+        <div class="toggles">
+          <button class="tg" id="tgJets" aria-pressed="true">Show Jet Streams (STWJ / TEJ / Somali) <span class="sw"></span></button>
+          <button class="tg" id="tgItcz" aria-pressed="true">Show ITCZ Trough &amp; Tibetan High/Low <span class="sw"></span></button>
+          <button class="tg" id="tgRain" aria-pressed="true">Show Rain / Cyclone / WD Tracks <span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b1" id="btnNina">🌧️ La Niña + +IOD</button>
+          <button class="btn b2" id="btnNino">🔥 El Niño Rescue</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+      <div class="lab-view rv" style="--d:.08s">
+        <div class="readouts">
+          <div class="ro"><b id="roMonsoon">100% (Normal)</b><span>SW Monsoon Index</span></div>
+          <div class="ro"><b id="roItcz">22° N</b><span>ITCZ Latitude · స్థానం</span></div>
+          <div class="ro"><b id="roJet">TEJ + Somali</b><span>Active Jet Stream</span></div>
+          <div class="ro"><b id="roRisk">Low Risk</b><span>Drought / Cyclone Signal</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="monsoonCanvas" aria-label="Interactive Indian monsoon, jet stream, ITCZ and ENSO-IOD simulator" role="img"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,transparent);border-color:color-mix(in srgb,var(--danger) 34%,transparent)">Self Test · స్వీయ పరీక్ష</span>
+      <h2>Unit 6 Practice Quiz <span class="te">యూనిట్ 6 అభ్యాస క్విజ్</span></h2>
+      <p><span class="en">18 competitive-exam MCQs spanning ITCZ, jet streams, SW/NE monsoons, ENSO/IOD/MJO, Western Disturbances, cyclones, Köppen codes, IMD heatwaves, UHI &amp; glaciers.</span>
+      <span class="te">ITCZ, జెట్ స్ట్రీమ్స్, నైరుతి/ఈశాన్య రుతుపవనాలు, ENSO/IOD/MJO, తుఫాన్లు, కొప్పెన్ కోడ్‌లు, IMD వడగాలులు &amp; UHI పై 18 ప్రశ్నలు.</span></p>
+    </div>
+    <div class="qshell">
+      <div class="qmain rv">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts">
+            <button class="btn b1" id="qNext" style="display:none">Next → <span class="te">తదుపరి</span></button>
+            <button class="btn b3" id="qRestart">↺ Restart</button>
+          </div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT">Quiz complete!</h3><div class="te" id="qrTt">క్విజ్ పూర్తయింది!</div>
+          <div class="qrbar"><i id="qrBar"></i></div><p id="qrS" style="font-weight:800"></p>
+          <div class="qrev" id="qrRev"></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">↺ Retry</button><button class="btn b2" id="qShuf">🔀 Shuffle &amp; Retry</button></div>
+        </div>
+      </div>
+      <div class="qside rv" style="--d:.1s">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18 correct</small></div>
+        <div class="qinfo">🏅 Best on this device: <b id="qBest">—</b><br><span class="te">ఈ పరికరంలో ఉత్తమ స్కోరు</span></div>
+        <div class="qinfo">💡 <span class="en">Loop: answer → read explanation → mark card ✓ above → re-attempt. Target 16+/18.</span><span class="te">చక్రం: జవాబు → వివరణ → కార్డ్ ✓ → మళ్లీ ప్రయత్నం. లక్ష్యం 16+/18.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--amber);background:color-mix(in srgb,var(--amber) 15%,transparent);border-color:color-mix(in srgb,var(--amber) 42%,transparent)">Active Recall · చురుకైన జ్ఞాపకం</span>
+      <h2>Flashcard Deck <span class="te">ఫ్లాష్‌కార్డ్ డెక్</span></h2>
+      <p><span class="en">Click to flip. Mark what you know; shuffle to break order-memory. Keyboard: <kbd>←</kbd> <kbd>→</kbd> <kbd>Space</kbd>.</span>
+      <span class="te">తిప్పడానికి క్లిక్ చేయండి. తెలిసినవి గుర్తించండి; క్రమ-జ్ఞాపకం పోగొట్టేందుకు షఫుల్. కీబోర్డ్: <kbd>←</kbd> <kbd>→</kbd> <kbd>Space</kbd>.</span></p>
+    </div>
+    <div class="fcshell">
+      <div class="rv">
+        <div class="fcstage">
+          <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click to flip">
+            <div class="fcf fcfront"><span class="fcknown">✓ KNOWN</span><div class="fcl">Question · ప్రశ్న</div><div class="fct" id="fcF"></div></div>
+            <div class="fcf fcback"><div class="fcl">Answer · జవాబు</div><div class="fct" id="fcB"></div></div>
+          </div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">🔄 Flip</button>
+          <button class="btn b3" id="fcNext">Next →</button><button class="btn b2" id="fcKnow">✓ I know this</button>
+          <button class="btn b3" id="fcShuf">🔀 Shuffle</button><span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <div class="fcside rv" style="--d:.1s">
+        <h3>Deck map · డెక్ పటం</h3><div class="fcdots" id="fcDots"></div>
+        <p class="fchint"><span class="en">Green = known. Click a number to jump. Known cards persist on this device.</span><span class="te">ఆకుపచ్చ = తెలిసినవి. సంఖ్య నొక్కి వెళ్లండి. తెలిసిన కార్డ్‌లు ఈ పరికరంలో నిలుస్తాయి.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv"><span class="kick">Final Sweep · తుది పునశ్చరణ</span>
+      <h2>Master Revision &amp; Mnemonic Bank <span class="te">మాస్టర్ పునశ్చరణ &amp; మెమొరిక్ బ్యాంక్</span></h2></div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Topic · అంశం</th><th>One-line exam key · ఒక్క ముక్క పరీక్ష కీ</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv">
+      <h3>🎯 5-Step Exam Loop · 5-దశల పరీక్షా చక్రం</h3>
+      <ol>
+        <li><span class="en"><b>Monsoon Engine (3 min):</b> Tibet thermal low + ITCZ at 20°–25°N + STWJ withdraws north + TEJ (~14°N) + Somali cross-equatorial Jet = June 1 Burst.</span><span class="te"><b>రుతుపవన యంత్రం (3 నిమి.):</b> టిబెట్ ఉష్ణం + ITCZ ఉత్తర కదలిక + STWJ ఉపసంహరణ + TEJ + సోమాలి జెట్ = జూన్ 1 ఆరంభం.</span></li>
+        <li><span class="en"><b>Global Teleconnections (3 min):</b> El Niño (−) / La Niña (+); +IOD (+, warmer W. Indian Ocean offsets El Niño); MJO active wet phase vs Break in monsoon.</span><span class="te"><b>గ్లోబల్ డ్రైవర్లు (3 నిమి.):</b> ఎల్ నినో (−), లా నినా (+), +IOD (+), MJO.</span></li>
+        <li><span class="en"><b>Disturbances &amp; Winds (3 min):</b> Winter WD (Mediterranean → Rabi wheat); Mango/Blossom Showers (South), Kalbaisakhi (Bengal/Assam), Loo (NW Plains).</span><span class="te"><b>స్థానిక గాలులు &amp; అవాంతరాలు (3 నిమి.):</b> పశ్చిమ అవాంతరాలు, మామిడి జల్లులు, కాల్‌బైశాఖి, లూ.</span></li>
+        <li><span class="en"><b>Köppen &amp; IMD Rules (4 min):</b> Amw (W. Coast), As (Coromandel), Aw (Plateau), BShw (Steppe), BWhw (Thar), Cwg (Ganga), Dfc (Arunachal), Et (Himalayas); Heatwave ≥40/37/30°C.</span><span class="te"><b>కొప్పెన్ &amp; IMD నియమాలు (4 నిమి.):</b> 8 కొప్పెన్ కోడ్‌లు; వడగాలి 40/37/30°C.</span></li>
+        <li><span class="en"><b>Test &amp; Seal (10 min):</b> score 16+/18 on quiz, flip all 18 flashcards, mark cards ✓, print for revision.</span><span class="te"><b>పరీక్ష &amp; ముద్ర (10 నిమి.):</b> క్విజ్‌లో 16+/18, 18 కార్డ్‌లు తిప్పండి, కార్డ్‌లు ✓, ప్రింట్.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><div class="fbrand">Varṣa &amp; Vāyu · వర్ష &amp; వాయువు</div>
+      <p><span class="en">Bilingual exam atlas · Indian Geography · Unit 6: Climate &amp; Monsoon · Compiled from NCERT Class 9 &amp; 11 (Climate), IMD &amp; MoES open sources.</span>
+      <span class="te">ద్విభాషా పరీక్షా అట్లాస్ · భారత భూగోళశాస్త్రం · యూనిట్ 6: భారతదేశ శీతోష్ణస్థితి · NCERT క్లాస్ 9 &amp; 11, IMD సంకలనం.</span></p></div>
+    <p>🌦️ 27 Sub-topics · Jun 1 Burst · 8 Köppen Zones · +IOD vs El Niño</p>
+  </div>
+</footer>
+
+<button class="fab" id="fab" aria-label="Back to top">↑</button>
+<div class="twrap" id="toasts" aria-live="polite"></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k,f){try{const v=localStorage.getItem("geo6_"+k);return v==null?f:JSON.parse(v)}catch(e){return f}},set(k,v){try{localStorage.setItem("geo6_"+k,JSON.stringify(v))}catch(e){}},
+ arr(k){const v=this.get(k,[]);return Array.isArray(v)?v.filter(x=>typeof x==="string"||typeof x==="number"):[]},
+ en(k,opts,f){const v=this.get(k,f);return opts.includes(v)?v:f}};
+const bi=x=>{if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`};
+const tbi=(en,te)=>lang==="en"?en:(lang==="te"?te:`${en} · ${te}`);
+function toast(m){const t=document.createElement("div");t.className="toast";t.textContent=m;$("#toasts").appendChild(t);setTimeout(()=>{t.classList.add("out");setTimeout(()=>t.remove(),320)},2500)}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function dlSvg(el,name){const c=el.cloneNode(true);c.setAttribute("xmlns","http://www.w3.org/2000/svg");
+ const b=new Blob([new XMLSerializer().serializeToString(c)],{type:"image/svg+xml"});const u=URL.createObjectURL(b),a=document.createElement("a");
+ a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);toast("⬇ SVG exported · ఎగుమతి అయింది")}
+
+/* ═════════ 18 COMPREHENSIVE CARDS COVERING ALL 27 UNIT 6 TOPICS ═════════ */
+const TOPICS=[
+{id:"t1",n:1,g:"factors",acc:"linear-gradient(120deg,var(--indigo),var(--sky))",t:{en:"1. Weather vs. Climate & Factors Influencing India",te:"1. వాతావరణం vs శీతోష్ణస్థితి & ప్రధాన కారకాలు"},f:[
+ {en:"<b>Weather vs Climate:</b> <b>Weather</b> = momentary atmospheric state (hour/day); <b>Climate</b> = long-term statistical average of weather elements over <b>30+ years</b>. Despite regional extremes (Dras −45°C vs Churu 50°C), India forms a unified <b>Tropical Monsoon</b> climate.",te:"<b>వాతావరణం vs శీతోష్ణస్థితి:</b> వాతావరణం = తక్షణ స్థితి; శీతోష్ణస్థితి = 30+ ఏళ్ల సగటు స్థితి. భారత్ సమష్టిగా <b>ఉష్ణమండల రుతుపవన శీతోష్ణస్థితి</b>."},
+ {en:"<b>Location &amp; Relief Factors (NCERT):</b> <b>Latitude</b> (Tropic of Cancer splits Tropical South vs Subtropical North), <b>Himalayas</b>, <b>Land–Sea contrast</b> (peninsular moderating influence vs interior continentality), <b>Distance from Sea</b>, <b>Altitude</b> (lapse rate 6.5°C/km) &amp; <b>Relief</b> (Western Ghats &amp; Meghalaya windward rain vs Deccan rain-shadow).",te:"<b>కారకాలు:</b> అక్షాంశం (కర్కటరేఖ), హిమాలయ అవరోధం, భూమి–సముద్ర పంపిణీ, సముద్రం నుండి దూరం, ఎత్తు, మరియు భూస్వరూపం (పశ్చిమ కనుమలు)."}],
+ m:{code:"L-A-L-D-A-R",en:"Latitude · Altitude · Land–Sea contrast · Distance from sea · Air pressure/winds · Relief",te:"అక్షాంశం · ఎత్తు · భూ-జల భేదం · దూరం · పీడనం · భూస్వరూపం"}},
+
+{id:"t2",n:2,g:"factors",acc:"linear-gradient(120deg,var(--sky),var(--rain))",t:{en:"2. Role of the Himalayas & Tibetan Plateau Engine",te:"2. హిమాలయాలు & టిబెట్ పీఠభూమి ఉష్ణ యంత్రం"},f:[
+ {en:"<b>Himalayan Climate Shield:</b> (1) Blocks bone-chilling <b>Siberian / Central Asian polar winds</b> in winter (keeping North India 3°–8°C warmer than similar latitudes in China); (2) Traps moisture-laden monsoon winds forcing heavy <b>orographic rainfall</b>.",te:"<b>హిమాలయాల పాత్ర:</b> శీతాకాలంలో సైబీరియా చలిగాలులను ఆపి ఉత్తర భారత్‌ను వెచ్చగా ఉంచుతాయి; వేసవిలో రుతుపవనాలను పట్టి వర్షం కురిపిస్తాయి."},
+ {en:"<b>Tibetan Plateau Thermal Engine (~4,500 m, P. Koteswaram):</b> Intense summer insolation turns Tibet into a colossal high-altitude heater → drives rising air &amp; upper-tropospheric <b>Tibetan Anticyclone</b> → spawns the westward <b>Tropical Easterly Jet (TEJ)</b>.",te:"<b>టిబెట్ ఉష్ణ యంత్రం:</b> వేసవిలో అధిక సూర్యరశ్మి వల్ల పై పొరల్లో <i>టిబెటన్ యాంటీసైక్లోన్</i> ఏర్పడి <b>తూర్పు జెట్ ప్రవాహానికి (TEJ)</b> శక్తినిస్తుంది."}],
+ tip:{en:"Even though Tropic of Cancer runs through central India, northern Gangetic plains enjoy warm subtropical winters only because of the Himalayan wall!",te:"కర్కటరేఖకు ఉత్తరాన ఉన్నా హిమాలయ గోడ వల్లే ఉత్తర భారత్‌లో అతిశీతల చలికాలం ఉండదు!"}},
+
+{id:"t3",n:3,g:"factors",acc:"linear-gradient(120deg,var(--indigo),var(--storm))",t:{en:"3. ITCZ, Monsoon Trough & Upper-Air Jet Streams",te:"3. ITCZ & జెట్ స్ట్రీమ్స్ (STWJ, TEJ, సోమాలి జెట్)"},f:[
+ {en:"<b>ITCZ Shift:</b> Low-pressure belt where NE &amp; SE trade winds meet. In July, it shifts north to <b>20°N–25°N</b> over the Gangetic Plain (becoming the <b>Monsoon Trough</b>), pulling SE Trade Winds across the Equator → deflected right by <b>Coriolis force</b> into SW Monsoon!",te:"<b>ITCZ కదలిక:</b> జూలైలో 20°N–25°N వద్ద గంగా మైదానం పైకి 'మాన్‌సూన్ ట్రఫ్'గా మారి, భూమధ్యరేఖ దాటిన గాలులను <b>కోరియోలిస్ బలం</b>తో నైరుతి రుతుపవనాలుగా మారుస్తుంది."},
+ {en:"<b>3 Crucial Jets:</b> (1) <b>Subtropical Westerly Jet (STWJ)</b> sits south of Himalayas in winter (steers Western Disturbances; retreats north by early June); (2) <b>Tropical Easterly Jet (TEJ, ~14°N)</b> triggers upper divergence &amp; monsoon burst; (3) <b>Somali Low-Level Jet (Findlater Jet)</b> pumps Arabian Sea moisture furiously into Kerala.",te:"<b>3 జెట్‌లు:</b> శీతాకాలంలో హిమాలయ దక్షిణాన <b>STWJ</b>; వేసవిలో <b>TEJ (~14°N)</b> ఆరంభానికి, <b>సోమాలి జెట్</b> అరేబియా తేమకు కారణమవుతాయి."}],
+ m:{code:"STWJ Out (N) → TEJ In (14°N) → Somali Surge",en:"Withdrawal of STWJ north of Tibet unlocks the June 1 Monsoon Burst",te:"STWJ ఉత్తరానికి వెళ్లగానే జూన్ 1 రుతుపవన విస్ఫోటనం మొదలవుతుంది"}},
+
+{id:"t4",n:4,g:"factors",acc:"linear-gradient(120deg,var(--amber),var(--storm))",t:{en:"4. Tropical Monsoon Climate & Four Indian Seasons",te:"4. ఉష్ణమండల రుతుపవన శీతోష్ణస్థితి & 4 ఋతువులు"},f:[
+ {en:"<b>IMD's 4 Seasons:</b> (1) <b>Cold Weather (Jan–Feb)</b> — clear skies, NE trades, frost/Western Disturbances; (2) <b>Hot Weather (Mar–May)</b> — Sun moves north, dry heat &amp; pre-monsoon storms; (3) <b>SW Monsoon (Jun–Sep)</b> — >75% of India's annual rain; (4) <b>Retreating Monsoon (Oct–Nov)</b>.",te:"<b>4 ఋతువులు:</b> శీతాకాలం (జన–ఫిబ్ర), వేసవి (మార్చి–మే), నైరుతి రుతుపవన కాలం (జూన్–సెప్టెం; 75%+ వర్షం), తిరోగమన కాలం (అక్టో–నవ)."},
+ {en:"<b>Temperature Pattern &amp; October Heat:</b> In May, NW India exceeds 45°C; July cools due to clouds/rain. In October, retreating skies clear while land remains waterlogged → oppressive warm + humid <b>'October Heat'</b>.",te:"<b>అక్టోబర్ వేడి:</b> అక్టోబర్‌లో ఆకాశం నిర్మలమై, తడి నేల + అధిక ఉష్ణోగ్రత కలవడంతో తీవ్రమైన ఉక్కపోత ('October Heat') ఏర్పడుతుంది."}],
+ tip:{en:"India's highest annual diurnal & seasonal temperature range occurs in interior NW Rajasthan/Thar, while coastal islands/Kerala show minimal temperature range.",te:"థార్ ఎడారిలో గరిష్ఠ ఉష్ణోగ్రత వ్యత్యాసం, కేరళ/తీర ప్రాంతాల్లో కనిష్ఠ వ్యత్యాసం ఉంటుంది."}},
+
+{id:"t5",n:5,g:"monsoon",acc:"linear-gradient(120deg,var(--rain),var(--sky))",t:{en:"5. Southwest Monsoon: Arabian Sea vs Bay of Bengal Branches",te:"5. నైరుతి రుతుపవనాలు: అరేబియా & బంగాళాఖాత శాఖలు"},f:[
+ {en:"<b>Arabian Sea Branch (3 streams):</b> (a) Hits <b>Western Ghats</b> perpendicularly → 250–400 cm windward rain, leaving Deccan/Pune in <b>rain-shadow</b>; (b) Enters <b>Narmada–Tapi rift</b> to Central India; (c) Runs <i>parallel</i> to Aravallis → little rain in Rajasthan, converges in Punjab/HP.",te:"<b>అరేబియా శాఖ:</b> పశ్చిమ కనుమలపై భారీ వర్షం (దక్కన్ వర్షాభావం); నర్మద–తపి లోయ ద్వారా మధ్య భారత్; ఆరావళికి సమాంతరంగా వెళ్లడంతో రాజస్థాన్‌లో ఎడారి."},
+ {en:"<b>Bay of Bengal Branch (2 streams):</b> Deflected by <b>Arakan Yoma</b> (Myanmar) NW toward West Bengal/Bangladesh: (a) Enters Ganga Plain moving E→W (rain decreases westwards: Kolkata ~165 cm → Patna → Delhi → Punjab); (b) Funnels into <b>Garo–Khasi Hills</b> → world-record rain at <b>Mawsynram &amp; Cherrapunji</b>!",te:"<b>బంగాళాఖాత శాఖ:</b> అరకాన్ యోమా వలన పశ్చిమంగా మళ్లి గంగా మైదానంలో (తూ→ప తగ్గుతుంది) &amp; మేఘాలయలో <b>మాసిన్‌రామ్</b> వద్ద ప్రపంచ అత్యధిక వర్షపాతం."}],
+ m:{code:"Ganga: E → W Decreases · W.Ghats: W → E Drops",en:"Bay branch dries going East→West; Arabian branch drops sharply behind W. Ghats",te:"గంగాలో తూర్పు→పడమరకు వర్షం తగ్గుతుంది"}},
+
+{id:"t6",n:6,g:"monsoon",acc:"linear-gradient(120deg,var(--sky),var(--indigo))",t:{en:"6. Onset, Burst, Break & Withdrawal of Monsoon",te:"6. రుతుపవన ఆగమనం, విస్ఫోటనం, విరామం & తిరోగమనం"},f:[
+ {en:"<b>Onset &amp; Burst:</b> Arrives at Andaman &amp; Nicobar (~May 20) and hits <b>Kerala coast around June 1</b> as a sudden violent onset with thunder/lightning = <b>'Burst of Monsoon'</b>; reaches Mumbai/Kolkata by June 10–13 and all India by <b>July 15</b>.",te:"<b>ఆగమనం &amp; విస్ఫోటనం:</b> జూన్ 1న కేరళ తీరాన్ని ఉరుములు-మెరుపులతో తాకడాన్ని 'మాన్‌సూన్ బర్స్ట్' అంటారు; జూలై 15 నాటికి దేశమంతా విస్తరిస్తుంది."},
+ {en:"<b>Break in Monsoon:</b> Dry spell lasting days/weeks during Jul–Aug caused when (1) the <b>Monsoon Trough shifts north to Himalayan foothills</b> (heavy Nepal/Assam floods while plains dry!), or (2) winds blow <i>parallel</i> along West Coast.",te:"<b>రుతుపవన విరామం (Break):</b> మాన్‌సూన్ ట్రఫ్ హిమాలయ పాదాలకు మారడం వల్ల మైదానాలు ఎండిపోయి, కొండల్లో వరదలు వస్తాయి."}],
+ tip:{en:"Withdrawal takes much longer than onset (~2.5 months vs ~1.5 months), starting ~Sept 1 from West Rajasthan and completing south by mid-December.",te:"తిరోగమనం సెప్టెంబర్ 1న పశ్చిమ రాజస్థాన్‌లో మొదలై ఆగమనం కంటే నెమ్మదిగా జరుగుతుంది."}},
+
+{id:"t7",n:7,g:"monsoon",acc:"linear-gradient(120deg,var(--teal),var(--sky))",t:{en:"7. Northeast / Retreating Monsoon (Oct–Dec)",te:"7. ఈశాన్య / తిరోగమన రుతుపవనాలు"},f:[
+ {en:"<b>Mechanism:</b> As Sun moves south after September, high pressure rebuilds over cold North Indian land while low pressure sits over warm Indian Ocean. Dry continental <b>NE trade winds</b> blow outward from land to sea.",te:"<b>యంత్రాంగం:</b> భూమి చల్లబడి అధిక పీడనం ఏర్పడగా, సముద్రం వెచ్చగా అల్పపీడనంతో ఉంటుంది — ఈశాన్య వ్యాపార పవనాలు భూమి నుండి సముద్రం వైపు వీస్తాయి."},
+ {en:"<b>Tamil Nadu / Coromandel Rain:</b> Crossing the warm <b>Bay of Bengal</b>, these NE winds pick up moisture and strike <b>Coromandel Coast (Tamil Nadu &amp; South AP)</b> + Eastern Ghats — yielding <b>~50–60% of Tamil Nadu's annual rainfall</b> (Oct–Dec)!",te:"<b>తమిళనాడు వర్షాలు:</b> బంగాళాఖాతం మీదుగా తేమను గ్రహించి కోరమండల్ తీరాన్ని (TN &amp; దక్షిణ AP) తాకడంతో తమిళనాడుకు 50–60% వార్షిక వర్షం లభిస్తుంది."}],
+ m:{code:"SW = India's 75% · NE = Tamil Nadu's 50%+",en:"Remember Coromandel stays dry in July (rain-shadow) and wet in Oct–Dec!",te:"కోరమండల్ జూలైలో పొడిగా ఉండి అక్టో–డిసెంబర్‌లో తడుస్తుంది!"}},
+
+{id:"t8",n:8,g:"monsoon",acc:"linear-gradient(120deg,var(--indigo),var(--teal))",t:{en:"8. Western Disturbances & Pre-Monsoon Local Winds",te:"8. పశ్చిమ అవాంతరాలు & స్థానిక పవనాలు"},f:[
+ {en:"<b>Western Disturbances (WD):</b> Shallow extratropical/temperate cyclones originating over the <b>Mediterranean / Caspian / Black Sea</b>, steered eastward into NW India in winter by the <b>Subtropical Westerly Jet</b>. Vital winter rain for <b>Rabi wheat</b> &amp; Himalayan snowfall!",te:"<b>పశ్చిమ అవాంతరాలు:</b> మధ్యధరా సముద్రం నుండి STWJ ద్వారా శీతాకాలంలో NW భారత్‌కు వచ్చే సమశీతోష్ణ తుఫాన్లు — <b>రబీ గోధుమ</b> పంటకు అత్యవసరం."},
+ {en:"<b>Pre-Monsoon Local Winds:</b> <b>Loo</b> (scorching dry westerly wind in North Plains), <b>Mango Showers</b> (Kerala/Karnataka — ripens mangoes), <b>Coffee/Cherry Blossom Showers</b> (Karnataka coffee), <b>Kalbaisakhi / Nor'westers</b> (violent thunderstorms in Bengal &amp; <i>Bardoli Chheerha</i> in Assam — helps tea, jute &amp; paddy).",te:"<b>స్థానిక గాలులు:</b> <b>లూ</b> (ఉత్తర వేడి గాలి), <b>మామిడి జల్లులు</b> (కేరళ), <b>కాఫీ పూల జల్లులు</b> (కర్ణాటక), <b>కాల్‌బైశాఖి / నార్‌వెస్టర్స్</b> (బెంగాల్/అస్సాం)."}],
+ tip:{en:"Exam distinction: Western Disturbances are TEMPERATE (extra-tropical, frontal, winter) cyclones, NOT tropical cyclones!",te:"పశ్చిమ అవాంతరాలు సమశీతోష్ణ (శీతాకాల) చక్రవాతాలు — ఉష్ణమండల తుఫాన్లు కావు!"}},
+
+{id:"t9",n:9,g:"drivers",acc:"linear-gradient(120deg,var(--storm),var(--amber))",t:{en:"9. El Niño, La Niña & Southern Oscillation (ENSO)",te:"9. ఎల్ నినో, లా నినా & దక్షిణ డోలనం (ENSO)"},f:[
+ {en:"<b>El Niño (Warm Phase):</b> Abnormal warming of Central/Eastern Equatorial Pacific (off Peru) weakens Trade Winds &amp; Pacific Walker Cell → causes sinking air over Indonesia/India → often leads to <b>weak SW monsoon / drought</b> (e.g., 2002, 2009, 2015, 2023).",te:"<b>ఎల్ నినో:</b> తూర్పు పసిఫిక్ (పెరూ తీరం) అసాధారణంగా వేడెక్కడం → భారతదేశం వద్ద అధిక పీడనం ఏర్పడి <b>బలహీన రుతుపవనాలు / కరువు</b> ప్రమాదం."},
+ {en:"<b>La Niña (Cold Phase) &amp; SOI:</b> Cooler East Pacific + strong Pacific Walker upward limb over Indian Ocean → strengthens monsoon trough &amp; favours <b>normal-to-excess monsoon rain</b>. Pressure seesaw between Tahiti &amp; Darwin = <b>Southern Oscillation</b>.",te:"<b>లా నినా &amp; SOI:</b> తూర్పు పసిఫిక్ చల్లబడటం వల్ల భారత్‌లో బలమైన అల్పపీడనం ఏర్పడి <b>మంచి / అధిక వర్షాలు</b> కురుస్తాయి."}],
+ m:{code:"El Niño = Drought Risk (−) · La Niña = Wet (+)",en:"Not 1:1 — a strong Positive IOD (+IOD) can neutralize El Niño (e.g. 1997, 2023)!",te:"ఎల్ నినో ప్రతిసారీ కరువు తేదు — +IOD దాని ప్రభావాన్ని తగ్గించగలదు!"}},
+
+{id:"t10",n:10,g:"drivers",acc:"linear-gradient(120deg,var(--sky),var(--teal))",t:{en:"10. Indian Ocean Dipole (IOD) & Madden-Julian Oscillation (MJO)",te:"10. ఇండియన్ ఓషన్ డైపోల్ (IOD) & MJO"},f:[
+ {en:"<b>Indian Ocean Dipole ('Indian Niño'):</b> SST gradient between Western Indian Ocean (Arabian Sea/Somalia) and Eastern Indian Ocean (Sumatra/Indonesia). <b>Positive IOD (+IOD)</b> = warmer West, cooler East → stronger moisture surge into India (can offset El Niño!). <b>Negative IOD</b> suppresses monsoon.",te:"<b>IOD:</b> పశ్చిమ హిందూ మహాసముద్రం (సోమాలియా) vs తూర్పు (ఇండోనేషియా) ఉష్ణోగ్రత తేడా. <b>+IOD</b> భారత్‌కు అధిక వర్షం తెస్తుంది (ఎల్ నినోను అడ్డుకుంటుంది)."},
+ {en:"<b>Madden-Julian Oscillation (MJO):</b> Eastward-propagating tropical pulse of clouds &amp; convection cycling around the globe every <b>30–60 days</b> (intraseasonal!). Active wet phase over Indian Ocean triggers <b>monsoon bursts &amp; cyclogenesis</b>; suppressed phase brings breaks.",te:"<b>MJO (30–60 రోజుల చక్రం):</b> భూమధ్యరేఖ వెంట తూర్పుగా కదిలే మేఘాల తరంగం; భారత్ మీదుగా వచ్చినప్పుడు భారీ వర్షాలు &amp; తుఫాన్లను ప్రేరేపిస్తుంది."}],
+ tip:{en:"Key contrast: ENSO & IOD are INTER-ANNUAL oscillations (year-to-year), while MJO is INTRA-SEASONAL (30–60 days inside a single season)!",te:"ENSO & IOD వార్షిక మార్పులు కాగా, MJO ఒకే ఋతువులో 30–60 రోజుల చక్రం!"}},
+
+{id:"t11",n:11,g:"drivers",acc:"linear-gradient(120deg,var(--storm),var(--indigo))",t:{en:"11. Tropical Cyclones: Bay of Bengal vs Arabian Sea",te:"11. ఉష్ణమండల తుఫాన్లు: బంగాళాఖాతం vs అరేబియా సముద్రం"},f:[
+ {en:"<b>Bimodal Seasonality:</b> Peak in <b>Post-Monsoon (Oct–Nov)</b> &amp; Pre-Monsoon (Apr–May) when vertical wind shear drops and SST &gt;27°C. (Strong summer monsoon wind shear suppresses cyclones during Jun–Sep!)",te:"<b>ద్వి-శిఖర కాలం:</b> అక్టో–నవంబర్ (ప్రధానం) &amp; ఏప్రిల్–మే నెలల్లో తుఫాన్లు ఎక్కువ (జూన్–సెప్టెంబర్‌లో Wind Shear ఎక్కువై తుఫాన్లు ఆగుతాయి)."},
+ {en:"<b>Why Bay of Bengal gets ~4× more cyclones than Arabian Sea:</b> (1) Higher SST + freshwater discharge traps heat at surface; (2) Remnant typhoons cross from West Pacific/South China Sea; (3) Shallower, enclosed basin. <i>Recent trend:</i> Arabian Sea SST warming is rapidly increasing intense cyclones there too.",te:"<b>బంగాళాఖాతం 4× ఎక్కువ ఎందుకు?</b> (1) అధిక SST + నదుల మంచినీటి పొర; (2) పసిఫిక్ తుఫాన్ల అవశేషాలు ప్రవేశించడం; (3) మూసి ఉన్న అఖాతం. ఇటీవల అరేబియాలోనూ పెరుగుతున్నాయి."}],
+ m:{code:"BoB 4 : 1 Arabian Sea · Oct–Nov Peak",en:"Post-monsoon Oct–Nov is India's deadliest cyclone window along the East Coast",te:"బంగాళాఖాతంలో 4 రెట్లు ఎక్కువ తుఫాన్లు; అక్టో–నవంబర్ గరిష్ఠ కాలం"}},
+
+{id:"t12",n:12,g:"drivers",acc:"linear-gradient(120deg,var(--rain),var(--amber))",t:{en:"12. Spatial Distribution of Rainfall across India",te:"12. భారతదేశంలో వర్షపాత వితరణ"},f:[
+ {en:"<b>National Avg ~118 cm (highly uneven):</b> (1) <b>Heavy (&gt;200 cm)</b>: Western Ghats windward slope, Meghalaya–NE India (Mawsynram &gt;1,100 cm); (2) <b>Moderate (100–200 cm)</b>: Middle/Lower Ganga, Odisha, MP east, TN coast; (3) <b>Low (50–100 cm)</b>: Upper Ganga, Punjab, Deccan plateau; (4) <b>Inadequate (&lt;50 cm)</b>: W. Rajasthan (Jaisalmer ~16 cm), Kutch, Ladakh (Leh ~10 cm) &amp; interior Deccan rain-shadow.",te:"<b>4 వర్షపాత మండలాలు (సగటు ~118 సెం.మీ):</b> అధిక (&gt;200 — ప.కనుమలు, ఈశాన్యం); మధ్యస్థ (100–200); తక్కువ (50–100 — దక్కన్, పంజాబ్); అత్యల్ప (&lt;50 — థార్, లడఖ్)."}],
+ tip:{en:"Notice coefficient of variation (CV): lowest variability (<15%) in NE & W. Coast; highest variability (>40–60%) in Rajasthan & Deccan rain-shadow!",te:"వర్షపాత అస్థిరత (CV) అధిక వర్ష ప్రాంతాల్లో తక్కువ, ఎడారి/వర్షాభావ ప్రాంతాల్లో చాలా ఎక్కువ!"}},
+
+{id:"t13",n:13,g:"drivers",acc:"linear-gradient(120deg,var(--indigo),var(--sky))",t:{en:"13. Rainfall Variability & IMD Monsoon Forecasting",te:"13. వర్షపాత అస్థిరత & IMD రుతుపవన అంచనాలు"},f:[
+ {en:"<b>Rainfall Variability (Coefficient of Variation):</b> Inversely proportional to mean rainfall! Semi-arid Gujarat/Rajasthan have high CV (&gt;40%) making rain-fed farming risky even if seasonal averages look acceptable.",te:"<b>వర్షపాత అస్థిరత (CV):</b> సగటు వర్షం తక్కువైన చోట అస్థిరత ఎక్కువ (గుజరాత్, రాజస్థాన్‌లలో &gt;40%)."},
+ {en:"<b>IMD Forecasting Evolution:</b> Defines 'Normal' Long Period Average (LPA, 1971–2020 = ~87 cm for Jun–Sep monsoon) within <b>96%–104%</b>. IMD moved from 16-parameter empirical models to coupled dynamical <b>Monsoon Mission Climate Forecast System (MMCFS)</b> &amp; Multi-Model Ensemble (MME).",te:"<b>IMD అంచనాలు:</b> దీర్ఘకాలిక సగటు (LPA)లో 96–104% అయితే 'సాధారణ' రుతుపవనం. ఇప్పుడు సూపర్‌కంప్యూటర్ ఆధారిత <i>MMCFS డైనమికల్ మోడల్</i> ఉపయోగిస్తోంది."}],
+ m:{code:"LPA Normal = 96%–104% · CV ∝ 1/Rain",en:"Below 90% LPA = Deficient / Drought year; >110% = Excess",te:"LPA 96–104% = సాధారణం; <90% = లోటు సంవత్సరం"}},
+
+{id:"t14",n:14,g:"regions",acc:"linear-gradient(120deg,var(--teal),var(--sky))",t:{en:"14. Köppen's Climatic Classification of India (8 Types)",te:"14. కొప్పెన్ భారత శీతోష్ణస్థితి వర్గీకరణ (8 రకాలు)"},f:[
+ {en:"<b>Group A (Tropical Humid, coldest month &ge;18°C):</b> <b>Amw</b> = Monsoon short dry winter (W. Coast south of Goa); <b>As</b> = Monsoon dry summer / winter NE rain (Coromandel TN coast); <b>Aw</b> = Tropical Savannah dry winter (most of Peninsular Plateau).",te:"<b>గ్రూప్ A:</b> <b>Amw</b> (పశ్చిమ తీరం); <b>As</b> (తమిళనాడు కోరమండల్ — శీతాకాల వర్షం); <b>Aw</b> (ద్వీపకల్ప పీఠభూమి)."},
+ {en:"<b>Group B (Dry, Evap &gt; Rain):</b> <b>BShw</b> = Semi-arid Steppe (Deccan rain-shadow, E. Rajasthan, Haryana); <b>BWhw</b> = Hot Desert (W. Rajasthan Thar). <b>Group C/D/E:</b> <b>Cwg</b> = Monsoon dry winter ('g' hottest before summer solstice — Ganga Plains!); <b>Dfc</b> = Cold humid winter short summer (Arunachal); <b>Et</b> = Tundra (Higher Himalayas/Ladakh).",te:"<b>గ్రూప్ B/C/D/E:</b> <b>BShw</b> (సెమీ-అరిడ్), <b>BWhw</b> (థార్ ఎడారి), <b>Cwg</b> (గంగా మైదానం), <b>Dfc</b> (అరుణాచల్), <b>Et</b> (ఉన్నత హిమాలయాలు)."}],
+ tip:{en:"Two classic Köppen traps: Coromandel Coast = As (dry summer!), Ganga Plain = Cwg (NOT Aw, because winter temperatures drop below 18°C!).",te:"కోరమండల్ కోడ్ = As (పొడి వేసవి); గంగా మైదానం కోడ్ = Cwg (చలికాలం 18°C కంటే తక్కువ)!"}},
+
+{id:"t15",n:15,g:"regions",acc:"linear-gradient(120deg,var(--amber),var(--storm))",t:{en:"15. Droughts & Floods: Types & IMD Classification",te:"15. కరువులు & వరదలు: రకాలు & IMD ప్రమాణాలు"},f:[
+ {en:"<b>4 Drought Categories (NCA):</b> (1) <b>Meteorological</b> (IMD: seasonal rain deficiency <b>26–50%</b> = Moderate; <b>&gt;50%</b> = Severe); (2) <b>Agricultural</b> (soil moisture deficiency hurting crops — 4 consecutive weeks rain deficit); (3) <b>Hydrological</b> (reservoirs/groundwater depleted); (4) <b>Ecological</b> (ecosystem collapse).",te:"<b>4 కరువు రకాలు:</b> వాతావరణ కరువు (వర్ష లోటు 26–50% మధ్యస్థం, &gt;50% తీవ్రం), వ్యవసాయ (నేల తేమ లోపం), జల సంబంధ (జలాశయాల ఎండిపోవడం), పర్యావరణ."},
+ {en:"<b>Climate-Driven Floods:</b> Urban flash floods (impervious surfaces + drainage encroachment), Himalayan cloudbursts &amp; GLOFs, and extreme single-day rainfall bursts increasing across Central India.",te:"<b>వరదలు:</b> పట్టణ ఆకస్మిక వరదలు, హిమాలయ క్లౌడ్‌బర్స్ట్/GLOFలు, మరియు ఒకే రోజులో అతి భారీ వర్షాలు."}],
+ m:{code:"Met (Rain) → Ag (Soil) → Hydro (Dams) → Eco",en:"Droughts cascade from Meteorological deficit down to Hydrological reservoirs",te:"వాతావరణ లోటు → నేల తేమ లోపం → జలాశయాల క్షీణత"}},
+
+{id:"t16",n:16,g:"regions",acc:"linear-gradient(120deg,var(--storm),var(--amber))",t:{en:"16. IMD Heatwaves & Cold Waves Thresholds",te:"16. IMD వడగాలులు & చలిగాలుల ప్రమాణాలు"},f:[
+ {en:"<b>IMD Heatwave Floor (Max Temp):</b> <b>Plains &ge;40°C</b>, <b>Coastal &ge;37°C</b>, <b>Hills &ge;30°C</b>. Heatwave = departure <b>+4.5°C to +6.4°C</b>; <b>Severe Heatwave</b> = departure &ge;+6.5°C OR absolute <b>&ge;47°C</b> (Heatwave absolute &ge;45°C), lasting 2+ stations for 2+ consecutive days.",te:"<b>వడగాలి ప్రమాణాలు:</b> మైదానాలు &ge;40°C, తీరాలు &ge;37°C, కొండలు &ge;30°C. సాధారణ పెరుగుదల +4.5° నుండి +6.4°C; తీవ్రం &ge;47°C లేదా +6.5°C."},
+ {en:"<b>IMD Cold Wave Threshold:</b> Minimum temp <b>&le;10°C (Plains)</b> or <b>&le;0°C (Hills)</b> with negative departure <b>−4.5°C to −6.4°C</b> (Severe &le;−6.5°C OR Plains min &le;2°C).",te:"<b>చలిగాలి ప్రమాణాలు:</b> మైదానాల్లో కనిష్ఠ ఉష్ణోగ్రత &le;10°C (కొండల్లో &le;0°C) ఉండి −4.5°C నుండి −6.4°C తగ్గితే చలిగాలి."}],
+ tip:{en:"Always remember the Heatwave triplet: 40 (Plains) · 37 (Coast) · 30 (Hills) — and absolute 45°C / 47°C regardless of normal!",te:"వడగాలి కనీస ఉష్ణోగ్రతలు: 40 (మైదానం) · 37 (తీరం) · 30 (కొండలు)."}},
+
+{id:"t17",n:17,g:"regions",acc:"linear-gradient(120deg,var(--indigo),var(--storm))",t:{en:"17. Climate Change & Influence on Indian Monsoon",te:"17. వాతావరణ మార్పు & భారత రుతుపవనాలపై ప్రభావం"},f:[
+ {en:"<b>Observed Shifts (MoES Assessment):</b> India warmed ~0.7°C (1901–2018); frequency of <b>intense heavy-rain extremes</b> (&gt;15 cm/day) tripled in Central India while light/moderate rainy days declined — causing alternating <b>floods &amp; dry breaks</b> within the same season!",te:"<b>రుతుపవన మార్పులు:</b> భారీ వర్షపాత దినాలు మూడు రెట్లు పెరగగా, తేలికపాటి వర్షపు రోజులు తగ్గాయి — ఒకే ఋతువులో కరువు &amp; వరదలు!"},
+ {en:"<b>Oceanic Warming:</b> Rapid Indian Ocean SST warming weakens land–sea thermal contrast slightly, intensifies <b>Arabian Sea cyclones</b>, increases wet-bulb heat stress &amp; shifts monsoon onset/withdrawal timing erratically.",te:"<b>సముద్ర ఉష్ణోగ్రత పెరుగుదల:</b> అరేబియా సముద్రం వేడెక్కడంతో అక్కడ తుఫాన్ల తీవ్రత &amp; తేమతో కూడిన వడగాలులు పెరుగుతున్నాయి."}],
+ m:{code:"Fewer Rainy Days · More Extreme Bursts",en:"Total seasonal rain may change slowly, but distribution becomes violently erratic",te:"వర్షపు రోజులు తగ్గి, ఒక్కరోజు భారీ వర్షాలు పెరుగుతున్నాయి"}},
+
+{id:"t18",n:18,g:"regions",acc:"linear-gradient(120deg,var(--sky),var(--teal))",t:{en:"18. Urban Heat Islands (UHI) & Glacial Melt Effects",te:"18. అర్బన్ హీట్ ఐలాండ్స్ (UHI) & హిమానీనదాల కరుగుదల"},f:[
+ {en:"<b>Urban Heat Islands (UHI):</b> Cities (Delhi, Hyderabad, Mumbai, Bengaluru) run <b>2°–6°C warmer</b> than surrounding rural belts, especially at night, due to concrete/asphalt heat storage, glass facades, lack of vegetation/wetlands, AC/vehicle waste heat &amp; canyon geometry.",te:"<b>అర్బన్ హీట్ ఐలాండ్ (UHI):</b> కాంక్రీట్, తారు, వాహనాలు, పచ్చదనం లేకపోవడంతో నగరాలు పరిసర గ్రామాల కంటే 2°–6°C ఎక్కువ వేడిగా ఉంటాయి (రాత్రి ఉష్ణోగ్రత అధికం)."},
+ {en:"<b>Glacial Changes ('Third Pole' HKH):</b> Hindu Kush–Himalaya glaciers are retreating faster than global average due to warming + black carbon soot. Short-term effect: dangerous <b>Glacial Lake Outburst Floods (GLOFs)</b> &amp; higher meltwater; long-term effect: shrinking dry-season baseflow for Indus, Ganga &amp; Brahmaputra!",te:"<b>హిమానీనదాల మార్పు:</b> హిమాలయ మంచు త్వరగా కరగడంతో తక్షణమే <b>GLOF వరదలు</b>, దీర్ఘకాలంలో వేసవి నదీ ప్రవాహం తగ్గే ముప్పు ఉంది."}],
+ tip:{en:"Cooling UHI solutions: cool reflective roofs, urban forests/miyawaki, sponge-city wetlands, and transit electrification (NDMA Heat Action Plans).",te:"UHI తగ్గింపు: కూల్ రూఫ్స్, పట్టణ అడవులు, చెరువుల పునరుద్ధరణ &amp; హీట్ యాక్షన్ ప్లాన్‌లు."}}
+];
+
+const KEYS={
+t1:{en:"Weather (day) vs Climate (30+ yrs); 6 factors: L-A-L-D-A-R",te:"వాతావరణం vs శీతోష్ణస్థితి; 6 కారకాలు"},
+t2:{en:"Himalayas block Siberian cold & trap rain; Tibet heats to drive TEJ",te:"హిమాలయ రక్షణ; టిబెట్ ఉష్ణ యంత్రం → TEJ"},
+t3:{en:"ITCZ at 20°–25°N; STWJ exits N, TEJ (14°N) + Somali Jet trigger Burst",te:"ITCZ, STWJ ఉపసంహరణ, TEJ + సోమాలి జెట్"},
+t4:{en:"4 seasons (75%+ rain in SW Jun–Sep); oppressive humid 'October Heat'",te:"4 ఋతువులు; అక్టోబర్ ఉక్కపోత"},
+t5:{en:"Arabian (W. Ghats windward, Deccan shadow) vs Bay (Ganga E→W, Mawsynram)",te:"అరేబియా vs బంగాళాఖాత శాఖలు (మాసిన్‌రామ్)"},
+t6:{en:"Kerala Jun 1 Burst; Break when Trough jumps to Himalayas; slow retreat",te:"జూన్ 1 కేరళ ఆగమనం; ట్రఫ్ హిమాలయాలకు వెళ్తే విరామం"},
+t7:{en:"NE Monsoon (Oct–Dec) picks Bay moisture → 50–60% of Tamil Nadu rain",te:"ఈశాన్య రుతుపవనాలు → తమిళనాడు శీతాకాల వర్షం"},
+t8:{en:"WD (Mediterranean Rabi rain via STWJ); Loo, Mango Showers, Kalbaisakhi",te:"పశ్చిమ అవాంతరాలు (రబీ); లూ, మామిడి జల్లులు, కాల్‌బైశాఖి"},
+t9:{en:"El Niño (−) vs La Niña (+); Walker Circulation & Southern Oscillation",te:"ఎల్ నినో (−) vs లా నినా (+)"},
+t10:{en:"+IOD offsets El Niño; MJO is 30–60 day intraseasonal rain/break pulse",te:"+IOD ఎల్ నినోను అడ్డుకుంటుంది; MJO 30–60 రోజుల చక్రం"},
+t11:{en:"Bay of Bengal gets ~4× more cyclones than Arabian Sea; Oct–Nov peak",te:"బంగాళాఖాతంలో 4× ఎక్కువ తుఫాన్లు (అక్టో–నవ)"},
+t12:{en:"India avg ~118 cm; >200 cm (W.Ghats/NE) to <50 cm (Thar/Leh)",te:"సగటు ~118 సెం.మీ; ప.కనుమలు >200 నుండి థార్/లేహ్ <50"},
+t13:{en:"CV inversely linked to rainfall; IMD Normal = 96–104% LPA; MMCFS model",te:"వర్షపాత అస్థిరత (CV); LPA 96–104% సాధారణం"},
+t14:{en:"Köppen: Amw(W), As(Coromandel), Aw(Deccan), BShw/BWhw, Cwg(Ganga), Dfc, Et",te:"కొప్పెన్ 8 రకాలు: Amw, As, Aw, BShw, BWhw, Cwg, Dfc, Et"},
+t15:{en:"4 Drought types (Met 26–50% / >50% deficit, Ag, Hydro, Eco) & flash floods",te:"4 కరువు రకాలు & క్లౌడ్‌బర్స్ట్/పట్టణ వరదలు"},
+t16:{en:"IMD Heatwave: ≥40°C Plains / ≥37°C Coast / ≥30°C Hills (+4.5–6.4°C; Severe ≥47°C)",te:"IMD వడగాలి: 40/37/30°C (+4.5 నుండి +6.4°C; తీవ్రం ≥47°C)"},
+t17:{en:"3× rise in extreme rain events + hotter Arabian Sea cyclones",te:"భారీ వర్షపు రోజుల 3× పెరుగుదల & అరేబియా తుఫాన్లు"},
+t18:{en:"Cities 2–6°C warmer (UHI nocturnal heat); Himalaya glacier melt → GLOFs",te:"UHI నగరాల్లో 2–6°C అధిక వేడి; హిమానీనదాలు → GLOFలు"}
+};
+
+/* ═════════ EXPLORER & VISUAL DATA ═════════ */
+const M_TABS=[
+{id:"itcz",ico:"☀️",c:"--c-3",t:{en:"1. Thermal Low & ITCZ Shift",te:"1. ITCZ కదలిక & అల్పపీడనం"},who:{en:"20°N–25°N · Monsoon Trough · Coriolis",te:"20°–25°N · కోరియోలిస్ బలం"},
+ claim:{en:"Summer sun heats NW India &amp; Gangetic Plains, dragging the Equatorial ITCZ northward to 20°N–25°N as the Monsoon Trough.",te:"వేసవిలో గంగా మైదానం వేడెక్కి ITCZను 20°–25°N వరకు పైకి లాగుతుంది."},
+ ev:{en:"SE Trade Winds cross the Equator (40°E–60°E) and turn right via Coriolis force into SW Monsoon winds.",te:"భూమధ్యరేఖ దాటిన ఆగ్నేయ వ్యాపార పవనాలు కోరియోలిస్ వలన నైరుతి రుతుపవనాలుగా మారుతాయి."},
+ prob:{en:"When the Monsoon Trough jumps north to Himalayan foothills, plains enter a 'Break in Monsoon'.",te:"ట్రఫ్ హిమాలయ పాదాలకు మారితే మైదానాల్లో వర్షం ఆగుతుంది (Break)."}},
+{id:"tibet",ico:"🏔️",c:"--c-4",t:{en:"2. Tibetan Plateau Thermal Engine",te:"2. టిబెట్ పీఠభూమి ఉష్ణ యంత్రం"},who:{en:"4,500 m Elevated Heater · P. Koteswaram",te:"4,500 మీ ఎత్తైన ఉష్ణ యంత్రం"},
+ claim:{en:"Massive bare high-altitude Tibetan Plateau absorbs intense insolation, heating the middle/upper troposphere directly.",te:"ఎత్తైన టిబెట్ పీఠభూమి మధ్య–పై ట్రోపోస్పియర్‌ను నేరుగా వేడి చేస్తుంది."},
+ ev:{en:"Creates an upper-air Tibetan Anticyclone (high pressure aloft) whose southern outflow forms the Tropical Easterly Jet.",te:"పై పొరల్లో టిబెటన్ యాంటీసైక్లోన్ ఏర్పడి TEJ గాలులను సృష్టిస్తుంది."},
+ prob:{en:"Cooler spring snow cover over Tibet can delay monsoon onset!",te:"టిబెట్‌పై ఎక్కువ మంచు ఉంటే రుతుపవన ఆగమనం ఆలస్యం కావచ్చు."}},
+{id:"jets",ico:"✈️",c:"--c-5",t:{en:"3. STWJ Withdrawal & TEJ Arrival",te:"3. STWJ నిష్క్రమణ & TEJ ఆగమనం"},who:{en:"Upper Troposphere (~9–15 km)",te:"పై వాతావరణ జెట్ ప్రవాహాలు"},
+ claim:{en:"In winter, Subtropical Westerly Jet (STWJ) splits around Himalayas keeping a high-pressure ridge over India (dry winter + Western Disturbances).",te:"శీతాకాలంలో హిమాలయాలకు దక్షిణాన ఉన్న STWJ వేసవిలో ఉత్తరానికి వెళ్తుంది."},
+ ev:{en:"By late May/early June, STWJ shifts completely north of Tibet; simultaneously, Tropical Easterly Jet (TEJ) establishes around 14°N.",te:"మే చివరలో STWJ తొలగిపోగానే ~14°N వద్ద TEJ ఏర్పడుతుంది."},
+ prob:{en:"TEJ upper-air divergence sucks up moist air rapidly → causes the sudden June 1 Kerala 'Monsoon Burst'!",te:"TEJ వల్ల అరేబియా నుండి తేమ పైకి లాగబడి జూన్ 1 విస్ఫోటనం జరుగుతుంది!"}},
+{id:"somali",ico:"💨",c:"--c-2",t:{en:"4. Mascarene High & Somali Jet",te:"4. మాస్కరీన్ హై & సోమాలి జెట్"},who:{en:"Low-Level (~1.5 km) Cross-Equatorial Conveyor",te:"తక్కువ ఎత్తు సోమాలి జెట్"},
+ claim:{en:"Intense Mascarene High (~30°S near Madagascar) pushes winds north across East Africa into a super-fast low-level Somali (Findlater) Jet.",te:"మడగాస్కర్ సమీప మాస్కరీన్ అధిక పీడనం నుండి సోమాలి జెట్ తేమను మోసుకొస్తుంది."},
+ ev:{en:"Channels immense Indian Ocean moisture directly into Kerala and Western Ghats.",te:"అరేబియా సముద్రపు తేమను నేరుగా కేరళ తీరానికి పంపుతుంది."},
+ prob:{en:"Stronger Mascarene High & Somali Jet = vigorous Arabian Sea monsoon branch.",te:"సోమాలి జెట్ బలంగా ఉంటే అరేబియా శాఖ వర్షాలు సమృద్ధిగా ఉంటాయి."}},
+{id:"ocean",ico:"🌊",c:"--c-1",t:{en:"5. Ocean Teleconnections (ENSO + IOD)",te:"5. సముద్ర డ్రైవర్లు (ENSO + IOD)"},who:{en:"Pacific El Niño vs Indian Ocean +IOD",te:"పసిఫిక్ ఎల్ నినో vs +IOD"},
+ claim:{en:"Indian monsoon responds to a tug-of-war between Pacific Walker Circulation (ENSO) and Indian Ocean SST gradients (IOD).",te:"పసిఫిక్ ఎల్ నినో & హిందూ మహాసముద్ర IOD మధ్య సమతుల్యత వర్షాన్ని నిర్ణయిస్తుంది."},
+ ev:{en:"La Niña (+), Positive IOD (+), and active MJO wet phase amplify convection over India.",te:"లా నినా, పాజిటివ్ IOD, క్రియాశీల MJO వర్షాలను పెంచుతాయి."},
+ prob:{en:"A strong +IOD rescued Indian monsoons in classic El Niño years like 1997 and 2023!",te:"1997, 2023 లలో ఎల్ నినో ఉన్నప్పటికీ +IOD వర్షాలను కాపాడింది!"}}
+];
+
+const ONSET_FLOW=[
+{c:"var(--c-5)",t:{en:"1. Winter (Jan–Feb)",te:"1. శీతాకాలం"},p:{en:"STWJ south of Himalayas steers <b>Western Disturbances</b> (Rabi wheat rain); clear cold nights.",te:"STWJ &amp; <b>పశ్చిమ అవాంతరాలు</b> (రబీ గోధుమ వర్షాలు)."},k:{en:"STWJ + WD",te:"రబీ వర్షం"}},
+{c:"var(--c-4)",t:{en:"2. Summer (Mar–May)",te:"2. వేసవికాలం"},p:{en:"Tibet heats; Loo in North; <b>Mango Showers &amp; Kalbaisakhi</b> pre-monsoon storms.",te:"లూ గాలులు; <b>మామిడి జల్లులు, కాల్‌బైశాఖి</b>."},k:{en:"Loo + Local Rain",te:"వేడి + తుఫాన్లు"}},
+{c:"var(--c-1)",t:{en:"3. June 1 Burst",te:"3. జూన్ 1 ఆగమనం"},p:{en:"STWJ exits north; TEJ + Somali Jet trigger <b>Kerala burst</b>; both branches cover India by Jul 15.",te:"కేరళ వద్ద <b>విస్ఫోటనం</b>; జూలై 15 నాటికి దేశమంతా."},k:{en:"SW Monsoon",te:"75%+ వర్షం"}},
+{c:"var(--c-3)",t:{en:"4. Jul–Aug Breaks",te:"4. విరామం (Break)"},p:{en:"If ITCZ trough moves to foothills, plains turn dry while Assam/Nepal flood.",te:"ట్రఫ్ హిమాలయాలకు వెళ్తే మైదానాల్లో పొడి విరామం."},k:{en:"Trough Shift",te:"MJO ప్రభావం"}},
+{c:"var(--c-2)",t:{en:"5. Oct–Dec Retreat",te:"5. తిరోగమనం"},p:{en:"October Heat → NE winds collect Bay moisture → <b>Tamil Nadu winter rain &amp; cyclones</b>.",te:"అక్టోబర్ వేడి → బంగాళాఖాత తుఫాన్లు &amp; <b>తమిళనాడు వర్షం</b>."},k:{en:"NE Monsoon",te:"కోరమండల్ వర్షం"}}
+];
+
+const WINDS=[
+{w:"Loo (North India)",t:"లూ (వేడి పొడి గాలులు)",c:"--c-3",m:{en:"Scorching, dust-laden dry afternoon winds (45°C+) blowing over Punjab, Haryana, UP &amp; Bihar in May–June.",te:"మే–జూన్‌లో ఉత్తర మైదానాల్లో వీచే తీవ్ర వేడి &amp; పొడి గాలులు."}},
+{w:"Kalbaisakhi (Nor'westers)",t:"కాల్‌బైశాఖి / నార్‌వెస్టర్స్",c:"--c-5",m:{en:"Evening thunderstorms in Bengal &amp; Assam (called <b>Bardoli Chheerha</b> in Assam); nourish tea, jute &amp; rice.",te:"బెంగాల్/అస్సాంలో సాయంత్రపు ఉరుములతో కూడిన వర్షాలు (తేయాకు, వరికి మేలు)."}},
+{w:"Mango Showers",t:"మామిడి జల్లులు",c:"--c-4",m:{en:"Pre-monsoon thunderstorms in coastal Kerala &amp; Karnataka that prevent premature drop &amp; ripen mangoes.",te:"వేసవి చివరలో కేరళ/కర్ణాటకలో మామిడి పండ్లు పండటానికి దోహదపడే జల్లులు."}},
+{w:"Blossom Showers",t:"కాఫీ పూల జల్లులు",c:"--c-6",m:{en:"Spring rains over Karnataka &amp; Kerala hills helping <b>coffee &amp; tea flowers blossom</b>.",te:"కర్ణాటక ప్రాంతంలో కాఫీ తోటలు పూత పూయడానికి తోడ్పడే వర్షాలు."}},
+{w:"Western Disturbances",t:"పశ్చిమ అవాంతరాలు",c:"--c-1",m:{en:"Mediterranean extratropical cyclones brought by STWJ in winter; give life-saving rain to Rabi wheat &amp; snow to Himalayas.",te:"మధ్యధరా నుండి శీతాకాలంలో STWJ తెచ్చే తుఫాన్లు (రబీ పంటలకు కీలకం)."}},
+{w:"Tropical Cyclones",t:"ఉష్ణమండల తుఫాన్లు",c:"--c-3",m:{en:"Warm-core intense storms (&gt;27°C SST, low shear) peaking Oct–Nov &amp; Apr–May; ~4× more in Bay of Bengal.",te:"అక్టో–నవ &amp; ఏప్రి–మేలో తీరాలను తాకే తుఫాన్లు (బంగాళాఖాతంలో 4×)."}}
+];
+
+const RAIN_CHART=[
+{n:{en:"Mawsynram (Meghalaya)",te:"మాసిన్‌రామ్ (మేఘాలయ)"},v:1187,max:1250,col:"--c-2",r:{en:"Wettest place on Earth (Khasi funnel)",te:"భూమిపై అత్యధిక వర్షం"}},
+{n:{en:"Mahabaleshwar (W. Ghats)",te:"మహాబలేశ్వర్ (ప.కనుమలు)"},v:576,max:1250,col:"--c-1",r:{en:"Extreme windward Sahyadri rain",te:"పశ్చిమ కనుమల గాలి వాలు"}},
+{n:{en:"Kochi (Malabar Coast)",te:"కొచ్చి (మలబార్)"},v:300,max:1250,col:"--c-6",r:{en:"Amw climate · Jun 1 Burst",te:"Amw · జూన్ 1 ఆగమనం"}},
+{n:{en:"Mumbai (Konkan Coast)",te:"ముంబై (కొంకణ్)"},v:242,max:1250,col:"--c-5",r:{en:"Arabian Sea heavy monsoon",te:"భారీ నైరుతి వర్షం"}},
+{n:{en:"Kolkata (Bengal)",te:"కోల్‌కతా (బెంగాల్)"},v:165,max:1250,col:"--c-2",r:{en:"Bay of Bengal branch entry",te:"బంగాళాఖాత శాఖ ప్రవేశం"}},
+{n:{en:"Chennai (Coromandel)",te:"చెన్నై (కోరమండల్)"},v:140,max:1250,col:"--c-4",r:{en:"As climate · Oct–Dec NE peak",te:"As · శీతాకాల గరిష్ఠం"}},
+{n:{en:"India National Avg",te:"భారత జాతీయ సగటు"},v:118,max:1250,col:"--c-1",r:{en:"~87 cm in Jun–Sep SW season",te:"జూన్–సెప్టెం లో ~87 సెం.మీ"}},
+{n:{en:"Delhi (Upper Ganga)",te:"ఢిల్లీ"},v:79,max:1250,col:"--c-8",r:{en:"Cwg · E→W monsoon decline",te:"Cwg · తూర్పు నుండి తగ్గుదల"}},
+{n:{en:"Pune (Deccan Rain-Shadow)",te:"పూణే (వర్షాభావ ప్రాంతం)"},v:72,max:1250,col:"--c-7",r:{en:"Just ~150 km from Mumbai!",te:"ముంబైకి దగ్గరైనా వర్షాభావం!"}},
+{n:{en:"Jaisalmer (Thar) / Leh",te:"జైసల్మేర్ / లేహ్"},v:16,max:1250,col:"--c-3",r:{en:"BWhw (<16 cm) · Leh (~10 cm)",te:"అత్యల్ప (<20 సెం.మీ)"}}
+];
+
+const KOPPEN_ZONES=[
+{id:"Et",n:{en:"Et — Polar / Tundra Type",te:"Et — తుండ్రా శీతోష్ణస్థితి"},tag:"Higher Himalayas · Ladakh, UK, HP",c:"--c-5",x:255,y:58,
+ d:{en:"Warmest month mean temperature between <b>0°C and 10°C</b>; frozen ground/perpetual snow at high elevations.",te:"అత్యధిక వెచ్చని నెల సగటు 0°C–10°C; ఎత్తైన మంచు శిఖరాలు."},
+ key:{en:"Covers high peaks of Ladakh, J&amp;K, Himachal &amp; Uttarakhand.",te:"లడఖ్, హిమాచల్, ఉత్తరాఖండ్ ఎత్తైన ప్రాంతాలు."}},
+{id:"Dfc",n:{en:"Dfc — Cold Humid Winter",te:"Dfc — చల్లని తేమ శీతాకాలం"},tag:"Arunachal Pradesh · Far NE",c:"--c-6",x:560,y:120,
+ d:{en:"Cold snow-forest climate with <b>short, cool summers</b> and long humid cold winters.",te:"తక్కువ వెచ్చని వేసవి &amp; పొడవైన చల్లని తేమ శీతాకాలం."},
+ key:{en:"Found mainly in Arunachal Pradesh &amp; Sikkim high valleys.",te:"అరుణాచల్ ప్రదేశ్, సిక్కిం పర్వత లోయలు."}},
+{id:"BWhw",n:{en:"BWhw — Hot Arid Desert",te:"BWhw — వేడి ఎడారి శీతోష్ణస్థితి"},tag:"Western Rajasthan (Thar)",c:"--c-4",x:120,y:145,
+ d:{en:"Extreme desert aridity (rain <b>&lt;12–20 cm</b>), evaporation far exceeds precipitation; severe summer heat.",te:"తీవ్ర ఎడారి పరిస్థితి (&lt;12–20 సెం.మీ వర్షం), అధిక బాష్పీభవనం."},
+ key:{en:"Jaisalmer, Barmer, Bikaner belt west of Aravallis.",te:"ఆరావళికి పశ్చిమాన జైసల్మేర్, బికనీర్ ప్రాంతం."}},
+{id:"Cwg",n:{en:"Cwg — Monsoon with Dry Winter",te:"Cwg — పొడి శీతాకాల రుతుపవనం"},tag:"Ganga Plains, MP & NE India",c:"--c-1",x:355,y:142,
+ d:{en:"Warm temperate ('C'): winter temp drops below 18°C, dry winter ('w'), and <b>Ganges thermal curve ('g')</b> — hottest in May–June before rains!",te:"శీతాకాలంలో ఉష్ణోగ్రత 18°C కంటే తక్కువ, పొడి చలికాలం, వర్షాల ముందే గరిష్ఠ వేడి ('g')."},
+ key:{en:"Covers almost all of North Indian Plains, Rajasthan east, Malwa &amp; Assam.",te:"గంగా మైదానం, మధ్య భారతం, అస్సాం అంతటా విస్తరించి ఉంది."}},
+{id:"BShw",n:{en:"BShw — Semi-Arid Steppe",te:"BShw — సెమీ-అరిడ్ స్టెప్పీ"},tag:"Rain-Shadow Deccan & Punjab/Haryana",c:"--c-7",x:205,y:245,
+ d:{en:"Semi-arid dry steppe (12–25 cm or low erratic rain). Occurs in TWO belts: NW India border of Thar AND leeward Deccan!",te:"తక్కువ అస్థిర వర్షపాతం గల స్టెప్పీ: థార్ అంచున మరియు దక్కన్ వర్షాభావంలో."},
+ key:{en:"Interior Maharashtra, N. Karnataka, Anantapur/Rayalaseema, Haryana–E. Rajasthan.",te:"మరాఠ్వాడా, రాయలసీమ, హర్యానా ప్రాంతాలు."}},
+{id:"Aw",n:{en:"Aw — Tropical Savannah",te:"Aw — ఉష్ణమండల సవన్నా"},tag:"Most of Peninsular Plateau",c:"--c-3",x:335,y:255,
+ d:{en:"Every month averages &ge;18°C ('A') with distinct dry winter ('w'). Warm year-round.",te:"ప్రతి నెలా &ge;18°C ఉష్ణోగ్రతతో పొడి శీతాకాలం."},
+ key:{en:"Covers Telangana, Vidarbha, Chhattisgarh, Odisha, AP interior &amp; MP south.",te:"తెలంగాణ, ఒడిశా, ఛత్తీస్‌గఢ్, AP అంతర్గతం."}},
+{id:"Amw",n:{en:"Amw — Monsoon (Short Dry Winter)",te:"Amw — స్వల్ప పొడి శీతాకాల రుతుపవనం"},tag:"West Coast South of Goa",c:"--c-2",x:175,y:335,
+ d:{en:"Intense summer SW monsoon rainfall (&gt;250 cm) keeps soil moist despite a short dry winter ('m').",te:"వేసవిలో అత్యధిక నైరుతి వర్షం (&gt;250 సెం.మీ) &amp; స్వల్ప పొడి శీతాకాలం."},
+ key:{en:"Konkan south of Goa, Coastal Karnataka &amp; Malabar (Kerala).",te:"గోవా దక్షిణం నుండి కేరళ తీరం వరకు."}},
+{id:"As",n:{en:"As — Monsoon with Dry Summer",te:"As — పొడి వేసవి రుతుపవనం"},tag:"Coromandel Coast (Tamil Nadu)",c:"--c-8",x:305,y:360,
+ d:{en:"Unique in India! Summer is relatively dry ('s') due to W. Ghats rain-shadow, while Oct–Dec receives heavy <b>NE retreating monsoon</b> rain.",te:"భారత్‌లో ప్రత్యేకమైనది! వేసవి పొడిగా ఉండి శీతాకాలంలో ఈశాన్య రుతుపవన వర్షాలు కురుస్తాయి."},
+ key:{en:"Coastal Tamil Nadu &amp; extreme South Coastal Andhra Pradesh.",te:"తమిళనాడు కోరమండల్ తీరం &amp; నెల్లూరు."}}
+];
+
+const KOPPEN_ROWS=[
+[{en:"<b>Amw</b>",te:"<b>Amw</b>"},{en:"Monsoon with short dry winter",te:"స్వల్ప పొడి శీతాకాల రుతుపవనం"},{en:"West Coast south of Goa",te:"గోవా దక్షిణ పశ్చిమ తీరం"},{en:"Heavy SW summer rain (&gt;250 cm)",te:"భారీ నైరుతి వేసవి వర్షాలు (&gt;250 సెం.మీ)"}],
+[{en:"<b>As</b>",te:"<b>As</b>"},{en:"Monsoon with dry summer",te:"పొడి వేసవి రుతుపవనం"},{en:"Coromandel Coast (TN)",te:"కోరమండల్ తీరం (TN)"},{en:"Winter rain from NE Monsoon (Oct–Dec)",te:"ఈశాన్య రుతుపవనాలతో శీతాకాల వర్షాలు"}],
+[{en:"<b>Aw</b>",te:"<b>Aw</b>"},{en:"Tropical Savannah",te:"ఉష్ణమండల సవన్నా"},{en:"Most of Peninsular Plateau",te:"ద్వీపకల్ప పీఠభూమి అధిక భాగం"},{en:"All months &ge;18°C; dry winter",te:"అన్ని నెలలు &ge;18°C; పొడి శీతాకాలం"}],
+[{en:"<b>BShw</b>",te:"<b>BShw</b>"},{en:"Semi-arid Steppe",te:"సెమీ-అరిడ్ స్టెప్పీ"},{en:"Deccan rain-shadow; Haryana/E.RJ",te:"దక్కన్ వర్షాభావం; హర్యానా"},{en:"Evaporation &gt; precipitation; thorny scrubs",te:"బాష్పీభవనం ఎక్కువ; ముళ్ళ పొదలు"}],
+[{en:"<b>BWhw</b>",te:"<b>BWhw</b>"},{en:"Hot Desert",te:"వేడి ఎడారి"},{en:"Western Rajasthan (Thar)",te:"పశ్చిమ రాజస్థాన్ (థార్)"},{en:"Rain &lt;12–20 cm; extreme diurnal range",te:"&lt;12–20 సెం.మీ వర్షం; తీవ్ర ఉష్ణ వ్యత్యాసం"}],
+[{en:"<b>Cwg</b>",te:"<b>Cwg</b>"},{en:"Monsoon with dry winter",te:"పొడి శీతాకాలపు ఉష్ణమండల–సమశీతోష్ణ"},{en:"Ganga Plains, E. RJ, Assam, Malwa",te:"గంగా మైదానం, అస్సాం, మాల్వా"},{en:"Coldest month &lt;18°C; May–Jun peak heat ('g')",te:"చలికాలం &lt;18°C; వర్షాలకు ముందే గరిష్ఠ వేడి"}],
+[{en:"<b>Dfc</b>",te:"<b>Dfc</b>"},{en:"Cold humid winter with short summer",te:"చల్లని శీతాకాలం, స్వల్ప వేసవి"},{en:"Arunachal Pradesh",te:"అరుణాచల్ ప్రదేశ్"},{en:"Cool short summers, wet cold winters",te:"స్వల్ప చల్లని వేసవి, తేమతో కూడిన చలికాలం"}],
+[{en:"<b>Et</b>",te:"<b>Et</b>"},{en:"Polar / Tundra Type",te:"తుండ్రా రకం"},{en:"Uttarakhand, HP, Ladakh high peaks",te:"ఉత్తరాఖండ్, లడఖ్ హిమాలయాలు"},{en:"Warmest month 0°C–10°C",te:"వెచ్చని నెల ఉష్ణోగ్రత 0°C–10°C"}]
+];
+
+const DRIVER_ROWS=[
+[{en:"El Niño (ENSO Warm)",te:"ఎల్ నినో"},{en:"Warm East Pacific SST weakens Trade Winds &amp; Pacific Walker Cell; sinking air over India.",te:"తూర్పు పసిఫిక్ వేడెక్కడంతో భారత్ వద్ద గాలులు బలహీనపడతాయి."},{en:"Often weakens SW monsoon / elevates drought risk (e.g., 2009, 2015).",te:"రుతుపవనాలు బలహీనపడే / కరువు ప్రమాదం."}],
+[{en:"La Niña (ENSO Cold)",te:"లా నినా"},{en:"Cool East Pacific amplifies Walker uplift over Indonesia &amp; India.",te:"తూర్పు పసిఫిక్ చల్లబడి భారత్ వద్ద అల్పపీడనం పెరుగుతుంది."},{en:"Favours above-normal monsoon rains &amp; floods.",te:"సాధారణం కంటే ఎక్కువ వర్షపాతం."}],
+[{en:"Positive IOD (+IOD)",te:"పాజిటివ్ IOD"},{en:"Western Indian Ocean (Arabian Sea) warmer than Eastern Indian Ocean.",te:"పశ్చిమ హిందూ మహాసముద్రం తూర్పు కంటే వెచ్చగా ఉండటం."},{en:"Boosts Arabian Sea moisture surge; <b>can offset El Niño</b>!",te:"వర్షాలను పెంచి ఎల్ నినో ప్రభావాన్ని తగ్గిస్తుంది."}],
+[{en:"MJO Wet Phase",te:"MJO క్రియాశీల దశ"},{en:"30–60 day eastward-moving tropical convective cloud/wind pulse.",te:"భూమధ్యరేఖ వెంట 30–60 రోజులకొకసారి కదిలే మేఘాల చక్రం."},{en:"Triggers active heavy rainfall spells &amp; Bay cyclogenesis.",te:"భారీ వర్షపు విరామాలు &amp; తుఫాన్లను ప్రేరేపిస్తుంది."}]
+];
+
+const IMD_ROWS=[
+[{en:"Heatwave (Normal)",te:"వడగాలి (సాధారణ)"},{en:"Plains <b>&ge;40°C</b> · Coast <b>&ge;37°C</b> · Hills <b>&ge;30°C</b>",te:"మైదానం &ge;40° · తీరం &ge;37° · కొండ &ge;30°C"},{en:"Departure <b>+4.5°C to +6.4°C</b> OR actual <b>&ge;45°C</b> (2+ days)",te:"+4.5° నుండి +6.4°C పెరుగుదల లేదా &ge;45°C"}],
+[{en:"Severe Heatwave",te:"తీవ్ర వడగాలి"},{en:"Same base temperature floors",te:"అదే కనీస ఉష్ణోగ్రత"},{en:"Departure <b>&ge;+6.5°C</b> OR actual <b>&ge;47°C</b>",te:"+6.5°C కంటే ఎక్కువ లేదా &ge;47°C"}],
+[{en:"Cold Wave / Severe",te:"చలిగాలి / తీవ్ర చలిగాలి"},{en:"Plains <b>&le;10°C</b> · Hills <b>&le;0°C</b>",te:"మైదానం &le;10° · కొండ &le;0°C"},{en:"Departure <b>−4.5° to −6.4°C</b> (Severe &le;−6.5°C or Plains &le;2°C)",te:"−4.5° నుండి −6.4°C తగ్గుదల (తీవ్రం &le;2°C)"}],
+[{en:"Meteorological Drought",te:"వాతావరణ కరువు"},{en:"Seasonal rainfall deficiency vs LPA",te:"దీర్ఘకాలిక సగటు వర్షపాత లోటు"},{en:"<b>26%–50%</b> deficit = Moderate; <b>&gt;50%</b> = Severe Drought",te:"26–50% లోటు = మధ్యస్థం; &gt;50% = తీవ్ర కరువు"}]
+];
+
+/* ═════════ QUIZ (18) ═════════ */
+const QUIZ=[
+{q:{en:"Which two geographical factors make North Indian plains much warmer in winter than similar latitudes in China?",te:"చైనాలోని సమాన అక్షాంశ ప్రాంతాల కంటే శీతాకాలంలో ఉత్తర భారతం వెచ్చగా ఉండటానికి కారణం?"},o:[{en:"Thar Desert",te:"థార్ ఎడారి"},{en:"The Himalayan mountain barrier blocking Siberian cold winds",te:"సైబీరియా చలిగాలులను ఆపే హిమాలయ గోడ"},{en:"Bay of Bengal warm current",te:"బంగాళాఖాత వెచ్చని ప్రవాహం"},{en:"Western Ghats height",te:"పశ్చిమ కనుమల ఎత్తు"}],a:1,e:{en:"The lofty Himalayas act as an impenetrable wall against freezing polar/Central Asian winds.",te:"హిమాలయాలు మధ్య ఆసియా నుండి వచ్చే చలిగాలులను పూర్తిగా అడ్డుకుంటాయి."}},
+{q:{en:"During peak SW Monsoon in July, where does the Monsoon Trough (ITCZ) normally shift over India?",te:"జూలైలో నైరుతి రుతుపవనాల గరిష్ఠ కాలంలో ITCZ (మాన్‌సూన్ ట్రఫ్) ఎక్కడికి కదులుతుంది?"},o:[{en:"Equator (0°)",te:"భూమధ్యరేఖ"},{en:"20°N–25°N over the Gangetic Plains",te:"20°N–25°N గంగా మైదానం పైకి"},{en:"Sri Lanka (7°N)",te:"శ్రీలంక"},{en:"Tropic of Capricorn",te:"మకర రేఖ"}],a:1,e:{en:"Intense thermal heating pulls the ITCZ to 20°N–25°N, creating the Monsoon Trough that draws SE trades across the Equator.",te:"గంగా మైదానంలోని వేడి వలన ITCZ 20°–25°N వద్ద స్థిరపడుతుంది."}},
+{q:{en:"Which upper-tropospheric jet stream withdraws NORTH of the Himalayas in late May, allowing the SW monsoon burst?",te:"మే చివరలో హిమాలయాలకు ఉత్తరానికి వెళ్లడం ద్వారా నైరుతి రుతుపవన ఆరంభానికి దారితీసే జెట్ ప్రవాహం?"},o:[{en:"Tropical Easterly Jet (TEJ)",te:"తూర్పు జెట్"},{en:"Subtropical Westerly Jet (STWJ)",te:"ఉప-ఉష్ణమండల పశ్చిమ జెట్ (STWJ)"},{en:"Somali Low-Level Jet",te:"సోమాలి జెట్"},{en:"Polar Night Jet",te:"ధ్రువ జెట్"}],a:1,e:{en:"The winter STWJ flows south of Himalayas; its sudden shift north allows the Tibetan anticyclone &amp; Tropical Easterly Jet (TEJ) to trigger the burst.",te:"STWJ ఉత్తరానికి వెళ్లగానే TEJ ఏర్పడి జూన్ 1 వర్షాలకు దారితీస్తుంది."}},
+{q:{en:"Which jet stream originates from the heated Tibetan Plateau and sets in near 14°N during summer?",te:"వేసవిలో వేడెక్కిన టిబెట్ పీఠభూమి నుండి పుట్టి ~14°N వద్ద వీచే జెట్ ప్రవాహం?"},o:[{en:"Subtropical Westerly Jet",te:"పశ్చిమ జెట్"},{en:"Tropical Easterly Jet (TEJ)",te:"ట్రాపికల్ ఈస్టర్లీ జెట్ (TEJ)"},{en:"Polar Jet",te:"ధ్రువ జెట్"},{en:"Agulhas Current",te:"అగుల్హాస్ ప్రవాహం"}],a:1,e:{en:"Discovered by P. Koteswaram, the Tropical Easterly Jet flows E→W over Peninsular India in summer, strengthening monsoon divergence.",te:"టిబెట్ పీఠభూమి వేడి వల్ల ఏర్పడే తూర్పు జెట్ (TEJ) రుతుపవనాలను బలోపేతం చేస్తుంది."}},
+{q:{en:"Why does the Tamil Nadu / Coromandel Coast remain relatively dry during the Southwest Monsoon (Jun–Sep)?",te:"జూన్–సెప్టెంబర్ నైరుతి రుతుపవన కాలంలో తమిళనాడు తీరం పొడిగా ఉండటానికి కారణం?"},o:[{en:"Himalayas block it",te:"హిమాలయాలు ఆపుతాయి"},{en:"Lies in the rain-shadow of Western Ghats & parallel to Bay of Bengal branch",te:"పశ్చిమ కనుమల వర్షాభావం & బంగాళాఖాత శాఖకు సమాంతరంగా ఉండటం"},{en:"High altitude",te:"అధిక ఎత్తు"},{en:"Thar high pressure",te:"థార్ అధిక పీడనం"}],a:1,e:{en:"TN lies leeward of the Western Ghats and parallel to Bay winds; it instead receives 50–60% of its rain in Oct–Dec from the NE Monsoon!",te:"పశ్చిమ కనుమల వర్షాభావంలో ఉండటం; బదులుగా అక్టో–డిసెంబర్‌లో ఈశాన్య రుతుపవనాలతో వర్షం పొందుతుంది."}},
+{q:{en:"A 'Break in the Monsoon' during July–August primarily happens when the Monsoon Trough shifts to?",te:"జూలై–ఆగస్టులో 'రుతుపవన విరామం (Break)' ప్రధానంగా మాన్‌సూన్ ట్రఫ్ ఎక్కడికి మారినప్పుడు సంభవిస్తుంది?"},o:[{en:"Sri Lanka",te:"శ్రీలంక"},{en:"Foothills of the Himalayas",te:"హిమాలయ పాదాల వద్దకు"},{en:"Arabian Sea",te:"అరేబియా సముద్రం"},{en:"Deccan Plateau",te:"దక్కన్ పీఠభూమి"}],a:1,e:{en:"When the trough hugs the Himalayan foothills, northern plains turn dry while hills/Assam experience heavy floods.",te:"ట్రఫ్ హిమాలయ పాదాలకు మారినప్పుడు మైదానాలు పొడిగా మారి కొండల్లో వరదలు వస్తాయి."}},
+{q:{en:"Winter rainfall vital for NW India's Rabi wheat crop is brought by which system?",te:"వాయవ్య భారతదేశంలో రబీ గోధుమ పంటకు మేలు చేసే శీతాకాల వర్షాన్ని ఏవి తెస్తాయి?"},o:[{en:"Retreating NE Monsoon",te:"ఈశాన్య రుతుపవనాలు"},{en:"Western Disturbances (Mediterranean cyclones via STWJ)",te:"పశ్చిమ అవాంతరాలు (మధ్యధరా తుఫాన్లు)"},{en:"Somali Jet",te:"సోమాలి జెట్"},{en:"Kalbaisakhi",te:"కాల్‌బైశాఖి"}],a:1,e:{en:"Western Disturbances originate over the Mediterranean/Caspian region and travel via STWJ to drop winter rain across Punjab, Haryana &amp; UP.",te:"మధ్యధరా నుండి వచ్చే పశ్చిమ అవాంతరాలు రబీ పంటలకు శీతాకాల వర్షాన్ని అందిస్తాయి."}},
+{q:{en:"Which pre-monsoon thunderstorm in Assam is known locally as 'Bardoli Chheerha'?",te:"అస్సాంలో 'బార్డోలీ ఛీర్హా' అని పిలిచే వేసవి ఉరుములతో కూడిన వర్షాలు?"},o:[{en:"Loo",te:"లూ"},{en:"Nor'westers / Kalbaisakhi",te:"నార్‌వెస్టర్స్ / కాల్‌బైశాఖి"},{en:"Mango Showers",te:"మామిడి జల్లులు"},{en:"Western Disturbance",te:"పశ్చిమ అవాంతరం"}],a:1,e:{en:"Evening thunderstorms (Nor'westers) are called Kalbaisakhi in Bengal and Bardoli Chheerha in Assam.",te:"బెంగాల్‌లో కాల్‌బైశాఖిని అస్సాంలో బార్డోలీ ఛీర్హా అంటారు."}},
+{q:{en:"Which oceanic phenomenon can OFFSET an El Niño and help deliver a normal monsoon in India?",te:"ఎల్ నినో ఉన్నప్పటికీ దాని ప్రభావాన్ని తగ్గించి భారత్‌లో మంచి వర్షపాతాన్ని ఇవ్వగల సముద్ర స్థితి?"},o:[{en:"Negative IOD",te:"నెగటివ్ IOD"},{en:"Positive Indian Ocean Dipole (+IOD)",te:"పాజిటివ్ ఇండియన్ ఓషన్ డైపోల్ (+IOD)"},{en:"Suppressed MJO",te:"నిష్క్రియ MJO"},{en:"Subtropical High",te:"అధిక పీడనం"}],a:1,e:{en:"A Positive IOD warms the Western Indian Ocean (Arabian Sea), pumping extra moisture toward India and offsetting El Niño suppression.",te:"+IOD పశ్చిమ హిందూ మహాసముద్రాన్ని వేడెక్కించి ఎల్ నినో దుష్ప్రభావాన్ని తగ్గిస్తుంది."}},
+{q:{en:"Unlike El Niño (year-to-year), which tropical wave triggers wet/dry pulses cycling every 30–60 days?",te:"ఎల్ నినోలా కాకుండా ప్రతి 30–60 రోజులకోసారి ఉష్ణమండల వర్షపు తరంగాలను తెచ్చే వ్యవస్థ?"},o:[{en:"Walker Cell",te:"వాకర్ సెల్"},{en:"Madden-Julian Oscillation (MJO)",te:"మాడెన్-జూలియన్ డోలనం (MJO)"},{en:"Indian Ocean Dipole",te:"IOD"},{en:"Rossby Wave",te:"రాస్బీ తరంగం"}],a:1,e:{en:"MJO is an intraseasonal (30–60 day) eastward-moving convective wave modulating active vs break monsoon spells.",te:"MJO అనేది ఒకే ఋతువులో 30–60 రోజుల చక్రంతో వర్షాలు/విరామాలను నియంత్రిస్తుంది."}},
+{q:{en:"Why does the Bay of Bengal generate roughly 4 times more tropical cyclones than the Arabian Sea?",te:"అరేబియా సముద్రం కంటే బంగాళాఖాతంలో 4 రెట్లు ఎక్కువ తుఫాన్లు ఎందుకు ఏర్పడతాయి?"},o:[{en:"Bay of Bengal is much colder",te:"బంగాళాఖాతం చల్లగా ఉంటుంది"},{en:"Warmer surface layer, Pacific typhoon remnants & enclosed shallow basin",te:"వెచ్చని ఉపరితలం, పసిఫిక్ తుఫాన్ల అవశేషాలు & మూసి ఉన్న అఖాతం"},{en:"Higher salinity",te:"అధిక లవణీయత"},{en:"Zero Coriolis force",te:"సున్నా కోరియోలిస్"}],a:1,e:{en:"Freshwater river inflow traps heat near the surface (high SST), plus remnant West Pacific systems cross over into the Bay.",te:"అధిక SST, మంచినీటి పొర & పసిఫిక్ నుండి వచ్చే తుఫాన్ల అవశేషాలు కారణం."}},
+{q:{en:"According to NCERT's Köppen classification, which code represents the Ganga Plains?",te:"NCERT కొప్పెన్ వర్గీకరణ ప్రకారం గంగా మైదానానికి చెందిన శీతోష్ణస్థితి కోడ్?"},o:[{en:"Aw",te:"Aw"},{en:"Cwg",te:"Cwg"},{en:"Amw",te:"Amw"},{en:"As",te:"As"}],a:1,e:{en:"Cwg = Warm temperate monsoon with dry winter ('w') and Ganges thermal curve ('g' — hottest before solstice/rains).",te:"Cwg కోడ్ గంగా మైదానాన్ని సూచిస్తుంది (శీతాకాలం 18°C కంటే తక్కువ)."}},
+{q:{en:"Under Köppen's scheme, Tamil Nadu's Coromandel Coast is classified as?",te:"కొప్పెన్ వర్గీకరణలో తమిళనాడు కోరమండల్ తీరం ఏ కోడ్ కిందకు వస్తుంది?"},o:[{en:"Amw",te:"Amw"},{en:"As (Monsoon with dry summer)",te:"As (పొడి వేసవి రుతుపవనం)"},{en:"BWhw",te:"BWhw"},{en:"Dfc",te:"Dfc"}],a:1,e:{en:"As stands for Tropical Monsoon with dry summer ('s'), receiving winter rain in Oct–Dec.",te:"As కోడ్ వేసవిలో పొడిగా ఉండి శీతాకాలంలో వర్షం పడే కోరమండల్ తీరానికి చెందింది."}},
+{q:{en:"Which region of India exhibits the HIGHEST Coefficient of Variation (CV) in annual rainfall (>40%)?",te:"భారతదేశంలో వార్షిక వర్షపాత అస్థిరత (CV >40%) అత్యధికంగా ఉన్న ప్రాంతం?"},o:[{en:"Meghalaya Plateau",te:"మేఘాలయ పీఠభూమి"},{en:"Kerala Coast",te:"కేరళ తీరం"},{en:"Western Rajasthan (Thar) & Deccan rain-shadow",te:"పశ్చిమ రాజస్థాన్ & దక్కన్ వర్షాభావం"},{en:"Assam Valley",te:"అస్సాం లోయ"}],a:2,e:{en:"Rainfall variability (CV) is highest where total rainfall is lowest (Thar Desert & semi-arid interiors).",te:"వర్షపాతం తక్కువగా ఉండే ఎడారి & వర్షాభావ ప్రాంతాల్లో అస్థిరత అత్యధికం."}},
+{q:{en:"What are the IMD base maximum temperature thresholds to declare a Heatwave in Plains, Coastal & Hill stations?",te:"మైదానాలు, తీర ప్రాంతాలు, కొండలలో IMD వడగాలి ప్రకటనకు కనీస గరిష్ఠ ఉష్ణోగ్రతలు?"},o:[{en:"45°C, 40°C, 35°C",te:"45°C, 40°C, 35°C"},{en:"40°C, 37°C, 30°C",te:"40°C, 37°C, 30°C"},{en:"38°C, 35°C, 28°C",te:"38°C, 35°C, 28°C"},{en:"42°C, 39°C, 32°C",te:"42°C, 39°C, 32°C"}],a:1,e:{en:"IMD floor thresholds: Plains ≥40°C, Coastal ≥37°C, Hills ≥30°C (+4.5°C to +6.4°C departure; Severe ≥47°C).",te:"మైదానాలు ≥40°C, తీరాలు ≥37°C, కొండలు ≥30°C."}},
+{q:{en:"Which drought category is declared by IMD when seasonal rainfall falls more than 50% below normal?",te:"దీర్ఘకాలిక సగటు కంటే 50% పైగా వర్షపాత లోటు ఉంటే IMD ప్రకటించే కరువు?"},o:[{en:"Moderate Meteorological Drought",te:"మధ్యస్థ వాతావరణ కరువు"},{en:"Severe Meteorological Drought",te:"తీవ్ర వాతావరణ కరువు"},{en:"Flash Hydrological Drought",te:"జల సంబంధ కరువు"},{en:"October Heat Deficit",te:"అక్టోబర్ లోటు"}],a:1,e:{en:"26–50% deficiency = Moderate; >50% deficiency = Severe Meteorological Drought.",te:"26–50% లోటు = మధ్యస్థం; >50% లోటు = తీవ్ర వాతావరణ కరువు."}},
+{q:{en:"How is climate change altering the character of Indian monsoon rainfall?",te:"వాతావరణ మార్పు భారత రుతుపవన వర్షపాత స్వభావాన్ని ఎలా మారుస్తోంది?"},o:[{en:"Steady light rain on 150 days",te:"రోజూ తేలికపాటి వర్షం"},{en:"Fewer rainy days overall, but 3× rise in intense heavy-rain bursts causing floods & dry spells",te:"వర్షపు రోజులు తగ్గి, భారీ వర్షపు రోజులు 3 రెట్లు పెరగడం"},{en:"Total snowing across Kerala",te:"కేరళలో మంచు"},{en:"Zero cyclones in Arabian Sea",te:"అరేబియాలో తుఫాన్లు లేకపోవడం"}],a:1,e:{en:"MoES reports show moderate rainy days decreased while extreme >15 cm/day rainfall events tripled over Central India.",te:"తేలికపాటి వర్షపు రోజులు తగ్గి, ఒకే రోజు అతి భారీ వర్షాలు పెరగడంతో కరువు–వరదలు రెండూ వస్తున్నాయి."}},
+{q:{en:"What is a major reason Urban Heat Islands (UHI) exhibit their strongest temperature spike at NIGHT?",te:"అర్బన్ హీట్ ఐలాండ్ (UHI) ప్రభావం రాత్రి సమయంలో అత్యధికంగా కనిపించడానికి కారణం?"},o:[{en:"Moonlight heating",te:"వెన్నెల వేడి"},{en:"Concrete/asphalt release daytime stored heat slowly while vegetation cooling is absent",te:"కాంక్రీట్/తారు పగటి వేడిని నెమ్మదిగా విడుదల చేయడం & చెట్లు లేకపోవడం"},{en:"Snow accumulation",te:"మంచు పేరుకోవడం"},{en:"Ocean cooling",te:"సముద్ర చల్లదనం"}],a:1,e:{en:"Dense concrete, dark asphalt, trapped heat in urban canyons & low green cover keep urban minimum night temperatures 2–6°C higher.",te:"కాంక్రీట్–తారు పగటి వేడిని నిల్వ ఉంచి రాత్రి నెమ్మదిగా వదలడం వలన నగరాల్లో రాత్రులు వేడిగా ఉంటాయి."}}
+];
+
+/* ═════════ FLASHCARDS (18) ═════════ */
+const FC=[
+{f:{en:"Weather vs Climate & India's 6 controlling factors (L-A-L-D-A-R)?",te:"వాతావరణం vs శీతోష్ణస్థితి & 6 కారకాలు?"},b:{en:"Weather = daily state; Climate = 30+ yr average. Factors: Latitude, Altitude, Land–Sea contrast, Distance from sea, Air winds, Relief.",te:"వాతావరణం = రోజువారీ స్థితి; శీతోష్ణస్థితి = 30+ ఏళ్ల సగటు."}},
+{f:{en:"Two climate roles of the Himalayas & role of Tibetan Plateau?",te:"హిమాలయాల 2 పాత్రలు & టిబెట్ పీఠభూమి పాత్ర?"},b:{en:"Himalayas block Siberian winter cold & trap monsoon rain. Heated Tibetan Plateau drives upper anticyclone → Tropical Easterly Jet (TEJ).",te:"హిమాలయాలు చలిగాలులను ఆపి వర్షాన్ని పడతాయి; టిబెట్ ఉష్ణం TEJను సృష్టిస్తుంది."}},
+{f:{en:"Explain ITCZ summer shift & role of STWJ vs TEJ vs Somali Jet.",te:"ITCZ కదలిక & STWJ, TEJ, సోమాలి జెట్ పాత్రలు?"},b:{en:"ITCZ moves to 20°–25°N (Monsoon Trough). STWJ shifts N of Tibet; TEJ (~14°N) triggers divergence; Somali Jet pumps Arabian moisture.",te:"ITCZ 20°–25°N వద్ద స్థిరపడుతుంది; STWJ తొలగి TEJ + సోమాలి జెట్ వర్షాలను ప్రారంభిస్తాయి."}},
+{f:{en:"Name India's 4 IMD Seasons & explain 'October Heat'.",te:"4 IMD ఋతువులు & 'అక్టోబర్ వేడి' వివరణ?"},b:{en:"Cold (Jan–Feb), Hot (Mar–May), SW Monsoon (Jun–Sep, 75%+ rain), Retreating (Oct–Nov). Clear Oct skies + wet soil = humid October Heat.",te:"శీతాకాలం, వేసవి, నైరుతి, తిరోగమన. అక్టోబర్‌లో తడి నేల + నిర్మల ఆకాశం = ఉక్కపోత."}},
+{f:{en:"Compare Arabian Sea vs Bay of Bengal SW Monsoon branches.",te:"అరేబియా vs బంగాళాఖాత శాఖల పోలిక?"},b:{en:"Arabian hits W. Ghats (rain-shadow Deccan) & runs parallel to Aravallis. Bay hits Arakan Yoma, enters Ganga (E→W rain drops) & Mawsynram.",te:"అరేబియా (ప.కనుమల వర్షం/దక్కన్ వర్షాభావం); బంగాళాఖాతం (గంగాలో తూ→ప తగ్గుదల, మాసిన్‌రామ్)."}},
+{f:{en:"What causes 'Burst of Monsoon' & 'Break in Monsoon'?",te:"మాన్‌సూన్ బర్స్ట్ & విరామం (Break) ఎలా కలుగుతాయి?"},b:{en:"Burst = sudden June 1 Kerala onset with thunder (TEJ). Break = dry Jul–Aug spell when Monsoon Trough shifts north to Himalayan foothills.",te:"జూన్ 1 కేరళ ఆరంభం = బర్స్ట్; ట్రఫ్ హిమాలయాలకు వెళ్తే మైదానాల్లో విరామం (Break)."}},
+{f:{en:"Why does Tamil Nadu get heavy rain in Oct–Dec instead of July?",te:"జూలైకి బదులు అక్టో–డిసెంబర్‌లో తమిళనాడుకు భారీ వర్షం ఎందుకు?"},b:{en:"Rain-shadow of W. Ghats in Jul; in Oct–Dec dry NE monsoon winds collect moisture over Bay of Bengal and strike Coromandel.",te:"జూలైలో వర్షాభావం; అక్టో–డిసెంబర్‌లో ఈశాన్య గాలులు బంగాళాఖాత తేమతో వర్షం కురిపిస్తాయి."}},
+{f:{en:"Contrast Western Disturbances with Loo, Mango Showers & Kalbaisakhi.",te:"పశ్చిమ అవాంతరాలు vs లూ, మామిడి జల్లులు, కాల్‌బైశాఖి?"},b:{en:"WD = winter Mediterranean cyclones for Rabi wheat. Loo = hot dry N. wind. Mango Showers (KL/KA) & Kalbaisakhi (Bengal) = pre-monsoon.",te:"WD శీతాకాల రబీ వర్షం; లూ/మామిడి జల్లులు/కాల్‌బైశాఖి వేసవి గాలులు."}},
+{f:{en:"El Niño vs La Niña impact on Indian Monsoon?",te:"ఎల్ నినో vs లా నినా ప్రభావం?"},b:{en:"El Niño warms East Pacific → weak Walker uplift → drought risk. La Niña cools East Pacific → strong monsoon rain.",te:"ఎల్ నినో = కరువు ప్రమాదం (−); లా నినా = మంచి వర్షం (+)."}},
+{f:{en:"Distinguish +IOD from MJO in Indian monsoon dynamics.",te:"రుతుపవనాలలో +IOD మరియు MJO మధ్య తేడా?"},b:{en:"+IOD = warmer W. Indian Ocean (inter-annual, can offset El Niño!). MJO = 30–60 day eastward tropical cloud pulse (intraseasonal bursts/breaks).",te:"+IOD వార్షిక సముద్ర భేదం (ఎల్ నినోను తగ్గిస్తుంది); MJO 30–60 రోజుల చక్రం."}},
+{f:{en:"Why do ~4× more tropical cyclones form in Bay of Bengal than Arabian Sea?",te:"బంగాళాఖాతంలో 4× ఎక్కువ తుఫాన్లు ఎందుకు ఏర్పడతాయి?"},b:{en:"Higher SST + river freshwater stratification + Pacific typhoon remnants + shallow enclosed bay. Peak: Oct–Nov & Apr–May.",te:"అధిక SST, మంచినీటి పొర, పసిఫిక్ తుఫాన్ల ప్రవేశం. అక్టో–నవంబర్ గరిష్ఠం."}},
+{f:{en:"India's Rainfall Zones & Coefficient of Variation (CV) rule?",te:"భారత వర్షపాత మండలాలు & CV నియమం?"},b:{en:"Avg ~118 cm. Heavy >200 (W.Ghats/NE), Mod 100–200, Low 50–100, Scanty <50 (Thar/Leh). CV is highest where mean rain is lowest!",te:"సగటు ~118 సెం.మీ. తక్కువ వర్షం ఉన్నచోట అస్థిరత (CV) అత్యధికం!"}},
+{f:{en:"Decode all 8 NCERT Köppen codes for India.",te:"భారత్‌లో 8 కొప్పెన్ శీతోష్ణస్థితి కోడ్‌లు ఏవి?"},b:{en:"Amw (W. Coast), As (Coromandel), Aw (Plateau), BShw (Steppe), BWhw (Thar), Cwg (Ganga Plains), Dfc (Arunachal), Et (High Himalayas).",te:"Amw(ప.తీరం), As(తమిళనాడు), Aw(పీఠభూమి), BShw, BWhw(థార్), Cwg(గంగా), Dfc, Et."}},
+{f:{en:"IMD Normal LPA range & Meteorological Drought thresholds?",te:"IMD సాధారణ LPA & వాతావరణ కరువు ప్రమాణాలు?"},b:{en:"Normal monsoon = 96–104% of LPA. Drought: 26–50% deficit = Moderate; >50% deficit = Severe Meteorological Drought.",te:"96–104% సాధారణం; 26–50% లోటు = మధ్యస్థ కరువు, >50% = తీవ్ర కరువు."}},
+{f:{en:"IMD Heatwave & Cold Wave minimum temperature floors?",te:"IMD వడగాలి & చలిగాలి కనీస ఉష్ణోగ్రతలు?"},b:{en:"Heatwave: Plains ≥40°C, Coast ≥37°C, Hills ≥30°C (+4.5 to +6.4°C; Severe ≥47°C). Cold Wave: Plains ≤10°C / Hills ≤0°C (−4.5 to −6.4°C).",te:"వడగాలి: 40/37/30°C (+4.5–6.4°C; తీవ్రం ≥47°C); చలిగాలి: ≤10°C/≤0°C."}},
+{f:{en:"How does climate change alter Indian monsoon precipitation?",te:"వాతావరణ మార్పు భారత రుతుపవనాలను ఎలా మారుస్తోంది?"},b:{en:"3× surge in extreme heavy-rain events (>15 cm/day) in Central India, fewer light rainy days, warming Arabian Sea & stronger cyclones.",te:"భారీ వర్షపు రోజులు 3× పెరగడం, వర్షపు రోజులు తగ్గడం, అరేబియా తుఫాన్ల పెరుగుదల."}},
+{f:{en:"Causes & mitigation of Urban Heat Islands (UHI)?",te:"అర్బన్ హీట్ ఐలాండ్ (UHI) కారణాలు & నివారణ?"},b:{en:"Concrete/asphalt heat storage, low greenery, AC waste heat keep cities 2–6°C warmer at night. Fix: cool roofs, urban trees, water bodies.",te:"కాంక్రీట్ వేడి నిల్వ, పచ్చదనం లేకపోవడంతో రాత్రి ఉష్ణోగ్రత 2–6°C ఎక్కువ; కూల్ రూఫ్స్ & చెట్లు పరిష్కారం."}},
+{f:{en:"Short-term vs long-term impact of Himalayan glacial retreat?",te:"హిమాలయ హిమానీనదాలు కరగడం వల్ల స్వల్ప & దీర్ఘకాల ప్రభావం?"},b:{en:"Short-term: GLOF flash floods & high runoff. Long-term: declining dry-season baseflow for Indus, Ganga & Brahmaputra.",te:"స్వల్పకాలంలో GLOF వరదలు; దీర్ఘకాలంలో వేసవి నదీ జలాలు తగ్గే ముప్పు."}}
+];
+
+/* ═════════ MNEMONICS (15) ═════════ */
+const MN=[
+{t:{en:"6 Climate Factors",te:"6 శీతోష్ణస్థితి కారకాలు"},code:"L-A-L-D-A-R",p:{en:"Latitude, Altitude, Land–Sea contrast, Distance from sea, Air winds, Relief.",te:"అక్షాంశం, ఎత్తు, భూ-జల భేదం, దూరం, గాలులు, భూస్వరూపం."}},
+{t:{en:"Monsoon Engine Sequence",te:"రుతుపవన ఆరంభ క్రమం"},code:"Tibet Heat → STWJ↑ → TEJ← → Burst!",p:{en:"Tibet heats → STWJ moves north → TEJ (~14°N) + Somali Jet trigger June 1 Burst.",te:"టిబెట్ వేడి → STWJ ఉత్తరానికి → TEJ → జూన్ 1 వర్షం."}},
+{t:{en:"Köppen Group A (Tropical)",te:"కొప్పెన్ గ్రూప్ A కోడ్‌లు"},code:"Amw(West) · As(South-East) · Aw(Deccan)",p:{en:"Amw = W. Coast; As = Coromandel (Dry Summer!); Aw = Peninsular Savannah.",te:"Amw(ప.తీరం), As(తమిళనాడు), Aw(పీఠభూమి)."}},
+{t:{en:"Köppen Dry & Temperate",te:"కొప్పెన్ పొడి & సమశీతోష్ణ"},code:"BWhw(Thar) · BShw(Shadow) · Cwg(Ganga)",p:{en:"W = Desert (Wüste), S = Steppe, g = Ganges hottest before monsoon.",te:"BWhw(థార్), BShw(వర్షాభావం), Cwg(గంగా మైదానం)."}},
+{t:{en:"Köppen Mountain Codes",te:"కొప్పెన్ పర్వత కోడ్‌లు"},code:"Dfc (Arunachal) · Et (Tundra Peaks)",p:{en:"Dfc = Cold snow forest NE; Et = High Himalayas/Ladakh tundra.",te:"Dfc(అరుణాచల్), Et(ఎత్తైన హిమాలయాలు)."}},
+{t:{en:"IMD Heatwave Floors",te:"IMD వడగాలి కనీస ఉష్ణోగ్రత"},code:"40 — 37 — 30 (Severe 47)",p:{en:"Plains ≥40°C, Coast ≥37°C, Hills ≥30°C (+4.5–6.4°C); Severe ≥47°C.",te:"మైదానం 40°, తీరం 37°, కొండ 30°C (తీవ్రం ≥47°C)."}},
+{t:{en:"IMD Cold Wave Floors",te:"IMD చలిగాలి కనీస ఉష్ణోగ్రత"},code:"≤10 Plains · ≤0 Hills (−4.5 to −6.4°)",p:{en:"Minimum ≤10°C in Plains (Severe ≤2°C) or ≤0°C in Hills.",te:"మైదానం ≤10°C (తీవ్రం ≤2°C), కొండ ≤0°C."}},
+{t:{en:"Drought Deficit Thresholds",te:"కరువు వర్షలోటు నియమం"},code:"26–50% Mod · >50% Severe",p:{en:"Meteorological drought vs Long Period Average (Normal LPA = 96–104%).",te:"26–50% లోటు = మధ్యస్థం; >50% = తీవ్ర కరువు."}},
+{t:{en:"Teleconnection Signs",te:"సముద్ర సూచికల ప్రభావం"},code:"La Niña (+), +IOD (+) vs El Niño (−)",p:{en:"+IOD warms Arabian Sea & rescues India even during El Niño!",te:"లా నినా & +IOD అనుకూలం; ఎల్ నినో ప్రతికూలం."}},
+{t:{en:"MJO vs ENSO Timeframe",te:"MJO vs ENSO కాలవ్యవధి"},code:"MJO = 30–60d · ENSO = Annual",p:{en:"MJO modulates intraseasonal bursts/breaks; ENSO & IOD are inter-annual.",te:"MJO = 30–60 రోజులు; ENSO & IOD = వార్షిక మార్పులు."}},
+{t:{en:"Local Winds Map",te:"స్థానిక గాలుల ప్రాంతాలు"},code:"Loo(N) · Kal(E) · Mango/Blossom(S)",p:{en:"Loo = N. Plains; Kalbaisakhi/Bardoli = Bengal/Assam; Mango/Blossom = KL/KA.",te:"లూ(ఉత్తరం), కాల్‌బైశాఖి(తూర్పు), మామిడి/పూల జల్లులు(దక్షిణం)."}},
+{t:{en:"Cyclone Basin Ratio",te:"తుఫాన్ల నిష్పత్తి"},code:"BoB 4 : 1 Arabian · Oct–Nov Peak",p:{en:"Bay of Bengal gets ~4× cyclones; post-monsoon Oct–Nov is peak window.",te:"బంగాళాఖాతంలో 4× ఎక్కువ తుఫాన్లు (అక్టో–నవ గరిష్ఠం)."}},
+{t:{en:"Monsoon Arrival Dates",te:"రుతుపవన ప్రవేశ తేదీలు"},code:"May 20(A&N) → Jun 1(KL) → Jul 15(All)",p:{en:"Onset June 1 in Kerala; Mumbai/Kolkata Jun 10–13; whole India Jul 15.",te:"మే 20(A&N) → జూన్ 1(కేరళ) → జూలై 15(దేశమంతా)."}},
+{t:{en:"Seasonal Rain Share",te:"ఋతువుల వర్ష వాటా"},code:"75% SW (All) vs 50%+ NE (TN)",p:{en:"SW Monsoon yields >75% of India's rain; NE gives TN >50% of its total.",te:"భారత్‌లో 75%+ నైరుతి; తమిళనాడులో 50%+ ఈశాన్య."}},
+{t:{en:"Rain Extremes",te:"వర్షపాత తీవ్రతలు"},code:"Mawsynram (~1187 cm) > Pune (72) > Leh (10)",p:{en:"Meghalaya funnel creates highest rain on Earth; Leh & Thar sit <20 cm.",te:"మాసిన్‌రామ్ గరిష్ఠం; పూణే వర్షాభావం; లేహ్/థార్ కనిష్ఠం."}}
+];
+
+/* ═════════ STATE ═════════ */
+let lang=store.en("lang",["en","te","both"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=typeof store.get("sound",true)==="boolean"?store.get("sound",true):true;
+let done=new Set(store.arr("done")),marks=new Set(store.arr("marks")),known=new Set(store.arr("known"));
+let best=(()=>{const b=store.get("best",null);return typeof b==="number"&&Number.isFinite(b)&&b>=0&&b<=100?b:null})(),filter="all",term="",mapsPlayed=false,cardsInView=false,chartPlayed=false;
+let curKop="Cwg";
+
+/* ═════════ RENDER TOPICS ═════════ */
+function card(t){
+ const f=t.f.map(x=>`<li>${bi(x)}</li>`).join("");
+ const tip=t.tip?`<div class="tip"><b>📝 Exam tip · పరీక్ష చిట్కా</b>${bi(t.tip)}</div>`:"";
+ const mn=t.m?`<div class="mn"><b>💡 Shortcut · షార్ట్‌కట్</b><span class="code">${t.m.code}</span> — ${bi(t.m)}</div>`:"";
+ return `<article class="tc rv" id="${t.id}" data-tid="${t.id}" style="--acc:${t.acc}">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div>
+   <div class="tacts"><button class="tstar" data-star="${t.id}" aria-pressed="false" aria-label="Bookmark">★</button><button class="tchk" data-chk="${t.id}" aria-pressed="false" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${f}</ul>${tip}${mn}</article>`;
+}
+function renderTopics(){
+ const g={factors:[],monsoon:[],drivers:[],regions:[]};
+ TOPICS.forEach(t=>g[t.g].push(card(t)));
+ $("#gridFactors").innerHTML=g.factors.join("")+`<div class="empty" id="emFactors">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridMonsoon").innerHTML=g.monsoon.join("")+`<div class="empty" id="emMonsoon">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridDrivers").innerHTML=g.drivers.join("")+`<div class="empty" id="emDrivers">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridRegions").innerHTML=g.regions.join("")+`<div class="empty" id="emRegions">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $$("[data-star]").forEach(b=>b.addEventListener("click",()=>togMark(b.dataset.star)));
+ $$("[data-chk]").forEach(b=>b.addEventListener("click",()=>togDone(b.dataset.chk)));
+ syncCards();
+}
+function togMark(id){if(marks.has(id)){marks.delete(id);toast("☆ Bookmark removed")}else{marks.add(id);toast("★ Bookmarked · బుక్‌మార్క్ అయింది")}store.set("marks",[...marks]);syncCards();applyFilter();dash();chime()}
+function togDone(id){if(done.has(id)){done.delete(id);toast("○ Marked pending")}else{done.add(id);toast("✓ Revised! · పునశ్చరించారు!")}store.set("done",[...done]);syncCards();applyFilter();dash();chime()}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.dataset.tid;c.classList.toggle("done",done.has(id));c.querySelector(".tstar").setAttribute("aria-pressed",marks.has(id));c.querySelector(".tchk").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let shown=0;
+ $$(".tc").forEach(c=>{
+  const id=c.dataset.tid;let ok=true;
+  if(filter==="marked")ok=marks.has(id);else if(filter==="done")ok=done.has(id);else if(filter==="pending")ok=!done.has(id);
+  if(ok&&term)ok=c.textContent.toLowerCase().includes(term);
+  c.style.display=ok?"":"none";if(ok)shown++;
+ });
+ [["Factors","#emFactors"],["Monsoon","#emMonsoon"],["Drivers","#emDrivers"],["Regions","#emRegions"]].forEach(([g,sel])=>{
+  const grid=$("#grid"+g);if(!grid)return;
+  const vis=[...grid.querySelectorAll(".tc")].some(c=>c.style.display!=="none");
+  const em=$(sel);if(em)em.classList.toggle("show",!vis);
+ });
+ $("#tCount").textContent=shown+" / "+TOPICS.length+" cards shown";
+ const badge=term?shown+" results · ఫలితాలు":"";
+ $("#nMain").textContent=badge;$("#nMob").textContent=badge;
+ $("#sbMain").classList.toggle("has",!!term);$("#sbMob").classList.toggle("has",!!term);
+}
+
+/* ═════════ EXPLORERS, FLOWS & CHARTS ═════════ */
+function renderExplorers(){
+ $("#mRail").innerHTML=M_TABS.map((t,i)=>`<button class="rbtn${i===0?" active":""}" role="tab" aria-selected="${i===0}" data-ti="${i}" style="--rc:var(${t.c})">
+  <span class="ri">${t.ico}</span><b>${t.t.en}</b><span class="te">${t.t.te}</span><small>${t.who.en}</small></button>`).join("");
+ $$("#mRail .rbtn").forEach(b=>b.addEventListener("click",()=>selM(+b.dataset.ti)));selM(0);
+ $("#onsetFlow").innerHTML=ONSET_FLOW.map((h,i)=>`${i>0?'<span class="farrow" aria-hidden="true">➜</span>':""}
+  <div class="fstep" style="--fc:${h.c}"><b>${bi(h.t)}</b><p>${bi(h.p)}</p><span class="fk">${h.k.en} · ${h.k.te}</span></div>`).join("");
+ $("#windGrid").innerHTML=WINDS.map(t=>`<div class="term" style="--tc:var(${t.c})"><b>${t.w}</b><span class="te">${t.t}</span><p>${bi(t.m)}</p></div>`).join("");
+ $("#driverTable tbody").innerHTML=DRIVER_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#koppenTable tbody").innerHTML=KOPPEN_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#imdTable tbody").innerHTML=IMD_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ renderRainChart();
+}
+function selM(i){
+ const t=M_TABS[i];
+ $$("#mRail .rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+ const el=$("#mDetail");el.style.setProperty("--rc",`var(${t.c})`);
+ el.innerHTML=`<span class="rd-d">${t.ico} ${t.who.en} · ${t.who.te}</span><h3>${bi(t.t)}</h3>
+  <p style="margin-top:10px;font-size:.87rem">${bi(t.claim)}</p>
+  <div class="rd-cols two"><div class="ec"><h4>✅ Mechanism · యంత్రాంగం</h4><p>${bi(t.ev)}</p></div>
+  <div class="ec"><h4>📌 Exam Nuance · ముఖ్యాంశం</h4><p>${bi(t.prob)}</p></div></div>`;
+ el.style.animation="none";void el.offsetWidth;el.style.animation="";
+}
+function renderRainChart(){
+ $("#rainChart").innerHTML=RAIN_CHART.map((d,i)=>{const pct=(d.v/d.max*100),lbl=lang==="te"?d.r.te:d.r.en,inside=pct>=48;return `<div class="cbar" style="--cc:var(${d.col});--cd:${(i*.07).toFixed(2)}s">
+  <div class="cl">${bi(d.n)}</div>
+  <div class="ctrack"><div class="cfill" data-w="${pct.toFixed(1)}" style="width:${chartPlayed?pct.toFixed(1)+"%":"0"}">${inside?`<span>${lbl}</span>`:""}</div>${inside?"":`<span class="crole-out">${lbl}</span>`}</div>
+  <div class="cn">${d.v.toLocaleString("en-IN")} cm</div></div>`}).join("");
+}
+function playCharts(){$$("#rainChart .cfill").forEach(f=>{f.style.width=f.dataset.w+"%"})}
+
+/* ═════════ KOPPEN INTERACTIVE SVG ═════════ */
+function drawKoppen(){
+ const svg=$("#koppenSvg"),surf=cssv("--surface2"),ink=cssv("--ink");
+ let g=`<rect width="680" height="420" fill="${surf}"/>
+  <path d="M220,30 L325,52 L390,95 L535,105 L615,135 L520,175 L435,205 L360,295 L265,392 L195,335 L155,235 L95,180 L110,125 L195,88 Z" fill="${cssv('--sky')}" opacity=".11" stroke="${ink}" stroke-width="2"/>
+  <text x="72" y="305" font-size="10" font-weight="800" fill="${cssv('--sky')}">Arabian Sea</text>
+  <text x="455" y="305" font-size="10" font-weight="800" fill="${cssv('--sky')}">Bay of Bengal</text>`;
+ KOPPEN_ZONES.forEach(p=>{
+  const col=cssv(p.c),on=p.id===curKop;
+  const lbl=lang==="te"?p.n.te.split(" — ")[0]:p.n.en.split(" — ")[0];
+  g+=`<g class="izone" data-kp="${p.id}" tabindex="0" role="button" aria-label="${p.n.en}">
+   <circle cx="${p.x}" cy="${p.y}" r="${on?17:12}" fill="${col}" opacity="${on?.92:.70}" stroke="${ink}" stroke-width="${on?2.5:1.4}"/>
+   <text x="${p.x}" y="${p.y+27}" text-anchor="middle" font-size="11" font-weight="900" fill="${on?col:ink}">${lbl}</text></g>`;
+ });
+ g+=`<text x="24" y="28" font-size="12" font-weight="900" fill="${ink}">${tbi("KÖPPEN CLIMATIC REGIONS (CLICK CODE)","కొప్పెన్ శీతోష్ణస్థితి ప్రాంతాలు")}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>${g}`;
+ svg.querySelectorAll(".izone").forEach(el=>{const go=()=>selKop(el.dataset.kp);el.addEventListener("click",go);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})});
+}
+function selKop(id){
+ const p=KOPPEN_ZONES.find(x=>x.id===id)||KOPPEN_ZONES[3];curKop=p.id;
+ const el=$("#koppenInfo");el.style.setProperty("--ec",`var(${p.c})`);
+ el.innerHTML=`<span class="ev-tag">${p.tag}</span><h3>${bi(p.n)}</h3><p>${bi(p.d)}</p>
+  <div class="ec" style="margin-top:12px"><h4>📌 Indian Distribution · విస్తరణ</h4><p>${bi(p.key)}</p></div>`;
+ drawKoppen();
+}
+
+/* ═════════ LIVE MONSOON & ENSO–IOD SIMULATOR (CANVAS) ═════════ */
+const C={season:"sw",enso:0,iod:0,jets:true,itcz:true,rain:true};
+let cv,ctx,CW=800,CH=500,dpr=1;
+function resizeCanvas(){
+ if(!cv)return;const box=cv.parentElement,w=box.clientWidth||800;dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,w);CH=Math.round(CW*10/16);cv.width=Math.round(CW*dpr);cv.height=Math.round(CH*dpr);cv.style.height=CH+"px";ctx.setTransform(dpr,0,0,dpr,0,0);drawStudio();
+}
+function computeMonsoon(){
+ // Model SW rainfall LPA % around 100%, with ENSO (-7% per unit) and IOD (+6% per unit)
+ const swPct=Math.round(100 - C.enso*7 + C.iod*6);
+ const itczLat=C.season==="winter"?"5°S (South of Eq.)":C.season==="summer"?"14°N (Moving North)":C.season==="sw"?"22°N (Gangetic Trough)":"10°N (Retreating South)";
+ const jet=C.season==="winter"?"STWJ (South of Him.)":C.season==="summer"?"STWJ Weakening":C.season==="sw"?"TEJ (~14°N) + Somali Jet":"STWJ Returning South";
+ let risk="Normal · Low Risk",cls="good",msgEn="",msgTe="";
+ if(C.season==="sw"){
+  if(C.enso>=1&&C.iod>=1){risk="IOD Rescues El Niño!";cls="good";msgEn="Positive IOD (+IOD) warms the Arabian Sea and neutralizes El Niño drying — delivering near-normal SW monsoon rain!";msgTe="పాజిటివ్ IOD ఎల్ నినో దుష్ప్రభావాన్ని అడ్డుకొని సాధారణ వర్షపాతాన్ని అందిస్తుంది!"}
+  else if(swPct<90){risk="Drought Risk (<90% LPA)";cls="warn";msgEn="El Niño suppression (especially with negative/neutral IOD) weakens Pacific Walker uplift → elevated Indian drought risk.";msgTe="ఎల్ నినో ప్రభావంతో రుతుపవనాలు బలహీనపడి కరువు ముప్పు పెరుగుతుంది."}
+  else if(swPct>108){risk="Excess Rain / Floods";cls="good";msgEn="La Niña / +IOD synergy drives vigorous Somali Jet moisture flow → above-normal rainfall and flood potential.";msgTe="లా నినా / +IOD కలయికతో సమృద్ధి/అధిక వర్షపాతం సంభవిస్తుంది."}
+  else{msgEn="ITCZ sits at 20°–25°N with TEJ divergence aloft and Somali Jet feeding Western Ghats &amp; Bay of Bengal branches.";msgTe="ITCZ 20°–25°N వద్ద స్థిరపడి TEJ &amp; సోమాలి జెట్ సహాయంతో దేశమంతా వర్షాలు కురుస్తాయి."}
+ }else if(C.season==="winter"){
+  risk="Western Disturbances";cls="good";msgEn="STWJ sits south of the Himalayas steering Mediterranean Western Disturbances for NW India's Rabi wheat &amp; Himalayan snow.";msgTe="హిమాలయ దక్షిణాన ఉన్న STWJ రబీ గోధుమ పంటకు అవసరమైన పశ్చిమ అవాంతరాలను తెస్తుంది.";
+ }else if(C.season==="summer"){
+  risk="Heatwave / Kalbaisakhi";cls="warn";msgEn="Tibetan Plateau &amp; Thar heat rapidly; Loo blows across North Plains while Mango Showers &amp; Kalbaisakhi strike South &amp; East.";msgTe="టిబెట్ &amp; థార్ తీవ్రంగా వేడెక్కి లూ, మామిడి జల్లులు, కాల్‌బైశాఖి ఏర్పడతాయి.";
+ }else{
+  risk="Oct Heat + BoB Cyclones";cls="warn";msgEn="Monsoon retreats; warm Bay of Bengal + low wind shear spawns intense tropical cyclones &amp; Tamil Nadu NE winter rains.";msgTe="రుతుపవనాలు తిరోగమించి బంగాళాఖాత తుఫాన్లు &amp; తమిళనాడు శీతాకాల వర్షాలు కురుస్తాయి.";
+ }
+ return {swPct,itczLat,jet,risk,cls,msgEn,msgTe};
+}
+function drawStudio(){
+ if(!ctx)return;
+ const bg=ctx.createLinearGradient(0,0,0,CH);bg.addColorStop(0,"#091426");bg.addColorStop(1,"#132a47");ctx.fillStyle=bg;ctx.fillRect(0,0,CW,CH);
+ // Sea vs Land bands
+ ctx.fillStyle="rgba(27,92,168,.24)";ctx.fillRect(0,CH*.64,CW,CH*.36);
+ // Stylized Himalaya barrier & Tibetan plateau
+ ctx.fillStyle="rgba(207,119,20,.22)";ctx.fillRect(CW*.24,CH*.14,CW*.56,CH*.11);
+ ctx.fillStyle="#283d5e";ctx.beginPath();ctx.moveTo(CW*.18,CH*.30);ctx.lineTo(CW*.45,CH*.20);ctx.lineTo(CW*.78,CH*.28);ctx.lineTo(CW*.78,CH*.31);ctx.lineTo(CW*.18,CH*.31);ctx.closePath();ctx.fill();
+ ctx.fillStyle="#fff";ctx.font="900 10px Manrope,sans-serif";ctx.fillText("TIBET PLATEAU",CW*.42,CH*.20);ctx.fillText("HIMALAYAS",CW*.44,CH*.29);
+ // India peninsula triangle
+ ctx.fillStyle="rgba(207,119,20,.16)";ctx.strokeStyle="rgba(235,242,250,.35)";ctx.lineWidth=1.8;
+ ctx.beginPath();ctx.moveTo(CW*.25,CH*.31);ctx.lineTo(CW*.72,CH*.31);ctx.lineTo(CW*.50,CH*.76);ctx.closePath();ctx.fill();ctx.stroke();
+
+ // ITCZ line
+ if(C.itcz){
+  const iy=C.season==="winter"?CH*.86:C.season==="summer"?CH*.52:C.season==="sw"?CH*.38:CH*.62;
+  ctx.strokeStyle="#ff788e";ctx.lineWidth=2.4;ctx.setLineDash([7,5]);
+  ctx.beginPath();ctx.moveTo(CW*.08,iy);ctx.lineTo(CW*.92,iy);ctx.stroke();ctx.setLineDash([]);
+  ctx.fillStyle="#ff788e";ctx.font="900 10.5px Manrope,sans-serif";ctx.fillText("ITCZ",CW*.84,iy-6);
+ }
+ // Jet streams
+ if(C.jets){
+  if(C.season==="winter"||C.season==="retreat"){
+   ctx.strokeStyle="#58a2ff";ctx.lineWidth=3.2;ctx.beginPath();ctx.moveTo(CW*.08,CH*.33);ctx.lineTo(CW*.88,CH*.33);ctx.stroke();
+   ctx.fillStyle="#58a2ff";ctx.font="800 10px Manrope,sans-serif";ctx.fillText("STWJ (W→E South of Himalayas) →",CW*.10,CH*.36);
+  }else if(C.season==="sw"){
+   ctx.strokeStyle="#9397ff";ctx.lineWidth=2.6;ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(CW*.85,CH*.09);ctx.lineTo(CW*.15,CH*.09);ctx.stroke();ctx.setLineDash([]);
+   ctx.fillStyle="#9397ff";ctx.font="800 10px Manrope,sans-serif";ctx.fillText("STWJ Retreated North of Tibet ↑",CW*.35,CH*.07);
+   ctx.strokeStyle="#4fd0e6";ctx.lineWidth=3.2;ctx.beginPath();ctx.moveTo(CW*.84,CH*.50);ctx.lineTo(CW*.14,CH*.50);ctx.stroke();
+   ctx.fillStyle="#4fd0e6";ctx.fillText("← Tropical Easterly Jet (TEJ ~14°N)",CW*.16,CH*.48);
+   // Somali low-level jet curve
+   ctx.strokeStyle="#55d6b1";ctx.lineWidth=3.8;ctx.beginPath();ctx.moveTo(CW*.10,CH*.86);ctx.quadraticCurveTo(CW*.22,CH*.68,CW*.36,CH*.58);ctx.stroke();
+   ctx.fillStyle="#55d6b1";ctx.fillText("Somali Jet ↗",CW*.12,CH*.78);
+  }else{
+   ctx.strokeStyle="#ffc24f";ctx.lineWidth=2.8;ctx.beginPath();ctx.moveTo(CW*.10,CH*.43);ctx.lineTo(CW*.38,CH*.43);ctx.stroke();
+   ctx.fillStyle="#ffc24f";ctx.font="800 10px Manrope,sans-serif";ctx.fillText("Loo (Hot Dry Winds) →",CW*.11,CH*.41);
+  }
+ }
+ // Rainfall / Cyclones / WD tracks
+ if(C.rain){
+  const m=computeMonsoon();
+  if(C.season==="sw"){
+   ctx.strokeStyle="#4fd0e6";ctx.lineWidth=2+Math.max(0,(m.swPct-80)/18);
+   ctx.beginPath();ctx.moveTo(CW*.26,CH*.76);ctx.lineTo(CW*.37,CH*.56);ctx.stroke();
+   ctx.beginPath();ctx.moveTo(CW*.65,CH*.76);ctx.lineTo(CW*.61,CH*.42);ctx.lineTo(CW*.42,CH*.38);ctx.stroke();
+   ctx.fillStyle="#55d6b1";ctx.font="800 10.5px Manrope,sans-serif";ctx.fillText(`SW Rainfall ~${m.swPct}% LPA`,CW*.65,CH*.71);
+  }else if(C.season==="winter"){
+   ctx.fillStyle="#58a2ff";ctx.font="800 10.5px Manrope,sans-serif";ctx.fillText("🌧️ Western Disturbances → Punjab / HP",CW*.05,CH*.26);
+  }else if(C.season==="retreat"){
+   ctx.strokeStyle="#ff788e";ctx.lineWidth=3;ctx.beginPath();ctx.arc(CW*.66,CH*.64,18,0,5.2);ctx.stroke();
+   ctx.fillStyle="#ff788e";ctx.font="800 10.5px Manrope,sans-serif";ctx.fillText("🌀 Bay Cyclone + TN NE Rain",CW*.56,CH*.56);
+  }else{
+   ctx.fillStyle="#ffc24f";ctx.font="800 10.5px Manrope,sans-serif";ctx.fillText("⛈️ Mango Showers (S) & Kalbaisakhi (E)",CW*.56,CH*.64);
+  }
+ }
+}
+function updateStudioUI(){
+ const m=computeMonsoon();
+ $("#vEnso").textContent=`${C.enso>0?"+"+C.enso:C.enso} (${C.enso>=1?"El Niño":C.enso<=-1?"La Niña":"Neutral"})`;
+ $("#vIod").textContent=`${C.iod>0?"+"+C.iod:C.iod} (${C.iod>=1?"+IOD":C.iod<=-1?"-IOD":"Neutral"})`;
+ $("#roMonsoon").textContent=C.season==="sw"?`${m.swPct}% LPA`:(C.season==="retreat"?"NE Active":"Off-SW Season");
+ $("#roItcz").textContent=m.itczLat;$("#roJet").textContent=m.jet;$("#roRisk").textContent=m.risk;
+ const note=$("#studioNote");note.className="verdict "+m.cls;note.innerHTML=bi({en:m.msgEn,te:m.msgTe});
+ $("#studioLegend").innerHTML=[`ENSO ${C.enso}`,`IOD ${C.iod}`,C.jets?"Jets ON":"Jets OFF",C.itcz?"ITCZ ON":"ITCZ OFF"].map(x=>`<span class="lg">${x}</span>`).join("");
+}
+function studioSync(){
+ $("#cSeason").value=C.season;$("#cEnso").value=C.enso;$("#cIod").value=C.iod;
+ $("#tgJets").setAttribute("aria-pressed",C.jets);$("#tgItcz").setAttribute("aria-pressed",C.itcz);$("#tgRain").setAttribute("aria-pressed",C.rain);
+ updateStudioUI();drawStudio();
+}
+function initStudio(){
+ cv=$("#monsoonCanvas");ctx=cv.getContext("2d",{alpha:false});
+ resizeCanvas();studioSync();
+ if("ResizeObserver" in window)new ResizeObserver(()=>resizeCanvas()).observe(cv.parentElement);else window.addEventListener("resize",resizeCanvas);
+}
+
+/* ═════════ MIND MAPS ═════════ */
+const MAPS={
+master:{center:{en:"MONSOON ENGINE",te:"రుతుపవన యంత్రం"},sub:"Factors · Jets · ITCZ · Seasons",c1:"--sky",c2:"--indigo",nodes:[
+ {t:{en:"6 Climate Factors",te:"6 కారకాలు"},s:{en:"L-A-L-D-A-R · Weather vs 30yr",te:"అక్షాంశం · ఎత్తు · భూస్వరూపం"},tgt:"t1",c:"--c-1"},
+ {t:{en:"Himalayas & Tibet",te:"హిమాలయాలు & టిబెట్"},s:{en:"Cold shield + Heat engine",te:"చలి రక్షణ + ఉష్ణ యంత్రం"},tgt:"t2",c:"--c-4"},
+ {t:{en:"ITCZ & 3 Jets",te:"ITCZ & 3 జెట్‌లు"},s:{en:"20°–25°N · STWJ · TEJ · Somali",te:"జూన్ 1 ఆగమన సూత్రం"},tgt:"mRail",c:"--c-5"},
+ {t:{en:"4 Seasons & Oct Heat",te:"4 ఋతువులు & వేడి"},s:{en:"75%+ SW Rain · Humid Oct",te:"వార్షిక ఉష్ణోగ్రత చక్రం"},tgt:"t4",c:"--c-3"},
+ {t:{en:"SW Monsoon Branches",te:"నైరుతి 2 శాఖలు"},s:{en:"Arabian (W.Ghats) vs Bay (NE)",te:"వర్షాభావం vs మాసిన్‌రామ్"},tgt:"t5",c:"--c-2"},
+ {t:{en:"Burst & Breaks",te:"విస్ఫోటనం & విరామం"},s:{en:"Jun 1 Kerala · Foothill Break",te:"మాన్‌సూన్ ట్రఫ్ కదలిక"},tgt:"onsetFlow",c:"--c-6"},
+ {t:{en:"NE Retreating Monsoon",te:"ఈశాన్య రుతుపవనాలు"},s:{en:"Oct–Dec Tamil Nadu Winter Rain",te:"కోరమండల్ తీరానికి వర్షం"},tgt:"t7",c:"--c-7"},
+ {t:{en:"WD & Local Winds",te:"పశ్చిమ అవాంతరాలు"},s:{en:"Rabi wheat · Loo · Kalbaisakhi",te:"మామిడి జల్లులు · నార్‌వెస్టర్స్"},tgt:"windGrid",c:"--c-8"}]},
+south:{center:{en:"DRIVERS & KÖPPEN",te:"డ్రైవర్లు & కొప్పెన్"},sub:"ENSO · IOD · Cyclones · Hazards",c1:"--storm",c2:"--rain",nodes:[
+ {t:{en:"El Niño vs La Niña",te:"ఎల్ నినో vs లా నినా"},s:{en:"Walker Cell · Pacific SST",te:"కరువు vs అధిక వర్షం"},tgt:"t9",c:"--c-3"},
+ {t:{en:"+IOD & MJO (30–60d)",te:"+IOD & MJO"},s:{en:"+IOD offsets El Niño!",te:"హిందూ సముద్రం & తుఫాన్లు"},tgt:"driverTable",c:"--c-1"},
+ {t:{en:"Tropical Cyclones",te:"ఉష్ణమండల తుఫాన్లు"},s:{en:"Bay 4 : 1 Arabian · Oct–Nov",te:"బంగాళాఖాతంలో 4 రెట్లు"},tgt:"t11",c:"--c-5"},
+ {t:{en:"Rainfall Spectrum",te:"వర్షపాత వితరణ"},s:{en:"Avg 118 cm · >200 vs <50 cm",te:"మాసిన్‌రామ్ 1187 vs లేహ్ 10"},tgt:"rainChart",c:"--c-2"},
+ {t:{en:"CV & IMD LPA",te:"అస్థిరత & IMD"},s:{en:"Normal 96–104% · MMCFS model",te:"తక్కువ వర్షం = అధిక CV"},tgt:"t13",c:"--c-7"},
+ {t:{en:"Köppen 8 Regions",te:"కొప్పెన్ 8 రకాలు"},s:{en:"Amw · As · Aw · BShw · Cwg · Et",te:"గంగా = Cwg · TN = As"},tgt:"koppenSvg",c:"--c-6"},
+ {t:{en:"Droughts & Heatwaves",te:"కరువులు & వడగాలులు"},s:{en:"40/37/30°C · >26% / >50% Deficit",te:"IMD తీవ్ర విపత్తు నియమాలు"},tgt:"imdTable",c:"--c-4"},
+ {t:{en:"Climate Change & UHI",te:"వాతావరణ మార్పు & UHI"},s:{en:"3× Extreme Rain · Night Heat · GLOF",te:"హిమానీనదాల కరుగుదల"},tgt:"t18",c:"--c-8"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=386,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=206,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10.2" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="11" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="14" font-weight="700" fill="#ffe6c4">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="11" font-weight="700" fill="#ffe6c4">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="142" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--sky)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("south");if(mapsPlayed)playLinks();
+ drawKoppen();selKop(curKop);renderRainChart();if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.15});
+ co.observe($("#rainChart"));
+ const ids=["maps","factors","monsoon","drivers","regions","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"unit6-monsoon-engine":"unit6-drivers-koppen")+".svg")));
+ // studio controls
+ $("#cSeason").addEventListener("change",e=>{C.season=e.target.value;studioSync()});
+ $("#cEnso").addEventListener("input",e=>{C.enso=+e.target.value;studioSync()});
+ $("#cIod").addEventListener("input",e=>{C.iod=+e.target.value;studioSync()});
+ $("#tgJets").addEventListener("click",()=>{C.jets=!C.jets;studioSync()});
+ $("#tgItcz").addEventListener("click",()=>{C.itcz=!C.itcz;studioSync()});
+ $("#tgRain").addEventListener("click",()=>{C.rain=!C.rain;studioSync()});
+ $("#btnNina").addEventListener("click",()=>{C.season="sw";C.enso=-1.5;C.iod=1.5;studioSync();toast("🌧️ La Niña + +IOD Synergy!")});
+ $("#btnNino").addEventListener("click",()=>{C.season="sw";C.enso=1.5;C.iod=1.5;studioSync();toast("🔥 +IOD Offsetting El Niño!")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`india-monsoon-${C.season}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>

@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Grāma &amp; Nagara — Unit 19: Rural &amp; Urban Settlement Geography of India | భారత గ్రామీణ &amp; పట్టణ నివాస భూగోళం</title>
+<meta name="description" content="Bilingual English-Telugu study atlas for Indian Geography Unit 19: Rural Settlement Types & Patterns (Compact, Dispersed, Linear, Circular, Village Morphology), Census Urbanisation (4,041 Statutory vs 3,894 Census Towns, Class I-VI Hierarchy, 53 Million-Plus Cities, Megacities & Conurbations), Functional Classification, Slums (65.49M), Sprawl, Smart Cities (100 ICCCs), AMRUT 2.0, PMAY-U 2.0, SBM-U 2.0, Sponge Cities, SVAMITVA & Jal Jeevan Mission.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — Brick terracotta, Urban indigo, Smart-city teal, Sandstone gold, Olive, Slate ═════════ */
+:root{
+  --bg:#f8f5f2; --bg2:#ebe4dd; --surface:#ffffff; --surface2:#f3eee8; --overlay:rgba(255,255,255,.93);
+  --ink:#1f1916; --ink-soft:#564a44; --ink-faint:#81736b; --line:rgba(31,25,22,.15);
+  --gold:#c97a10; --brick:#a84420; --indigo:#224c8c; --teal:#0e7a6d; --olive:#567028; --slate:#455668;
+  --success:#0e7a6d; --warn:#c97a10; --danger:#a82e2e; --info:#224c8c;
+  --c-1:#a84420; --c-2:#c97a10; --c-3:#0e7a6d; --c-4:#224c8c;
+  --c-5:#567028; --c-6:#455668; --c-7:#7a4e26; --c-8:#5d3c85;
+  --shadow:0 10px 28px rgba(31,25,22,.11); --shadow-lg:0 26px 62px rgba(31,25,22,.18);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#24100a 0%,#a84420 34%,#224c8c 62%,#0e7a6d 86%,#c97a10 100%);
+  --grad-fire:linear-gradient(120deg,#a84420,#c97a10);
+  --grad-cool:linear-gradient(120deg,#0e7a6d,#224c8c);
+  --grad-dawn:linear-gradient(120deg,#c97a10,#a84420 58%,#224c8c);
+  --grain:.05;
+}
+[data-theme="night"]{
+  --bg:#100d0b; --bg2:#080605; --surface:#1a1512; --surface2:#130f0d; --overlay:rgba(26,21,18,.94);
+  --ink:#f6f1ec; --ink-soft:#cbbeb5; --ink-faint:#877a71; --line:rgba(246,241,236,.16);
+  --gold:#ffc44d; --brick:#ff8862; --indigo:#75aaff; --teal:#4be0cf; --olive:#a6cc5c; --slate:#97abc0;
+  --success:#4be0cf; --warn:#ffc44d; --danger:#ff7a7a; --info:#75aaff;
+  --c-1:#ff8862; --c-2:#ffc44d; --c-3:#4be0cf; --c-4:#75aaff;
+  --c-5:#a6cc5c; --c-6:#97abc0; --c-7:#d9aa73; --c-8:#cc98f0;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#190b07 0%,#732c14 34%,#183666 62%,#09554c 86%,#7b4b08 100%);
+  --grain:.08;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--brick)}
+a{color:var(--brick)}
+::selection{background:var(--gold);color:#1f1916}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--brick),var(--indigo),var(--gold));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--brick) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.26;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--brick),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--gold),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--indigo),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--teal),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--brick),var(--gold),var(--indigo),var(--teal),var(--olive));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-fire)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--brick);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--brick);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-fire);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--brick);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-cool);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--brick);background:color-mix(in srgb,var(--brick) 12%,transparent);border:1px solid color-mix(in srgb,var(--brick) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--brick),var(--gold) 36%,var(--indigo) 68%,var(--teal));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--brick);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--brick) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--teal) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--brick);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--brick) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--indigo) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--brick);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--gold);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--teal);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--indigo);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-fire)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.cool i{background:var(--grad-cool)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:1;transform:none}
+html.rv-anim .rv{opacity:0;transform:translateY(22px)}
+html.rv-anim .rv.in{opacity:1;transform:none;transition:opacity .65s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .65s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--brick);color:var(--brick)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;aspect-ratio:1100/780;display:block;min-height:240px}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--gold);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-fire))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--gold),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-fire));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--gold);color:var(--gold)}
+.tstar[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"🏘️";position:absolute;left:0;top:8px;font-size:.64rem}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--gold) 15%,transparent);border:1px dashed color-mix(in srgb,var(--gold) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--brick)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brick);color:var(--ink)}
+.chip.active{background:var(--grad-fire);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--brick));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--brick));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.rd-cols.two{grid-template-columns:1fr 1fr}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--gold);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--brick));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--brick));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (SPONGE CITY, TOD & SMART SETTLEMENT SIMULATOR) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--brick);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--brick),var(--gold),var(--teal));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--brick);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--brick)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.01rem;line-height:1.25;color:var(--brick)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#111015;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.verdict.warn{border-left-color:var(--danger)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:192px 1fr 78px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.88rem;color:var(--cc);text-align:right}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--brick),var(--gold),var(--indigo));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--brick);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--gold)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--brick),var(--gold),var(--indigo));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-fire)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--brick)}
+.fcd.cur{background:var(--brick);color:#fff;border-color:var(--brick)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-fire);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--gold) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--gold) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--brick);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-fire);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--brick)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:112px 1fr 68px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Grama and Nagara — home">
+      <span class="bmark">🏘️</span>
+      <span><b>Grāma &amp; Nagara</b><small>Unit 19 · Settlement Geography</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#pillars" data-spy="pillars">Rural &amp; Urban Basics</a>
+      <a href="#sector" data-spy="sector">Hierarchy, Slums &amp; Sprawl</a>
+      <a href="#conflicts" data-spy="conflicts">Smart Cities &amp; Rural Dev</a>
+      <a href="#studio" data-spy="studio">Sponge City Lab</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain"><span class="si">🔍</span><input type="search" id="sMain" placeholder="Search Census Town, AMRUT…" aria-label="Search syllabus"><button class="sc" id="cMain" aria-label="Clear search">✕</button><span class="scount" id="nMain"></span></div>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <div class="lseg" role="group" aria-label="Language mode">
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false">తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-label="Toggle sound" aria-pressed="true">🔔</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle daylight or night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+
+<div class="srow" id="sRow"><div class="sbox" id="sbMob"><span class="si">🔍</span><input type="search" id="sMob" placeholder="Search 4041, SVAMITVA, Slum…"><button class="sc" id="cMob" aria-label="Clear">✕</button><span class="scount" id="nMob"></span></div></div>
+<div class="mpanel" id="mPanel"><nav aria-label="Mobile menu"><a href="#maps">Mind Maps · మ్యాప్‌లు</a><a href="#pillars">Rural &amp; Urban · గ్రామీణ &amp; పట్టణ</a><a href="#sector">Hierarchy &amp; Slums · క్రమం &amp; మురికివాడలు</a><a href="#conflicts">Smart Cities &amp; JJM · స్మార్ట్ సిటీలు &amp; గ్రామీణం</a><a href="#studio">Sponge City Lab · పట్టణ ల్యాబ్</a><a href="#practice">Quiz · క్విజ్ (18)</a><a href="#cards">Flashcards · ఫ్లాష్‌కార్డ్‌లు</a><a href="#revision">Revision · పునశ్చరణ</a></nav></div>
+
+<!-- ═════════ HERO ═════════ -->
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 4 · Human Geography · Unit 19 (All 26 Topics) · గ్రామీణ &amp; పట్టణ నివాసాలు</span>
+        <h1 class="rv" style="--d:.07s">Rural &amp; Urban <span class="gr">Settlement Geography</span></h1>
+        <p class="tl te-font rv" style="--d:.13s">భారతదేశ గ్రామీణ &amp; పట్టణ నివాసాలు, నగరీకరణ, స్మార్ట్ సిటీలు &amp; గ్రామీణాభివృద్ధి</p>
+        <p class="lede rv" style="--d:.19s">
+          <span class="en">Decode India's human habitat from village morphology (<b>Compact, Hamleted, Dispersed, Linear &amp; Circular</b>) to <b>7,935 Towns</b> (<b>4,041 Statutory</b> vs <b>3,894 Census Towns</b>), <b>53 Million-Plus Cities</b>, Megacities &amp; Conurbations, Functional Classes, <b>65.49M Slum Pop</b>, Urban Sprawl &amp; Flooding, <b>100 Smart Cities (100% ICCCs)</b>, <b>AMRUT 2.0</b>, <b>SBM-U 2.0</b>, <b>PMAY-U 2.0</b>, <b>PM e-Bus</b> &amp; <b>SVAMITVA / Jal Jeevan Mission</b>.</span>
+          <span class="te">భారత నివాస స్థలాలను — గ్రామీణ నమూనాలు (<b>సాంద్ర, చెల్లాచెదురు, రేఖీయ, వృత్తాకార</b>) నుండి <b>7,935 పట్టణాలు</b> (<b>4,041 చట్టబద్ధ vs 3,894 సెన్సస్ టౌన్లు</b>), <b>53 మెట్రో నగరాలు</b>, <b>65.49 మిలియన్ మురికివాడలు</b>, పట్టణ వరదలు, <b>100 స్మార్ట్ సిటీలు (100% ICCCలు)</b>, <b>AMRUT 2.0</b>, <b>SBM-U 2.0</b>, <b>SVAMITVA</b> &amp; <b>జల్ జీవన్ మిషన్</b> వరకు లోతుగా నేర్చుకోండి.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">🏙️ Sponge City Studio <span class="te">పట్టణ ల్యాబ్</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>4,041 / 3,894</b>Stat. vs Census Towns</span>
+          <span class="chip-s"><b>53 UAs</b>Million-Plus Metros</span>
+          <span class="chip-s"><b>65.49M</b>Slum Pop (~17.4%)</span>
+          <span class="chip-s"><b>100 Cities</b>100% ICCC Spine</span>
+          <span class="chip-s"><b>15–16+ Cr</b>JJM Rural Taps</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Indian Settlement Nexus linking Rural Patterns, Statutory/Census Towns, Metros/Conurbations, Smart Cities/AMRUT and Rural JJM/SVAMITVA">
+            <text x="150" y="22" text-anchor="middle" font-size="10.4" font-weight="900" fill="var(--brick)" letter-spacing=".8">SETTLEMENT NEXUS · నివాస చక్రం</text>
+            <circle cx="150" cy="152" r="95" fill="none" stroke="var(--brick)" stroke-width="2" stroke-dasharray="5 4"/>
+            <circle cx="150" cy="60" r="25" fill="#a84420"/><text x="150" y="59" text-anchor="middle" font-size="7.1" font-weight="900" fill="#fff">RURAL</text><text x="150" y="70" text-anchor="middle" font-size="6.4" fill="#ffe6c4">Nucleated</text>
+            <circle cx="240" cy="122" r="25" fill="#c97a10"/><text x="240" y="121" text-anchor="middle" font-size="7.1" font-weight="900" fill="#fff">TOWNS</text><text x="240" y="132" text-anchor="middle" font-size="6.4" fill="#ffe6c4">Stat · Census</text>
+            <circle cx="206" cy="226" r="25" fill="#224c8c"/><text x="206" y="225" text-anchor="middle" font-size="7.1" font-weight="900" fill="#fff">METROS</text><text x="206" y="236" text-anchor="middle" font-size="6.4" fill="#ffe6c4">53 UA · Mega</text>
+            <circle cx="94" cy="226" r="25" fill="#0e7a6d"/><text x="94" y="225" text-anchor="middle" font-size="7.0" font-weight="900" fill="#fff">SMART 100</text><text x="94" y="236" text-anchor="middle" font-size="6.4" fill="#ffe6c4">100% ICCC</text>
+            <circle cx="60" cy="122" r="25" fill="#567028"/><text x="60" y="121" text-anchor="middle" font-size="7.0" font-weight="900" fill="#fff">SUSTAIN</text><text x="60" y="132" text-anchor="middle" font-size="6.4" fill="#ffe6c4">Sponge · JJM</text>
+            <circle cx="150" cy="152" r="35" fill="#5d3c85" stroke="#fff" stroke-width="2"/>
+            <text x="150" y="149" text-anchor="middle" font-size="7.1" font-weight="900" fill="#fff">SETTLEMENTS</text>
+            <text x="150" y="162" text-anchor="middle" font-size="6.8" font-weight="700" fill="#ffe6c4">Grāma–Nagara</text>
+            <text x="150" y="286" text-anchor="middle" font-size="8.4" font-weight="800" fill="var(--ink-soft)">PMAY · TOD · SPONGE · SVAMITVA</text>
+          </svg>
+        </div>
+        <span class="ftag f1">4,041 Stat + 3,894 Census</span>
+        <span class="ftag f2">53 Million-Plus Metros</span>
+        <span class="ftag f3">100% Smart City ICCCs</span>
+        <span class="ftag f4">SVAMITVA &amp; Har Ghar Jal</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a84420"/><stop offset="1" stop-color="#c97a10"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 16</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--indigo),var(--brick))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Rural &amp; Basic Urban Forms — Site/Situation Factors, Village Morphology, Compact/Hamleted/Dispersed/Linear/Circular Patterns, Agricultural Villages, Indian Urbanisation, 4,041 Statutory vs 3,894 Census Towns, Class I–VI Hierarchy, 53 Million-Plus Metros &amp; Megacities. Right: Urban Systems, Challenges &amp; Missions — Conurbations, Functional Cities, Slums (65.49M), Sprawl, PMAY-U 2.0, PM e-Bus &amp; TOD, 100 Smart Cities (ICCC), AMRUT 2.0, SBM-U 2.0 Sponge Cities &amp; SVAMITVA / JJM Rural Development.</span>
+      <span class="te">ఎడమ: గ్రామీణ &amp; ప్రాథమిక పట్టణ రూపాలు — స్థాపన కారకాలు, సాంద్ర/చెల్లాచెదురు/రేఖీయ/వృత్తాకార నమూనాలు, 4,041 చట్టబద్ధ vs 3,894 సెన్సస్ టౌన్లు, తరగతి I–VI &amp; 53 మెట్రోలు. కుడి: నగర కారిడార్లు, మురికివాడలు (65.49M), అర్బన్ స్ప్రోల్, PMAY-U 2.0, మెట్రో/TOD, 100 స్మార్ట్ సిటీలు, AMRUT 2.0, స్పాంజ్ సిటీలు &amp; SVAMITVA / జల్ జీవన్ గ్రామీణ అభివృద్ధి.</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Rural Patterns, Urbanisation, Towns &amp; Metros <span class="te">గ్రామీణ నమూనాలు, పట్టణాలు &amp; మెట్రోలు</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" width="1100" height="780" viewBox="0 0 1100 780" role="img" aria-label="Rural settlement patterns, village morphology, Census vs Statutory towns and 53 metros mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card / table · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Functions, Slums, Smart Cities, AMRUT &amp; Rural Dev <span class="te">మురికివాడలు, స్మార్ట్ సిటీలు, AMRUT &amp; గ్రామీణాభివృద్ధి</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" width="1100" height="780" viewBox="0 0 1100 780" role="img" aria-label="Functional classification, slums, urban sprawl, Smart Cities, AMRUT 2.0, sponge cities and rural missions mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → explorer / topic · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ RURAL PATTERNS & URBAN ARCHITECTURE ═════════ -->
+<section id="pillars">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--brick);background:color-mix(in srgb,var(--brick) 12%,transparent);border-color:color-mix(in srgb,var(--brick) 34%,transparent)">Topics 1–15 · గ్రామీణ నివాస నమూనాలు, పట్టణీకరణ &amp; నగర వర్గీకరణ</span>
+      <h2>Rural Morphology, Census vs Statutory Towns &amp; Metros <span class="te">గ్రామీణ నివాస ఆకారాలు, సెన్సస్ టౌన్లు, మెట్రోలు &amp; కన్యుర్బేషన్లు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any tier on India's Settlement Continuum Stack (Dispersed Hamlets → Compact Villages → Census/Statutory Towns → Megacities &amp; Conurbations) to study morphology &amp; criteria.</span>
+      <span class="te">భారత నివాస స్థాయులపై క్లిక్ చేసి చెల్లాచెదురు గ్రామాలు నుండి మెగాసిటీల వరకు లక్షణాలను చూడండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="setSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive Indian settlement hierarchy stack: Dispersed Rural, Compact Village, Statutory/Census Towns, Million-Plus Megacities"></svg></div>
+      <div class="expinfo rv" id="setInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">📊 Key Indian Settlement, Smart City &amp; Rural Infra Benchmarks <span class="te">నివాసాలు, స్మార్ట్ సిటీలు &amp; గ్రామీణ మౌలిక సూచికలు</span></h2></div>
+    <div class="chart rv" id="setChart"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 16 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridPillars"></div>
+  </div>
+</section>
+
+<!-- ═════════ URBAN HIERARCHY, FUNCTIONS, SLUMS & SPRAWL ═════════ -->
+<section id="sector">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent);border-color:color-mix(in srgb,var(--gold) 40%,transparent)">Topics 15–21 · నగర విధులు, శ్రేణి, మురికివాడలు &amp; పట్టణ రవాణా</span>
+      <h2>Functional Cities, Urban Hierarchy, Slums, Sprawl &amp; Transit <span class="te">నగరాల విధి వర్గీకరణ, శ్రేణి, మురికివాడలు, స్ప్రోల్ &amp; పట్టణ రవాణా</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="rRail" role="tablist" aria-label="7 Indian settlement geography themes"></div>
+    <div class="rdetail rv" id="rDetail" style="--d:.06s"></div>
+
+    <div class="tgrid" id="gridSector" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🏡 Indian Rural Settlement Types &amp; Geometric Patterns <span class="te">భారతీయ గ్రామీణ నివాస రకాలు &amp; జ్యామితీయ నమూనాలు</span></h2></div>
+    <div class="tw rv"><table id="ruralTable"><thead><tr><th>Type / Pattern · రకం</th><th>Morphology · ఆకృతి</th><th>Indian Regions · భారత ప్రాంతాలు</th><th>Driving Physical / Social Factor · కారణం</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ SMART CITIES, AMRUT, FLOODS, PLANNING & RURAL MISSIONS ═════════ -->
+<section id="conflicts">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 34%,transparent)">Topics 22–26 · స్మార్ట్ సిటీలు, AMRUT, వరదలు, ప్రణాళిక &amp; గ్రామీణాభివృద్ధి</span>
+      <h2>Smart Cities, AMRUT 2.0, Sponge Cities &amp; Rural Transformation <span class="te">100 స్మార్ట్ సిటీలు, AMRUT 2.0, పట్టణ వరద నియంత్రణ &amp; గ్రామీణ పథకాలు</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="flow rv" id="planFlow"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🔑 High-Yield Settlement Definitions &amp; Contrasts <span class="te">కీలక పోలికలు &amp; సెన్సస్ నిర్వచనాలు</span></h2></div>
+    <div class="termgrid rv" id="propGrid"></div>
+
+    <div class="tgrid" id="gridConflicts" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🏙️ Census Urban Hierarchy (Class I–VI) &amp; Statutory vs Census Towns <span class="te">సెన్సస్ పట్టణ తరగతులు (I–VI) &amp; పట్టణ వర్గీకరణ</span></h2></div>
+    <div class="tw rv"><table id="urbanTable"><thead><tr><th>Class / Category · తరగతి</th><th>Population Threshold · జనాభా</th><th>Census 2011 Share · వాటా</th><th>Governance &amp; Exam Distinction · పాలన &amp; ప్రత్యేకత</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🛠️ Flagship Urban &amp; Rural Habitat Missions Matrix (2024–25) <span class="te">ప్రధాన పట్టణ &amp; గ్రామీణ మౌలిక సదుపాయాల పథకాలు</span></h2></div>
+    <div class="tw rv"><table id="missionTable"><thead><tr><th>Mission / Scheme · పథకం</th><th>Ministry &amp; Scope · శాఖ</th><th>Verified Milestone · ప్రధాన పురోగతి</th><th>Settlement Geography Goal · లక్ష్యం</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ INTERACTIVE SPONGE CITY & SUSTAINABLE SETTLEMENT STUDIO ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,transparent);border-color:color-mix(in srgb,var(--teal) 36%,transparent)">Interactive Lab · ఇంటరాక్టివ్ స్పాంజ్ సిటీ &amp; సుస్థిర నివాస ల్యాబ్</span>
+      <h2>Sponge City, Transit-Oriented &amp; Rural Habitat Simulator <span class="te">స్పాంజ్ సిటీ, TOD మెట్రో &amp; గ్రామీణ జల్ జీవన్/SVAMITVA ల్యాబ్</span></h2>
+      <p><span class="en">Adjust <b>Transit-Oriented Housing (TOD)</b> and <b>Blue-Green Sponge &amp; Waste Cover</b>, and toggle <b>100% ICCC + AMRUT 2.0</b> &amp; <b>SVAMITVA + JJM Rural Balance</b> to compare urban flood risk vs sustainable livability.</span>
+      <span class="te"><b>TOD గృహ–మెట్రో</b>, <b>బ్లూ-గ్రీన్ స్పాంజ్ &amp; వ్యర్థ శుద్ధి</b>, మరియు <b>ICCC/AMRUT</b> &amp; <b>SVAMITVA/JJM</b> నియంత్రణలను మార్చి పట్టణ వరద రక్షణ &amp; నివాస యోగ్యతను పరీక్షించండి.</span></p>
+    </div>
+
+    <div class="lab rv">
+      <div class="lab-ctrl">
+        <h3>🎛️ Habitat Controls <span class="te">నివాస నియంత్రణలు</span></h3>
+        <p>Select a scenario preset or tune urban–rural planning levers.</p>
+        <div class="ctrl">
+          <label for="uPreset">Habitat Scenario · పరిస్థితి</label>
+          <select id="uPreset">
+            <option value="smart_sponge">Smart Sponge City + TOD + ICCC</option>
+            <option value="unplanned_sprawl">Unplanned Concreted Sprawl + Slum Flood</option>
+            <option value="indore_clean">SBM-U 2.0 Zero-Waste Hub (Indore/Surat)</option>
+            <option value="rurban_svamitva">Rurban + SVAMITVA + Har Ghar Jal Village</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="uTod">TOD Transit &amp; PMAY Housing <span class="val" id="vTod">78%</span></label><input type="range" id="uTod" min="15" max="100" value="78"></div>
+        <div class="ctrl"><label for="uSponge">Blue-Green Sponge &amp; Waste Reuse <span class="val" id="vSponge">74%</span></label><input type="range" id="uSponge" min="10" max="100" value="74"></div>
+        <div class="toggles">
+          <button class="tg" id="tgIccc" aria-pressed="true"><span>Smart City ICCC + AMRUT 2.0 24×7 Water · నీరు/ICCC</span><span class="sw"></span></button>
+          <button class="tg" id="tgRur" aria-pressed="true"><span>SVAMITVA + JJM + Rurban Rural Balance · గ్రామీణ బలం</span><span class="sw"></span></button>
+          <button class="tg" id="tgGrid" aria-pressed="true"><span>Show 70% livability benchmark · గ్రిడ్ &amp; లక్ష్యం</span><span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b2" id="btnSmart">🌿 Optimal Sponge City</button>
+          <button class="btn b3" id="btnSprawl">🌊 Concreted Sprawl Risk</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+
+      <div class="lab-view">
+        <div class="readouts">
+          <div class="ro"><b id="roLive">82%</b><span>Urban Livability · నివాస యోగ్యత</span></div>
+          <div class="ro"><b id="roFlood">84%</b><span>Flood Resilience · వరద రక్షణ</span></div>
+          <div class="ro"><b id="roRural">76/100</b><span>Rural-Urban Parity · సమతుల్యత</span></div>
+          <div class="ro"><b id="roVerdict">Sustainable Hub</b><span>City Verdict · స్థితి</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="setCanvas" aria-label="Sponge city flood resilience, transit-oriented livability and rural-urban parity simulation canvas"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--brick);background:color-mix(in srgb,var(--brick) 12%,transparent);border-color:color-mix(in srgb,var(--brick) 36%,transparent)">Exam Practice · పరీక్షా సాధన (18 Questions)</span>
+      <h2>18 Bilingual UPSC / State PSC Practice MCQs <span class="te">18 ద్విభాషా పరీక్షా ప్రశ్నలు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="qshell rv">
+      <div class="qmain">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts"><button class="btn b1" id="qNext" style="display:none">Next →</button><button class="btn b3" id="qRestart">↺ Restart</button></div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT"></h3><p class="te" id="qrTt"></p><p id="qrS"></p>
+          <div class="qrbar"><i id="qrBar"></i></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">Try again · మళ్లీ</button><button class="btn b2" id="qShuf">🔀 Shuffle</button></div>
+          <div class="qrev" id="qrRev"></div>
+        </div>
+      </div>
+      <aside class="qside">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18</small></div>
+        <div class="qinfo">🏅 <b>Best score:</b> <span id="qBest">—</span><p style="margin-top:8px">Covers Compact/Hamleted/Dispersed/Linear villages, 4,041 Statutory vs 3,894 Census Towns, 53 Million-Plus UAs, Patrick Geddes Conurbations, Christaller, 65.49M Slums, 100 Smart Cities (ICCCs), AMRUT 2.0, SBM-U 2.0, Sponge Cities, SVAMITVA &amp; JJM.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Active Recall · ఫ్లాష్‌కార్డ్‌లు</span>
+      <h2>18 Flip Flashcards <span class="te">18 రివిజన్ ఫ్లాష్‌కార్డ్‌లు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="fcshell rv">
+      <div class="fcstage">
+        <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click or press Space to flip">
+          <span class="fcknown">KNOWN ✓</span>
+          <div class="fcf fcfront"><span class="fcl">Front · ప్రశ్న (click / Space to flip)</span><div class="fct" id="fcF"></div></div>
+          <div class="fcf fcback"><span class="fcl">Back · సమాధానం</span><div class="fct" id="fcB"></div></div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">↻ Flip</button><button class="btn b3" id="fcNext">Next →</button>
+          <button class="btn b2" id="fcKnow">✓ I know this</button><button class="btn b3" id="fcShuf">🔀 Shuffle</button>
+          <span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <aside class="fcside">
+        <h3>Card Navigator · కార్డులు</h3>
+        <div class="fcdots" id="fcDots"></div>
+        <p class="fchint">Shortcuts: <kbd>←</kbd> <kbd>→</kbd> navigate, <kbd>Space</kbd> flip.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION + MNEMONICS ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,transparent);border-color:color-mix(in srgb,var(--teal) 36%,transparent)">Last-Hour Revision · తుది పునశ్చరణ &amp; షార్ట్‌కట్‌లు</span>
+      <h2>16-Topic Master Sheet &amp; 15 Memory Shortcuts <span class="te">16 అంశాల మాస్టర్ పట్టిక &amp; 15 గుర్తుంచుకునే కోడ్‌లు</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Topic · అంశం</th><th>One-line exam takeaway · పరీక్షా సారాంశం</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv"><h3>🎯 Unit 19 Exam Strategy · పరీక్ష వ్యూహం</h3><ol>
+      <li><span class="en"><b>Rural Pattern Logic:</b> <b>Compact/Nucleated</b> villages occupy fertile Ganga–Indus plains; <b>Semi-Compact/Hamleted</b> (Panna/Para/Dhani) occupy Middle/Lower Ganga &amp; Chhattisgarh; <b>Dispersed</b> occupy Himalayan/NE slopes &amp; Kerala; <b>Linear</b> hug roads/canals; <b>Circular</b> rim lakes/tanks.</span><span class="te"><b>గ్రామీణ నివాస సూత్రం:</b> సారవంత మైదానాల్లో సాంద్ర గ్రామాలు; హిమాలయాలు/కేరళలో చెల్లాచెదురు నివాసాలు; రోడ్ల వెంట రేఖీయ &amp; చెరువుల చుట్టూ వృత్తాకార గ్రామాలు ఏర్పడతాయి.</span></li>
+      <li><span class="en"><b>Census Town Trio (5k / 400 / 75%):</b> India's <b>3,894 Census Towns</b> lack municipalities yet qualify via pop &ge;5,000, density &ge;400/km², and &ge;75% male main non-agri workers — explaining why <b>4,041 Statutory Towns</b> alone hosted Census slum counts (<b>65.49M</b>).</span><span class="te"><b>సెన్సస్ టౌన్ 3 షరతులు:</b> 5,000+ జనాభా, 400+ సాంద్రత, 75%+ వ్యవసాయేతర పురుష శ్రామికులు ఉంటే చట్టబద్ధ మున్సిపాలిటీ లేకున్నా సెన్సస్ టౌన్ (3,894) అవుతుంది.</span></li>
+      <li><span class="en"><b>Mission Integration:</b> <b>Smart Cities (100 ICCCs)</b> + <b>AMRUT 2.0</b> (24×7 water) + <b>SBM-U 2.0</b> (biomining) + <b>PMAY-U 2.0</b> (&gt;95% women/joint) modernize cities while <b>Jal Jeevan Mission</b> &amp; <b>SVAMITVA</b> transform rural habitats.</span><span class="te"><b>మిషన్ల సమన్వయం:</b> నగరాల్లో 100 ICCC స్మార్ట్ సిటీలు, AMRUT 2.0, SBM-U 2.0, PMAY-U 2.0 కాగా; గ్రామాల్లో జల్ జీవన్ మిషన్ &amp; SVAMITVA మార్పు తెస్తున్నాయి.</span></li>
+    </ol></div>
+  </div>
+</section>
+
+<footer><div class="wrap fgrid">
+  <div><p class="fbrand">🏘️ Grāma &amp; Nagara · Indian Geography Unit 19</p><p>Bilingual English–Telugu Interactive Study Atlas · Built on Census of India 2011 (ORGI), MoHUA Smart Cities/AMRUT/PMAY/SBM-U &amp; MoPR SVAMITVA / DDWS Jal Jeevan data.</p></div>
+  <p>Works offline · Progress saved locally (<code>geo19_*</code>).</p>
+</div></footer>
+
+<button class="fab" id="fab" aria-label="Back to top">↑</button>
+<div class="twrap" id="toasts" aria-live="polite"></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cssv=(v,fb="")=>getComputedStyle(document.documentElement).getPropertyValue(v).trim()||fb;
+const escSvg=s=>String(s).replace(/[&<>]/g,m=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[m]));
+const tbi=(e,t)=>lang==="te"?t:e;
+const bi=x=>{if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`};
+const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const store={p:"geo19_",get(k,d){try{const v=localStorage.getItem(this.p+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(this.p+k,JSON.stringify(v))}catch(e){}},en(k,a,d){const v=this.get(k,d);return a.includes(v)?v:d},arr(k){const v=this.get(k,[]);return Array.isArray(v)?v:[]}};
+function toast(m){const w=$("#toasts"),el=document.createElement("div");el.className="toast";el.textContent=m;w.appendChild(el);setTimeout(()=>{el.classList.add("out");setTimeout(()=>el.remove(),320)},2400)}
+function dlSvg(svg,name){const s=new XMLSerializer().serializeToString(svg),b=new Blob(['<?xml version="1.0"?>\n'+s],{type:"image/svg+xml"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(u);toast("⬇ SVG saved · "+name)}
+
+/* ═════════ 16 TOPIC CARDS (ALL 26 SYLLABUS ITEMS) ═════════ */
+const TOPICS=[
+{id:"t1",n:1,g:"pillars",acc:"linear-gradient(120deg,var(--brick),var(--gold))",t:{en:"1. Human Settlements: Meaning, Rural vs Urban & Factors",te:"1. నివాసాల అర్థం, గ్రామీణ vs పట్టణ & స్థాపన కారకాలు"},f:[
+ {en:"<b>Rural vs Urban Criterion:</b> Human settlements are clusters of dwellings &amp; roads. <b>Rural</b> settlements depend on primary activities (farming, herding, fishing) with tight social ties; <b>Urban</b> hubs depend on secondary/tertiary manufacturing, trade &amp; administration.",te:"<b>ప్రాథమిక వ్యత్యాసం:</b> గ్రామీణ నివాసాలు వ్యవసాయం, పశుపోషణ వంటి ప్రాథమిక వృత్తులపై; పట్టణాలు తయారీ, వాణిజ్య, సేవలపై ఆధారపడతాయి."},
+ {en:"<b>Location Factors (Site &amp; Situation):</b> <b>Physical</b> (water points — wet/dry point villages, fertile alluvium, flood-free terraces, mild climate, defensible ridges) &amp; <b>Cultural/Economic</b> (transport crossroads, shrines, mines &amp; caste/kinship clustering).",te:"<b>స్థాపన కారకాలు:</b> త్రాగునీటి లభ్యత, వరద రహిత ఎత్తైన ప్రదేశాలు, సారవంత నేలలు, రవాణా కూడళ్లు &amp; భద్రత నివాస స్థలాన్ని నిర్ణయిస్తాయి."}],
+ m:{code:"Wet-Point (Oasis/Well) vs Dry-Point (Flood Terrace)",en:"Site = exact local terrain a village sits on; Situation = regional trade/river links",te:"వెట్-పాయింట్ (నీటి వద్ద), డ్రై-పాయింట్ (వరద తప్పుకొని ఎత్తుపై) స్థాపన సూత్రాలు."}},
+
+{id:"t2",n:2,g:"pillars",acc:"linear-gradient(120deg,var(--c-2),var(--brick))",t:{en:"2. Types of Rural Settlements: Compact, Semi-Compact & Dispersed",te:"2. గ్రామీణ నివాస రకాలు: సాంద్ర, అర్ధ-సాంద్ర & చెల్లాచెదురు"},f:[
+ {en:"<b>1) Compact / Clustered &amp; 2) Semi-Compact / Fragmented:</b> Closely packed mud/brick homes separated from fields in <b>fertile Indo-Gangetic &amp; coastal plains</b> (Compact); split into a main village + satellite hamlets (<i>Panna, Para, Palli, Nagla, Dhani</i>) in <b>Middle/Lower Ganga &amp; Chhattisgarh</b>.",te:"<b>సాంద్ర &amp; హ్యామ్లెటెడ్:</b> గంగా మైదానంలో ఇళ్లు దగ్గరగా ఉండగా, మధ్య–దిగువ గంగా ప్రాంతంలో 'పారా/ధని' ఉప-గ్రామాలుగా విడిపోతాయి."},
+ {en:"<b>3) Dispersed / Isolated Settlements:</b> Scattered lone farmsteads amidst pastures/terraces where slopes, forests or monsoon swamps fragment farmland — typical of <b>Himachal, Uttarakhand, Meghalaya &amp; Kerala backwaters</b>.",te:"<b>చెల్లాచెదురు నివాసాలు:</b> పర్వత వాలులు, అడవులు ఉన్న హిమాలయాలు, మేఘాలయ &amp; కేరళ ప్రాంతాల్లో ఇళ్లు దూరదూరంగా ఉంటాయి."}],
+ tip:{en:"Remember local Indian names for Hamleted/Palli settlements frequently asked in UPSC/PSC: Panna, Para, Palli, Nagla & Dhani!",te:"హ్యామ్లెటెడ్ గ్రామీణ నివాసాలను ప్రాంతీయంగా పన్నా, పారా, పల్లి, నగ్లా, ధని అని పిలుస్తారు!"}},
+
+{id:"t3",n:3,g:"pillars",acc:"linear-gradient(120deg,var(--c-3),var(--indigo))",t:{en:"3. Geometric Rural Patterns: Linear, Circular, Star & Morphology",te:"3. గ్రామీణ ఆకారాలు (రేఖీయ, వృత్తాకార) & గ్రామ స్వరూపం"},f:[
+ {en:"<b>Geometric Village Patterns:</b> <b>Linear</b> (along roads, rails, levees, Malabar coast canals); <b>Rectangular / Checkerboard</b> (fertile plains &amp; Vindhya valleys); <b>Circular</b> (around village tanks/lakes/oases); <b>Star-like</b> (converging roads); <b>T/Y/Cross</b> road junctions.",te:"<b>జ్యామితీయ నమూనాలు:</b> రోడ్లు/నదుల వెంట <b>రేఖీయ</b>, మైదానాల్లో దీర్ఘచతురస్ర, చెరువుల చుట్టూ <b>వృత్తాకార</b> &amp; కూడళ్ల వద్ద నక్షత్ర ఆకారాలు."},
+ {en:"<b>Village Morphology &amp; Agri Habitats:</b> Internal spatial plan of lanes, wells, panchayat hall, grain threshing floors &amp; agricultural barns — historically segmented along occupational/caste hamlets but modernizing via rural housing &amp; road grids.",te:"<b>గ్రామ స్వరూపం (Morphology):</b> గృహాల అమరిక, వీధులు, చెరువులు, ధాన్యం కళ్ళాలు &amp; వ్యవసాయ పొలాల మధ్య గల అంతర్గత భూ వినియోగ నిర్మాణం."}],
+ m:{code:"Levee/Road = Linear · Tank/Lake = Circular · Plains = Rectangular",en:"Pattern reflects geometry of streets & houses as seen from aerial/satellite imagery",te:"పైనుండి చూస్తే వీధులు, ఇళ్లు ఏర్పరిచే ఆకారాన్నే నివాస నమూనా అంటారు."}},
+
+{id:"t4",n:4,g:"pillars",acc:"linear-gradient(120deg,var(--indigo),var(--gold))",t:{en:"4. Urbanisation in India & Growth of Towns and Cities",te:"4. భారతదేశంలో నగరీకరణ & పట్టణాల వృద్ధి"},f:[
+ {en:"<b>Rapid Absolute Scale:</b> Urban share doubled from ~10.8% (1901) → <b>31.16% (377M in 2011)</b> → projected <b>~36%+ (~500M+)</b> today; <b>Goa (62.2%)</b> tops urban % while <b>Maharashtra, UP &amp; TN</b> hold highest urban headcounts.",te:"<b>నగరీకరణ వృద్ధి:</b> పట్టణ వాటా 1901లో 10.8% నుండి 2011లో <b>31.16%</b> (37.7 కోట్లు) కు, నేడు ~36%+ కు ఎదిగింది; శాతంలో గోవా, సంఖ్యలో మహారాష్ట్ర ప్రథమం."},
+ {en:"<b>Three Drivers of Urban Growth:</b> 1) Natural population growth inside cities, 2) Rural-to-Urban job migration, and 3) Reclassification of ~2,530+ prosperous villages into <b>Census Towns</b> between 2001 &amp; 2011.",te:"<b>3 చోదకాలు:</b> పట్టణ సహజ వృద్ధి, గ్రామీణ–పట్టణ ఉద్యోగ వలసలు, మరియు 2001–11 మధ్య 2,530+ గ్రామాలు సెన్సస్ టౌన్లుగా మారడం."}],
+ tip:{en:"Notably, Tamil Nadu (~48.4%) & Maharashtra (~45.2%) lead large states in urbanisation % — far above India's 31.16% average!",te:"పెద్ద రాష్ట్రాలలో తమిళనాడు (~48.4%) & మహారాష్ట్ర (~45.2%) నగరీకరణ శాతంలో ముందున్నాయి!"}},
+
+{id:"t5",n:5,g:"pillars",acc:"linear-gradient(120deg,var(--c-1),var(--c-8))",t:{en:"5. Statutory Towns (4,041) vs Census Towns (3,894)",te:"5. చట్టబద్ధ పట్టణాలు (4,041) vs సెన్సస్ పట్టణాలు (3,894)"},f:[
+ {en:"<b>Statutory Towns (4,041 in 2011):</b> Places notified by state law with formal urban governance — Municipal Corporation, Municipality, Cantonment Board or Notified Town Area Committee — collecting property tax &amp; ULB grants.",te:"<b>చట్టబద్ధ పట్టణాలు (4,041):</b> మున్సిపల్ కార్పొరేషన్, మున్సిపాలిటీ లేదా కంటోన్మెంట్ బోర్డు వంటి చట్టపరమైన స్థానిక పాలన కలిగినవి."},
+ {en:"<b>Census Towns (3,894 in 2011 — tripling from 1,362 in '01):</b> Gram Panchayats lacking municipal boards yet meeting ALL 3 Census demographic tests: 1) Pop <b>&ge;5,000</b>, 2) Density <b>&ge;400/km²</b>, 3) <b>&ge;75% male main workers</b> in non-agricultural jobs.",te:"<b>సెన్సస్ పట్టణాలు (3,894):</b> మున్సిపాలిటీ లేకున్నా 3 షరతులు — జనాభా 5,000+, సాంద్రత 400+, 75%+ వ్యవసాయేతర పురుష శ్రామికులు — పూర్తి చేసినవి."}],
+ m:{code:"7,935 Towns = 4,041 Statutory (Law) + 3,894 Census (5k / 400 / 75%)",en:"'Unacknowledged urbanisation': Census Towns hold urban density under rural Panchayat budgets",te:"సెన్సస్ టౌన్లు పట్టణ లక్షణాలు కలిగి ఉన్నా గ్రామీణ పంచాయతీ పాలనలోనే ఉంటాయి."}},
+
+{id:"t6",n:6,g:"pillars",acc:"linear-gradient(120deg,var(--c-4),var(--c-3))",t:{en:"6. Metropolitan Cities (53 UAs), Megacities & Conurbations",te:"6. మెట్రోపాలిటన్ నగరాలు (53), మెగాసిటీలు & కన్యుర్బేషన్లు"},f:[
+ {en:"<b>53 Million-Plus UAs &amp; Megacities (10M+):</b> Cities/UAs crossing 10 lakh rose from 35 (2001) to <b>53 (2011)</b> led by UP &amp; Kerala (7 each). <b>Urban Agglomeration (UA)</b> = core town + continuous outgrowths. Megacities (10M+): <b>Mumbai, Delhi, Kolkata</b> (plus Bengaluru/Chennai/Hyderabad rapidly scaling past 10M).",te:"<b>53 మెట్రోలు &amp; మెగాసిటీలు:</b> 10 లక్షలు దాటిన నగరాలు 2011లో 53 కాగా, కోటి దాటిన మెగాసిటీలుగా ముంబై, ఢిల్లీ, కోల్‌కతా నిలిచాయి (బెంగళూరు, చెన్నై, హైదరాబాద్ చేరుతున్నాయి)."},
+ {en:"<b>Conurbations &amp; Urban Corridors:</b> Term coined by <b>Patrick Geddes (1915)</b> when expanding towns physically merge (e.g., <b>Mumbai–Thane–Navi Mumbai–Kalyan MMR</b>, <b>Delhi–Gurugram–Noida–Faridabad NCR</b>, Pune–Pimpri, Bengaluru–Hosur).",te:"<b>కన్యుర్బేషన్లు (పాట్రిక్ గెడ్డెస్):</b> పెరుగుతున్న పట్టణాలు కలిసిపోయే భారీ నగర సముదాయాలు (ఉదా: ముంబై–థానే–కళ్యాణ్, ఢిల్లీ–గురుగ్రామ్–నోయిడా)."}],
+ tip:{en:"India exhibits a 'polycentric' urban map (Delhi, Mumbai, Kolkata, Bengaluru, Chennai, Hyderabad) — avoiding a single distorted 'Primate City' like Bangkok or Paris!",te:"భారత్‌లో ఒక్క నగరం పైనే ఆధారపడకుండా బహుళ మెగాసిటీల సమతుల్య వ్యవస్థ ఉంది!"}},
+
+{id:"t7",n:7,g:"sector",acc:"linear-gradient(120deg,var(--gold),var(--brick))",t:{en:"7. Functional Classification of Indian Cities",te:"7. భారతీయ నగరాల విధిపరమైన వర్గీకరణ (Functional Types)"},f:[
+ {en:"<b>Ashok Mitra's Economic Functional Groups:</b> Cities specialize around dominant livelihood — <b>Administrative</b> (New Delhi, Chandigarh, Amaravati/Gandhinagar), <b>Industrial</b> (Jamshedpur, Bhilai, Surat, Tiruppur), <b>Commercial/Trade</b> (Mumbai, Kolkata, Kanpur) &amp; <b>Transport</b> (Kandla, Visakhapatnam, Mughalsarai/Itarsi).",te:"<b>ప్రధాన విధులు:</b> పరిపాలన (న్యూఢిల్లీ, చండీగఢ్), పారిశ్రామిక (జంషెడ్‌పూర్, సూరత్), వాణిజ్య (ముంబై, కోల్‌కతా) &amp; రవాణా నగరాలు (విశాఖ, ఇటార్సి)."},
+ {en:"<b>Specialized Social &amp; Strategic Cities:</b> <b>Mining</b> (Dhanbad, Raniganj, Singrauli), <b>Garrison/Cantonment</b> (Ambala, Jalandhar, Mhow, Secunderabad), <b>Educational</b> (Varanasi, Aligarh, Kota, Pune, Pilani) &amp; <b>Religious/Cultural</b> (Varanasi, Tirupati, Madurai, Amritsar, Ajmer).",te:"<b>ప్రత్యేక నగరాలు:</b> గనులు (ధన్బాద్), కంటోన్మెంట్ (అంబాలా, సికింద్రాబాద్), విద్యా (కోటా, పూణే, అలీగఢ్) &amp; ఆధ్యాత్మిక కేంద్రాలు (తిరుపతి, వారణాసి, మధురై)."}],
+ m:{code:"Admin · Industry · Trade · Transport · Mining · Cantonment · Edu · Pilgrim",en:"Most Indian metropolises evolve from mono-functional towns into diversified multi-functional UAs",te:"పెద్ద నగరాలు కాలక్రమేణా బహుళ విధుల కేంద్రాలుగా మారుతాయి."}},
+
+{id:"t8",n:8,g:"sector",acc:"linear-gradient(120deg,var(--c-4),var(--c-8))",t:{en:"8. Urban Hierarchy (Class I–VI) & Central Place Logic",te:"8. పట్టణ శ్రేణి (తరగతి I–VI) & సెంట్రల్ ప్లేస్ సూత్రం"},f:[
+ {en:"<b>Census 6-Tier Size Hierarchy:</b> <b>Class I (&ge;1,00,000)</b> holds ~<b>70%+</b> of all urban Indians across ~468 UAs/cities! Class II (50k–99.9k), Class III (20k–49.9k), Class IV (10k–19.9k), Class V (5k–9.9k) &amp; Class VI (&lt;5,000) reveal 'top-heavy' urbanisation.",te:"<b>6 తరగతుల శ్రేణి:</b> లక్షకు పైగా జనాభా ఉన్న <b>తరగతి-I నగరాల్లోనే ~70%+</b> పట్టణ ప్రజలు నివసిస్తుండగా, చిన్న పట్టణాల వాటా క్రమంగా తగ్గుతోంది."},
+ {en:"<b>Central Place &amp; Rank-Size Models:</b> Walter Christaller's <i>Central Place Theory</i> explains how hexagonal spacing links villages to tehsil mandis &amp; regional metros (Range &amp; Threshold), while Zipf's <i>Rank-Size Rule</i> shows balanced multi-city distribution.",te:"<b>క్రిస్టాలర్ సిద్ధాంతం:</b> షట్కోణ ఆకారంలో గ్రామాలు, తహసీల్ మార్కెట్లు &amp; ప్రాంతీయ నగరాలు అనుసంధానమవుతాయని సెంట్రల్ ప్లేస్ సిద్ధాంతం వివరిస్తుంది."}],
+ tip:{en:"'Top-heavy urbanisation' means Class I cities (1L+) absorbed ~70%+ urban residents while Class IV–VI small towns stagnated — creating pressure on metros!",te:"చిన్న పట్టణాల వృద్ధి మందగించి తరగతి-I నగరాల్లోనే 70% పట్టణ ప్రజలు కేంద్రీకృతమవడం 'టాప్-హెవీ' నగరీకరణ సమస్య!"}},
+
+{id:"t9",n:9,g:"sector",acc:"linear-gradient(120deg,var(--brick),var(--c-6))",t:{en:"9. Slums, Informal Settlements (65.49M) & PMAY-U 2.0",te:"9. మురికివాడలు (65.49 మిలియన్లు) & PMAY-U 2.0 గృహ నిర్మాణం"},f:[
+ {en:"<b>Slum Geography (Census 2011 = 65.49 Million):</b> ~<b>17.4% of urban population</b> across 2,613 reporting statutory towns (Maharashtra 11.8M #1, AP/Telangana &amp; WB high; Dharavi Mumbai largest). Three Census categories: <i>Notified, Recognized &amp; Identified</i> slums.",te:"<b>మురికివాడలు (65.49M):</b> పట్టణ జనాభాలో ~17.4% మురికివాడల్లో ఉన్నారు (మహారాష్ట్ర ప్రథమం; ధారావి ముంబై). 3,894 సెన్సస్ టౌన్లు ఈ గణనలో కలవలేదు."},
+ {en:"<b>In-Situ Upgrading &amp; PMAY-U 2.0:</b> Shifts from eviction toward <i>in-situ</i> slum redevelopment, affordable rental complexes (ARHCs) &amp; credit/beneficiary housing under <b>PMAY-Urban 2.0</b> — with <b>&gt;95% houses</b> titled to women or jointly.",te:"<b>పునరావాసం &amp; PMAY-U 2.0:</b> ఇన్-సిటు మురికివాడల అభివృద్ధి, అద్దె గృహాలు &amp; PMAY-U 2.0 లో <b>&gt;95% ఇళ్లు మహిళల/ఉమ్మడి పేరుతో</b> మంజూరవుతున్నాయి."}],
+ m:{code:"65.49M Slums (~17.4%) in Statutory Towns Only · >95% Women PMAY Titles",en:"Migrant low-wage workers cluster in slums because formal transit-accessible housing is unaffordable",te:"సరసమైన అద్దె ఇళ్ల కొరత వల్ల వలస కార్మికులు మురికివాడల్లో నివసించాల్సి వస్తోంది."}},
+
+{id:"t10",n:10,g:"sector",acc:"linear-gradient(120deg,var(--c-5),var(--c-2))",t:{en:"10. Urban Sprawl, Peri-Urbanisation & Housing Infra",te:"10. అర్బన్ స్ప్రోల్ (అనియంత్రిత విస్తరణ) & పట్టణ మౌలిక సదుపాయాలు"},f:[
+ {en:"<b>Ribbon &amp; Leapfrog Sprawl:</b> Low-density, car-dependent outward sprawl swallows fertile peri-urban farmland along highways, raising municipal pipe/wire lengths, commute distances &amp; loss of wetlands/greenbelts.",te:"<b>అర్బన్ స్ప్రోల్:</b> ప్రధాన నగరాల వెలుపల హైవేల వెంట అస్తవ్యస్తంగా ఇళ్లు విస్తరించడం వల్ల సాగుభూమి, చిత్తడి నేలలు &amp; రవాణా సమయం నష్టపోతున్నాయి."},
+ {en:"<b>Compact Growth Countermeasures:</b> Urban Growth Boundaries, mixed-use zoning, Floor Area Ratio (FAR) calibration along metro stations &amp; municipal bond financing rebuild vertical density cleanly.",te:"<b>పరిష్కారాలు:</b> పట్టణ వృద్ధి సరిహద్దులు, మిక్స్‌డ్ భూ వినియోగం, మెట్రో వెంట అధిక FAR &amp; మున్సిపల్ బాండ్లతో నిలువు నిర్మాణాలను ప్రోత్సహిస్తున్నారు."}],
+ tip:{en:"Urban Sprawl often accelerates inside rural Panchayats JUST outside municipal boundaries — becoming next decade's unplanned Census Towns!",te:"మున్సిపల్ సరిహద్దు బయట గ్రామాల్లో జరిగే అనియంత్రిత నిర్మాణాలే తర్వాతి దశలో సెన్సస్ టౌన్లుగా మారతాయి!"}},
+
+{id:"t11",n:11,g:"sector",acc:"linear-gradient(120deg,var(--indigo),var(--teal))",t:{en:"11. Urban Transport, Metro, PM e-Bus Sewa & TOD",te:"11. పట్టణ రవాణా, మెట్రో, PM ఇ-బస్సు సేవ & TOD"},f:[
+ {en:"<b>Mobility Bottlenecks:</b> Rising private cars cause gridlock &amp; PM2.5 pollution across NCR/metros. India scaled urban metros past <b>1,000+ km</b> (20+ cities) + Kochi Water Metro + Delhi–Meerut RRTS.",te:"<b>రవాణా సవాలు:</b> వ్యక్తిగత వాహనాల పెరుగుదలతో ట్రాఫిక్ &amp; వాయు కాలుష్యం పెరిగాయి; 20+ నగరాల్లో 1,000+ కి.మీ మెట్రోలు నడుస్తున్నాయి."},
+ {en:"<b>PM e-Bus Sewa &amp; Transit-Oriented Development (TOD):</b> Central scheme deploys 10,000+ electric buses via PPP across Tier-2/3 cities, paired with <b>TOD walkable dense corridors</b>, cycle lanes &amp; One-Nation-One-Card (NCMC) ticketing.",te:"<b>PM ఇ-బస్సు సేవ &amp; TOD:</b> 10,000 ఎలక్ట్రిక్ బస్సులు, మెట్రో స్టేషన్ల చుట్టూ నడక–సైకిల్ ట్రాక్‌లతో TOD సమగ్ర రవాణాను ప్రోత్సహిస్తున్నారు."}],
+ m:{code:"Avoid–Shift–Improve · Metro 1,000+ km + 10k PM e-Buses + TOD",en:"Moving commuters from private 2W/cars into high-capacity electric rail/bus cuts urban congestion",te:"ప్రజారవాణా, పాదచారుల బాటలు & ఎలక్ట్రిక్ బస్సులే సుస్థిర నగరాలకు కీలకం."}},
+
+{id:"t12",n:12,g:"conflicts",acc:"linear-gradient(120deg,var(--c-3),var(--c-4))",t:{en:"12. Smart Cities Mission (100 Cities & 100% ICCCs)",te:"12. స్మార్ట్ సిటీస్ మిషన్ (100 నగరాలు & 100% ICCCలు)"},f:[
+ {en:"<b>Mission Scope &amp; Completion (June 2015 → March 2025):</b> Covered <b>100 selected cities</b> via Area-Based Development (ABD) + Pan-City digital solutions managed by Special Purpose Vehicles (SPVs), completing <b>~93–97%</b> of multi-sectoral projects.",te:"<b>100 స్మార్ట్ సిటీల పురోగతి:</b> 2015లో మొదలైన మిషన్ మార్చి 2025 నాటికి ~93–97% ప్రాజెక్టులను పూర్తిచేసి SPVల ద్వారా నగరాలను ఆధునీకరించింది."},
+ {en:"<b>100% Operational ICCCs:</b> All <b>100 Integrated Command &amp; Control Centres (ICCCs)</b> act as city 'nerve centres' integrating ITMS traffic signals, SCADA smart water meters, air-quality sensors, flood alerts &amp; COVID/disaster telemetry.",te:"<b>100% ICCC కేంద్రాలు:</b> 100 నగరాల్లోనూ కమాండ్ &amp; కంట్రోల్ సెంటర్లు ట్రాఫిక్, SCADA నీరు, కాలుష్యం &amp; విపత్తు పర్యవేక్షణ నిర్వహిస్తున్నాయి."}],
+ tip:{en:"Remember SCM's twin structure: Area-Based Development (retrofitting/redevelopment/greenfield in one district) + Pan-City ICT solutions across the whole city!",te:"స్మార్ట్ సిటీలో రెండు భాగాలు: ఏరియా-బేస్డ్ డెవలప్‌మెంట్ (ABD) + నగరమంతటా పాన్-సిటీ డిజిటల్ సేవలు!"}},
+
+{id:"t13",n:13,g:"conflicts",acc:"linear-gradient(120deg,var(--teal),var(--brick))",t:{en:"13. AMRUT 2.0 & Swachh Bharat Mission-Urban (SBM-U 2.0)",te:"13. AMRUT 2.0 & స్వచ్ఛ భారత్ మిషన్-అర్బన్ (SBM-U 2.0)"},f:[
+ {en:"<b>AMRUT 2.0 (Launched Oct 2021):</b> Aims for <b>'Atmanirbhar' water-secure cities</b> across ALL Statutory Towns/ULBs — universal functional tap water, sewerage/septage networks, 20% treated wastewater reuse &amp; urban lake rejuvenation (cumulative &gt;₹2.79L Cr).",te:"<b>AMRUT 2.0:</b> అన్ని పట్టణ స్థానిక సంస్థల్లో నల్లా నీరు, డ్రైనేజీ, చెరువుల పునరుద్ధరణ &amp; శుద్ధి చేసిన నీటి పునర్వినియోగంతో జల భద్రత."},
+ {en:"<b>SBM-U 2.0 ('Garbage-Free Cities'):</b> Eliminates open dumping via 100% door-to-door segregation, RFID fleet tracking, wet-waste biomethanation, C&amp;D recycling &amp; biomining legacy landfills (benchmarked by Swachh Survekshan leaders <b>Indore &amp; Surat</b>).",te:"<b>SBM-U 2.0:</b> చెత్త రహిత నగరాల కోసం 100% చెత్త విభజన, బయో-మైనింగ్ &amp; స్వచ్ఛ సర్వేక్షణ్ (ఇండోర్, సూరత్ మార్గదర్శకులు)."}],
+ m:{code:"AMRUT 2.0 = Water/Sewerage/Lakes · SBM-U 2.0 = Garbage-Free & Biomining",en:"Both missions tie grants to ULB reforms like GIS property tax & credit ratings",te:"AMRUT పట్టణ నీటి భద్రతకు, SBM-U 2.0 చెత్త శుద్ధికి ప్రధాన మిషన్లు."}},
+
+{id:"t14",n:14,g:"conflicts",acc:"linear-gradient(120deg,var(--c-1),var(--c-6))",t:{en:"14. Urban Flooding, Heat Islands & Sponge City Planning",te:"14. పట్టణ వరదలు, ఉష్ణ దీవులు & స్పాంజ్ సిటీ ప్రణాళిక"},f:[
+ {en:"<b>Why Indian Cities Flood:</b> Concrete paving seals soil, shrinking urban lakes/marshlands (Chennai, Bengaluru, Mumbai, Hyderabad), clogging storm drains with plastic &amp; triggering cloudburst flash-flooding alongside Urban Heat Islands (UHI +3–5°C).",te:"<b>వరదలకు కారణాలు:</b> కాంక్రీట్ నిర్మాణాలు, చెరువులు–కుంటల ఆక్రమణ, ప్లాస్టిక్‌తో డ్రైనేజీల మూతపడటం &amp; అర్బన్ హీట్ ఐలాండ్ ప్రభావం."},
+ {en:"<b>Blue-Green 'Sponge City' Toolkit:</b> NDMA Urban Flood guidelines + Urban River Management Plans (URMP) restore floodplains, bioswales, permeable pavements, rainwater harvesting &amp; rooftop cool-reflectance paints.",te:"<b>స్పాంజ్ సిటీ పరిష్కారం:</b> బ్లూ-గ్రీన్ ఇన్‌ఫ్రాస్ట్రక్చర్ — చెరువుల పునరుద్ధరణ, ఇంకుడు గుంతలు, పర్మియబుల్ పేవ్‌మెంట్లు &amp; చల్లని పైకప్పులు."}],
+ tip:{en:"'Blue-Green Infrastructure' pairs Blue water bodies (lakes/wetlands/canals) with Green spaces (bioswales/urban forests) to absorb stormwater naturally like a sponge!",te:"నీటి వనరులు (బ్లూ) + పచ్చదనం (గ్రీన్) కలిసి వర్షపు నీటిని స్పాంజ్ లాగా భూమిలోకి ఇంకిస్తాయి!"}},
+
+{id:"t15",n:15,g:"conflicts",acc:"linear-gradient(120deg,var(--olive),var(--gold))",t:{en:"15. Sustainable Cities, Municipal Governance & 74th CAA",te:"15. సుస్థిర నగరాలు, మున్సిపల్ పాలన & 74వ రాజ్యాంగ సవరణ"},f:[
+ {en:"<b>74th Constitutional Amendment (1992):</b> Granted constitutional status to <b>Urban Local Bodies (ULBs — 12th Schedule, 18 functions)</b> plus District/Metropolitan Planning Committees (DPCs/MPCs), though fiscal/staff devolution remains uneven.",te:"<b>74వ సవరణ (1992):</b> పట్టణ స్థానిక సంస్థలకు (12వ షెడ్యూల్, 18 విధులు) &amp; మెట్రోపాలిటన్ ప్రణాళిక కమిటీలకు రాజ్యాంగ హోదా కల్పించింది."},
+ {en:"<b>Financing &amp; Climate-Resilient Master Plans:</b> 15th/16th Finance Commission grants, Municipal Bonds (Pune, Indore green bonds), GIS-based 20-year Master Plans &amp; City Heat Action Plans (Ahmedabad pioneer) build resilient SDG-11 habitats.",te:"<b>ఆధునిక ఆర్థిక వనరులు:</b> మున్సిపల్ గ్రీన్ బాండ్లు, GIS మాస్టర్ ప్లాన్లు &amp; హీట్ యాక్షన్ ప్లాన్లు సుస్థిర SDG-11 నగరాలను నిర్మిస్తాయి."}],
+ m:{code:"74th CAA = 12th Schedule (18 ULB Items) · SDG-11 Sustainable Cities",en:"Empowering Mayors/ULBs financially turns master plans into clean water, transit & safety",te:"ఆర్థిక స్వావలంబన & GIS ప్రణాళికలు మున్సిపాలిటీలను సమర్థవంతంగా మారుస్తాయి."}},
+
+{id:"t16",n:16,g:"conflicts",acc:"linear-gradient(120deg,var(--olive),var(--teal))",t:{en:"16. Rural Development: JJM, SVAMITVA, PMAY-G & Rurban",te:"16. గ్రామీణాభివృద్ధి: జల్ జీవన్, SVAMITVA, PMAY-G & రుర్బన్"},f:[
+ {en:"<b>Water, Property &amp; Housing Transformation:</b> <b>Jal Jeevan Mission (Har Ghar Jal)</b> scaled rural household tap connections past <b>15–16+ Crore households</b>. <b>SVAMITVA</b> issues drone+CORS legal property cards for rural <i>Abadi</i> land, unlocking bank credit.",te:"<b>గ్రామీణ విప్లవం:</b> జల్ జీవన్ మిషన్ <b>15–16+ కోట్ల</b> ఇళ్లకు నల్లా నీరు ఇవ్వగా, <b>SVAMITVA</b> డ్రోన్ సర్వేతో గ్రామీణ ఆస్తి కార్డులు–బ్యాంకు రుణాలు ఇస్తోంది."},
+ {en:"<b>Roads, Homes &amp; 'Soul of Village, Urban Facilities':</b> <b>PMGSY</b> all-weather roads, <b>PMAY-Gramin</b> pucca houses, <b>MGNREGS</b> rural water assets &amp; <b>Shyama Prasad Mukherji Rurban Mission</b> (cluster skills, digital BharatNet &amp; cold chains) curb distress migration.",te:"<b>గ్రామీణ మౌలికత:</b> PMGSY రోడ్లు, PMAY-గ్రామీణ ఇళ్లు &amp; రుర్బన్ క్లస్టర్లు గ్రామీణ–పట్టణ వ్యత్యాసాన్ని తగ్గించి బలవంతపు వలసలను అరికడుతున్నాయి."}],
+ m:{code:"JJM (15–16 Cr Taps) + SVAMITVA (Drone Titles) + PMAY-G + Rurban",en:"Rural infrastructure converts villages into connected, credit-worthy & climate-resilient hubs",te:"నల్లా నీరు, రోడ్లు, డిజిటల్ ఫైబర్ & ఆస్తి హక్కులు గ్రామాలను ఆత్మనిర్భరంగా మారుస్తాయి."}}
+];
+
+const KEYS={
+ t1:{en:"Settlements reflect site (wet/dry point, relief) & situation (roads/trade); Rural = primary, Urban = non-agri",te:"సైట్–సిట్యుయేషన్ స్థాపనను నిర్ణయిస్తాయి; గ్రామీణం ప్రాథమిక, పట్టణం పరిశ్రమ–సేవలు"},
+ t2:{en:"Rural types: Compact (Ganga plain), Hamleted (Panna/Para/Dhani), Dispersed (Himalayas, NE, Kerala)",te:"సాంద్ర (గంగా మైదానం), హ్యామ్లెటెడ్ (పారా/ధని), చెల్లాచెదురు (హిమాలయాలు/కేరళ)"},
+ t3:{en:"Patterns: Linear (roads/canals), Circular (tanks/lakes), Rectangular (plains), Star (converging roads)",te:"రేఖీయ (రోడ్లు/కాలువలు), వృత్తాకార (చెరువులు), దీర్ఘచతురస్ర (మైదానాలు)"},
+ t4:{en:"Urbanisation 31.16% (2011; ~36%+ now): Goa 62.2% top %; MH/UP/TN top headcount; ~2,530 villages became Census Towns",te:"నగరీకరణ 31.16% (2011; ~36%+ నేడు): గోవా 62.2% ప్రథమం; మహారాష్ట్ర సంఖ్యలో ప్రథమం"},
+ t5:{en:"7,935 Towns (2011) = 4,041 Statutory (ULB law) + 3,894 Census Towns (≥5,000 pop, ≥400/km², ≥75% M non-agri)",te:"7,935 పట్టణాలు = 4,041 చట్టబద్ధ + 3,894 సెన్సస్ టౌన్లు (5,000 / 400 / 75% నియమాలు)"},
+ t6:{en:"53 Million-Plus UAs (UP & KL 7 each); Megacities 10M+ (Mum/Del/Kol + BLR/Che/Hyd); Geddes Conurbations",te:"53 మెట్రోలు; మెగాసిటీలు (ముంబై/ఢిల్లీ/కోల్‌కతా); పాట్రిక్ గెడ్డెస్ కన్యుర్బేషన్లు"},
+ t7:{en:"Mitra Functional Classes: Admin (Delhi), Industrial (Surat/Jamshedpur), Mining (Dhanbad), Cantonment, Edu/Pilgrim",te:"పరిపాలన, పారిశ్రామిక (సూరత్), గనులు (ధన్బాద్), కంటోన్మెంట్, విద్యా & ఆధ్యాత్మిక నగరాలు"},
+ t8:{en:"Class I (≥1L) holds ~70%+ urban Indians (top-heavy); Christaller Central Place explains hexagonal spacing",te:"తరగతి-I (1L+) నగరాల్లో ~70%+ పట్టణ ప్రజలు; క్రిస్టాలర్ సెంట్రల్ ప్లేస్ సిద్ధాంతం"},
+ t9:{en:"2011 Slums = 65.49M (~17.4% across 2,613 statutory towns; MH #1); PMAY-U 2.0 >95% women/joint housing titles",te:"మురికివాడలు 65.49M (~17.4%); PMAY-U 2.0 లో >95% ఇళ్లు మహిళల/ఉమ్మడి పేరుతో"},
+ t10:{en:"Urban Sprawl eats peri-urban farms/wetlands along highways; cured via Growth Boundaries, mixed use & metro FAR",te:"అర్బన్ స్ప్రోల్ సాగుభూమిని ఆక్రమిస్తుంది; మిక్స్‌డ్ భూ వినియోగం & అధిక FAR తో నియంత్రణ"},
+ t11:{en:"Metro 1,000+ km (20+ cities) + PM e-Bus Sewa (10,000 e-buses) + Transit-Oriented Development (TOD) walkable hubs",te:"1,000+ కి.మీ మెట్రోలు, 10,000 ఇ-బస్సులు & TOD సమగ్ర పట్టణ రవాణా"},
+ t12:{en:"Smart Cities Mission (June '15–Mar '25): 100 cities, ~93–97% project completion & 100% operational ICCCs",te:"100 స్మార్ట్ సిటీలు (2015–మార్చి 2025): ~93–97% ప్రాజెక్టులు & 100% ICCC కేంద్రాలు"},
+ t13:{en:"AMRUT 2.0 (water/sewerage/lakes >₹2.79L Cr) + SBM-U 2.0 (100% segregation, biomining; Indore/Surat)",te:"AMRUT 2.0 పట్టణ జల భద్రతకు; SBM-U 2.0 చెత్త రహిత నగరాలకు (ఇండోర్, సూరత్)"},
+ t14:{en:"Concreting + lost lakes cause Urban Floods & UHI (+3–5°C); solved via Blue-Green Sponge City bioswales/ponds",te:"చెరువుల ఆక్రమణ వల్ల పట్టణ వరదలు; బ్లూ-గ్రీన్ స్పాంజ్ సిటీ ఇంకుడు గుంతలతో పరిష్కారం"},
+ t15:{en:"74th CAA (1992, 12th Schedule 18 items, MPC/DPC) + Municipal Green Bonds + GIS Master Plans & Heat Plans",te:"74వ సవరణ (12వ షెడ్యూల్ 18 అంశాలు), గ్రీన్ బాండ్లు & హీట్ యాక్షన్ ప్లాన్లు"},
+ t16:{en:"Rural transformation: Jal Jeevan Mission (15–16+ Cr taps), SVAMITVA drone property cards, PMAY-G & Rurban",te:"జల్ జీవన్ (15–16+ కోట్ల నల్లాలు), SVAMITVA డ్రోన్ ఆస్తి కార్డులు, PMAY-G & రుర్బన్"}
+};
+
+/* ═════════ SETTLEMENT CONTINUUM INTERACTIVE SVG ═════════ */
+const SET_TIERS=[
+{id:"DR",n:{en:"Dispersed & Hamleted Rural (Hills/Deltas)",te:"చెల్లాచెదురు & హ్యామ్లెటెడ్ గ్రామీణం"},tag:"Isolated Farmsteads · Panna / Para / Dhani · SVAMITVA",c:"--c-5",y:42,h:70,col:"#567028",
+ d:{en:"Scattered homes on terraced hills (Himachal, Meghalaya), Kerala backwaters, or segmented caste/kinship hamlets (Panna, Para, Dhani) in middle Ganga & dry arid tracts.",te:"హిమాలయ వాలులు, కేరళ బ్యాక్‌వాటర్స్‌లో దూరదూరంగా ఇళ్లు లేదా మధ్య గంగా మైదానంలో పారా/ధని ఉప-గ్రామాలుగా ఉంటాయి."},
+ key:{en:"Jal Jeevan taps (15–16+ Cr), PMGSY all-weather rural roads & SVAMITVA drone titles.",te:"జల్ జీవన్ నల్లా నీరు, PMGSY రోడ్లు & SVAMITVA డ్రోన్ ఆస్తి కార్డులు."}},
+{id:"CR",n:{en:"Compact & Geometric Villages (Alluvial Plains)",te:"సాంద్ర & జ్యామితీయ గ్రామాలు"},tag:"Compact Nucleated · Linear · Circular · Rectangular",c:"--c-2",y:112,h:70,col:"#c97a10",
+ d:{en:"Dense clustered farmsteads built on dry flood-free terraces or beside wells/canals across the fertile Indo-Gangetic plain and coastal deltas for safety & shared labour.",te:"సారవంత గంగా–సింధు మైదానం & తీర డెల్టాల్లో భద్రత, ఉమ్మడి వ్యవసాయం కోసం దగ్గరదగ్గరగా ఇళ్లు ఏర్పడతాయి."},
+ key:{en:"Linear (roads/levees), Circular (village tanks) & Rurban clusters bridging rural–urban gaps.",te:"రేఖీయ (రోడ్లు/కాలువలు), వృత్తాకార (చెరువుల చుట్టూ) & రుర్బన్ అభివృద్ధి కేంద్రాలు."}},
+{id:"CT",n:{en:"Census (3,894) & Statutory Towns (4,041)",te:"సెన్సస్ (3,894) & చట్టబద్ధ పట్టణాలు (4,041)"},tag:"Total 7,935 Towns · 5k / 400 / 75% Rule · AMRUT 2.0",c:"--c-4",y:182,h:70,col:"#224c8c",
+ d:{en:"Transition zone! Statutory Towns hold Municipalities/Corporations under 74th CAA, whereas 3,894 Census Towns exhibit urban density & ≥75% non-agri workers under Panchayat governance.",te:"మార్పు దశ! చట్టబద్ధ పట్టణాలకు మున్సిపాలిటీలు ఉండగా, 3,894 సెన్సస్ టౌన్లు పంచాయతీ పాలనలోనే పట్టణ లక్షణాలు కలిగి ఉన్నాయి."},
+ key:{en:"Slum Census (65.49M) covered statutory towns only; AMRUT 2.0 & PM e-Bus upgrade towns.",te:"65.49M మురికివాడల లెక్క చట్టబద్ధ పట్టణాలకే జరిగింది; AMRUT 2.0 పట్టణాలను ఆధునీకరిస్తోంది."}},
+{id:"MG",n:{en:"Class I Metros (53 UAs), Megacities & Smart 100",te:"53 మెట్రోలు, మెగాసిటీలు & 100 స్మార్ట్ సిటీలు"},tag:"~70% Urban Pop in Class I · 100% ICCCs · Sponge TOD",c:"--c-1",y:252,h:70,col:"#a84420",
+ d:{en:"Top-heavy Class I (>1L) cities house ~70%+ urban Indians, anchored by 53 Million-Plus UAs, Megacities (Mumbai, Delhi, Kolkata) & Geddes Conurbations integrating 100 Smart City ICCCs & Sponge City flood fixes.",te:"లక్ష జనాభా దాటిన తరగతి-I నగరాల్లో 70%+ పట్టణ ప్రజలు ఉన్నారు; 53 మెట్రోలు, మెగాసిటీలు, 100 స్మార్ట్ సిటీ ICCCలు ప్రధాన చోదకాలు."},
+ key:{en:"Metro 1,000+ km, SBM-U 2.0 biomining, Blue-Green flood resilience & PMAY-U 2.0.",te:"1,000+ కి.మీ మెట్రో, SBM-U 2.0 చెత్త శుద్ధి, స్పాంజ్ సిటీలు & PMAY-U 2.0 గృహాలు."}}
+];
+
+const SET_CHART=[
+{n:{en:"Smart City ICCC Coverage",te:"స్మార్ట్ సిటీ ICCC లభ్యత"},v:100,max:100,col:"--c-3",r:{en:"100% ICCC Live Across 100 Cities (~95% Projects Done)",te:"100 నగరాల్లో 100% ICCC & ~95% ప్రాజెక్టులు పూర్తి"}},
+{n:{en:"PMAY-U Women/Joint Titles",te:"PMAY-U మహిళల పేరుతో ఇళ్లు"},v:95,max:100,col:"--c-1",r:{en:">95% Urban Houses Titled in Women's / Joint Names",te:">95% పట్టణ ఇళ్లు మహిళల / ఉమ్మడి పేర్లతో నమోదు"}},
+{n:{en:"Class I Share of Urban Pop",te:"తరగతి-I లో పట్టణ జనాభా"},v:70,max:100,col:"--c-4",r:{en:"~70%+ Urban Indians Live in Class I (1L+) Cities",te:"~70%+ పట్టణ ప్రజలు తరగతి-I (1L+) నగరాల్లోనే"}},
+{n:{en:"Goa Urbanisation (State Max)",te:"గోవా పట్టణీకరణ (గరిష్ఠం)"},v:62,max:100,col:"--c-2",r:{en:"62.2% Urban Top State (TN 48.4%, MH 45.2%)",te:"గోవా 62.2% (TN 48.4%, MH 45.2% ప్రధానం)"}},
+{n:{en:"Statutory vs Total Towns",te:"చట్టబద్ధ పట్టణాల నిష్పత్తి"},v:51,max:100,col:"--c-6",r:{en:"4,041 Statutory (50.9%) vs 3,894 Census Towns (49.1%) = 7,935 Total (2011)",te:"7,935 పట్టణాల్లో 4,041 చట్టబద్ధ (50.9%) & 3,894 సెన్సస్ టౌన్లు (49.1%)"}},
+{n:{en:"India Urban Share (2011→Now)",te:"భారత పట్టణీకరణ శాతం"},v:36,max:100,col:"--c-8",r:{en:"31.16% in Census 2011 → Projected ~36%+ Today Across 53+ Million-Plus UAs",te:"2011లో 31.16% నుండి నేడు ~36%+ కు వేగంగా పట్టణ విస్తరణ"}},
+{n:{en:"Slum Share of Urban Pop ('11)",te:"పట్టణంలో మురికివాడల వాటా"},v:17,max:100,col:"--c-7",r:{en:"65.49M (~17.4%) Across 2,613 Statutory Towns (Census Towns Excluded)",te:"2,613 చట్టబద్ధ పట్టణాల్లో 65.49 మిలియన్లు (~17.4% పట్టణ జనాభా)"}}
+];
+
+const R_TABS=[
+{id:"rural",ico:"🌾",c:"--c-5",t:{en:"Rural Types & Patterns",te:"గ్రామీణ రకాలు & నమూనాలు"},who:{en:"Compact · Hamleted · Dispersed",te:"గ్రామీణ నివాసాలు"},
+ claim:{en:"Alluvial security compacts villages together while rugged hills and kinship hamlets fragment them.",te:"సారవంత మైదానాలు సాంద్ర గ్రామాలను, కొండలు–అడవులు చెల్లాచెదురు & పారా నివాసాలను సృష్టిస్తాయి."},
+ ev:{en:"<b>Forms:</b> Compact (Ganga plain), Hamleted (Panna/Para/Dhani), Dispersed (HP/Kerala), Linear/Circular.",te:"<b>ఆకారాలు:</b> సాంద్ర, హ్యామ్లెటెడ్, చెల్లాచెదురు, రేఖీయ (రోడ్డు) & వృత్తాకార (చెరువు)."},
+ prob:{en:"<b>Upgrade:</b> SVAMITVA drone property cards, PMGSY & JJM tap water stabilize rural livelihoods.",te:"<b>అభివృద్ధి:</b> SVAMITVA ఆస్తి కార్డులు, PMGSY & జల్ జీవన్ గ్రామీణ జీవితాన్ని మెరుగుపరుస్తున్నాయి."}},
+{id:"towns",ico:"🏛️",c:"--c-4",t:{en:"Statutory vs Census Towns",te:"చట్టబద్ధ vs సెన్సస్ పట్టణాలు"},who:{en:"4,041 Stat + 3,894 Census = 7,935",te:"2011 సెన్సస్ టౌన్లు"},
+ claim:{en:"Nearly half of India's towns in 2011 grew economically urban while remaining governed as rural Panchayats.",te:"2011లో దాదాపు సగం పట్టణాలు ఆర్థికంగా నగరాలైనా పాలనాపరంగా గ్రామ పంచాయతీలుగానే ఉన్నాయి."},
+ ev:{en:"<b>3 Tests:</b> Pop ≥5,000 + Density ≥400/km² + ≥75% male main non-farm workers = Census Town.",te:"<b>3 షరతులు:</b> 5,000+ జనాభా, 400+ సాంద్రత & 75%+ వ్యవసాయేతర పురుష కార్మికులు."},
+ prob:{en:"<b>Fix:</b> Granting ULB municipal boards unlocks AMRUT 2.0 funds, planning & building codes.",te:"<b>చర్యలు:</b> సెన్సస్ టౌన్లను మున్సిపాలిటీలుగా మార్చడం ద్వారా AMRUT నిధులు & ప్రణాళిక అందుతాయి."}},
+{id:"metro",ico:"🏙️",c:"--c-1",t:{en:"Metros, Megas & Conurbations",te:"మెట్రోలు & కన్యుర్బేషన్లు"},who:{en:"53 Million+ · Class I ~70%",te:"పట్టణ శ్రేణి"},
+ claim:{en:"India's polycentric megacities & Geddes conurbations anchor national GDP yet suffer top-heavy Class I strain.",te:"53 మెట్రోలు & కన్యుర్బేషన్లు దేశ ఆర్థిక ఇంజన్లైనా, తరగతి-I లో 70% కేంద్రీకరణతో తీవ్ర ఒత్తిడిని ఎదుర్కొంటున్నాయి."},
+ ev:{en:"<b>Leaders:</b> Mumbai, Delhi, Kolkata (10M+), BLR/Che/Hyd; MMR & NCR conurbations; UP/KL 7 metros each.",te:"<b>ప్రముఖులు:</b> ముంబై, ఢిల్లీ, కోల్‌కతా మెగాసిటీలు; NCR & MMR కన్యుర్బేషన్లు."},
+ prob:{en:"<b>Shift:</b> Build counter-magnet Tier-2 smart cities, regional rail (RRTS) & Christaller market towns.",te:"<b>పరిష్కారం:</b> 2వ శ్రేణి నగరాలను ప్రత్యామ్నాయ కేంద్రాలుగా & RRTS కనెక్టివిటీని పెంచడం."}},
+{id:"func",ico:"🏭",c:"--c-2",t:{en:"Functional City Types",te:"నగరాల విధి వర్గీకరణ"},who:{en:"Admin · Ind · Trade · Cantonment",te:"అశోక్ మిత్ర వర్గీకరణ"},
+ claim:{en:"Towns originate with specialized roles before diversified metros absorb multi-functional clusters.",te:"నగరాలు ఒక ప్రధాన విధితో ప్రారంభమై కాలక్రమేణా బహుళ-విధుల కేంద్రాలుగా విస్తరిస్తాయి."},
+ ev:{en:"<b>Examples:</b> New Delhi (Admin), Jamshedpur/Surat (Ind), Dhanbad (Mining), Kota (Edu), Tirupati (Pilgrim).",te:"<b>ఉదాహరణలు:</b> న్యూఢిల్లీ (పరిపాలన), జంషెడ్‌పూర్ (ఉక్కు), ధన్బాద్ (బొగ్గు), కోటా (విద్య), తిరుపతి."},
+ prob:{en:"<b>Risk:</b> Single-industry mining/mono towns stall unless diversified into MSMEs & IT services.",te:"<b>జాగ్రత్త:</b> గనులు–ఒకే పరిశ్రమ నగరాలు ప్రత్యామ్నాయ ఉపాధి వైపు మళ్లడం అవసరం."}},
+{id:"slum",ico:"🏚️",c:"--c-7",t:{en:"Slums, Sprawl & Transit",te:"మురికివాడలు, స్ప్రోల్ & రవాణా"},who:{en:"65.49M Slums · PMAY-U · e-Bus",te:"పట్టణ సవాళ్లు"},
+ claim:{en:"High central land costs exclude low-wage migrants into unserviced slums or distant highway sprawl.",te:"అధిక భూమి ధరల వల్ల వలస కార్మికులు మురికివాడల్లో లేదా దూరపు స్ప్రోల్ కాలనీల్లో నివసిస్తున్నారు."},
+ ev:{en:"<b>Metrics:</b> 65.49M Slums (17.4% statutory urban); PMAY-U 2.0 (>95% women titles); 10k PM e-Buses.",te:"<b>గణాంకాలు:</b> 65.49M మురికివాడలు (మహారాష్ట్ర ప్రథమం); 1,000+ కి.మీ మెట్రో & 10,000 ఇ-బస్సులు."},
+ prob:{en:"<b>Fix:</b> Affordable rental housing (ARHCs) + high-FAR TOD corridors along Metro/RRTS nodes.",te:"<b>పరిష్కారం:</b> సరసమైన అద్దె గృహాలు & మెట్రో వెంట TOD మిశ్రమ గృహాలు."}},
+{id:"smart",ico:"📡",c:"--c-3",t:{en:"Smart Cities, AMRUT & SBM-U",te:"స్మార్ట్ సిటీలు, AMRUT & SBM-U"},who:{en:"100 ICCCs · Water & Biomining",te:"పట్టణ మిషన్లు"},
+ claim:{en:"Smart sensors, 24×7 piped water and landfill biomining overhaul legacy Indian municipal services.",te:"ICCC డిజిటల్ కేంద్రాలు, 24×7 నల్లా నీరు & చెత్త బయో-మైనింగ్ మున్సిపల్ సేవలను మార్చాయి."},
+ ev:{en:"<b>Status:</b> 100 Smart Cities (100% ICCCs, ~95% projects Mar '25); AMRUT 2.0 (>₹2.79L Cr); Indore/Surat.",te:"<b>పురోగతి:</b> 100 స్మార్ట్ సిటీల ICCCలు పూర్తి; AMRUT 2.0 జల భద్రత; ఇండోర్/సూరత్ చెత్త శుద్ధి."},
+ prob:{en:"<b>Scale:</b> Extend 74th CAA fiscal strength & Municipal Green Bonds beyond 100 flagship cities.",te:"<b>విస్తరణ:</b> 74వ సవరణ ఆర్థిక బలం & గ్రీన్ బాండ్లను అన్ని 4,041+ పట్టణాలకు విస్తరించడం."}},
+{id:"sponge",ico:"🌊",c:"--c-8",t:{en:"Urban Floods & Rural Bridges",te:"పట్టణ వరదలు & గ్రామీణాభివృద్ధి"},who:{en:"Blue-Green Sponge · JJM · SVAMITVA",te:"సుస్థిర ప్రణాళిక"},
+ claim:{en:"Restoring sponge wetlands inside cities and utility dignity inside villages jointly balance India's habitat.",te:"నగరాల్లో స్పాంజ్ చెరువుల పునరుద్ధరణ, గ్రామాల్లో నల్లా నీరు–ఆస్తి హక్కులు కలిసి సమగ్ర సమతుల్యత తెస్తాయి."},
+ ev:{en:"<b>Tools:</b> Urban bioswales, lake revival & Heat Action Plans + Rural JJM (15–16+ Cr taps), SVAMITVA & Rurban.",te:"<b>చర్యలు:</b> స్పాంజ్ సిటీ బయోస్వేల్స్ + గ్రామీణ జల్ జీవన్ (15–16+ కోట్లు), SVAMITVA & రుర్బన్."}}
+];
+
+const RURAL_ROWS=[
+[{en:"1. Compact / Clustered / Nucleated",te:"1. సాంద్ర / కేంద్రీకృత నివాసాలు"},{en:"Tightly packed houses surrounded by ring of farm fields",te:"దగ్గరదగ్గరగా ఇళ్లు, చుట్టూ వ్యవసాయ పొలాలు"},{en:"Fertile Indo-Gangetic Plains, Cauvery/Godavari Deltas, Malwa",te:"గంగా–సింధు మైదానాలు, గోదావరి–కావేరి డెల్టాలు"},{en:"Fertile soil security, shared irrigation, flood-free ridges & kinship cohesion",te:"సారవంత భూమి, భద్రత, ఉమ్మడి నీటిపారుదల & సామాజిక ఐక్యత"}],
+[{en:"2. Semi-Compact / Hamleted",te:"2. అర్ధ-సాంద్ర / హ్యామ్లెటెడ్"},{en:"Main village + physically separated satellite hamlets (<i>Panna, Para, Palli, Nagla, Dhani</i>)",te:"ప్రధాన గ్రామానికి తోడు పక్కన 'పారా/ధని' ఉప-గ్రామాలు"},{en:"Middle & Lower Ganga Plain, Chhattisgarh, Lower Himalayan valleys",te:"మధ్య–దిగువ గంగా ప్రాంతం, ఛత్తీస్‌గఢ్, దిగువ లోయలు"},{en:"Social/occupational segmentation and fragmented holdings needing nearby field access",te:"సామాజిక–కుల విభజన మరియు చెదిరిన పొలాలకు దగ్గరగా నివాస అవసరం"}],
+[{en:"3. Dispersed / Isolated",te:"3. చెల్లాచెదురు నివాసాలు"},{en:"Lone huts/homesteads scattered far apart on terraces or clearings",te:"కొండవాలులు, తోటల మధ్య దూరదూరంగా ఒంటరి ఇళ్లు"},{en:"Himachal, Uttarakhand, Meghalaya (NE hills), Kerala backwaters",te:"హిమాచల్, ఉత్తరాఖండ్, మేఘాలయ, కేరళ బ్యాక్‌వాటర్స్"},{en:"Steep fragmented terrain, dense forests, monsoon marsh & plantation holdings",te:"ఎత్తుపల్లాల కొండలు, అడవులు, తోటల వ్యవసాయం"}],
+[{en:"4. Linear Pattern",te:"4. రేఖీయ నమూనా"},{en:"Elongated twin rows facing a transport or water ribbon",te:"రోడ్డు, రైలు, కాలువ లేదా తీరం వెంట పొడవైన వరుసలు"},{en:"Malabar/Konkan coasts, Himalayan valleys, Ganga levees & highways",te:"కేరళ/కొంకణ్ తీరం, లోయలు, హైవేలు & కాలువల వెంట"},{en:"Direct physical access to roads, navigable canals, coasts & flood-free embankments",te:"రవాణా మార్గాలు, నీటి కాలువలు & వరద రహిత గట్లపై సులభ ఆధారం"}],
+[{en:"5. Circular & Radial Patterns",te:"5. వృత్తాకార & వ్యాసార్ధ నమూనా"},{en:"Homes ringing a central tank/lake (Circular) or radiating roads (Star/Radial)",te:"మధ్యలో చెరువు చుట్టూ ఇళ్లు (వృత్తాకారం) లేదా రోడ్ల వెంట (నక్షత్ర)"},{en:"Upper Ganga-Yamuna Doab, Semi-arid Rajasthan, Tank-irrigated Deccan",te:"ఎగువ దోఆబ్, రాజస్థాన్, దక్కన్ చెరువు ప్రాంతాలు"},{en:"Dry-zone communal drinking water conservation, livestock safety & road hubs",te:"త్రాగునీటి చెరువు రక్షణ, పశువుల భద్రత & రోడ్ల కూడళ్లు"}]
+];
+
+const URBAN_ROWS=[
+[{en:"Class I Cities (incl. 53 Metros & Megas)",te:"తరగతి-I నగరాలు (53 మెట్రోలతో)"},{en:"<b>&ge;1,00,000</b> (Metros ≥10L; Megas ≥1Cr)",te:"<b>1,00,000+</b> (మెట్రో 10 లక్షలు+, మెగా 1 కోటి+)"},{en:"<b>~70.2%</b> of India's urban pop (468 UAs/cities)",te:"పట్టణ జనాభాలో <b>~70.2%</b> (468 నగరాలు)"},{en:"Top-heavy urbanisation: drives GDP/IT/industry but faces slums, floods & congestion",te:"లక్ష పైబడిన నగరాల్లో 70% ప్రజలు నివసించడం వల్ల వరదలు, ట్రాఫిక్ & మురికివాడల ఒత్తిడి"}],
+[{en:"Class II &amp; III Towns",te:"తరగతి-II &amp; III పట్టణాలు"},{en:"<b>20,000 – 99,999</b> (II: 50k+; III: 20k+)",te:"<b>20,000 – 99,999</b>"},{en:"<b>~21.3%</b> of urban pop",te:"పట్టణ జనాభాలో <b>~21.3%</b>"},{en:"District &amp; tehsil trade hubs; prime focus for PM e-Bus Sewa, colleges &amp; counter-magnets",te:"జిల్లా–మండల వాణిజ్య కేంద్రాలు; ప్రత్యామ్నాయ పట్టణ వృద్ధికి కీలకమైనవి"}],
+[{en:"Class IV, V &amp; VI Small Towns",te:"తరగతి-IV, V &amp; VI చిన్న పట్టణాలు"},{en:"<b>&lt;20,000</b> (IV: 10k+; V: 5k+; VI: &lt;5k)",te:"<b>20,000 కంటే తక్కువ</b>"},{en:"<b>~8.5%</b> of urban pop",te:"పట్టణ జనాభాలో <b>~8.5%</b>"},{en:"Rural-urban transition nodes linking mandi agriculture to highways &amp; block services",te:"గ్రామీణ వ్యవసాయాన్ని పట్టణ మార్కెట్లతో కలిపే చిన్న స్థాయి కేంద్రాలు"}],
+[{en:"Statutory Towns vs Census Towns",te:"చట్టబద్ధ vs సెన్సస్ పట్టణాలు"},{en:"4,041 Stat. vs 3,894 Census (Total 7,935)",te:"4,041 చట్టబద్ధ vs 3,894 సెన్సస్"},{en:"Census Towns added ~14% urban growth ('01–11)",te:"2001–11 లో భారీ వృద్ధి చోదకం"},{en:"Statutory = ULB law (slum census included); Census = Panchayat with ≥5k / 400/km² / ≥75% M non-agri",te:"చట్టబద్ధ పట్టణాలకు మున్సిపాలిటీ ఉండగా, సెన్సస్ టౌన్లు పంచాయతీ పాలనలో ఉన్నాయి"}]
+];
+
+const MISSION_ROWS=[
+[{en:"1. Smart Cities Mission (SCM)",te:"1. స్మార్ట్ సిటీస్ మిషన్"},{en:"MoHUA · 100 Selected Cities",te:"MoHUA · 100 నగరాలు"},{en:"<b>100% ICCC coverage</b> + ~93–97% projects completed by Mar 2025",te:"<b>100% ICCCలు</b> + ~93–97% ప్రాజెక్టులు పూర్తి"},{en:"SPV-led smart mobility (ITMS), SCADA water &amp; digital citizen governance",te:"ట్రాఫిక్, స్మార్ట్ నీరు &amp; డిజిటల్ పర్యవేక్షణ కేంద్రాలు"}],
+[{en:"2. AMRUT 2.0 &amp; SBM-U 2.0",te:"2. AMRUT 2.0 &amp; SBM-U 2.0"},{en:"MoHUA · All Statutory ULBs",te:"MoHUA · అన్ని మున్సిపాలిటీలు"},{en:"AMRUT &gt;₹2.79L Cr sanctions; SBM-U targets 100% biomining &amp; segregation",te:"AMRUT ₹2.79L Cr+; చెత్త రహిత నగరాలు"},{en:"Water-secure cities (24×7 taps, lake revival) &amp; garbage-free recycling (Indore/Surat)",te:"నల్లా నీరు, చెరువుల పునరుద్ధరణ &amp; చెత్త బయో-మైనింగ్"}],
+[{en:"3. PMAY-U 2.0 &amp; PM e-Bus Sewa",te:"3. PMAY-U 2.0 &amp; PM ఇ-బస్సు సేవ"},{en:"MoHUA · Urban Housing &amp; Transit",te:"MoHUA · గృహ &amp; రవాణా"},{en:"<b>&gt;95% PMAY-U homes</b> in women/joint names; 10,000 PPP e-buses",te:"<b>&gt;95% ఇళ్లు మహిళల పేర్లతో</b>; 10 వేల ఇ-బస్సులు"},{en:"Replaces urban slums &amp; cuts commuter pollution with electric transit-oriented growth",te:"మురికివాడల పునరావాసం &amp; కాలుష్య రహిత ప్రజారవాణా"}],
+[{en:"4. Jal Jeevan Mission &amp; SVAMITVA",te:"4. జల్ జీవన్ &amp; SVAMITVA"},{en:"MoJS (DDWS) &amp; MoPR · Rural India",te:"గ్రామీణాభివృద్ధి శాఖలు"},{en:"<b>15–16+ Cr</b> rural tap households; millions of drone property cards",te:"<b>15–16+ కోట్ల</b> నల్లాలు; డ్రోన్ ఆస్తి కార్డులు"},{en:"Upgrades rural health, credit access &amp; Rurban parity to curb distress migration",te:"గ్రామీణ తాగునీరు, ఆస్తి హక్కులు &amp; బలవంతపు వలసల నివారణ"}]
+];
+
+const PLAN_FLOW=[
+{c:"var(--c-5)",t:{en:"1. Rural Utility & Title",te:"1. గ్రామీణ మౌలికత"},p:{en:"JJM tap water, PMGSY roads, SVAMITVA drone titles &amp; Rurban hubs strengthen villages.",te:"జల్ జీవన్, PMGSY, SVAMITVA కార్డులు &amp; రుర్బన్ క్లస్టర్లు గ్రామాలను బలోపేతం చేస్తాయి."},k:{en:"Village Base",te:"గ్రామ పునాది"}},
+{c:"var(--c-4)",t:{en:"2. Empower Census Towns",te:"2. సెన్సస్ టౌన్లకు పాలన"},p:{en:"Transition growing Census Towns (3,894) into 74th-CAA ULBs with master plans &amp; credit.",te:"3,894 సెన్సస్ టౌన్లకు మున్సిపల్ పాలన &amp; GIS ప్రణాళికలను వర్తింపజేయడం."},k:{en:"Governance",te:"పట్టణ పాలన"}},
+{c:"var(--c-1)",t:{en:"3. TOD & PMAY-U Housing",te:"3. TOD &amp; సరస గృహాలు"},p:{en:"Replace slums (65.49M) &amp; highway sprawl with women-titled PMAY homes along Metro/e-Bus TOD.",te:"మురికివాడలు &amp; స్ప్రోల్ స్థానంలో మెట్రో/ఇ-బస్సు TOD వెంట సరసమైన గృహాలు."},k:{en:"Compact City",te:"నిలువు నగరం"}},
+{c:"var(--c-3)",t:{en:"4. Blue-Green Sponge Tech",te:"4. బ్లూ-గ్రీన్ స్పాంజ్"},p:{en:"AMRUT 2.0 lakes, SBM-U 2.0 biomining &amp; 100 Smart City ICCCs prevent floods &amp; waste piles.",te:"చెరువుల పునరుద్ధరణ, బయో-మైనింగ్ &amp; ICCC సెన్సార్లతో వరద–చెత్త నివారణ."},k:{en:"Resilience",te:"వరద రక్షణ"}},
+{c:"var(--c-2)",t:{en:"5. SDG-11 Balanced Network",te:"5. సుస్థిర నగర–గ్రామ వలయం"},p:{en:"Tier-2 counter-magnets + circular rural-urban links build inclusive, net-zero settlements.",te:"2వ శ్రేణి నగరాలు &amp; గ్రామ–నగర సమన్వయంతో హరిత, సుస్థిర నివాసాలు."},k:{en:"SDG-11",te:"సుస్థిర లక్ష్యం"}}
+];
+
+const PROPS=[
+{w:"Statutory vs Census Town (2011)",t:"చట్టబద్ధ vs సెన్సస్ పట్టణం",c:"--c-4",m:{en:"Statutory Town (4,041) has a legally notified Municipality/Corporation; Census Town (3,894) has Panchayat rule yet passes 5k pop, 400/km² & ≥75% M non-agri tests.",te:"చట్టబద్ధ పట్టణానికి మున్సిపాలిటీ ఉంటుంది; సెన్సస్ టౌన్‌కు పంచాయతీ ఉన్నా 5k/400/75% పట్టణ లక్షణాలు ఉంటాయి."}},
+{w:"Compact vs Dispersed Rural Settlement",t:"సాంద్ర vs చెల్లాచెదురు గ్రామం",c:"--c-5",m:{en:"Compact villages cluster closely in fertile plains/deltas (security & water); Dispersed huts scatter wide across Himalayan/NE hills & Kerala.",te:"సారవంత మైదానాల్లో సాంద్ర గ్రామాలు; కొండలు, అడవులు, తోటల ప్రాంతాల్లో చెల్లాచెదురు నివాసాలు ఉంటాయి."}},
+{w:"Urban Agglomeration vs Conurbation",t:"అర్బన్ అగ్లోమెరేషన్ vs కన్యుర్బేషన్",c:"--c-1",m:{en:"UA (Census term) = core city + adjoining contiguous outgrowths/suburbs; Conurbation (Patrick Geddes 1915) = separate expanding cities physically merging (MMR/NCR).",te:"UA అంటే ప్రధాన నగరం + శివార్లు; కన్యుర్బేషన్ అంటే వేర్వేరు పట్టణాలు పెరిగి ఒకదానితో ఒకటి కలిసిపోవడం (MMR/NCR)."}},
+{w:"Site vs Situation of a Settlement",t:"నివాస 'సైట్' vs 'సిట్యుయేషన్'",c:"--c-2",m:{en:"Site = exact local ground/terrain a settlement sits on (wet-point spring or dry-point terrace); Situation = broader regional highway, river or trade links.",te:"సైట్ అంటే నివాసం ఉన్న ఖచ్చితమైన భూమి; సిట్యుయేషన్ అంటే చుట్టుపక్కల ప్రాంతాలు, రవాణా మార్గాలతో సంబంధం."}},
+{w:"Linear vs Circular Rural Pattern",t:"రేఖీయ vs వృత్తాకార నమూనా",c:"--c-3",m:{en:"Linear settlements stretch as rows along highways, railways, coastlines or canal banks; Circular settlements wrap defensively around a central lake, tank or oasis.",te:"రోడ్లు, కాలువల వెంట రేఖీయంగా; చెరువులు, సరస్సుల చుట్టూ వృత్తాకారంలో గ్రామాలు ఏర్పడతాయి."}},
+{w:"Blue-Green Sponge vs Grey Concrete",t:"స్పాంజ్ బ్లూ-గ్రీన్ vs గ్రే కాంక్రీట్",c:"--c-8",m:{en:"Grey concrete drains seal soil causing urban flash floods & heat islands; Blue-Green Sponge Cities restore wetlands, bioswales & permeable parks to soak rainfall.",te:"కాంక్రీట్ రోడ్లు నీటిని నిలిపి వరదలు తెస్తాయి; బ్లూ-గ్రీన్ స్పాంజ్ చెరువులు, ఉద్యానాలు వర్షపు నీటిని భూమిలోకి ఇంకిస్తాయి."}}
+];
+
+/* ═════════ QUIZ (18 — BALANCED KEYS A/B/C/D: 5/4/5/4) ═════════ */
+const QUIZ=[
+{q:{en:"Which 3 demographic criteria classify an area as a 'Census Town' in India despite lacking a Municipal Corporation/Board?",te:"మున్సిపాలిటీ లేకపోయినా ఒక గ్రామీణ ప్రాంతాన్ని భారత సెన్సస్ 'సెన్సస్ టౌన్' గా గుర్తించే 3 నియమాలు ఏవి?"},o:[{en:"Population ≥5,000, Density ≥400 persons/km², and ≥75% of male main workers in non-agricultural pursuits",te:"జనాభా ≥5,000, సాంద్రత ≥400 / చ.కి.మీ, మరియు ≥75% పురుష ప్రధాన కార్మికులు వ్యవసాయేతర పనుల్లో ఉండటం"},{en:"Population ≥100,000 and an airport",te:"లక్ష జనాభా & విమానాశ్రయం"},{en:"Only 10% literacy and 1 river",te:"10% అక్షరాస్యత & 1 నది"},{en:"Minimum 50 skyscrapers",te:"కనీసం 50 ఆకాశహర్మ్యాలు"}],a:0,e:{en:"In 2011, 3,894 Census Towns met these 3 thresholds alongside 4,041 Statutory Towns (7,935 towns total).",te:"2011లో ఈ 3 షరతులతో 3,894 సెన్సస్ టౌన్లు, 4,041 చట్టబద్ధ పట్టణాలు కలిపి మొత్తం 7,935 పట్టణాలు నమోదయ్యాయి."}},
+{q:{en:"Match rural settlement patterns to their typical Indian geographical setting:",te:"భారతీయ గ్రామీణ నివాస ఆకారాలు & అవి కనిపించే ప్రాంతాల సరైన జత ఏది?"},o:[{en:"Dispersed in Ganga Plain — Compact on Ladakh Peaks",te:"గంగా మైదానంలో చెల్లాచెదురు — లడఖ్ లో సాంద్రం"},{en:"Circular exclusively inside metro subways",te:"మెట్రో సబ్‌వేలలో వృత్తాకారం"},{en:"Compact/Nucleated in fertile Indo-Gangetic plains · Dispersed in HP/Meghalaya hills · Linear along roads/Malabar canals · Circular around tanks",te:"సారవంత గంగా మైదానాల్లో సాంద్రం · హిమాచల్/మేఘాలయ కొండల్లో చెల్లాచెదురు · రోడ్లు/కేరళ కాలువల వెంట రేఖీయ · చెరువుల చుట్టూ వృత్తాకారం"},{en:"Rectangular only on sea glaciers",te:"హిమానీనదాల్లో దీర్ఘచతురస్రం"}],a:2,e:{en:"Physical relief, water security and transport arteries strongly shape whether villages nucleate tightly or disperse.",te:"భూస్వరూపం, నీటి వనరులు & రవాణా మార్గాలు గ్రామాల జ్యామితీయ ఆకారాన్ని నిర్ణయిస్తాయి."}},
+{q:{en:"What local Indian terms denote 'Hamleted / Fragmented' rural settlements separated by caste or kinship clusters?",te:"ప్రధాన గ్రామానికి విడిగా ఉప-గ్రామాలుగా ఏర్పడే 'హ్యామ్లెటెడ్' (Semi-Compact) నివాసాలకు భారతీయ ప్రాంతీయ పేర్లు ఏవి?"},o:[{en:"Metro & Megacity",te:"మెట్రో & మెగాసిటీ"},{en:"Panna, Para, Palli, Nagla and Dhani (common in Middle/Lower Ganga & Chhattisgarh)",te:"పన్నా, పారా, పల్లి, నగ్లా మరియు ధని (మధ్య–దిగువ గంగా & ఛత్తీస్‌గఢ్)"},{en:"Conurbation & Primate",te:"కన్యుర్బేషన్ & ప్రైమేట్"},{en:"Garrison & Cantonment",te:"గారిసన్ & కంటోన్మెంట్"}],a:1,e:{en:"Cultural segmentation and fragmented landholdings encourage secondary hamlets close to scattered plots.",te:"సామాజిక విభజన & చెదిరిన పొలాలకు దగ్గరగా ఉండటానికి ఇటువంటి ఉప-నివాసాలు ఏర్పడతాయి."}},
+{q:{en:"How did Million-Plus Urban Agglomerations/Cities change from 2001 to 2011, and what share of urban India lives in Class I (1L+) cities?",te:"2001 నుండి 2011 మధ్య మిలియన్-ప్లస్ (10 లక్షలు+) నగరాలు ఎలా మారాయి? తరగతి-I (లక్ష+) నగరాల్లో ఎంత % పట్టణ ప్రజలు ఉన్నారు?"},o:[{en:"Dropped from 53 to 5; only 2% in Class I",te:"53 నుండి 5 కు తగ్గాయి"},{en:"Zero million-plus cities exist",te:"మిలియన్-ప్లస్ నగరాలు లేవు"},{en:"Class VI towns hold 95% of urban population",te:"తరగతి-VI లో 95% ఉన్నారు"},{en:"Million-Plus cities jumped from 35 ('01) to 53 ('11), while Class I (≥1L) cities absorb ~70%+ of India's urban residents",te:"మిలియన్-ప్లస్ నగరాలు 35 నుండి 53 కు పెరిగాయి; తరగతి-I (1L+) నగరాల్లో ~70%+ పట్టణ ప్రజలు నివసిస్తున్నారు"}],a:3,e:{en:"This concentration in Class I cities illustrates India's 'top-heavy' urbanisation pattern.",te:"చిన్న పట్టణాల కంటే లక్ష జనాభా దాటిన నగరాల్లోనే 70% పట్టణ ప్రజలు ఉండటం 'టాప్-హెవీ' నగరీకరణ."}},
+{q:{en:"Who coined the geographic term 'Conurbation' (1915) for merged expanding cities, and what are top Indian examples?",te:"పెరుగుతున్న నగరాలు ఒకదానితో ఒకటి కలిసిపోవడాన్ని వివరించే 'కన్యుర్బేషన్' (Conurbation, 1915) పదాన్ని ఎవరు ప్రతిపాదించారు?"},o:[{en:"Patrick Geddes — exemplified in India by Mumbai–Thane–Navi Mumbai–Kalyan (MMR) & Delhi–Gurugram–Noida (NCR)",te:"పాట్రిక్ గెడ్డెస్ — భారత్‌లో ముంబై–థానే–కళ్యాణ్ (MMR) & ఢిల్లీ–గురుగ్రామ్–నోయిడా (NCR) ప్రముఖ ఉదాహరణలు"},{en:"Thomas Malthus — Leh Town",te:"థామస్ మాల్థస్ — లేహ్"},{en:"Alfred Weber — Andaman huts",te:"ఆల్ఫ్రెడ్ వెబర్ — అండమాన్"},{en:"Walter Christaller — Thar Desert",te:"వాల్టర్ క్రిస్టాలర్ — థార్ ఎడారి"}],a:0,e:{en:"Transport corridors fuse adjacent statutory towns & census outgrowths into continuous metropolitan belts.",te:"రవాణా కారిడార్ల వెంట ప్రక్కప్రక్కనే ఉన్న నగరాలు కలిసి భారీ మెట్రోపాలిటన్ ప్రాంతంగా మారుతాయి."}},
+{q:{en:"Why did Census 2011's official Slum enumeration (65.49 Million, ~17.4%) omit Census Towns?",te:"2011 సెన్సస్‌లో 65.49 మిలియన్ల మురికివాడల (Slum) జనాభాను లెక్కించినప్పుడు 3,894 'సెన్సస్ టౌన్లను' ఎందుకు చేర్చలేదు?"},o:[{en:"Because Census Towns have zero human residents",te:"సెన్సస్ టౌన్లలో మనుషులు ఉండరు కాబట్టి"},{en:"Because slums exist only in hills",te:"మురికివాడలు కేవలం కొండల్లోనే ఉంటాయి"},{en:"Slum enumeration was conducted only across Statutory Towns (2,613 of 4,041 reported slums), leaving Census Towns out",te:"మురికివాడల లెక్కింపు కేవలం చట్టబద్ధ (Statutory) పట్టణాల్లో మాత్రమే జరగడం వల్ల 3,894 సెన్సస్ టౌన్లు మినహాయించబడ్డాయి"},{en:"Because Maharashtra banned enumeration",te:"మహారాష్ట్ర నిషేధించడం వల్ల"}],a:2,e:{en:"Reclassifying dynamic Census Towns as Statutory ULBs helps extend PMAY-U 2.0 & AMRUT housing/sanitation grants to peri-urban slums.",te:"సెన్సస్ టౌన్లను మున్సిపాలిటీలుగా మారిస్తే అక్కడి బస్తీలకు కూడా PMAY-U & AMRUT నిధులు అందుతాయి."}},
+{q:{en:"Which Indian settlement pair matches Functional City Classification accurately: Dhanbad — Ambala/Mhow — Kota — Tirupati?",te:"నగరాల విధి వర్గీకరణలో ధన్బాద్ — అంబాలా/మౌ — కోటా — తిరుపతి నగరాల సరైన విధులు వరుసగా ఏవి?"},o:[{en:"Port — Tea — Fishing — Steel",te:"రేవు — టీ — చేపలు — ఉక్కు"},{en:"Mining (Coal) — Garrison / Cantonment — Educational Hub — Cultural / Pilgrimage Centre",te:"గనులు (బొగ్గు) — కంటోన్మెంట్ / సైనిక — విద్యా కేంద్రం — ఆధ్యాత్మిక / యాత్రా కేంద్రం"},{en:"IT Software — Nuclear — Bamboo — Coral",te:"IT — అణు — వెదురు — పగడపు"},{en:"Forest — Glacier — Desert — Volcano",te:"అడవి — హిమానీనదం — ఎడారి — అగ్నిపర్వతం"}],a:1,e:{en:"Ashok Mitra categorized Indian towns by dominant economic/social service roles (Mining, Cantonment, Education, Pilgrim, Admin, Industrial).",te:"ధన్బాద్ గనులకు, అంబాలా సైనిక కంటోన్మెంట్‌కు, కోటా విద్యకు & తిరుపతి ఆధ్యాత్మిక పర్యాటకానికి ప్రసిద్ధి."}},
+{q:{en:"What milestone did the Smart Cities Mission (100 cities, extended to March 31, 2025) achieve across ALL 100 cities?",te:"మార్చి 31, 2025 వరకు పొడిగించబడిన '100 స్మార్ట్ సిటీస్ మిషన్' లో అన్ని 100 నగరాల్లోనూ 100% పూర్తయిన సాంకేతిక వ్యవస్థ ఏది?"},o:[{en:"100 international bullet-train airports",te:"100 బుల్లెట్ రైలు విమానాశ్రయాలు"},{en:"Free private helicopters",te:"ఉచిత హెలికాప్టర్లు"},{en:"Demolishing all heritage monuments",te:"వారసత్వ కట్టడాల తొలగింపు"},{en:"100% Integrated Command and Control Centres (ICCCs) alongside ~93–97% multi-sectoral project completion",te:"అన్ని 100 నగరాల్లోనూ 'ఇంటిగ్రేటెడ్ కమాండ్ & కంట్రోల్ సెంటర్లు' (ICCCలు) పూర్తి & ~93–97% ప్రాజెక్టుల నిర్మాణం"}],a:3,e:{en:"ICCCs unify traffic ITMS, SCADA smart water grids, flood telemetry & solid-waste tracking under city SPVs.",te:"ICCCలు ట్రాఫిక్, SCADA నీరు, చెత్త & విపత్తు పర్యవేక్షణను ఒకే వేదికపై నిర్వహిస్తాయి."}},
+{q:{en:"What are the core urban goals of AMRUT 2.0 and Swachh Bharat Mission-Urban (SBM-U 2.0)?",te:"AMRUT 2.0 మరియు స్వచ్ఛ భారత్ మిషన్-అర్బన్ (SBM-U 2.0) ల ప్రధాన పట్టణ లక్ష్యాలు ఏవి?"},o:[{en:"AMRUT 2.0 ensures universal tap water, sewerage & lake revival ('water-secure cities'); SBM-U 2.0 creates 'Garbage-Free Cities' via segregation & biomining",te:"AMRUT 2.0 పట్టణ జల భద్రత (నల్లా నీరు, డ్రైనేజీ, చెరువులు) సాధించగా, SBM-U 2.0 చెత్త విభజన & బయో-మైనింగ్ తో చెత్త రహిత నగరాలను నిర్మిస్తుంది"},{en:"AMRUT bans drinking water taps",te:"AMRUT నల్లా నీటిని నిషేధిస్తుంది"},{en:"SBM-U promotes open dumping of plastics",te:"SBM-U ప్లాస్టిక్‌ను బహిరంగంగా వేయమంటుంది"},{en:"Both apply exclusively to Himalayan glaciers",te:"రెండూ హిమానీనదాలకే పరిమితం"}],a:0,e:{en:"AMRUT + AMRUT 2.0 crossed >₹2.79L Cr sanctions, while Indore & Surat lead SBM-U 2.0 circular waste models.",te:"AMRUT పట్టణ జల రక్షణకు, ఇండోర్–సూరత్ వంటి నగరాల స్ఫూర్తితో SBM-U 2.0 చెత్త శుద్ధికి కృషి చేస్తున్నాయి."}},
+{q:{en:"What key social empowerment highlight emerged in PMAY-Urban housing sanction/completion evaluations?",te:"PMAY-అర్బన్ గృహ నిర్మాణ పథకం అమలులో మహిళా సాధికారతకు సంబంధించిన కీలక వాస్తవం ఏమిటి?"},o:[{en:"Only foreign corporations can own PMAY homes",te:"విదేశీ కంపెనీలు మాత్రమే ఇళ్లు కొనగలవు"},{en:"Women are barred from holding property deeds",te:"మహిళలకు పట్టాలు ఇవ్వరు"},{en:"Over 95% of sanctioned/completed urban houses are titled exclusively or jointly in the names of women",te:"మంజూరైన/పూర్తయిన పట్టణ ఆవాస్ ఇళ్లలో 95% పైగా మహిళల లేదా ఉమ్మడి పేర్లతో నమోదు చేయబడ్డాయి"},{en:"All houses are built underground",te:"అన్నీ భూగర్భంలో ఉంటాయి"}],a:2,e:{en:"Joint/female ownership under PMAY-U & PMAY-U 2.0 boosts household security and asset equity for urban low-income families.",te:"మహిళల పేరిట ఆస్తి హక్కులు లభించడం వల్ల పట్టణ పేద కుటుంబాల్లో భద్రత పెరిగింది."}},
+{q:{en:"What causes Indian urban flash floods (e.g., Chennai/Bengaluru/Mumbai), and how do 'Sponge Cities' mitigate them?",te:"చెన్నై, బెంగళూరు, ముంబై వంటి నగరాల్లో ఆకస్మిక వరదలు ఎందుకు వస్తున్నాయి? 'స్పాంజ్ సిటీ' వాటిని ఎలా తగ్గిస్తుంది?"},o:[{en:"High elevation glaciers melting indoors",te:"ఇళ్లలో హిమానీనదాలు కరగడం వల్ల"},{en:"Concreting soil + encroached urban lakes block drainage; Blue-Green Sponge tech restores wetlands, bioswales & permeable surfaces to soak runoff",te:"కాంక్రీట్ & చెరువుల ఆక్రమణ వల్ల నీరు నిలిచిపోతుంది; బ్లూ-గ్రీన్ స్పాంజ్ చెరువుల పునరుద్ధరణ, బయోస్వేల్స్ & ఇంకుడు నిర్మాణాలతో వర్షపు నీటిని గ్రహిస్తుంది"},{en:"Lack of concrete roads",te:"కాంక్రీట్ రోడ్లు లేకపోవడం వల్ల"},{en:"Banning rooftop rainwater harvesting",te:"వర్షపు నీటి సంరక్షణ ఆపడం వల్ల"}],a:1,e:{en:"NDMA flood guidelines pair Blue water retention with Green permeable parks to cool Urban Heat Islands (+3–5°C) too.",te:"చెరువులు–పచ్చదనం కలిస్తే వరదలతో పాటు అర్బన్ హీట్ ఐలాండ్ వేడి కూడా తగ్గుతుంది."}},
+{q:{en:"How does Transit-Oriented Development (TOD) combined with PM e-Bus Sewa combat urban sprawl & traffic?",te:"పట్టణ రవాణాలో 'ట్రాన్సిట్-ఓరియెంటెడ్ డెవలప్‌మెంట్ (TOD)' మరియు 'PM ఇ-బస్సు సేవ' అర్బన్ స్ప్రోల్ & ట్రాఫిక్‌ను ఎలా నియంత్రిస్తాయి?"},o:[{en:"By expanding 20-lane diesel car expressways into farms",te:"పొలాల్లో 20-లేన్ డీజిల్ రోడ్లు వేసి"},{en:"By removing all bus stops and footpaths",te:"బస్ స్టాపులు & ఫుట్‌పాత్‌లు తొలగించి"},{en:"By forcing rural villages to abandon agriculture",te:"వ్యవసాయాన్ని ఆపేయమని"},{en:"Concentrating walkable mixed housing/jobs around Metro corridors + deploying 10,000 electric buses cuts long private car commutes",te:"మెట్రో/రవాణా స్టేషన్ల చుట్టూ నడకదూరంలో ఇళ్లు–ఉపాధిని కల్పిస్తూ 10,000 ఇ-బస్సులను నడపడం వల్ల వ్యక్తిగత కార్ల రద్దీ తగ్గుతుంది"}],a:3,e:{en:"Higher FAR near rail transit creates compact vertical cities, protecting peri-urban wetlands and greenbelts from sprawl.",te:"మెట్రో స్టేషన్ల చుట్టూ నిలువు నిర్మాణాలు & ఇ-బస్సులు పట్టణ శివారు పొలాలను స్ప్రోల్ నుండి కాపాడతాయి."}},
+{q:{en:"What did the 74th Constitutional Amendment Act (1992) establish for Indian urban settlement governance?",te:"1992 నాటి 74వ రాజ్యాంగ సవరణ భారతదేశ పట్టణ నివాసాల పాలన కోసం దేనిని ఏర్పాటు చేసింది?"},o:[{en:"Constitutional status for Urban Local Bodies (Municipalities under 12th Schedule, 18 functions) + Metropolitan Planning Committees (MPCs)",te:"పట్టణ స్థానిక సంస్థలకు (12వ షెడ్యూల్, 18 విధులు) రాజ్యాంగ హోదా & మెట్రోపాలిటన్ ప్రణాళిక కమిటీల (MPC) ఏర్పాటు"},{en:"Abolished all Municipal Corporations",te:"మున్సిపల్ కార్పొరేషన్లను రద్దు చేసింది"},{en:"Created only village Gram Sabhas",te:"కేవలం గ్రామ సభలను మాత్రమే తెచ్చింది"},{en:"Banned municipal property taxes",te:"ఆస్తి పన్నును నిషేధించింది"}],a:0,e:{en:"While 74th CAA created ULBs & MPCs, many Census Towns and municipal finances still need fuller devolution.",te:"12వ షెడ్యూల్ లోని 18 విధులకు పూర్తి ఆర్థిక–సిబ్బంది బదిలీ అమలైతేనే నగర పాలన బలోపేతమవుతుంది."}},
+{q:{en:"How does the SVAMITVA scheme transform rural agricultural settlements across India?",te:"గ్రామీణ నివాస ప్రాంతాల్లో 'స్వామిత్వ (SVAMITVA)' పథకం ఎటువంటి మార్పును తెస్తోంది?"},o:[{en:"Forces all villagers into metro slums",te:"గ్రామీణులను నగర బస్తీలకు పంపుతుంది"},{en:"Bans brick homes in villages",te:"పక్కా ఇళ్లను నిషేధిస్తుంది"},{en:"Uses drone + CORS mapping to issue legal property cards ('rights of record') for rural Abadi residential land, unlocking bank loans & tax clarity",te:"డ్రోన్ & CORS మ్యాపింగ్‌తో గ్రామీణ ఆవాస (Abadi) భూములకు చట్టబద్ధ ఆస్తి కార్డులు ఇచ్చి బ్యాంకు రుణాలు & పన్ను స్పష్టత కల్పిస్తుంది"},{en:"Collects rainfall data from oceans",te:"సముద్ర వర్షపాతాన్ని కొలుస్తుంది"}],a:2,e:{en:"Run by Ministry of Panchayati Raj (MoPR), SVAMITVA turns rural homes into bankable capital assets without boundary disputes.",te:"గ్రామ కంఠం/ఆవాస స్థలాలకు స్పష్టమైన పత్రాలు రావడంతో గ్రామీణులకు రుణ వసతి & వివాద పరిష్కారం లభిస్తున్నాయి."}},
+{q:{en:"Identify the achievement of the Jal Jeevan Mission (Har Ghar Jal) in Indian rural settlement infrastructure:",te:"భారతదేశ గ్రామీణ మౌలిక సదుపాయాల్లో 'జల్ జీవన్ మిషన్ (హర్ ఘర్ జల్)' సాధించిన కీలక మైలురాయి ఏమిటి?"},o:[{en:"Provides tap water only to metropolitan malls",te:"కేవలం మెట్రో మాల్స్ కు నీరు"},{en:"Scaled rural household tap-water connections past 15–16+ Crore households, improving rural health & women's time savings",te:"దేశవ్యాప్తంగా 15–16+ కోట్ల పైగా గ్రామీణ ఇళ్లకు నల్లా తాగునీటి కనెక్షన్లు అందించి ఆరోగ్యం & మహిళల సమయాన్ని కాపాడింది"},{en:"Closed down rural wells without alternatives",te:"ప్రత్యామ్నాయం లేకుండా బావులను మూసివేసింది"},{en:"Covers only 5 villages nationally",te:"దేశంలో 5 గ్రామాలకే పరిమితం"}],a:1,e:{en:"Paired with PMAY-G & PMGSY, piped drinking water transforms rural livability and slows distress rural-to-urban migration.",te:"PMAY-G & PMGSY రోడ్లతో పాటు ఇంటింటికీ నల్లా నీరు రావడంతో గ్రామీణ జీవన ప్రమాణాలు గణనీయంగా పెరిగాయి."}},
+{q:{en:"What explains Walter Christaller's 'Central Place Theory' when applied to India's rural–urban settlement hierarchy?",te:"భారత గ్రామీణ–పట్టణ నివాస శ్రేణిని వివరించడంలో వాల్టర్ క్రిస్టాలర్ 'సెంట్రల్ ప్లేస్ సిద్ధాంతం' ఏమి చెబుతుంది?"},o:[{en:"Cities grow purely randomly on mountain summits",te:"నగరాలు పర్వత శిఖరాలపై యాదృచ్ఛికంగా ఉంటాయి"},{en:"All villages have 10 million people",te:"ప్రతి గ్రామానికి కోటి జనాభా ఉంటుంది"},{en:"Only sea ports exist without interior markets",te:"లోతట్టు మార్కెట్లు ఉండవు"},{en:"Settlements form nested hexagonal service hierarchies (village → block mandi → district hub → metro) governed by Market Range & Threshold",te:"మార్కెట్ పరిధి (Range) & కనీస జనాభా (Threshold) ఆధారంగా గ్రామం → మండల మండి → జిల్లా నగరం → మెట్రో షట్కోణ శ్రేణిలో ఉంటాయి"}],a:3,e:{en:"Higher-order specialized services (super-specialty hospitals, universities) sit in larger central cities serving wider hinterlands.",te:"చిన్న అవసరాలు గ్రామ–మండల స్థాయిలో, ప్రత్యేక సేవలు జిల్లా–మెట్రో నగరాల్లో కేంద్రీకృతమై ఉంటాయి."}},
+{q:{en:"Distinguish 'Wet-Point' vs 'Dry-Point' rural settlement sites in Indian physical geography:",te:"భారత భౌగోళిక పరిస్థితుల్లో 'వెట్-పాయింట్' (Wet-Point) మరియు 'డ్రై-పాయింట్' (Dry-Point) నివాస స్థలాల మధ్య తేడా ఏమిటి?"},o:[{en:"Wet-Point hugs rare water sources (springs/tanks/oases in Rajasthan); Dry-Point perches on raised flood-free levees/terraces (Assam/Ganga/Kosi floodplains)",te:"వెట్-పాయింట్ నీటి వనరుల వద్ద (రాజస్థాన్ ఒయాసిస్/చెరువు) ఏర్పడితే, డ్రై-పాయింట్ వరదలు చేరని ఎత్తైన గట్లు/దిబ్బలపై (అస్సాం/కోసి మైదానం) ఏర్పడుతుంది"},{en:"Both mean underwater houses",te:"రెండూ నీటి లోపల ఇళ్లు"},{en:"Dry-Point sits inside ocean trenches",te:"డ్రై-పాయింట్ సముద్ర అగాధంలో ఉంటుంది"},{en:"Wet-Point is banned in agriculture",te:"వ్యవసాయంలో వెట్-పాయింట్ ఉండదు"}],a:0,e:{en:"Site selection adapts ingeniously to opposite water extremes: scarcity (arid desert) vs excess (monsoon river floodplains).",te:"ఎడారుల్లో నీటిని వెతుక్కుంటూ వెట్-పాయింట్, వరద మైదానాల్లో వరద నుండి తప్పించుకుంటూ డ్రై-పాయింట్ గ్రామాలు వెలుస్తాయి."}},
+{q:{en:"Which statement accurately contrasts India's urban geography from that of 'Primate City' countries?",te:"'ప్రైమేట్ సిటీ' (Primate City) గల దేశాలతో పోలిస్తే భారతదేశపు పట్టణ వ్యవస్థకు ఉన్న ప్రత్యేక లక్షణం ఏమిటి?"},o:[{en:"Mumbai holds 90% of India's entire population",te:"భారత జనాభాలో 90% ముంబైలోనే ఉన్నారు"},{en:"India has zero cities over 1 million",te:"భారత్‌లో 10 లక్షలు దాటిన నగరాలు లేవు"},{en:"India has a Polycentric Regional System (Delhi, Mumbai, Kolkata, Bengaluru, Chennai, Hyderabad) rather than one single dominant Primate City",te:"ఒక్క నగరంపైనే కాకుండా ఢిల్లీ, ముంబై, కోల్‌కతా, బెంగళూరు, చెన్నై, హైదరాబాద్ వంటి బహుళ-కేంద్ర (Polycentric) వ్యవస్థ ఉంది"},{en:"No state capital has municipal governance",te:"రాష్ట్ర రాజధానులకు మున్సిపాలిటీ లేదు"}],a:2,e:{en:"Each macro-region of India hosts its own multi-million metropolis following a broader Rank-Size hierarchy rather than national primacy.",te:"భారత ఉపఖండ విస్తీర్ణం & చారిత్రక ప్రాంతీయ కేంద్రాల వల్ల బహుళ మెగాసిటీలు సమతుల్యంగా ఎదిగాయి."}}
+];
+
+/* ═════════ FLASHCARDS (18) ═════════ */
+const FC=[
+{f:{en:"Distinguish 'Site' (Wet-Point vs Dry-Point) from 'Situation' of settlements.",te:"నివాస 'సైట్' (వెట్-పాయింట్ vs డ్రై-పాయింట్) & 'సిట్యుయేషన్' తేడా ఏమిటి?"},b:{en:"Site = exact local terrain: Wet-Point hugs water in dry Rajasthan; Dry-Point sits on flood-free levees in Assam/Bihar. Situation = regional trade/rail links.",te:"వెట్-పాయింట్ నీటి వనరు వద్ద (ఎడారి), డ్రై-పాయింట్ వరద లేని ఎత్తుపై (మైదానం); సిట్యుయేషన్ ప్రాంతీయ మార్గాలతో అనుసంధానం."}},
+{f:{en:"Contrast Compact, Hamleted (Panna/Para/Dhani) & Dispersed rural settlements.",te:"సాంద్ర, హ్యామ్లెటెడ్ (పారా/ధని) & చెల్లాచెదురు గ్రామీణ నివాసాల తేడా?"},b:{en:"Compact = Ganga plains/deltas; Hamleted = split into Panna/Para/Palli/Nagla/Dhani in Middle Ganga/CG; Dispersed = isolated huts in HP, NE hills & Kerala.",te:"సాంద్ర = గంగా మైదానం; హ్యామ్లెటెడ్ = పారా/పల్లి/ధని ఉప-గ్రామాలు; చెల్లాచెదురు = హిమాలయాలు & కేరళ."}},
+{f:{en:"Identify Linear, Circular, Rectangular & Star rural patterns.",te:"రేఖీయ, వృత్తాకార, దీర్ఘచతురస్ర & నక్షత్ర గ్రామీణ ఆకారాలు ఎక్కడ ఏర్పడతాయి?"},b:{en:"Linear = along roads/rails/canals/coasts; Circular = around lakes/tanks; Rectangular = flat plains/valleys; Star = converging crossroads.",te:"రోడ్లు/కాలువల వెంట రేఖీయ, చెరువుల చుట్టూ వృత్తాకార, మైదానాల్లో దీర్ఘచతురస్ర, కూడళ్ల వద్ద నక్షత్రం."}},
+{f:{en:"State India's 2011 Urban %, Goa vs Himachal extremes & 3 drivers of growth.",te:"2011 పట్టణ శాతం, గోవా–హిమాచల్ గరిష్ఠ కనిష్ఠాలు & నగర వృద్ధికి 3 కారణాలు?"},b:{en:"Urban = 31.16% (2011; ~36%+ now). Top state % = Goa (62.2%; TN 48.4%, MH 45.2% big states); Low = HP (10.0%). Drivers: natural growth, migration, 2,530+ Census Towns.",te:"పట్టణం 31.16%; గోవా 62.2% ప్రథమం, హిమాచల్ 10% చివర; సహజ వృద్ధి, వలస & కొత్త సెన్సస్ టౌన్లు కారణాలు."}},
+{f:{en:"Compare Statutory Towns (4,041) vs Census Towns (3,894) + 3 Criteria.",te:"చట్టబద్ధ పట్టణాలు (4,041) vs సెన్సస్ టౌన్లు (3,894) & 3 షరతులు?"},b:{en:"4,041 Statutory = Municipal Corp/Board; 3,894 Census Towns = Gram Panchayats meeting: 1) ≥5,000 pop, 2) ≥400/km² density, 3) ≥75% male main non-agri workers.",te:"చట్టబద్ధ పట్టణాలకు మున్సిపాలిటీ ఉంటుంది; సెన్సస్ టౌన్లకు 5,000 జనాభా, 400 సాంద్రత, 75% వ్యవసాయేతర పురుష కార్మికులు."}},
+{f:{en:"Quote Census 2011 Million-Plus UAs count (53), Megacities & Class I % share.",te:"2011 లో మిలియన్-ప్లస్ నగరాలు (53), మెగాసిటీలు & తరగతి-I వాటా ఎంత?"},b:{en:"53 Million-Plus cities (up from 35 in '01; UP & Kerala 7 each). Megacities (10M+) = Mumbai, Delhi, Kolkata (+BLR/Che/Hyd). Class I (≥1L) holds ~70%+ urban pop.",te:"53 మిలియన్-ప్లస్ నగరాలు; మెగాసిటీలు ముంబై/ఢిల్లీ/కోల్‌కతా; తరగతి-I లో ~70%+ పట్టణ ప్రజలు."}},
+{f:{en:"Who coined 'Conurbation' (1915) & how does it differ from an Urban Agglomeration?",te:"'కన్యుర్బేషన్' (1915) పదాన్ని ఎవరు తెచ్చారు? UA తో దానికి తేడా ఏమిటి?"},b:{en:"Patrick Geddes coined Conurbation when separate expanding towns merge physically (MMR Mumbai–Thane–Kalyan, NCR). UA = core town + contiguous outgrowths.",te:"పాట్రిక్ గెడ్డెస్ (1915) — వేర్వేరు పట్టణాలు కలిసిపోవడం (MMR, NCR); UA అంటే ప్రధాన నగరం + శివారు పెరుగుదల."}},
+{f:{en:"Give Ashok Mitra's Functional City classes with Indian examples.",te:"అశోక్ మిత్ర పట్టణ విధి వర్గీకరణ & భారతీయ ఉదాహరణలు?"},b:{en:"Admin (New Delhi, Chandigarh), Industrial (Jamshedpur, Surat), Trade (Mumbai), Transport (Vizag, Itarsi), Mining (Dhanbad), Cantonment (Ambala), Edu (Kota), Pilgrim (Tirupati).",te:"పరిపాలన (న్యూఢిల్లీ), పారిశ్రామిక (సూరత్), గనులు (ధన్బాద్), కంటోన్మెంట్ (అంబాలా), విద్య (కోటా), యాత్ర (తిరుపతి)."}},
+{f:{en:"Explain Christaller's Central Place Theory & India's lack of a single Primate City.",te:"క్రిస్టాలర్ సెంట్రల్ ప్లేస్ సిద్ధాంతం & భారత్‌లో 'ప్రైమేట్ సిటీ' లేకపోవడానికి కారణం?"},b:{en:"Central Place arranges nested hexagonal service hubs (village → mandi → metro) by Range & Threshold. India's continental size produced a polycentric multi-mega network instead of one Primate City.",te:"షట్కోణ సేవా శ్రేణిలో గ్రామం నుండి మెట్రో వరకు ఉంటాయి; విశాల భారత్‌లో బహుళ మెగాసిటీల సమతుల్యత ఉంది."}},
+{f:{en:"State Census 2011 Slum population (65.49M), gap & PMAY-U 2.0 women empowerment.",te:"2011 మురికివాడల జనాభా (65.49M), మినహాయింపు & PMAY-U 2.0 మహిళా ప్రాధాన్యత?"},b:{en:"65.49M (~17.4% of urban pop across 2,613 statutory towns; MH #1; Dharavi largest) — excluded 3,894 Census Towns! PMAY-U houses are >95% in women/joint names.",te:"65.49M మురికివాడలు (చట్టబద్ధ పట్టణాల్లో మాత్రమే); PMAY-U లో >95% ఇళ్లు మహిళల/ఉమ్మడి పేర్లతో ఉన్నాయి."}},
+{f:{en:"What causes Urban Sprawl & how do TOD + Growth Boundaries stop it?",te:"అర్బన్ స్ప్రోల్ అంటే ఏమిటి? TOD & వృద్ధి సరిహద్దులు దాన్ని ఎలా ఆపుతాయి?"},b:{en:"Unplanned low-density expansion eats peri-urban farms/wetlands along highways. TOD + higher Metro FAR + mixed-use zoning build dense walkable cities cleanly.",te:"హైవేల వెంట అస్తవ్యస్త విస్తరణ సాగుభూమిని తగ్గిస్తుంది; మెట్రో వెంట అధిక FAR & TOD దీన్ని నిరోధిస్తాయి."}},
+{f:{en:"How do PM e-Bus Sewa & 1,000+ km Urban Metros reshape city mobility?",te:"PM ఇ-బస్సు సేవ & 1,000+ కి.మీ మెట్రోలు నగర రవాణాను ఎలా మారుస్తాయి?"},b:{en:"10,000 PPP electric buses across Tier-2/3 cities + 20+ city Metros + Kochi Water Metro cut private car traffic & urban PM2.5 pollution.",te:"10,000 ఎలక్ట్రిక్ బస్సులు & 20+ నగరాల మెట్రోలు ట్రాఫిక్ రద్దీని, వాయు కాలుష్యాన్ని తగ్గిస్తాయి."}},
+{f:{en:"Quote Smart Cities Mission (2015–Mar 2025) completion & ICCC role.",te:"స్మార్ట్ సిటీస్ మిషన్ (2015–మార్చి 2025) పురోగతి & ICCC పాత్ర?"},b:{en:"100 cities completed ~93–97% projects by Mar 31, 2025 & 100% Integrated Command and Control Centres (ICCCs) monitoring traffic ITMS, SCADA water & disasters.",te:"100 నగరాల్లో ~93–97% ప్రాజెక్టులు & 100% ICCC కేంద్రాలు ట్రాఫిక్, SCADA నీరు, విపత్తులను పర్యవేక్షిస్తాయి."}},
+{f:{en:"Contrast AMRUT 2.0 vs Swachh Bharat Mission-Urban (SBM-U 2.0).",te:"AMRUT 2.0 మరియు SBM-U 2.0 ల మధ్య ప్రధాన వ్యత్యాసం?"},b:{en:"AMRUT 2.0 targets water-secure cities (universal taps, sewerage, lakes, >₹2.79L Cr); SBM-U 2.0 targets Garbage-Free Cities (100% segregation, biomining; Indore/Surat).",te:"AMRUT 2.0 పట్టణ నల్లా నీరు–డ్రైనేజీకి; SBM-U 2.0 చెత్త విభజన–బయోమైనింగ్‌కు ఉద్దేశించినవి."}},
+{f:{en:"Explain Blue-Green 'Sponge City' infrastructure vs Urban Flash Floods & UHI.",te:"పట్టణ వరదలు & ఉష్ణ దీవుల (UHI) నివారణలో 'బ్లూ-గ్రీన్ స్పాంజ్ సిటీ' పాత్ర?"},b:{en:"Concreting & lake encroachment trigger flash floods & +3–5°C heat islands; Sponge Cities pair wetlands/lakes (Blue) with bioswales/parks/permeable roads (Green).",te:"చెరువులు (బ్లూ) + పచ్చని ఇంకుడు ఉద్యానాలు (గ్రీన్) కలిసి వర్షపు నీటిని భూమిలోకి ఇంకించి వేడిని తగ్గిస్తాయి."}},
+{f:{en:"Recap 74th CAA (1992) ULB framework & modern Municipal Green Bonds.",te:"74వ రాజ్యాంగ సవరణ (1992) పట్టణ సంస్థల ఫ్రేమ్‌వర్క్ & గ్రీన్ బాండ్లు?"},b:{en:"Added 12th Schedule (18 ULB functions) + MPCs/DPCs for participatory SDG-11 planning; progressive cities like Indore/Pune issue Municipal Green Bonds.",te:"12వ షెడ్యూల్ లోని 18 విధులను మున్సిపాలిటీలకు ఇచ్చింది; ఇండోర్/పూణే మున్సిపల్ గ్రీన్ బాండ్లు జారీ చేస్తున్నాయి."}},
+{f:{en:"How do SVAMITVA & Jal Jeevan Mission modernize rural Indian habitats?",te:"SVAMITVA & జల్ జీవన్ మిషన్ గ్రామీణ నివాసాలను ఎలా ఆధునీకరిస్తున్నాయి?"},b:{en:"SVAMITVA maps rural Abadi land via drones to grant legal bankable property cards; Jal Jeevan connected 15–16+ Crore rural households to piped tap water.",te:"SVAMITVA డ్రోన్ సర్వేతో ఆస్తి కార్డులు–రుణాలు ఇవ్వగా, జల్ జీవన్ 15–16+ కోట్ల ఇళ్లకు నల్లా నీరు ఇచ్చింది."}},
+{f:{en:"What is the Shyama Prasad Mukherji Rurban Mission's core spatial goal?",te:"శ్యామా ప్రసాద్ ముఖర్జీ రుర్బన్ మిషన్ యొక్క ప్రధాన లక్ష్యం ఏమిటి?"},b:{en:"Delivers urban infrastructure (skills, digital fibre, solid-waste, agro-processing) to clusters of rural villages while preserving rural community life.",te:"గ్రామీణ ఆత్మను కాపాడుతూనే గ్రామాల సముదాయాలకు పట్టణ స్థాయి నైపుణ్యాలు, డిజిటల్ & పారిశ్రామిక సదుపాయాలు కల్పించడం."}}
+];
+
+/* ═════════ MNEMONICS (15) ═════════ */
+const MN=[
+{t:{en:"Site Water Twins",te:"సైట్ నీటి సూత్రం"},code:"Wet-Point (Desert Oasis) ↔ Dry-Point (Flood Terrace)",p:{en:"Rural settlements adapt to drought vs monsoon floods via exact site choice.",te:"ఎడారిలో నీటి వద్ద వెట్-పాయింట్, వరద మైదానంలో ఎత్తుపై డ్రై-పాయింట్."}},
+{t:{en:"Hamleted Local Names",te:"హ్యామ్లెటెడ్ పేర్లు"},code:"Panna · Para · Palli · Nagla · Dhani",p:{en:"Satellite caste/kinship hamlets common in Middle Ganga & Chhattisgarh.",te:"ఉప-గ్రామాలకు వివిధ భారతీయ ప్రాంతాల్లో వాడే 5 ముఖ్య పదాలు."}},
+{t:{en:"Village Geometry Key",te:"గ్రామ ఆకార కోడ్"},code:"Road/Canal = Linear · Tank = Circular · Plain = Rect",p:{en:"Star shape forms where several rural roads converge at a market centre.",te:"రోడ్డు వెంట రేఖీయ, చెరువు చుట్టూ వృత్తాకార, మైదానాల్లో దీర్ఘచతురస్రం."}},
+{t:{en:"Census Town 5–4–75 Rule",te:"సెన్సస్ టౌన్ 5–4–75"},code:"≥5,000 Pop · ≥400/km² · ≥75% Male Non-Agri",p:{en:"All 3 met without a Municipal Board = 3,894 Census Towns (+ 4,041 Stat = 7,935).",te:"మున్సిపాలిటీ లేకున్నా 5వేలు / 400 / 75% పూర్తి చేస్తే సెన్సస్ టౌన్."}},
+{t:{en:"Class I Top-Heavy Rule",te:"తరగతి-I నియమం"},code:"≥1 Lakh Class I Holds ~70%+ Urban Pop (53 UAs ≥10L)",p:{en:"UP & Kerala led 2011 with 7 Million-Plus UAs each; Goa 62.2% urban %.",te:"లక్ష పైబడిన తరగతి-I నగరాల్లో ~70%+ పట్టణ ప్రజలు ఉన్నారు."}},
+{t:{en:"Geddes Conurbation",te:"గెడ్డెస్ కన్యుర్బేషన్"},code:"Patrick Geddes (1915) = Merged Cities (MMR · NCR)",p:{en:"India stays polycentric (6+ megaregions) rather than one Primate City.",te:"ముంబై–థానే & ఢిల్లీ–నోయిడా కన్యుర్బేషన్లు; భారత్‌లో బహుళ మెగాసిటీలు."}},
+{t:{en:"Functional City Code",te:"విధి నగర కోడ్"},code:"Delhi Adm · Surat Ind · Dhanbad Mine · Ambala Cantt · Kota Edu",p:{en:"Tirupati, Varanasi & Madurai anchor India's pilgrimage city tier.",te:"ధన్బాద్ గనులు, అంబాలా కంటోన్మెంట్, కోటా విద్య, తిరుపతి ఆధ్యాత్మికం."}},
+{t:{en:"Christaller Hexagon",te:"క్రిస్టాలర్ షట్కోణం"},code:"Village → Mandi → District → Metro (Range & Threshold)",p:{en:"Explains regular spacing of central market towns across plains.",te:"మార్కెట్ దూరం & కనీస జనాభాతో షట్కోణ పట్టణ శ్రేణి ఏర్పడుతుంది."}},
+{t:{en:"Slum Census Blindspot",te:"మురికివాడల లెక్క కోడ్"},code:"65.49M (~17.4%) in Statutory Towns ONLY (Skipped 3,894 CTs)",p:{en:"Maharashtra leads state totals; PMAY-U 2.0 grants >95% women/joint titles.",te:"చట్టబద్ధ పట్టణాల్లోనే 65.49M లెక్క; PMAY-U 2.0 లో >95% మహిళల పేర్లు."}},
+{t:{en:"Sprawl vs TOD Guard",te:"స్ప్రోల్ vs TOD"},code:"Highway Ribbon Sprawl → High-FAR Metro + 10k PM e-Bus",p:{en:"Growth boundaries preserve farmland & wetlands from scattered sprawl.",te:"అర్బన్ స్ప్రోల్ ఆపడానికి మెట్రో వెంట TOD నిలువు నిర్మాణాలు & ఇ-బస్సులు."}},
+{t:{en:"Smart Cities 100%",te:"స్మార్ట్ సిటీ 100%"},code:"100 Cities · ~95% Projects Mar '25 · 100% ICCCs",p:{en:"Combines Area-Based Development (ABD) + Pan-City ICT command hubs.",te:"100 నగరాల్లో ~95% ప్రాజెక్టులు & 100% ICCC కమాండ్ సెంటర్లు పూర్తి."}},
+{t:{en:"Water & Garbage Twins",te:"నీరు & చెత్త మిషన్ జత"},code:"AMRUT 2.0 (Taps/Lakes) ↔ SBM-U 2.0 (Biomining)",p:{en:"Indore & Surat model 100% source segregation & circular waste reuse.",te:"AMRUT 2.0 నల్లా నీటికి; SBM-U 2.0 (ఇండోర్/సూరత్) చెత్త బయోమైనింగ్‌కు."}},
+{t:{en:"Sponge City Blue-Green",te:"స్పాంజ్ సిటీ మంత్రం"},code:"Blue (Lakes/Wetlands) + Green (Bioswales/Parks) = No Flood",p:{en:"Counters grey concrete runoff & +3–5°C Urban Heat Islands.",te:"చెరువులు + ఇంకుడు ఉద్యానాలు కలిసి పట్టణ వరదలను, వేడిని ఆపుతాయి."}},
+{t:{en:"74th CAA Municipal Law",te:"74వ సవరణ కోడ్"},code:"74th CAA (1992) = 12th Schedule (18 ULB Items) + MPC",p:{en:"Green Bonds & GIS Master Plans modernize city self-financing.",te:"12వ షెడ్యూల్ లో 18 పట్టణ విధులు & మెట్రో ప్రణాళిక కమిటీలు."}},
+{t:{en:"Rural Habitat Triad",te:"గ్రామీణ త్రయం"},code:"JJM (15–16 Cr Taps) + SVAMITVA (Drone Titles) + Rurban",p:{en:"Turns villages into credit-ready, piped-water hubs slowing distress migration.",te:"జల్ జీవన్, SVAMITVA డ్రోన్ కార్డులు & రుర్బన్ గ్రామాలను స్వయం సమృద్ధి చేస్తాయి."}}
+];
+
+/* ═════════ STATE ═════════ */
+let lang=store.en("lang",["en","te","both"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=typeof store.get("sound",true)==="boolean"?store.get("sound",true):true;
+let done=new Set(store.arr("done")),marks=new Set(store.arr("marks")),known=new Set(store.arr("known"));
+let best=(()=>{const b=store.get("best",null);return typeof b==="number"&&Number.isFinite(b)&&b>=0&&b<=100?b:null})(),filter="all",term="",mapsPlayed=false,cardsInView=false,chartPlayed=false;
+let curTier="MG";
+
+/* ═════════ RENDER TOPICS ═════════ */
+function card(t){
+ const f=t.f.map(x=>`<li>${bi(x)}</li>`).join("");
+ const tip=t.tip?`<div class="tip"><b>📝 Exam tip · పరీక్ష చిట్కా</b>${bi(t.tip)}</div>`:"";
+ const mn=t.m?`<div class="mn"><b>💡 Shortcut · షార్ట్‌కట్</b><span class="code">${t.m.code}</span> — ${bi(t.m)}</div>`:"";
+ return `<article class="tc rv" id="${t.id}" data-tid="${t.id}" style="--acc:${t.acc}">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div>
+   <div class="tacts"><button class="tstar" data-star="${t.id}" aria-pressed="false" aria-label="Bookmark">★</button><button class="tchk" data-chk="${t.id}" aria-pressed="false" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${f}</ul>${tip}${mn}</article>`;
+}
+function renderTopics(){
+ const g={pillars:[],sector:[],conflicts:[]};
+ TOPICS.forEach(t=>g[t.g].push(card(t)));
+ $("#gridPillars").innerHTML=g.pillars.join("")+`<div class="empty" id="emPillars">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridSector").innerHTML=g.sector.join("")+`<div class="empty" id="emSector">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridConflicts").innerHTML=g.conflicts.join("")+`<div class="empty" id="emConflicts">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $$("[data-star]").forEach(b=>b.addEventListener("click",()=>togMark(b.dataset.star)));
+ $$("[data-chk]").forEach(b=>b.addEventListener("click",()=>togDone(b.dataset.chk)));
+ syncCards();
+}
+function togMark(id){if(marks.has(id)){marks.delete(id);toast("☆ Bookmark removed")}else{marks.add(id);toast("★ Bookmarked · బుక్‌మార్క్ అయింది")}store.set("marks",[...marks]);syncCards();applyFilter();dash();chime()}
+function togDone(id){if(done.has(id)){done.delete(id);toast("○ Marked pending")}else{done.add(id);toast("✓ Revised! · పునశ్చరించారు!")}store.set("done",[...done]);syncCards();applyFilter();dash();chime()}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.dataset.tid;c.classList.toggle("done",done.has(id));c.querySelector(".tstar").setAttribute("aria-pressed",marks.has(id));c.querySelector(".tchk").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let shown=0;
+ $$(".tc").forEach(c=>{
+  const id=c.dataset.tid;let ok=true;
+  if(filter==="marked")ok=marks.has(id);else if(filter==="done")ok=done.has(id);else if(filter==="pending")ok=!done.has(id);
+  if(ok&&term)ok=c.textContent.toLowerCase().includes(term);
+  c.style.display=ok?"":"none";if(ok)shown++;
+ });
+ [["Pillars","#emPillars"],["Sector","#emSector"],["Conflicts","#emConflicts"]].forEach(([g,sel])=>{
+  const grid=$("#grid"+g);if(!grid)return;
+  const vis=[...grid.querySelectorAll(".tc")].some(c=>c.style.display!=="none");
+  const em=$(sel);if(em)em.classList.toggle("show",!vis);
+ });
+ $("#tCount").textContent=shown+" / "+TOPICS.length+" cards shown";
+ const badge=term?shown+" results · ఫలితాలు":"";
+ $("#nMain").textContent=badge;$("#nMob").textContent=badge;
+ $("#sbMain").classList.toggle("has",!!term);$("#sbMob").classList.toggle("has",!!term);
+}
+
+/* ═════════ EXPLORERS, FLOWS & CHARTS ═════════ */
+function renderExplorers(){
+ $("#rRail").innerHTML=R_TABS.map((t,i)=>`<button class="rbtn${i===0?" active":""}" role="tab" aria-selected="${i===0}" data-ti="${i}" style="--rc:var(${t.c})">
+  <span class="ri">${t.ico}</span><b>${t.t.en}</b><span class="te">${t.t.te}</span><small>${t.who.en}</small></button>`).join("");
+ $$("#rRail .rbtn").forEach(b=>b.addEventListener("click",()=>selR(+b.dataset.ti)));selR(0);
+ $("#planFlow").innerHTML=PLAN_FLOW.map((h,i)=>`${i>0?'<span class="farrow" aria-hidden="true">➜</span>':""}
+  <div class="fstep" style="--fc:${h.c}"><b>${bi(h.t)}</b><p>${bi(h.p)}</p><span class="fk">${h.k.en} · ${h.k.te}</span></div>`).join("");
+ $("#propGrid").innerHTML=PROPS.map(t=>`<div class="term" style="--tc:var(${t.c})"><b>${t.w}</b><span class="te">${t.t}</span><p>${bi(t.m)}</p></div>`).join("");
+ $("#ruralTable tbody").innerHTML=RURAL_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#urbanTable tbody").innerHTML=URBAN_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#missionTable tbody").innerHTML=MISSION_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ renderSetChart();
+}
+function selR(i){
+ const t=R_TABS[i];
+ $$("#rRail .rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+ const el=$("#rDetail");el.style.setProperty("--rc",`var(${t.c})`);
+ el.innerHTML=`<span class="rd-d">${t.ico} ${t.who.en} · ${t.who.te}</span><h3>${bi(t.t)}</h3>
+  <p style="margin-top:10px;font-size:.87rem">${bi(t.claim)}</p>
+  <div class="rd-cols two"><div class="ec"><h4>🏘️ Morphology &amp; Data · వివరాలు</h4><p>${bi(t.ev)}</p></div>
+  <div class="ec"><h4>📌 Planning &amp; Policy · వ్యూహం</h4><p>${bi(t.prob)}</p></div></div>`;
+ el.style.animation="none";void el.offsetWidth;el.style.animation="";
+}
+function renderSetChart(){
+ $("#setChart").innerHTML=SET_CHART.map((d,i)=>{const pct=(d.v/d.max*100),lbl=lang==="te"?d.r.te:d.r.en,inside=pct>=60;return `<div class="cbar" style="--cc:var(${d.col});--cd:${(i*.07).toFixed(2)}s">
+  <div class="cl">${bi(d.n)}</div>
+  <div class="ctrack"><div class="cfill" data-w="${pct.toFixed(1)}" style="width:${chartPlayed?pct.toFixed(1)+"%":"0"}">${inside?`<span>${lbl}</span>`:""}</div>${inside?"":`<span class="crole-out">${lbl}</span>`}</div>
+  <div class="cn">${d.v}%</div></div>`}).join("");
+}
+function playCharts(){$$("#setChart .cfill").forEach(f=>{f.style.width=f.dataset.w+"%"})}
+
+/* ═════════ SETTLEMENT CONTINUUM INTERACTIVE SVG ═════════ */
+function drawSetSvg(){
+ const svg=$("#setSvg"),surf=cssv("--surface2"),ink=cssv("--ink"),soft=cssv("--ink-soft");
+ let g=`<rect width="680" height="420" fill="${surf}"/>`;
+ SET_TIERS.forEach(p=>{
+  const on=p.id===curTier,strokeCol=on?"#ffc44d":ink;
+  const lbl=lang==="te"?p.n.te.split(" (")[0]:p.n.en.split(" (")[0];
+  g+=`<g class="izone" data-set="${p.id}" tabindex="0" role="button" aria-label="${p.n.en}">
+   <rect x="65" y="${p.y}" width="550" height="${p.h}" rx="7" fill="${p.col}" opacity="${on?1:.84}" stroke="${strokeCol}" stroke-width="${on?3.5:1.2}"/>
+   <text x="84" y="${p.y+p.h/2+4}" font-size="14" font-weight="900" fill="#fff">${p.id}</text>
+   <text x="355" y="${p.y+p.h/2+4}" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">${lbl}</text></g>`;
+ });
+ g+=`<text x="65" y="25" font-size="12" font-weight="900" fill="${ink}">${tbi("INDIA'S SETTLEMENT CONTINUUM (CLICK TIER)","భారత నివాస శ్రేణి స్థాయులు (క్లిక్ చేయండి)")}</text>`;
+ g+=`<line x1="65" y1="344" x2="615" y2="344" stroke="${soft}" stroke-width="1.2" stroke-dasharray="4 4"/>`;
+ g+=`<text x="340" y="368" text-anchor="middle" font-size="11.2" font-weight="800" fill="${ink}">${tbi("7,935 TOWNS (4,041 STAT + 3,894 CENSUS) · 53 METROS · 65.49M SLUMS","7,935 పట్టణాలు (4,041 చట్టబద్ధ + 3,894 సెన్సస్) · 53 మెట్రోలు · 65.49M మురికివాడలు")}</text>`;
+ g+=`<text x="340" y="392" text-anchor="middle" font-size="10.4" font-weight="700" fill="${soft}">${tbi("100 Smart Cities (100% ICCCs) + AMRUT 2.0 + PMAY-U 2.0 + JJM / SVAMITVA","100 స్మార్ట్ సిటీలు (100% ICCCలు) + AMRUT 2.0 + జల్ జీవన్ / SVAMITVA")}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>${g}`;
+ svg.querySelectorAll(".izone").forEach(el=>{const go=()=>selTier(el.dataset.set);el.addEventListener("click",go);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})});
+}
+function selTier(id){
+ const p=SET_TIERS.find(x=>x.id===id)||SET_TIERS[3];curTier=p.id;
+ const el=$("#setInfo");el.style.setProperty("--ec",`var(${p.c})`);
+ el.innerHTML=`<span class="ev-tag">${p.tag}</span><h3>${bi(p.n)}</h3><p>${bi(p.d)}</p>
+  <div class="ec" style="margin-top:12px"><h4>🏘️ Morphology &amp; Missions · ముఖ్యాంశాలు</h4><p>${bi(p.key)}</p></div>`;
+ drawSetSvg();
+}
+
+/* ═════════ LIVE SPONGE CITY & SUSTAINABLE SETTLEMENT STUDIO ═════════ */
+const S={preset:"smart_sponge",tod:78,sponge:74,iccc:true,rur:true,grid:true};
+const U_PRESETS={
+ smart_sponge:{tod:78,sponge:74,iccc:true,rur:true},
+ unplanned_sprawl:{tod:28,sponge:20,iccc:false,rur:false},
+ indore_clean:{tod:72,sponge:88,iccc:true,rur:true},
+ rurban_svamitva:{tod:64,sponge:76,iccc:true,rur:true}
+};
+let cv=null,ctx=null,CW=0,CH=0;
+function resizeCanvas(){
+ if(!cv)return;
+ const r=cv.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,Math.round(r.width));CH=Math.max(200,Math.round(CW*10/16));
+ cv.width=CW*dpr;cv.height=CH*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ drawStudio();
+}
+function computeSet(){
+ const live=Math.max(20,Math.min(100,Math.round(S.tod*0.44+S.sponge*0.28+(S.iccc?18:2)+(S.rur?10:0))));
+ const flood=Math.max(15,Math.min(100,Math.round(S.sponge*0.64+(S.iccc?22:2)+S.tod*0.14)));
+ const rural=Math.max(18,Math.min(100,Math.round((S.rur?56:16)+S.tod*0.22+S.sponge*0.22)));
+ const overall=Math.round(live*0.36+flood*0.34+rural*0.30);
+ let cls="good",verEn="Sustainable Hub",verTe="సుస్థిర నగరం",noteEn,noteTe;
+ if(!S.iccc&&S.sponge<40){
+  cls="warn";verEn="Flash-Flood & Slum Risk";verTe="వరద & మురికివాడల ప్రమాదం";
+  noteEn=`⚠️ <b>Unplanned Concreted Sprawl (${flood}/100 Flood Shield):</b> Low Blue-Green sponge cover (${S.sponge}%) &amp; missing TOD/AMRUT trigger flash floods, UHI heat (+4°C) &amp; slum exclusion!`;
+  noteTe=`⚠️ <b>వరద &amp; స్ప్రోల్ హెచ్చరిక (${flood}/100):</b> చెరువులు–స్పాంజ్ పార్కులు (${S.sponge}%), ICCC &amp; TOD లేకుంటే పట్టణ వరదలు &amp; వేడి పెరుగుతాయి.`;
+ }else if(!S.rur||!S.iccc){
+  cls="warn";verEn="Service / Rural Gap";verTe="సేవలు / గ్రామీణ లోపం";
+  noteEn=`⚠️ <b>Partial Habitat Imbalance (${overall}/100):</b> Pair Smart City ICCCs + AMRUT 2.0 water with rural SVAMITVA &amp; JJM taps to prevent top-heavy metro strain!`;
+  noteTe=`⚠️ <b>అసమతుల్యత (${overall}/100):</b> పట్టణ ICCC/AMRUT తో పాటు గ్రామీణ SVAMITVA &amp; జల్ జీవన్ బలోపేతం చేస్తేనే వలసల భారం తగ్గుతుంది.`;
+ }else if(overall>=70){
+  noteEn=`✅ <b>SDG-11 Smart Sponge City (${overall}/100):</b> Metro/e-Bus TOD (${S.tod}%) + Blue-Green wetlands/SBM biomining (${S.sponge}%) + 100% ICCC &amp; Rurban JJM builds flood-safe cities!`;
+  noteTe=`✅ <b>ఆదర్శ స్పాంజ్ సిటీ (${overall}/100):</b> TOD రవాణా (${S.tod}%), స్పాంజ్–బయోమైనింగ్ (${S.sponge}%), ICCC &amp; గ్రామీణ సమన్వయంతో సురక్షిత నివాసాలు!`;
+ }else{
+  verEn="Transitional Town";verTe="మార్పు దశలో ఉన్న పట్టణం";
+  noteEn=`ℹ️ <b>Upgrading Census/Statutory Town (${overall}/100):</b> Scale TOD PMAY-U housing &amp; wetland restoration past 70% alongside municipal 74th CAA autonomy.`;
+  noteTe=`ℹ️ <b>అభివృద్ధి చెందుతున్న పట్టణం (${overall}/100):</b> TOD గృహాలు &amp; స్పాంజ్ చెరువులను 70% పైకి తీసుకెళితే సుస్థిర స్థాయికి చేరుతుంది.`;
+ }
+ return{live,flood,rural,overall,cls,verEn,verTe,noteEn,noteTe};
+}
+function drawStudio(){
+ if(!ctx)return;
+ const m=computeSet(),sc=CH/500;
+ ctx.fillStyle="#111015";ctx.fillRect(0,0,CW,CH);
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,255,255,.06)";ctx.lineWidth=1;
+  for(let y=CH*.2;y<CH;y+=CH*.15){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(CW,y);ctx.stroke()}
+  for(let x=CW*.1;x<CW;x+=CW*.12){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,CH);ctx.stroke()}
+ }
+ const padX=CW*.10,baseY=CH*.84,maxH=CH*.56,colW=(CW-padX*2)/4;
+ const capY=baseY-maxH*.70;
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,196,77,.65)";ctx.setLineDash([6,5]);ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(padX*.6,capY);ctx.lineTo(CW-padX*.6,capY);ctx.stroke();ctx.setLineDash([]);
+  ctx.fillStyle="rgba(255,196,77,.92)";ctx.font=`800 ${Math.max(10,11*sc)}px Manrope,sans-serif`;ctx.textAlign="right";
+  ctx.fillText(tbi("70% SDG-11 Livable Benchmark","70% సుస్థిర నివాస ప్రమాణం"),CW-padX*.65,capY-7);
+ }
+ const bars=[
+  {lbl:tbi("Urban Livability","నివాస యోగ్యత"),v:m.live,c:"#ff8862"},
+  {lbl:tbi("Sponge Resilience","వరద రక్షణ"),v:m.flood,c:m.flood>=65?"#4be0cf":"#ffc44d"},
+  {lbl:tbi("Rural-Urban Parity","గ్రామ–నగర సమత"),v:m.rural,c:"#75aaff"},
+  {lbl:tbi("SDG-11 Score","సుస్థిర స్కోరు"),v:m.overall,c:m.overall>=70?"#4be0cf":"#ffc44d"}
+ ];
+ bars.forEach((b,i)=>{
+  const bw=Math.min(92*sc,colW*.58),x=padX+i*colW+(colW-bw)/2,bh=maxH*(b.v/100),y=baseY-bh;
+  const g=ctx.createLinearGradient(0,y,0,baseY);g.addColorStop(0,b.c);g.addColorStop(1,"rgba(17,16,21,.78)");
+  ctx.fillStyle=g;ctx.fillRect(x,y,bw,bh);
+  ctx.strokeStyle=b.c;ctx.lineWidth=2;ctx.strokeRect(x,y,bw,bh);
+  ctx.fillStyle="#fff";ctx.font=`900 ${Math.max(12,15*sc)}px Fraunces,serif`;ctx.textAlign="center";
+  ctx.fillText(b.v+"%",x+bw/2,y-9);
+  ctx.fillStyle="rgba(246,241,236,.92)";ctx.font=`800 ${Math.max(10,12*sc)}px Manrope,'Noto Sans Telugu',sans-serif`;
+  ctx.fillText(b.lbl,x+bw/2,baseY+22*sc);
+ });
+ ctx.fillStyle="rgba(255,255,255,.92)";ctx.font=`900 ${Math.max(12,14*sc)}px Fraunces,sans-serif`;ctx.textAlign="left";
+ ctx.fillText(tbi("SPONGE CITY · SMART ICCC, TOD & RURAL HABITAT LAB","స్పాంజ్ సిటీ · స్మార్ట్ ICCC, TOD & గ్రామీణ నివాస ల్యాబ్"),CW*.04,CH*.10);
+ ctx.fillStyle="rgba(75,224,207,.95)";ctx.font=`800 ${Math.max(10,12*sc)}px Manrope,sans-serif`;
+ ctx.fillText(tbi(`TOD/PMAY: ${S.tod}% | Sponge/SBM: ${S.sponge}% | ICCC/AMRUT: ${S.iccc?"ON":"OFF"} | Rural JJM: ${S.rur?"ON":"OFF"}`,`TOD: ${S.tod}% | స్పాంజ్: ${S.sponge}% | ICCC: ${S.iccc?"ON":"OFF"} | JJM: ${S.rur?"ON":"OFF"}`),CW*.04,CH*.18);
+}
+function updateStudioUI(){
+ const m=computeSet();
+ $("#vTod").textContent=S.tod+"%";$("#vSponge").textContent=S.sponge+"%";
+ $("#roLive").textContent=m.live+"%";
+ $("#roFlood").textContent=m.flood+"%";
+ $("#roRural").textContent=m.rural+"/100";
+ $("#roVerdict").textContent=tbi(m.verEn,m.verTe);
+ const note=$("#studioNote");note.className="verdict "+m.cls;note.innerHTML=lang==="te"?m.noteTe:m.noteEn;
+ $("#studioLegend").innerHTML=`<span class="lg">🟧 Livability ${m.live}%</span><span class="lg">🟩 Flood Shield ${m.flood}%</span><span class="lg">🟦 Rural Parity ${m.rural}/100</span><span class="lg">🏙️ SDG-11 ${m.overall}/100</span>`;
+}
+function studioSync(){$("#uPreset").value=S.preset;$("#uTod").value=S.tod;$("#uSponge").value=S.sponge;$("#tgIccc").setAttribute("aria-pressed",S.iccc);$("#tgRur").setAttribute("aria-pressed",S.rur);$("#tgGrid").setAttribute("aria-pressed",S.grid);updateStudioUI();drawStudio()}
+function initStudio(){cv=$("#setCanvas");if(!cv||!cv.getContext)return;ctx=cv.getContext("2d");if(!ctx)return;resizeCanvas();window.addEventListener("resize",resizeCanvas);studioSync()}
+
+/* ═════════ MIND MAPS ═════════ */
+const MAPS={
+master:{center:{en:"RURAL & URBAN ROOTS",te:"గ్రామీణ & పట్టణ పునాది"},sub:"Patterns · 4,041S · 3,894C · 53 UAs",c1:"--brick",c2:"--gold",nodes:[
+ {t:{en:"Site & Situation",te:"స్థాపన & ప్రాథమిక తేడా"},s:{en:"Wet-Point vs Dry-Point",te:"గ్రామీణ vs పట్టణ వృత్తులు"},tgt:"t1",c:"--c-1"},
+ {t:{en:"Rural Types",te:"గ్రామీణ నివాస రకాలు"},s:{en:"Compact · Panna/Para · Dispersed",te:"గంగా మైదానం, కొండలు & కేరళ"},tgt:"ruralTable",c:"--c-5"},
+ {t:{en:"Geometric Patterns",te:"రేఖీయ & వృత్తాకార"},s:{en:"Linear · Circular · Village Shape",te:"రోడ్లు, చెరువుల చుట్టూ ఇళ్లు"},tgt:"t3",c:"--c-2"},
+ {t:{en:"Settlement Continuum",te:"నివాస శ్రేణి స్థాయులు"},s:{en:"Click 4-Tier Interactive Visual",te:"గ్రామం నుండి మెగాసిటీ వరకు"},tgt:"setSvg",c:"--c-8"},
+ {t:{en:"Indian Urbanisation",te:"నగరీకరణ & వృద్ధి"},s:{en:"31.16% → ~36%+ · Goa 62%",te:"సెన్సస్ టౌన్ల వలస–వృద్ధి"},tgt:"t4",c:"--c-3"},
+ {t:{en:"Stat vs Census Towns",te:"చట్టబద్ధ vs సెన్సస్ టౌన్"},s:{en:"4,041 Law vs 3,894 (5k/400/75%)",te:"మొత్తం 7,935 పట్టణాలు"},tgt:"t5",c:"--c-4"},
+ {t:{en:"53 Metros & Megas",te:"53 మెట్రోలు & కన్యుర్బేషన్"},s:{en:"Geddes Conurbations · Polycentric",te:"ముంబై, ఢిల్లీ, కోల్‌కతా మెగాసిటీలు"},tgt:"t6",c:"--c-6"},
+ {t:{en:"Urban Class I–VI",te:"తరగతి I–VI పట్టణ శ్రేణి"},s:{en:"Class I ~70% Urban Residents",te:"టాప్-హెవీ నగర శ్రేణి పట్టిక"},tgt:"urbanTable",c:"--c-7"}]},
+south:{center:{en:"SYSTEMS & MISSIONS",te:"నగర సేవలు & మిషన్లు"},sub:"Slums · 100 ICCCs · Sponge · JJM",c1:"--indigo",c2:"--teal",nodes:[
+ {t:{en:"Functional Cities",te:"విధి వర్గీకరణ నగరాలు"},s:{en:"Admin · Ind · Mine · Cantt · Pilgrim",te:"ధన్బాద్, కోటా, సూరత్, తిరుపతి"},tgt:"t7",c:"--c-2"},
+ {t:{en:"Urban Hierarchy",te:"సెంట్రల్ ప్లేస్ శ్రేణి"},s:{en:"Christaller Hexagons & Threshold",te:"గ్రామం → మండల మండి → మెట్రో"},tgt:"t8",c:"--c-4"},
+ {t:{en:"Slums & PMAY-U 2.0",te:"మురికివాడలు & PMAY-U"},s:{en:"65.49M (17.4%) · >95% Women",te:"ధారావి · చట్టబద్ధ పట్టణ లెక్క"},tgt:"t9",c:"--c-1"},
+ {t:{en:"Sprawl & PM e-Bus",te:"స్ప్రోల్ & మెట్రో/TOD"},s:{en:"Metro 1,000+ km · 10k e-Buses",te:"నిలువు TOD తో స్ప్రోల్ కట్టడి"},tgt:"t10",c:"--c-5"},
+ {t:{en:"100 Smart Cities",te:"100 స్మార్ట్ సిటీలు (ICCC)"},s:{en:"100% ICCCs · ~95% Projects",te:"SPVలు, ITMS & SCADA నీరు"},tgt:"missionTable",c:"--c-3"},
+ {t:{en:"AMRUT 2.0 & SBM-U",te:"AMRUT 2.0 & SBM-U 2.0"},s:{en:"24×7 Water · Indore Biomining",te:"చెత్త రహిత & జల భద్రత నగరాలు"},tgt:"t13",c:"--c-8"},
+ {t:{en:"Urban Sponge Floods",te:"స్పాంజ్ సిటీ వరద రక్షణ"},s:{en:"Blue-Green Wetlands & Cool UHI",te:"74వ సవరణ & గ్రీన్ బాండ్లు"},tgt:"t14",c:"--c-6"},
+ {t:{en:"JJM & SVAMITVA Rural",te:"జల్ జీవన్ & SVAMITVA"},s:{en:"15–16+ Cr Taps · Drone Cards",te:"PMGSY, PMAY-G & రుర్బన్ మిషన్"},tgt:"setChart",c:"--c-7"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth");if(!svg)return;
+ const d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=386,ry=282;
+ const surf=cssv("--surface","#ffffff"),ink=cssv("--ink","#1f1916"),soft=cssv("--ink-soft","#564a44"),line=cssv("--line","rgba(31,25,22,.15)");
+ const cA=cssv(d.c1,"#a84420"),cB=cssv(d.c2,"#c97a10"),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c,"#a84420"),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=206,h=84,sub=escSvg(lang==="te"?n.s.te:n.s.en),tEn=escSvg(n.t.en),tTe=escSvg(n.t.te);
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${tEn}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${col}">${tTe}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10.2" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${showEn?tEn:tTe}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="11" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${tEn}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cEn=escSvg(d.center.en),cTe=escSvg(d.center.te),cSub=escSvg(d.sub);
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${cEn}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="14" font-weight="700" fill="#ffe6c4">${cTe}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" opacity=".88">${cSub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?cEn:cTe}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="11" font-weight="700" fill="#ffe6c4">${cSub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="142" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{try{const L=p.getTotalLength()||320;p.style.strokeDasharray=L;p.style.strokeDashoffset=mapsPlayed?"0":L}catch(e){}});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--brick)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ try{renderMap("master")}catch(e){console.error(e)}
+ try{renderMap("south")}catch(e){console.error(e)}
+ if(mapsPlayed)playLinks();
+ try{drawSetSvg();selTier(curTier);renderSetChart()}catch(e){console.error(e)}
+ if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ const revealAll=()=>{$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts()};
+ if(!("IntersectionObserver" in window)){revealAll();return}
+ document.documentElement.classList.add("rv-anim");
+ const vh=window.innerHeight||900;
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.01,rootMargin:"120px 0px 120px 0px"});
+ $$(".rv").forEach(e=>{const r=e.getBoundingClientRect();if(r.top<vh+120&&r.bottom>-120)e.classList.add("in");else ro.observe(e)});
+ setTimeout(()=>{$$(".rv:not(.in)").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts()},900);
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.05});
+ if($("#maps"))mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.05});
+ if($("#setChart"))co.observe($("#setChart"));
+ const ids=["maps","pillars","sector","conflicts","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ if($("#cards"))new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.05}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"unit19-rural-urban-roots":"unit19-systems-missions")+".svg")));
+ // studio controls
+ $("#uPreset").addEventListener("change",e=>{S.preset=e.target.value;const pr=U_PRESETS[S.preset];S.tod=pr.tod;S.sponge=pr.sponge;S.iccc=pr.iccc;S.rur=pr.rur;studioSync()});
+ $("#uTod").addEventListener("input",e=>{S.tod=+e.target.value;studioSync()});
+ $("#uSponge").addEventListener("input",e=>{S.sponge=+e.target.value;studioSync()});
+ $("#tgIccc").addEventListener("click",()=>{S.iccc=!S.iccc;studioSync()});
+ $("#tgRur").addEventListener("click",()=>{S.rur=!S.rur;studioSync()});
+ $("#tgGrid").addEventListener("click",()=>{S.grid=!S.grid;studioSync()});
+ $("#btnSmart").addEventListener("click",()=>{S.preset="smart_sponge";S.tod=82;S.sponge=86;S.iccc=true;S.rur=true;studioSync();toast("🌿 Optimal Smart Sponge City Active!")});
+ $("#btnSprawl").addEventListener("click",()=>{S.preset="unplanned_sprawl";S.tod=28;S.sponge=20;S.iccc=false;S.rur=false;studioSync();toast("🌊 Concreted Sprawl & Flood Alert!")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`india-settlement-${S.preset}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ const safe=fn=>{try{fn()}catch(e){console.error(e)}};
+ safe(applyLang);safe(renderTopics);safe(renderExplorers);safe(renderRev);safe(applyTheme);safe(initStudio);safe(()=>setSound(soundOn));
+ safe(renderQ);safe(renderFC);safe(dash);safe(applyFilter);safe(chrome);safe(observers);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+window.addEventListener("load",()=>{try{redrawVisuals();mapsPlayed=true;playLinks()}catch(e){}});
+</script>
+</body>
+</html>

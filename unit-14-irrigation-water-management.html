@@ -1,0 +1,1474 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Jala &amp; Siñcai — Unit 14: Irrigation &amp; Water Management in India | భారతదేశ నీటిపారుదల</title>
+<meta name="description" content="Bilingual English-Telugu study atlas for Indian Geography Unit 14: Irrigation Sources (63% Wells, 22% Canals, 3% Tanks), Micro-Irrigation (Drip & Sprinkler PDMC), Multipurpose Dams, CADWM, Watersheds, Rainwater Harvesting, CGWB 2024 Aquifers, Interstate Water Disputes (Art. 262), River Interlinking, National Water Policy 2012 & Jal Shakti Initiatives.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — River cobalt, Reservoir teal, Solar amber, Aquifer rust, Watershed slate, Monsoon violet ═════════ */
+:root{
+  --bg:#f2f6f9; --bg2:#e1ebf2; --surface:#fcfefe; --surface2:#e9f1f7; --overlay:rgba(252,254,254,.93);
+  --ink:#141e26; --ink-soft:#445664; --ink-faint:#6f8291; --line:rgba(20,30,38,.15);
+  --gold:#c47a12; --cobalt:#145ea8; --emerald:#127868; --rust:#b34726; --slate:#465a66; --violet:#5f3f87;
+  --success:#127868; --warn:#c47a12; --danger:#b34726; --info:#145ea8;
+  --c-1:#145ea8; --c-2:#127868; --c-3:#c47a12; --c-4:#b34726;
+  --c-5:#5f3f87; --c-6:#465a66; --c-7:#7a5628; --c-8:#0e7a8a;
+  --shadow:0 10px 28px rgba(20,30,38,.11); --shadow-lg:0 26px 62px rgba(20,30,38,.18);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#091f33 0%,#145ea8 34%,#127868 58%,#c47a12 84%,#b34726 100%);
+  --grad-fire:linear-gradient(120deg,#145ea8,#127868);
+  --grad-cool:linear-gradient(120deg,#127868,#c47a12);
+  --grad-dawn:linear-gradient(120deg,#c47a12,#b34726 58%,#5f3f87);
+  --grain:.05;
+}
+[data-theme="night"]{
+  --bg:#091117; --bg2:#04080c; --surface:#101c24; --surface2:#0c151b; --overlay:rgba(16,28,36,.94);
+  --ink:#ecf3f8; --ink-soft:#b0c2cf; --ink-faint:#708696; --line:rgba(236,243,248,.16);
+  --gold:#ffc44d; --cobalt:#66b3ff; --emerald:#42d9be; --rust:#ff8266; --slate:#97b0bf; --violet:#c998f0;
+  --success:#42d9be; --warn:#ffc44d; --danger:#ff8266; --info:#66b3ff;
+  --c-1:#66b3ff; --c-2:#42d9be; --c-3:#ffc44d; --c-4:#ff8266;
+  --c-5:#c998f0; --c-6:#97b0bf; --c-7:#d9aa73; --c-8:#4de3ea;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#05121e 0%,#0f4378 34%,#0d5348 58%,#7b4d09 84%,#692713 100%);
+  --grain:.08;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--cobalt)}
+a{color:var(--cobalt)}
+::selection{background:var(--gold);color:#141e26}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--cobalt),var(--emerald),var(--gold));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--cobalt) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.26;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--cobalt),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--emerald),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--gold),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--rust),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--cobalt),var(--emerald),var(--gold),var(--rust),var(--violet));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-fire)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--cobalt);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--cobalt);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-fire);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--cobalt);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-cool);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--cobalt);background:color-mix(in srgb,var(--cobalt) 12%,transparent);border:1px solid color-mix(in srgb,var(--cobalt) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--cobalt),var(--emerald) 38%,var(--gold) 70%,var(--rust));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--cobalt);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--cobalt) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--emerald) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--cobalt);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--cobalt) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--emerald) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--cobalt);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--emerald);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--gold);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--rust);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-fire)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.cool i{background:var(--grad-cool)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--cobalt);color:var(--cobalt)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--gold);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-fire))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--gold),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-fire));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--gold);color:var(--gold)}
+.tstar[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"💧";position:absolute;left:0;top:8px;font-size:.64rem}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--gold) 15%,transparent);border:1px dashed color-mix(in srgb,var(--gold) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--cobalt)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--cobalt);color:var(--ink)}
+.chip.active{background:var(--grad-fire);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--cobalt));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--cobalt));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.rd-cols.two{grid-template-columns:1fr 1fr}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--gold);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--cobalt));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--cobalt));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (WATER BALANCE, AQUIFER & IRRIGATION EFFICIENCY CANVAS) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--cobalt);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--emerald),var(--cobalt),var(--rust));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--cobalt);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--cobalt)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.01rem;line-height:1.25;color:var(--cobalt)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#091724;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.verdict.warn{border-left-color:var(--danger)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:192px 1fr 78px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.88rem;color:var(--cc);text-align:right}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cobalt),var(--emerald),var(--gold));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--cobalt);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--gold)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--cobalt),var(--emerald),var(--gold));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-fire)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--cobalt)}
+.fcd.cur{background:var(--cobalt);color:#fff;border-color:var(--cobalt)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-fire);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--gold) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--gold) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--cobalt);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-fire);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--cobalt)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:112px 1fr 68px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Jala and Sincai — home">
+      <span class="bmark">💧</span>
+      <span><b>Jala &amp; Siñcai</b><small>Unit 14 · Irrigation &amp; Water</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#pillars" data-spy="pillars">Sources &amp; Projects</a>
+      <a href="#sector" data-spy="sector">CADWM &amp; Aquifers</a>
+      <a href="#conflicts" data-spy="conflicts">Disputes &amp; Jal Shakti</a>
+      <a href="#studio" data-spy="studio">Water Studio</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain">
+        <span class="si" aria-hidden="true">🔍</span>
+        <input id="sMain" type="search" placeholder="Search dams, CGWB, 262…" aria-label="Search Unit 14 topics">
+        <button class="sc" id="cMain" aria-label="Clear">✕</button>
+        <span class="scount" id="nMain" aria-live="polite"></span>
+      </div>
+      <button class="ib stoggle" id="sToggle" aria-label="Search">🔍</button>
+      <div class="lseg" role="group" aria-label="Language toggle">
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false">తెలుగు</button>
+      </div>
+      <button class="ib" id="themeBtn" aria-label="Toggle Daylight or Night mode">🌙</button>
+      <button class="ib" id="soundBtn" aria-label="Toggle sound" aria-pressed="true">🔔</button>
+      <button class="ib" id="printBtn" aria-label="Print">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+
+<div class="mpanel" id="mPanel"><nav>
+  <a href="#maps">🧠 Mind Maps · మైండ్ మ్యాప్‌లు</a>
+  <a href="#pillars">🚰 Sources, Micro &amp; Dams · వనరులు &amp; డ్యామ్‌లు</a>
+  <a href="#sector">🌊 States, CADWM &amp; Aquifers · రాష్ట్రాల సరళి &amp; భూగర్భజలం</a>
+  <a href="#conflicts">⚖️ Art. 262 Disputes, NWP &amp; Jal Shakti · జల వివాదాలు</a>
+  <a href="#studio">⚙️ Water Balance Studio · నీటి సమతుల్యత ప్రయోగశాల</a>
+  <a href="#practice">📝 Quiz (18) · క్విజ్</a>
+  <a href="#cards">🃏 Flashcards (18) · ఫ్లాష్‌కార్డులు</a>
+  <a href="#revision">⚡ Revision &amp; Shortcuts · షార్ట్‌కట్‌లు</a>
+</nav></div>
+<div class="srow" id="sRow">
+  <div class="sbox" id="sbMob">
+    <span class="si">🔍</span><input id="sMob" type="search" placeholder="Search dams, CGWB, 262…">
+    <button class="sc" id="cMob" aria-label="Clear">✕</button><span class="scount" id="nMob"></span>
+  </div>
+</div>
+
+<!-- ═════════ HERO ═════════ -->
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Indian Geography · Unit 14 · Bilingual Exam Atlas</span>
+        <h1 class="rv" style="--d:.07s">
+          <span class="gr">Irrigation &amp; Water Management</span>
+          <span class="te">భారతదేశ నీటిపారుదల మరియు జల వనరుల నిర్వహణ</span>
+        </h1>
+        <p class="tl rv" style="--d:.13s">Sources (~63% Wells · ~22% Canals · ~3% Tanks) · PDMC Micro · Dams · CGWB Aquifers · Art. 262 Disputes · Jal Shakti</p>
+        <p class="lede rv" style="--d:.19s">
+          <span class="en">An exam-engineered bilingual master atlas covering all 20 sub-topics of Unit 14: Wells &amp; Tube-wells, Canals, Hard-Rock Tanks, Drip &amp; Sprinkler (PDMC), Multipurpose River Projects (DVC 1948, Bhakra, Tehri, Hirakud, Sardar Sarovar, Polavaram), State patterns (UP #1 Area, Punjab ~98%), CADWM, Watersheds, Rainwater Harvesting, CGWB 2024 Groundwater (60.47% extraction / 751 Over-Exploited units), Interstate Tribunals (Art. 262), River Interlinking (Ken–Betwa), National Water Policy 2012 &amp; Atal Bhujal / JJM.</span>
+          <span class="te">యూనిట్ 14 లోని 20 అంశాలు పూర్తిగా: బావులు &amp; బోరుబావులు (~63%), కాలువలు (~22%), చెరువులు (~3%), డ్రిప్ &amp; స్ప్రింక్లర్ (PDMC), బహుళార్థసాధక డ్యామ్‌లు, రాష్ట్రాల సరళి, CADWM, వాటర్‌షెడ్, వర్షపు నీటి నిల్వ, CGWB 2024 భూగర్భజల గణాంకాలు (60.47%), ఆర్టికల్ 262 జల వివాదాలు, నదుల అనుసంధానం (కేన్–బెత్వా) &amp; జల్ శక్తి పథకాలు.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">⚙️ Water Balance Studio <span class="te">జల ప్రయోగశాల</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>~55%</b>Net Sown Irrigated</span>
+          <span class="chip-s"><b>~63%</b>Wells &amp; Tube-Wells</span>
+          <span class="chip-s"><b>60.47%</b>CGWB Extraction '24</span>
+          <span class="chip-s"><b>95.58 Lha</b>PMKSY-PDMC</span>
+          <span class="chip-s"><b>Art. 262</b>ISRWD Act 1956</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Indian Hydro-Irrigation nexus linking Wells, Canals, Tanks, Micro-Irrigation and Watersheds around CGWB 60.47% sustainability">
+            <text x="150" y="22" text-anchor="middle" font-size="10.8" font-weight="900" fill="var(--cobalt)" letter-spacing="1">HYDRO-IRRIGATION NEXUS · జల వలయం</text>
+            <circle cx="150" cy="152" r="95" fill="none" stroke="var(--cobalt)" stroke-width="2" stroke-dasharray="5 4"/>
+            <circle cx="150" cy="60" r="25" fill="#145ea8"/><text x="150" y="59" text-anchor="middle" font-size="7.6" font-weight="900" fill="#fff">WELLS 63%</text><text x="150" y="70" text-anchor="middle" font-size="6.8" fill="#ffe6c4">UP · PB · GW</text>
+            <circle cx="240" cy="122" r="25" fill="#127868"/><text x="240" y="121" text-anchor="middle" font-size="7.6" font-weight="900" fill="#fff">CANALS 22%</text><text x="240" y="132" text-anchor="middle" font-size="6.8" fill="#ffe6c4">Plains · Delta</text>
+            <circle cx="206" cy="226" r="25" fill="#c47a12"/><text x="206" y="225" text-anchor="middle" font-size="7.6" font-weight="900" fill="#fff">TANKS ~3%</text><text x="206" y="236" text-anchor="middle" font-size="6.8" fill="#ffe6c4">AP · TN Hard</text>
+            <circle cx="94" cy="226" r="25" fill="#b34726"/><text x="94" y="225" text-anchor="middle" font-size="7.6" font-weight="900" fill="#fff">MICRO 90%</text><text x="94" y="236" text-anchor="middle" font-size="6.8" fill="#ffe6c4">Drip · PDMC</text>
+            <circle cx="60" cy="122" r="25" fill="#5f3f87"/><text x="60" y="121" text-anchor="middle" font-size="7.2" font-weight="900" fill="#fff">WATERSHED</text><text x="60" y="132" text-anchor="middle" font-size="6.8" fill="#ffe6c4">RWH · Atal</text>
+            <circle cx="150" cy="152" r="35" fill="#0e7a8a" stroke="#fff" stroke-width="2"/>
+            <text x="150" y="149" text-anchor="middle" font-size="8.4" font-weight="900" fill="#fff">60.47% GW</text>
+            <text x="150" y="162" text-anchor="middle" font-size="7.2" font-weight="700" fill="#ffe6c4">77+ Mha NIA</text>
+            <text x="150" y="286" text-anchor="middle" font-size="8.4" font-weight="800" fill="var(--ink-soft)">MORE CROP PER DROP + BASIN PEACE</text>
+          </svg>
+        </div>
+        <span class="ftag f1">UP #1 Area · Punjab ~98%</span>
+        <span class="ftag f2">751 Over-Exploited Units</span>
+        <span class="ftag f3">DVC 1948 · Tehri · Hirakud</span>
+        <span class="ftag f4">Ken–Betwa 1st ILR Link</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#145ea8"/><stop offset="1" stop-color="#127868"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 16</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--violet),var(--cobalt))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Sources (~63% Wells/Tube-wells, ~22% Canals, ~3% Tanks), Micro-Irrigation (Drip &amp; Sprinkler under PDMC), and Multipurpose River Valley Dams (DVC 1948, Bhakra, Tehri, Hirakud, Sardar Sarovar, Polavaram). Right: State Patterns (UP #1, Punjab ~98%), CADWM, Watersheds, Rainwater Harvesting, CGWB 2024 Aquifers, Art. 262 Tribunals, Ken–Betwa &amp; Jal Shakti.</span>
+      <span class="te">ఎడమ: నీటిపారుదల వనరులు (బావులు, కాలువలు, చెరువులు), సూక్ష్మ నీటిపారుదల (డ్రిప్, స్ప్రింక్లర్) &amp; బహుళార్థసాధక ప్రాజెక్టులు. కుడి: రాష్ట్రాల సరళి, CADWM, వాటర్‌షెడ్, వర్షపు నీరు, CGWB 2024 భూగర్భజలం, ఆర్టికల్ 262 జల వివాదాలు &amp; జల్ శక్తి.</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Sources, Micro-Irrigation &amp; Dams <span class="te">వనరులు, సూక్ష్మ సాగు &amp; ప్రాజెక్టులు</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Irrigation sources, micro-irrigation and major dams mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card / table · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Aquifers, Disputes &amp; Jal Shakti <span class="te">భూగర్భజలం, వివాదాలు &amp; జల్ శక్తి</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="States, CADWM, aquifers, interstate tribunals and Jal Shakti mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → explorer / topic · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ SOURCES, MICRO-IRRIGATION & MAJOR DAMS ═════════ -->
+<section id="pillars">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--cobalt);background:color-mix(in srgb,var(--cobalt) 12%,transparent);border-color:color-mix(in srgb,var(--cobalt) 34%,transparent)">Topics 1–9 · నీటిపారుదల వనరులు &amp; ప్రధాన ప్రాజెక్టులు</span>
+      <h2>Irrigation Sources, Drip–Sprinkler Systems &amp; Multipurpose Dams <span class="te">నీటిపారుదల వనరులు, సూక్ష్మ సాగు &amp; బహుళార్థసాధక ప్రాజెక్టులు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any tier on India's Irrigation Architecture diagram to compare Wells/Tube-Wells, Canals, Tanks and Micro-Irrigation efficiencies and flagship states.</span>
+      <span class="te">భారత నీటిపారుదల వనరుల పటంలో ఏదైనా స్థాయిపై క్లిక్ చేసి వాటా, సామర్థ్యం &amp; ప్రధాన రాష్ట్రాలను చూడండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="irriSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive Indian irrigation sources diagram: Wells, Canals, Tanks, Micro-Irrigation"></svg></div>
+      <div class="expinfo rv" id="irriInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">📊 Indian Irrigation &amp; Groundwater Benchmarks (MoA LUS &amp; CGWB 2024) <span class="te">నీటిపారుదల &amp; భూగర్భజల కీలక గణాంకాలు</span></h2></div>
+    <div class="chart rv" id="irriChart"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 16 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridPillars"></div>
+  </div>
+</section>
+
+<!-- ═════════ STATES, CADWM, WATERSHEDS, RWH & AQUIFERS ═════════ -->
+<section id="sector">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--emerald);background:color-mix(in srgb,var(--emerald) 14%,transparent);border-color:color-mix(in srgb,var(--emerald) 40%,transparent)">Topics 7–15 · ప్రధాన ప్రాజెక్టులు, CADWM, వర్షపు నీరు &amp; భూగర్భజలాలు</span>
+      <h2>Major Dams, State Patterns, CADWM, Watersheds &amp; Aquifers <span class="te">ప్రధాన ఆనకట్టలు, CADWM, వాటర్‌షెడ్ &amp; భూగర్భజల వనరులు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="rRail" role="tablist" aria-label="7 Indian water management themes"></div>
+    <div class="rdetail rv" id="rDetail" style="--d:.06s"></div>
+
+    <div class="tgrid" id="gridSector" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🏗️ Landmark Multipurpose River Valley Projects &amp; Dams <span class="te">భారతదేశ ప్రధాన బహుళార్థసాధక ప్రాజెక్టులు &amp; ఆనకట్టలు</span></h2></div>
+    <div class="tw rv"><table id="damTable"><thead><tr><th>Project / Dam · ప్రాజెక్టు</th><th>River · నది</th><th>Beneficiary States · రాష్ట్రాలు</th><th>Unique Exam Distinction · ప్రత్యేకత</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ DISPUTES, BASIN IWRM, NWP 2012 & JAL SHAKTI ═════════ -->
+<section id="conflicts">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--gold);background:color-mix(in srgb,var(--gold) 12%,transparent);border-color:color-mix(in srgb,var(--gold) 34%,transparent)">Topics 14–20 · భూగర్భజల సంక్షోభం, జల వివాదాలు &amp; జల్ శక్తి</span>
+      <h2>Groundwater Stress, Art. 262 Disputes, Interlinking &amp; Jal Shakti <span class="te">భూగర్భజల క్షీణత, ఆర్టికల్ 262 వివాదాలు &amp; జల్ శక్తి</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="shead rv" style="margin-top:6px;margin-bottom:12px"><h2 style="font-size:1.24rem">🚰 5-Stage Integrated Basin &amp; Demand Management Flow <span class="te">సమీకృత జల వనరుల నిర్వహణ క్రమం</span></h2></div>
+    <div class="flow rv" id="planFlow"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.24rem">🔎 High-Yield Water &amp; Hydrological Distinctions <span class="te">పరీక్షలలో అడిగే ప్రధాన జల శాస్త్ర తేడాలు</span></h2></div>
+    <div class="termgrid rv" id="propGrid"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.24rem">📉 CGWB 2024 Dynamic Ground Water Assessment (6,746 Units) <span class="te">కేంద్ర భూగర్భజల బోర్డు (CGWB 2024) జాతీయ నివేదిక</span></h2></div>
+    <div class="tw rv"><table id="gwTable"><thead><tr><th>Assessment Category · వర్గం</th><th>Extraction Criterion · ప్రమాణం</th><th>Units &amp; % Share · సంఖ్య &amp; వాటా</th><th>Hotspot Regions / Policy Action · చర్యలు</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.24rem">⚖️ Interstate River Tribunals (Art. 262), ILR &amp; Jal Shakti Grid <span class="te">అంతర్-రాష్ట్ర నదీ జల ట్రైబ్యునళ్ళు &amp; జల్ శక్తి పథకాలు</span></h2></div>
+    <div class="tw rv"><table id="policyTable"><thead><tr><th>Tribunal / Scheme · అంశం</th><th>River / Ministry · నది / శాఖ</th><th>States / Scale · రాష్ట్రాలు / పరిధి</th><th>Constitutional / Exam Significance · ప్రాముఖ్యత</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="tgrid" id="gridConflicts" style="margin-top:24px"></div>
+  </div>
+</section>
+
+<!-- ═════════ WATER BALANCE & SUSTAINABLE IRRIGATION STUDIO ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--cobalt);background:color-mix(in srgb,var(--cobalt) 12%,transparent);border-color:color-mix(in srgb,var(--cobalt) 34%,transparent)">Interactive Lab · ఇంటరాక్టివ్ ప్రయోగశాల</span>
+      <h2>Water Balance, Aquifer Recharge &amp; Micro-Irrigation Studio <span class="te">భూగర్భజల సమతుల్యత &amp; సూక్ష్మ నీటిపారుదల ప్రయోగశాల</span></h2>
+      <p><span class="en">Simulate regional Indian water scenarios—adjust groundwater pumping intensity, drip/sprinkler adoption, canal lining (CADWM), and rooftop rainwater harvesting + PM-KUSUM solar pumps to observe aquifer sustainability vs irrigation reliability.</span>
+      <span class="te">భారతీయ ప్రాంతీయ జల పరిస్థితులను పరీక్షించండి: భూగర్భజల వినియోగం, డ్రిప్/స్ప్రింక్లర్, కాలువల లైనింగ్ &amp; వర్షపు నీటి నిల్వ మార్పుల ప్రభావాన్ని చూడండి.</span></p>
+    </div>
+    <div class="lab">
+      <div class="lab-ctrl rv">
+        <h3>🎛️ Basin Parameters · జల నియంత్రణలు</h3>
+        <p>Test how CGWB stage &amp; PDMC shift basin resilience.</p>
+        <div class="ctrl"><label for="wPreset">Regional Water Profile · ప్రాంతం</label>
+          <select id="wPreset">
+            <option value="atal_pdmc">Atal Jal + PDMC Ideal (Balanced Recharge)</option>
+            <option value="nw_overdraw">Punjab–Haryana Over-Exploited (&gt;100% GW)</option>
+            <option value="deccan_tank">Deccan Tank + Watershed Revival (AP/TN)</option>
+            <option value="unlined_canal">Unlined Canal Tail-End (Salinity &amp; IPC-IPU Gap)</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="wPump"><span>Groundwater Extraction Stage</span><span class="val" id="vPump">55%</span></label><input id="wPump" type="range" min="15" max="115" value="55"></div>
+        <div class="ctrl"><label for="wMicro"><span>Drip/Sprinkler &amp; Watershed Cover</span><span class="val" id="vMicro">70%</span></label><input id="wMicro" type="range" min="5" max="95" value="70"></div>
+        <div class="toggles">
+          <button class="tg" id="tgLined" aria-pressed="true"><span>Canal Lining &amp; CADWM Warabandi</span><span class="sw"></span></button>
+          <button class="tg" id="tgRwh" aria-pressed="true"><span>Catch the Rain RWH + PM-KUSUM</span><span class="sw"></span></button>
+          <button class="tg" id="tgGrid" aria-pressed="true"><span>Show 70% CGWB Safe Benchmark</span><span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b1" id="btnSust">💧 Safe Aquifer</button>
+          <button class="btn b3" id="btnOver">⚠️ Dark Zone</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+
+      <div class="lab-view rv" style="--d:.08s">
+        <div class="readouts">
+          <div class="ro"><b id="roRel">—</b><span>Irrigation Reliability</span></div>
+          <div class="ro"><b id="roAqui">—</b><span>Aquifer Sustainability</span></div>
+          <div class="ro"><b id="roWue">—</b><span>Water Use Efficiency</span></div>
+          <div class="ro"><b id="roVerdict">—</b><span>CGWB Status</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="waterCanvas" width="800" height="500" aria-label="Interactive irrigation efficiency and aquifer sustainability canvas"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ PRACTICE QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Self-Test · పరీక్ష సాధన</span>
+      <h2>Unit 14 Competitive Exam Quiz (18 Questions) <span class="te">యూనిట్ 14 ప్రాక్టీస్ క్విజ్ (18 ప్రశ్నలు)</span></h2>
+    </div>
+    <div class="qshell">
+      <div class="qmain rv">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts"><button class="btn b1" id="qNext" style="display:none">Next →</button><button class="btn b3" id="qShuf">🔀 Shuffle</button><button class="btn b3" id="qRestart">↺ Restart</button></div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT"></h3><p class="te" id="qrTt"></p>
+          <p id="qrS" style="font-size:1.1rem;font-weight:800;margin-top:8px"></p>
+          <div class="qrbar"><i id="qrBar"></i></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">↺ Try again</button></div>
+          <div class="qrev" id="qrRev"></div>
+        </div>
+      </div>
+      <aside class="qside rv" style="--d:.1s">
+        <div class="qscore"><small>Live Score · స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18</small></div>
+        <div class="qinfo">🏅 Best Score: <b id="qBest">—</b><br>Covers irrigation share (~63% wells), PDMC, DVC/Tehri/Hirakud, CGWB 2024 (60.47% / 751 units), Art. 262, Ken–Betwa, NWP 2012 &amp; Atal Bhujal.</div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Active Recall · చురుకైన జ్ఞాపకం</span>
+      <h2>18 Bilingual Flashcards <span class="te">18 ద్విభాషా ఫ్లాష్‌కార్డులు</span></h2>
+    </div>
+    <div class="fcshell">
+      <div class="rv">
+        <div class="fcstage"><div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flip flashcard">
+          <div class="fcf fcfront"><span class="fcknown">KNOWN ✓</span><span class="fcl">QUESTION · ప్రశ్న (CLICK / SPACE)</span><div class="fct" id="fcF"></div></div>
+          <div class="fcf fcback"><span class="fcknown">KNOWN ✓</span><span class="fcl">ANSWER · సమాధానం</span><div class="fct" id="fcB"></div></div>
+        </div></div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">⟳ Flip</button><button class="btn b3" id="fcNext">Next →</button>
+          <button class="btn b2" id="fcKnow">✓ I know this</button><button class="btn b3" id="fcShuf">🔀</button>
+          <span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <aside class="fcside rv" style="--d:.1s"><h3>Deck (18) · కార్డులు</h3><div class="fcdots" id="fcDots"></div><div class="fchint"><kbd>Space</kbd> Flip · <kbd>←</kbd><kbd>→</kbd> Navigate</div></aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION & MNEMONICS ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv"><span class="kick">Last-Minute Sheet · చివరి నిమిషపు పట్టిక</span><h2>Master 16-Topic Cheat Sheet &amp; 15 Shortcuts <span class="te">16 అంశాల సారాంశం &amp; 15 షార్ట్‌కట్‌లు</span></h2></div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Topic · అంశం</th><th>High-Yield Key · ముఖ్యాంశం</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv"><h3>🎯 Unit 14 Exam Strategy · పరీక్ష వ్యూహం</h3><ol>
+      <li><span class="en"><b>Source Ratio Rule:</b> Remember India's NIA (~77–78 Mha / ~55% of NSA) hierarchy: <b>Wells &amp; Tube-wells (~63%) &gt; Canals (~22%) &gt; Other (~10%) &gt; Tanks (~3%)</b>.</span><span class="te"><b>వనరుల క్రమం:</b> బావులు &amp; బోరుబావులు (~63%) &gt; కాలువలు (~22%) &gt; ఇతర (~10%) &gt; చెరువులు (~3%).</span></li>
+      <li><span class="en"><b>CGWB 2024 Numbers:</b> Recharge <b>446.90 BCM</b>, Extractable <b>406.19 BCM</b>, Extraction <b>245.64 BCM</b>, Stage <b>60.47%</b>; <b>751 Over-Exploited units (11.13%)</b> out of 6,746.</span><span class="te"><b>CGWB 2024:</b> భూగర్భజల వెలికితీత <b>60.47%</b>; మొత్తం 6,746 యూనిట్లలో <b>751 (11.13%)</b> అత్యధికంగా వాడబడుతున్నాయి.</span></li>
+      <li><span class="en"><b>Constitutional Split:</b> Water is <b>State List Entry 17</b>, Inter-state rivers are <b>Union List Entry 56</b>, and tribunals sit under <b>Article 262 + ISRWD Act 1956</b>.</span><span class="te"><b>రాజ్యాంగ విభజన:</b> నీరు రాష్ట్ర జాబితా ఎంట్రీ 17, అంతర్-రాష్ట్ర నదులు కేంద్ర జాబితా ఎంట్రీ 56 &amp; వివాదాలు ఆర్టికల్ 262 కింద వస్తాయి.</span></li>
+    </ol></div>
+  </div>
+</section>
+
+<footer><div class="wrap fgrid">
+  <div><p class="fbrand">💧 Jala &amp; Siñcai · Indian Geography Unit 14</p><p>Bilingual English–Telugu Interactive Study Atlas · Built on MoA LUS, CGWB 2024, PIB PMKSY &amp; Ministry of Jal Shakti sources.</p></div>
+  <p>Works offline · Progress saved locally (<code>geo14_*</code>).</p>
+</div></footer>
+
+<button class="fab" id="fab" aria-label="Back to top">↑</button>
+<div class="twrap" id="toasts" aria-live="polite"></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cssv=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const tbi=(e,t)=>lang==="te"?t:e;
+const bi=x=>{if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`};
+const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const store={p:"geo14_",get(k,d){try{const v=localStorage.getItem(this.p+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(this.p+k,JSON.stringify(v))}catch(e){}},en(k,a,d){const v=this.get(k,d);return a.includes(v)?v:d},arr(k){const v=this.get(k,[]);return Array.isArray(v)?v:[]}};
+function toast(m){const w=$("#toasts"),el=document.createElement("div");el.className="toast";el.textContent=m;w.appendChild(el);setTimeout(()=>{el.classList.add("out");setTimeout(()=>el.remove(),320)},2400)}
+function dlSvg(svg,name){const s=new XMLSerializer().serializeToString(svg),b=new Blob(['<?xml version="1.0"?>\n'+s],{type:"image/svg+xml"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(u);toast("⬇ SVG saved · "+name)}
+
+/* ═════════ 16 TOPIC CARDS (ALL 20 SYLLABUS ITEMS) ═════════ */
+const TOPICS=[
+{id:"t1",n:1,g:"pillars",acc:"linear-gradient(120deg,var(--cobalt),var(--emerald))",t:{en:"1. Sources & Intensity of Irrigation (NIA vs GIA)",te:"1. నీటిపారుదల వనరులు & తీవ్రత (NIA vs GIA)"},f:[
+ {en:"<b>Coverage Scale (MoA LUS):</b> India's <b>Net Irrigated Area (NIA)</b> is ~<b>77–78 Mha</b> (~55% of Net Sown Area), while <b>Gross Irrigated Area (GIA)</b> reaches ~<b>120–130 Mha</b>. Paddy and Wheat consume &gt;55% of GIA.",te:"<b>విస్తీర్ణ ప్రమాణం:</b> భారత నికర సాగునీటి విస్తీర్ణం (NIA) ~<b>77–78 Mha</b> (నికర సాగు భూమిలో ~55%); స్థూల సాగునీటి విస్తీర్ణం (GIA) ~<b>120–130 Mha</b>."},
+ {en:"<b>Source Share Hierarchy:</b> <b>Wells &amp; Tube-wells (~63%)</b> &gt; <b>Canals (~21–23%)</b> &gt; <b>Other Sources (~10–11%)</b> &gt; <b>Tanks (~3%)</b>. Groundwater overtook canals during the Green Revolution.",te:"<b>వనరుల వాటా:</b> <b>బావులు &amp; బోరుబావులు (~63%)</b> &gt; <b>కాలువలు (~21–23%)</b> &gt; ఇతర వనరులు (~10–11%) &gt; <b>చెరువులు (~3%)</b>."}],
+ tip:{en:"Irrigation Intensity = (Gross Irrigated Area ÷ Net Irrigated Area) × 100 (~155–165%).",te:"నీటిపారుదల తీవ్రత = (GIA ÷ NIA) × 100."},
+ m:{code:"63% Wells > 22% Canal > 11% Other > 3% Tank",en:"Almost two-thirds of Indian irrigated fields now pump groundwater!",te:"భారత సాగునీటిలో సుమారు మూడింట రెండు వంతులు భూగర్భజలమే!"}},
+
+{id:"t2",n:2,g:"pillars",acc:"linear-gradient(120deg,var(--emerald),var(--c-8))",t:{en:"2. Canal Irrigation: Perennial, Inundation & Hazards",te:"2. కాలువ నీటిపారుదల: శాశ్వత, వరద & సమస్యలు"},f:[
+ {en:"<b>Perennial vs Inundation Canals:</b> <b>Perennial canals</b> draw year-round water from barrages/reservoirs (Upper Ganga, Sirhind, Indira Gandhi Canal); <b>Inundation canals</b> carry seasonal river floodwater without head-regulators.",te:"<b>రకాలు:</b> <b>శాశ్వత కాలువలు</b> బ్యారేజీలు/రిజర్వాయర్ల నుండి ఏడాదంతా నీరు ఇస్తాయి (ఇందిరాగాంధీ కాలువ); <b>వరద కాలువలు</b> కేవలం వరద సమయంలోనే పారుతాయి."},
+ {en:"<b>Distribution &amp; Salinity Risk:</b> Concentrated in flat alluvial Indo-Gangetic Plains (<b>UP, Punjab, Haryana, Rajasthan</b>) and East Coast deltas (Krishna–Godavari, Cauvery). Unlined canals cause <b>waterlogging &amp; reh/usar soil salinity</b>.",te:"<b>విస్తరణ &amp; సమస్యలు:</b> గంగా–సింధూ మైదానం &amp; తూర్పు డెల్టాలలో అధికం. లైనింగ్ లేని కాలువల వల్ల నీరు నిలిచి <b>లవణీయత (రెహ్/ఉసర్)</b> వస్తుంది."}],
+ m:{code:"Flat Alluvium + Perennial Rivers = Canals",en:"Indira Gandhi Canal (from Harike Barrage) turned arid NW Rajasthan green",te:"హరికే బ్యారేజీ నుండి వచ్చే ఇందిరాగాంధీ కాలువ థార్ ఎడారిని సస్యశ్యామలం చేసింది"}},
+
+{id:"t3",n:3,g:"pillars",acc:"linear-gradient(120deg,var(--c-3),var(--c-4))",t:{en:"3. Well, Tube-Well & Tank Irrigation Patterns",te:"3. బావులు, బోరుబావులు & చెరువుల నీటిపారుదల"},f:[
+ {en:"<b>Wells &amp; Tube-Wells (~63% NIA):</b> Dug wells tap shallow aquifers; deep energized tube-wells dominate soft alluvial aquifers in <b>Uttar Pradesh, Punjab, Haryana, Gujarat &amp; Bihar</b> due to on-demand timing.",te:"<b>బావులు &amp; బోర్లు (~63%):</b> అల్లువియల్ నేలలు గల UP, పంజాబ్, హర్యానా, గుజరాత్, బీహార్లలో రైతుకు కావాల్సినప్పుడు నీరు అందించే ప్రధాన వనరు."},
+ {en:"<b>Peninsular Tank Irrigation (~3% NIA):</b> Dominant in undulating impervious hard-rock (granite/gneiss) terrain where canals/tube-wells are costly. <b>Andhra Pradesh</b> holds the largest tank area; <b>Tamil Nadu</b> leads in density/Ery network.",te:"<b>చెరువులు (~3%):</b> కఠిన శిలా పీఠభూమి అయిన దక్షిణ భారతదేశంలో వర్షపు నీటిని నిల్వ చేస్తాయి. <b>ఆంధ్రప్రదేశ్</b> అత్యధిక విస్తీర్ణం, <b>తమిళనాడు</b> అత్యధిక సాంద్రత కలిగి ఉన్నాయి."}],
+ tip:{en:"Hard rock + seasonal rain + natural depressions = Peninsular Tank Belt (AP, TN, Karnataka, Telangana).",te:"కఠిన శిలలు + సహజ లోయలు = దక్షిణాది చెరువుల పట్టీ (AP, TN, KA, TS)."}},
+
+{id:"t4",n:4,g:"pillars",acc:"linear-gradient(120deg,var(--c-4),var(--c-5))",t:{en:"4. Micro-Irrigation: Drip vs Sprinkler & PDMC",te:"4. సూక్ష్మ నీటిపారుదల: డ్రిప్ vs స్ప్రింక్లర్ & PDMC"},f:[
+ {en:"<b>Drip Irrigation (~90% Efficiency):</b> Delivers slow drops directly to root zone, cutting evaporation/runoff &amp; allowing <b>fertigation</b>. Ideal for orchards, sugarcane, cotton &amp; banana; led by <b>Maharashtra, Karnataka, AP &amp; Gujarat</b>.",te:"<b>డ్రిప్ (~90% సామర్థ్యం):</b> నేరుగా మొక్కల వేర్ల వద్దకు నీరు &amp; ఎరువులను (ఫెర్టిగేషన్) అందిస్తుంది; మహారాష్ట్ర, కర్ణాటక, AP అగ్రస్థానంలో ఉన్నాయి."},
+ {en:"<b>Sprinkler &amp; PDMC Coverage:</b> Overhead pressurized spray suits undulating sandy fields, pulses, wheat &amp; millets (led by <b>Rajasthan</b>). Under <b>PMKSY – Per Drop More Crop (PDMC)</b>, India covered <b>95.58 lakh ha</b> (FY16–Dec 2024, advancing past 110 Lha).",te:"<b>స్ప్రింక్లర్ &amp; PDMC:</b> ఇసుక &amp; ఎగుడుదిగుడు భూములకు అనుకూలం (రాజస్థాన్ #1). PMKSY–PDMC కింద <b>95.58 లక్షల హెక్టార్లకు</b> పైగా సూక్ష్మ సాగు విస్తరించింది."}],
+ m:{code:"Drip = Roots (MH/KA/AP) · Sprinkler = Dunes (RJ)",en:"Micro-irrigation boosts water efficiency by 40–60% vs flood irrigation!",te:"ఫ్లడ్ సాగుతో పోలిస్తే డ్రిప్–స్ప్రింక్లర్ 40–60% నీటిని ఆదా చేస్తాయి."}},
+
+{id:"t5",n:5,g:"pillars",acc:"linear-gradient(120deg,var(--cobalt),var(--violet))",t:{en:"5. Multipurpose Projects: North & West India",te:"5. బహుళార్థసాధక ప్రాజెక్టులు: ఉత్తర & పశ్చిమ భారత్"},f:[
+ {en:"<b>DVC (1948) &amp; Bhakra–Nangal:</b> <b>Damodar Valley Corporation (1948)</b> was India's 1st multipurpose project (TVA model, JH/WB: Tilaiya, Konar, Maithon, Panchet). <b>Bhakra–Nangal</b> (Sutlej, Govind Sagar, HP/PB) was hailed by Nehru as a 'Temple of Modern India'.",te:"<b>DVC (1948) &amp; భాక్రా:</b> దామోదర్ వ్యాలీ కార్పొరేషన్ దేశపు తొలి ప్రాజెక్టు; సట్లెజ్‌పై గల భాక్రా-నంగల్‌ను నెహ్రూ ఆధునిక భారత దేవాలయంగా కొనియాడారు."},
+ {en:"<b>Tehri, Indira Gandhi Canal &amp; Sardar Sarovar:</b> <b>Tehri Dam</b> (Bhagirathi, Uttarakhand, ~260.5 m) is India's <b>highest dam</b>; <b>Indira Gandhi Canal</b> (Harike confluence) irrigates Thar Desert; <b>Sardar Sarovar</b> (Narmada, GJ) serves GJ/MP/MH/RJ.",te:"<b>తెహ్రీ &amp; సర్దార్ సరోవర్:</b> భాగీరథిపై <b>తెహ్రీ</b> భారత అత్యుత్తమ ఎత్తైన డ్యామ్ (~260.5 మీ); గుజరాత్ నర్మదాపై సర్దార్ సరోవర్ ప్రాజెక్టు ఉంది."}],
+ tip:{en:"Chronology check: Damodar Valley Corporation (May 1948) came BEFORE Bhakra-Nangal & Hirakud completion!",te:"1948లో ఏర్పాటైన DVC భారతదేశపు మొట్టమొదటి బహుళార్థసాధక నదీలోయ ప్రాజెక్టు."}},
+
+{id:"t6",n:6,g:"pillars",acc:"linear-gradient(120deg,var(--c-8),var(--cobalt))",t:{en:"6. Major Dams & Projects: East & Peninsular India",te:"6. ప్రధాన ఆనకట్టలు: తూర్పు & దక్షిణ భారతదేశం"},f:[
+ {en:"<b>Hirakud &amp; Eastern Projects:</b> <b>Hirakud Dam</b> across <b>Mahanadi</b> (Odisha, 1957) is the world's <b>longest earthen/composite dam</b> (~4.8 km main dam / ~25.8 km with dykes). <b>Polavaram</b> (Godavari, AP) is a declared National Multipurpose Project.",te:"<b>హీరాకుడ్ &amp; పోలవరం:</b> ఒడిశాలో మహానదిపై గల <b>హీరాకుడ్</b> ప్రపంచంలోనే పొడవైన మట్టి ఆనకట్ట; గోదావరిపై <b>పోలవరం</b> జాతీయ ప్రాజెక్టు."},
+ {en:"<b>Peninsular Giants:</b> <b>Nagarjuna Sagar</b> (Krishna, TS/AP — largest masonry dam), <b>Kaleshwaram Lift Irrigation</b> (Godavari, TS), <b>Tungabhadra</b> (KA/AP), <b>Mettur/KRS</b> (Cauvery, TN/KA) &amp; <b>Idukki</b> (Periyar, Kerala double-curvature arch dam).",te:"<b>దక్షిణాది ప్రాజెక్టులు:</b> కృష్ణా నదిపై <b>నాగార్జున సాగర్</b>, గోదావరిపై <b>కాళేశ్వరం</b> ఎత్తిపోతల, కావేరిపై మెట్టూరు &amp; పెరియార్‌పై ఇడుక్కి ఆర్చ్ డ్యామ్."}],
+ m:{code:"Tehri = Highest · Hirakud = Longest · Idukki = Arch",en:"Hirakud (Mahanadi) · Nagarjuna Sagar (Krishna) · Polavaram (Godavari)",te:"తెహ్రీ (ఎత్తైనది) · హీరాకుడ్ (పొడవైనది) · నాగార్జున సాగర్ (కృష్ణా)"}},
+
+{id:"t7",n:7,g:"sector",acc:"linear-gradient(120deg,var(--emerald),var(--gold))",t:{en:"7. State-Wise Irrigation Patterns & Disparities",te:"7. రాష్ట్రాల వారీ నీటిపారుదల సరళి & అసమానతలు"},f:[
+ {en:"<b>Area vs Percentage Leaders:</b> <b>Uttar Pradesh</b> ranks #1 in total <b>Net &amp; Gross Irrigated Area</b> (tube-wells + Ganga canals), while <b>Punjab (~98%+)</b> and <b>Haryana (~90%+)</b> have the highest percentage of Net Sown Area irrigated.",te:"<b>విస్తీర్ణం vs శాతం:</b> మొత్తం సాగునీటి విస్తీర్ణంలో <b>ఉత్తరప్రదేశ్ (#1)</b> ప్రథమం కాగా, నికర సాగు భూమిలో నీటిపారుదల శాతంలో <b>పంజాబ్ (~98%+)</b> అగ్రస్థానంలో ఉంది."},
+ {en:"<b>Regional Divide:</b> East Coast deltas (AP, TN) &amp; Indus-Ganga plains enjoy dense irrigation, whereas Deccan–Central rainfed plateaus (Maharashtra, MP, Jharkhand, Chhattisgarh) lag lower and rely heavily on watershed &amp; drip expansion.",te:"<b>ప్రాంతీయ వ్యత్యాసం:</b> గంగా మైదానం &amp; తూర్పు డెల్టాలు సమృద్ధిగా ఉండగా, దక్కన్–మధ్య భారత పీఠభూమి రాష్ట్రాలు వర్షాధారం &amp; డ్రిప్‌పై ఆధారపడతాయి."}],
+ tip:{en:"UPSC favorite trap: Uttar Pradesh = #1 ABSOLUTE irrigated area; Punjab = #1 PERCENTAGE of sown area irrigated!",te:"విస్తీర్ణంలో UP (#1), శాతంలో పంజాబ్ (~98% #1) — ఈ రెండింటి మధ్య తేడా గుర్తుంచుకోండి."}},
+
+{id:"t8",n:8,g:"sector",acc:"linear-gradient(120deg,var(--c-1),var(--c-3))",t:{en:"8. Command Area Development (CADWM)",te:"8. ఆయకట్టు ప్రాంత అభివృద్ధి కార్యక్రమం (CADWM)"},f:[
+ {en:"<b>Closing the IPC–IPU Gap:</b> Launched <b>1974–75</b> (restructured as <b>CADWM</b> in 2004, now inside <b>PMKSY Har Khet Ko Pani</b>) to bridge the lag between <b>Irrigation Potential Created (IPC)</b> at the dam and <b>Irrigation Potential Utilised (IPU)</b> at the farm.",te:"<b>IPC–IPU అంతరం తగ్గింపు:</b> 1974–75లో ప్రారంభమై, ప్రస్తుతం PMKSY లో భాగమైన CADWM డ్యామ్ నీరు చివరి పొలానికి చేరేలా చూస్తుంది."},
+ {en:"<b>On-Farm Works:</b> Builds field channels (<b>warabandi</b> rotational supply), land levelling, field drains to prevent salinity, and <b>Participatory Irrigation Management (PIM)</b> via Water Users' Associations (WUAs).",te:"<b>క్షేత్ర స్థాయి పనులు:</b> పంట కాలువలు, <b>వారాబంది</b> నీటి పంపిణీ, భూమి సమతలం చేయడం &amp; నీటి వినియోగదారుల సంఘాలు (WUAs) ఏర్పాటు చేస్తుంది."}],
+ m:{code:"IPC (At Dam) − Conveyance Loss = IPU (At Farm)",en:"CADWM turns stored dam water into last-mile farmer crop yield",te:"డ్యామ్‌లో నిల్వ ఉన్న నీటిని (IPC) పొలానికి చేర్చేదే (IPU) CADWM!"}},
+
+{id:"t9",n:9,g:"sector",acc:"linear-gradient(120deg,var(--c-2),var(--c-6))",t:{en:"9. Watershed Management & Ridge-to-Valley",te:"9. వాటర్‌షెడ్ నిర్వహణ & రిడ్జ్-టు-వ్యాలీ"},f:[
+ {en:"<b>Geo-Hydrological Planning:</b> A watershed is a natural drainage basin flowing to a single outlet. Managed via <b>Ridge-to-Valley</b> engineering: afforestation &amp; contour trenches upslope, gully plugs mid-slope, check-dams &amp; percolation tanks in valleys.",te:"<b>రిడ్జ్-టు-వ్యాలీ:</b> కొండ వాలు నుండి లోయ వరకు కాంటూర్ కందకాలు, రాతి కట్టలు, చెక్-డ్యామ్లు నిర్మించి వర్షపు నీటిని అక్కడే ఇంకింపజేస్తారు."},
+ {en:"<b>PMKSY–WDC 2.0 &amp; Success Models:</b> Funded via <b>PMKSY Watershed Development Component</b> alongside iconic community models like <b>Ralegan Siddhi</b> (Anna Hazare) &amp; <b>Hiware Bazar</b> (MH), <b>Mission Kakatiya</b> (TS) &amp; Neeru-Chettu (AP).",te:"<b>పథకాలు &amp; నమూనాలు:</b> PMKSY–WDC 2.0, అన్నా హజారే రాలెగావ్ సిద్ధి, హివారే బజార్, తెలంగాణ <b>మిషన్ కాకతీయ</b> (చెరువుల పునరుద్ధరణ)."}],
+ tip:{en:"Watershed programmes restore degraded rainfed drylands (~50% of India's sown area) with low-cost check dams.",te:"వాటర్‌షెడ్ నిర్వహణ వర్షాధార మెట్ట ప్రాంతాలకు జీవనాధారం."}},
+
+{id:"t10",n:10,g:"sector",acc:"linear-gradient(120deg,var(--c-3),var(--c-2))",t:{en:"10. Rainwater Harvesting & Traditional Water Systems",te:"10. వర్షపు నీటి సంరక్షణ & సాంప్రదాయ జల వ్యవస్థలు"},f:[
+ {en:"<b>Modern RWH Mandates:</b> Captures monsoon runoff from rooftops into recharge pits/shafts/injection wells. <b>Tamil Nadu (2001/2003)</b> pioneered mandatory building RWH; reinforced by <b>Jal Shakti Abhiyan: Catch the Rain</b> &amp; <b>Mission Amrit Sarovar</b>.",te:"<b>ఆధునిక RWH:</b> ఇంటి పైకప్పు వర్షపు నీటిని భూగర్భంలోకి ఇంకించడం; <b>తమిళనాడు</b> దేశంలోనే తొలిసారిగా RWH ను తప్పనిసరి చేసింది; <b>అమృత్ సరోవర్</b> చెరువుల నిర్మాణం."},
+ {en:"<b>India's Traditional Water Heritage (Prelims Favorite):</b> <b>Khadins, Johads, Tankas &amp; Baoris</b> (Rajasthan), <b>Zings</b> (Ladakh), <b>Kuls</b> (Himachal), <b>Ahar–Pynes</b> (South Bihar), <b>Zabo &amp; Bamboo Drip</b> (Nagaland/Meghalaya) &amp; <b>Surangams/Kattas</b> (Kerala/KA).",te:"<b>సాంప్రదాయ పద్ధతులు:</b> ఖాదిన్/జోహడ్/టాంకా (రాజస్థాన్), జింగ్స్ (లడఖ్), కుల్స్ (హిమాచల్), ఆహార్–పైన్ (బీహార్), వెదురు డ్రిప్ (మేఘాలయ), సురంగం (కేరళ)."}],
+ m:{code:"Johad (RJ) · Ahar-Pyne (BR) · Bamboo Drip (ML)",en:"Map-matching traditional water harvesting names is a classic UPSC/APPSC question",te:"రాజస్థాన్ జోహడ్ – బీహార్ ఆహార్ – మేఘాలయ వెదురు డ్రిప్"}},
+
+{id:"t11",n:11,g:"sector",acc:"linear-gradient(120deg,var(--rust),var(--gold))",t:{en:"11. Groundwater Depletion, Water Table & Aquifers",te:"11. భూగర్భజల క్షీణత, వాటర్ టేబుల్ & ఆక్విఫర్లు"},f:[
+ {en:"<b>CGWB 2024 Dynamic Assessment (6,746 Units):</b> Annual Recharge = <b>446.90 BCM</b>; Extractable Resource = <b>406.19 BCM</b>; Extraction = <b>245.64 BCM</b>; National Stage of Extraction = <b>60.47%</b>.",te:"<b>CGWB 2024 గణాంకాలు (6,746 యూనిట్లు):</b> వార్షిక రీఛార్జ్ <b>446.90 BCM</b>, వినియోగించదగినది <b>406.19 BCM</b>, వాడకం <b>245.64 BCM</b> (సగటు <b>60.47%</b>)."},
+ {en:"<b>Over-Exploited Belts &amp; Quality Risk:</b> <b>751 units (11.13%)</b> are <b>Over-Exploited (&gt;100% extraction)</b>, 206 Critical, 711 Semi-Critical &amp; 4,951 Safe (73.39%). Hotspots: <b>Punjab, Haryana, Rajasthan, Delhi, TN, KA, TS &amp; Gujarat</b>—triggered by free agri power + rice pumping, inducing Arsenic/Fluoride/Salinity plumes.",te:"<b>ప్రమాద ప్రాంతాలు:</b> <b>751 యూనిట్లు (11.13%)</b> అత్యధిక వినియోగం (&gt;100%) లో ఉన్నాయి (పంజాబ్, హర్యానా, రాజస్థాన్, TN, KA, TS); లోతు పెరిగి ఆర్సెనిక్–ఫ్లోరైడ్ సమస్య వస్తోంది."}],
+ tip:{en:"Confined aquifers lie trapped between impermeable clay/rock layers (artesian pressure); Unconfined aquifers have a free-moving water table.",te:"పొరల మధ్య బంధించబడినవి కన్ఫైన్డ్ ఆక్విఫర్లు; పైభాగంలో స్వేచ్ఛా జలతలం ఉన్నవి అన్‌కన్ఫైన్డ్ ఆక్విఫర్లు."}},
+
+{id:"t12",n:12,g:"conflicts",acc:"linear-gradient(120deg,var(--rust),var(--violet))",t:{en:"12. Interstate Water Disputes: Art. 262 & Tribunals",te:"12. అంతర్-రాష్ట్ర జల వివాదాలు: ఆర్టికల్ 262 & ట్రైబ్యునళ్ళు"},f:[
+ {en:"<b>Constitutional Design:</b> <b>Entry 17 (State List)</b> covers water/irrigation, while <b>Entry 56 (Union List)</b> empowers Centre over inter-state rivers. <b>Article 262</b> authorizes Parliament to bar court jurisdiction &amp; set up tribunals via <b>ISRWD Act, 1956</b>.",te:"<b>రాజ్యాంగ చట్టం:</b> నీరు రాష్ట్ర జాబితా (ఎంట్రీ 17), అంతర్-రాష్ట్ర నదులు కేంద్ర జాబితా (ఎంట్రీ 56); <b>ఆర్టికల్ 262</b> &amp; ISRWD చట్టం 1956 ద్వారా ట్రైబ్యునళ్ళు ఏర్పడతాయి."},
+ {en:"<b>Major Basin Tribunals:</b> <b>Cauvery</b> (KA, TN, KL, PY — <b>CWMA</b> 2018), <b>Krishna</b> (MH, KA, AP, TS — KWDT-I &amp; II), <b>Godavari</b> (MH, AP, KA, MP, OD), <b>Mahanadi</b> (OD vs CG, 2018), <b>Narmada</b> (MP, GJ, MH, RJ) &amp; <b>Mahadayi/Vansadhara</b>.",te:"<b>ప్రధాన ట్రైబ్యునళ్ళు:</b> కావేరి (CWMA), కృష్ణా (KWDT-I &amp; II), గోదావరి, మహానది (ఒడిశా–ఛత్తీస్‌గఢ్), నర్మదా, వంశధార."}],
+ m:{code:"Entry 17 State · Entry 56 Union · Art. 262 Tribunal",en:"ISRWD Amendment aims at a single permanent tribunal with strict time limits",te:"ఎంట్రీ 17 రాష్ట్రం · ఎంట్రీ 56 కేంద్రం · ఆర్టికల్ 262 ట్రైబ్యునల్"}},
+
+{id:"t13",n:13,g:"conflicts",acc:"linear-gradient(120deg,var(--cobalt),var(--gold))",t:{en:"13. River Basin Management & Interlinking (ILR)",te:"13. నదీ పరీవాహక నిర్వహణ & నదుల అనుసంధానం (ILR)"},f:[
+ {en:"<b>Basin-Scale IWRM:</b> Shifting from fragmented political-state boundaries to <b>Integrated Water Resources Management (IWRM)</b> across full river basins, balancing upstream dams, environmental flows (e-flows) &amp; delta ecosystems via <b>River Basin Organisations (RBOs)</b>.",te:"<b>నదీ పరీవాహక ప్రణాళిక (IWRM):</b> రాష్ట్ర సరిహద్దులకు అతీతంగా నదీ పరీవాహక ప్రాంతాన్ని ఒకే యూనిట్‌గా భావించి పర్యావరణ ప్రవాహాన్ని (e-flow) కాపాడటం."},
+ {en:"<b>National Perspective Plan (NWDA — 30 Links):</b> 14 Himalayan + 16 Peninsular links to transfer flood surplus to drought basins. <b>Ken–Betwa Link Project (KBLP)</b> (Ken MP → Betwa UP for Bundelkhand) is India's 1st active interstate link; AP completed <b>Pattiseema</b> (Godavari–Krishna).",te:"<b>నదుల అనుసంధానం:</b> 14 హిమాలయ + 16 ద్వీపకల్ప లింకులు. <b>కేన్–బెత్వా (MP–UP)</b> తొలి అంతర్-రాష్ట్ర ప్రాజెక్టు; AP లో పట్టిసీమ (గోదావరి–కృష్ణా) అనుసంధానం జరిగింది."}],
+ tip:{en:"Remember: Ken–Betwa involves Panna Tiger Reserve submergence balance alongside Bundelkhand drought mitigation.",te:"కేన్–బెత్వా లింక్ బుందేల్‌ఖండ్ కరువు నివారణ కోసం MP–UP మధ్య చేపట్టబడింది."}},
+
+{id:"t14",n:14,g:"conflicts",acc:"linear-gradient(120deg,var(--violet),var(--cobalt))",t:{en:"14. National Water Policy 2012 & Governance Reforms",te:"14. జాతీయ జల విధానం 2012 & సంస్కరణలు"},f:[
+ {en:"<b>NWP 1987 → 2002 → 2012 Evolution:</b> The <b>National Water Policy 2012</b> advocates a unified <b>National Water Framework Law</b>, recognizing safe drinking water, sanitation &amp; ecological flows as top priorities before treating extra allocation as an economic good.",te:"<b>జాతీయ జల విధానం 2012:</b> తాగునీరు, పారిశుద్ధ్యం &amp; పర్యావరణ అవసరాలకు తొలి ప్రాధాన్యత ఇచ్చి, ఆ తర్వాతే నీటిని ఆర్థిక వనరుగా చూడాలని పేర్కొంది."},
+ {en:"<b>Pricing, Recycling &amp; Institutional Reform:</b> Recommends volumetric water pricing, urban wastewater reuse &amp; climate adaptation. The <b>Mihir Shah Committee</b> proposed merging CWC &amp; CGWB silos into a unified <b>National Water Commission</b>.",te:"<b>సంస్కరణలు:</b> మీటర్ ఆధారిత ధరలు, శుద్ధి చేసిన మురుగునీటి పునర్వినియోగం &amp; CWC–CGWB లను కలిపి జాతీయ జల కమిషన్ ఏర్పాటును మిహిర్ షా కమిటీ సూచించింది."}],
+ m:{code:"NWP 2012: Drink & Eco First → Price Remainder",en:"Avoids flat-tariff groundwater waste while protecting basic Right to Water",te:"తాగునీరు & పర్యావరణానికి మొదటి ప్రాధాన్యత — ఆ తర్వాతే ఆర్థిక వినియోగం"}},
+
+{id:"t15",n:15,g:"conflicts",acc:"linear-gradient(120deg,var(--emerald),var(--cobalt))",t:{en:"15. Jal Shakti Abhiyan, Atal Bhujal & Jal Jeevan",te:"15. జల్ శక్తి అభియాన్, అటల్ భూజల్ & జల్ జీవన్ మిషన్"},f:[
+ {en:"<b>Unified Ministry of Jal Shakti (2019):</b> Merged Water Resources + Drinking Water/Sanitation. <b>PMKSY</b> integrates AIBP (major dams), <b>Har Khet Ko Pani</b>, <b>Per Drop More Crop</b> (micro) &amp; <b>Watershed (WDC)</b>.",te:"<b>జల్ శక్తి మంత్రిత్వ శాఖ (2019):</b> నదీ–తాగునీటి శాఖలను కలిపి PMKSY ద్వారా 'హర్ ఖేత్ కో పానీ' &amp; 'పర్ డ్రాప్ మోర్ క్రాప్' అమలు చేస్తోంది."},
+ {en:"<b>Atal Bhujal Yojana &amp; JJM:</b> <b>Atal Jal</b> (₹6,000 Cr, World Bank-aided) drives community groundwater budgets across <b>7 water-stressed states</b> (<b>GJ, HR, KA, MP, MH, RJ, UP</b>). <b>Jal Jeevan Mission (Har Ghar Jal)</b> scales rural tap water + <b>Catch the Rain</b>.",te:"<b>అటల్ భూజల్ &amp; JJM:</b> అటల్ జల్ <b>7 రాష్ట్రాలలో</b> (గుజరాత్, హర్యానా, కర్ణాటక, MP, మహారాష్ట్ర, రాజస్థాన్, UP) భూగర్భజల బడ్జెట్లను; <b>జల్ జీవన్ మిషన్</b> ఇంటింటికీ కుళాయి నీటిని అందిస్తాయి."}],
+ tip:{en:"Atal Bhujal 7 States Mnemonic: G-H-K-M-M-R-U (Gujarat, Haryana, Karnataka, MP, Maharashtra, Rajasthan, UP).",te:"అటల్ భూజల్ 7 రాష్ట్రాలు: గుజరాత్, హర్యానా, కర్ణాటక, MP, మహారాష్ట్ర, రాజస్థాన్, UP."}},
+
+{id:"t16",n:16,g:"conflicts",acc:"linear-gradient(120deg,var(--gold),var(--emerald))",t:{en:"16. Water Conservation, Virtual Water & Sustainable Irrigation",te:"16. జల సంరక్షణ, వర్చువల్ వాటర్ & సుస్థిర సాగు"},f:[
+ {en:"<b>Virtual Water &amp; Crop Realignment:</b> Growing water-guzzling paddy/sugarcane in water-scarce <b>Punjab &amp; Marathwada</b> effectively exports 'virtual water'. Sustainable shifts pair <b>Direct Seeded Rice (DSR, -25–30% water)</b> &amp; <b>Shree Anna millets</b> with eastern paddy expansion.",te:"<b>వర్చువల్ వాటర్:</b> నీటి కొరత గల పంజాబ్/మరాఠ్వాడాలో వరి–చెరకు పండించడం వల్ల అదృశ్య జల ఎగుమతి జరుగుతోంది; <b>DSR వరి</b> (~30% నీటి ఆదా) &amp; చిరుధాన్యాలు పరిష్కారం."},
+ {en:"<b>Solar Pumps (PM-KUSUM) &amp; Circular Reuse:</b> <b>PM-KUSUM</b> replaces un-metered flat-grid pumping with solar irrigation where farmers sell surplus power, curbing wasteful daytime pumping alongside peri-urban treated wastewater irrigation &amp; aquifer recharge (MAR).",te:"<b>PM-KUSUM &amp; రీసైక్లింగ్:</b> సోలార్ పంపులతో మిగులు విద్యుత్ విక్రయ ఆదాయం వచ్చి భూగర్భజల వృథా తగ్గుతుంది; శుద్ధి చేసిన నగర జలాలను సాగుకు వాడవచ్చు."}],
+ m:{code:"DSR (-30%) + PDMC Drip + PM-KUSUM Solar + MAR",en:"Separating free flat electricity from daytime pumping stops aquifer collapse!",te:"DSR + డ్రిప్ + PM-KUSUM సోలార్ + కృత్రిమ రీఛార్జ్ = సుస్థిర సాగునీరు!"}}
+];
+
+const KEYS={
+ t1:{en:"NIA ~77–78 Mha (~55% NSA), GIA ~120–130 Mha; Wells/TW ~63%, Canals ~22%, Other ~11%, Tanks ~3%",te:"NIA ~77–78 Mha (~55%); బావులు ~63%, కాలువలు ~22%, ఇతర ~11%, చెరువులు ~3%"},
+ t2:{en:"Perennial vs Inundation canals; Plains & Deltas; unlined seepage causes waterlogging & usar salinity",te:"శాశ్వత vs వరద కాలువలు; లైనింగ్ లేకుంటే చౌడు/లవణీయత సమస్య"},
+ t3:{en:"Tube-wells lead UP/PB/HR/GJ; Tanks (~3%) lead AP (area) & TN (density) on hard-rock Deccan",te:"బోరుబావులు UP/PB; చెరువులు AP (విస్తీర్ణం) & TN (సాంద్రత) కఠిన శిలలపై"},
+ t4:{en:"Drip (~90% WUE: MH/KA/AP) vs Sprinkler (RJ #1); PMKSY-PDMC covered 95.58+ lakh ha",te:"డ్రిప్ (~90% సామర్థ్యం) vs స్ప్రింక్లర్ (రాజస్థాన్); PDMC 95.58+ లక్షల హెక్టార్లు"},
+ t5:{en:"DVC (1948, 1st TVA model), Bhakra-Nangal (Sutlej), Tehri (Highest 260.5m), IG Canal, Sardar Sarovar",te:"DVC (1948 తొలి), భాక్రా (సట్లెజ్), తెహ్రీ (అత్యధిక ఎత్తు), ఇందిరాగాంధీ, సర్దార్ సరోవర్"},
+ t6:{en:"Hirakud (Mahanadi longest), Nagarjuna Sagar (Krishna), Polavaram & Kaleshwaram (Godavari), Idukki",te:"హీరాకుడ్ (పొడవైనది), నాగార్జున సాగర్ (కృష్ణా), పోలవరం & కాళేశ్వరం (గోదావరి)"},
+ t7:{en:"Uttar Pradesh #1 total irrigated area; Punjab (~98%+) & Haryana (~90%+) #1 % of NSA irrigated",te:"మొత్తం విస్తీర్ణం UP (#1); సాగు భూమి శాతం పంజాబ్ (~98%+) (#1)"},
+ t8:{en:"CADWM (1974/2004 → PMKSY HKKP) bridges IPC vs IPU via warabandi channels, drains & WUAs",te:"CADWM వారాబంది కాలువల ద్వారా డ్యామ్ నీటిని (IPC) పొలానికి (IPU) చేరుస్తుంది"},
+ t9:{en:"Ridge-to-Valley watershed (PMKSY-WDC 2.0), contour trenches, check dams, Mission Kakatiya",te:"రిడ్జ్-టు-వ్యాలీ వాటర్‌షెడ్ (WDC 2.0), చెక్-డ్యామ్లు & మిషన్ కాకతీయ"},
+ t10:{en:"TN mandatory RWH; Catch the Rain/Amrit Sarovar; Khadin/Johad (RJ), Zing, Kul, Ahar-Pyne, Bamboo Drip",te:"TN తప్పనిసరి RWH; ఖాదిన్/జోహడ్ (RJ), ఆహార్–పైన్ (బీహార్), వెదురు డ్రిప్ (మేఘాలయ)"},
+ t11:{en:"CGWB 2024: 446.90 BCM recharge, 60.47% extraction, 751 (11.13%) Over-Exploited units out of 6,746",te:"CGWB 2024: 60.47% వెలికితీత; 6,746 లో 751 (11.13%) అత్యధిక వినియోగ యూనిట్లు"},
+ t12:{en:"Entry 17 State / Entry 56 Union; Art. 262 + ISRWD Act 1956 (Cauvery CWMA, KWDT, Mahanadi, Narmada)",te:"ఎంట్రీ 17 రాష్ట్రం / 56 కేంద్రం; ఆర్టికల్ 262 (కావేరి, కృష్ణా, మహానది, నర్మదా)"},
+ t13:{en:"Basin IWRM & e-flows; NWDA 30 ILR links; Ken-Betwa (MP–UP Bundelkhand) 1st interstate link",te:"బేసిన్ IWRM; 30 నదుల అనుసంధాన లింకులు; కేన్–బెత్వా (MP–UP) తొలి ప్రాజెక్టు"},
+ t14:{en:"NWP 2012: Drink & eco-flows first, economic pricing later; Mihir Shah unified Water Commission",te:"NWP 2012: తాగునీరు & పర్యావరణానికి తొలి ప్రాధాన్యత; మిహిర్ షా కమిటీ సంస్కరణలు"},
+ t15:{en:"Ministry of Jal Shakti (2019), PMKSY, Atal Bhujal (7 stressed states, ₹6,000 Cr), JJM Har Ghar Jal",te:"జల్ శక్తి (2019), అటల్ భూజల్ (7 రాష్ట్రాలు), జల్ జీవన్ మిషన్ (హర్ ఘర్ జల్)"},
+ t16:{en:"Curb Virtual Water export in NW via DSR (-30% water), millets, PM-KUSUM solar & treated reuse",te:"DSR (-30% నీరు), చిరుధాన్యాలు, PM-KUSUM సోలార్ & శుద్ధి జల పునర్వినియోగం"}
+};
+
+/* ═════════ IRRIGATION ARCHITECTURE INTERACTIVE SVG ═════════ */
+const IRRI_TIERS=[
+{id:"WT",n:{en:"Wells & Tube-Wells (~63% NIA)",te:"బావులు & బోరుబావులు (~63% NIA)"},tag:"Dominant Source · Alluvial Aquifers · 60.47% GW Stage",c:"--c-1",y:42,h:70,col:"#145ea8",
+ d:{en:"India's largest irrigation source supplying nearly two-thirds of Net Irrigated Area, favored for farmer-controlled timing during critical sowing/flowering stages.",te:"భారతదేశంలో అత్యధిక సాగునీటిని అందించే వనరు; అల్లువియల్ నేలల్లో రైతుకు అవసరమైనప్పుడు నీటిని తోడుకునే సౌకర్యం ఉంది."},
+ key:{en:"Uttar Pradesh, Punjab, Haryana, Gujarat & Bihar; faces over-exploitation in 751 CGWB units.",te:"ఉత్తరప్రదేశ్, పంజాబ్, హర్యానా, గుజరాత్ & బీహార్; 751 యూనిట్లలో భూగర్భజల క్షీణత ఉంది."}},
+{id:"CN",n:{en:"Canal Irrigation (~21–23% NIA)",te:"కాలువ నీటిపారుదల (~21–23% NIA)"},tag:"Surface Barrages · Perennial & Inundation · Plains & Deltas",c:"--c-2",y:112,h:70,col:"#127868",
+ d:{en:"Conveys river/reservoir storage across gentle alluvial plains and fertile east-coast deltas through gravity networks, needing CADWM lining to prevent seepage loss.",te:"నదులు, ఆనకట్టల నుండి గురుత్వాకర్షణ ద్వారా మైదానాలు & డెల్టాలకు నీటిని చేర్చుతుంది; సీపేజీ తగ్గించడానికి లైనింగ్ అవసరం."},
+ key:{en:"Upper Ganga, Sirhind, Indira Gandhi Canal (RJ), Krishna–Godavari & Cauvery Delta networks.",te:"ఎగువ గంగా, ఇందిరాగాంధీ కాలువ (రాజస్థాన్), కృష్ణా–గోదావరి & కావేరి డెల్టాలు."}},
+{id:"TK",n:{en:"Tank Irrigation (~3% NIA)",te:"చెరువుల నీటిపారుదల (~3% NIA)"},tag:"Hard-Rock Deccan · Seasonal Capture · Recharge & Silt",c:"--c-3",y:182,h:70,col:"#c47a12",
+ d:{en:"Bunded depressions harvesting monsoon runoff across impermeable Peninsular crystalline rocks where digging deep canals or wells is geologically difficult.",te:"నీరు ఇంకని కఠిన గ్రానైట్ పీఠభూమి ప్రాంతాలలో వర్షపు నీటిని నిల్వ చేసి సాగు & భూగర్భజల రీఛార్జ్‌కు తోడ్పడతాయి."},
+ key:{en:"Andhra Pradesh (#1 tank area), Tamil Nadu (#1 density/Ery), Telangana (Mission Kakatiya) & Karnataka.",te:"ఆంధ్రప్రదేశ్ (విస్తీర్ణం #1), తమిళనాడు (సాంద్రత #1), తెలంగాణ (మిషన్ కాకతీయ) & కర్ణాటక."}},
+{id:"MI",n:{en:"Micro-Irrigation: Drip & Sprinkler (PDMC)",te:"సూక్ష్మ నీటిపారుదల: డ్రిప్ & స్ప్రింక్లర్"},tag:"Up to 90% WUE · 95.58+ Lakh ha Covered · More Crop Per Drop",c:"--c-4",y:252,h:70,col:"#b34726",
+ d:{en:"Pressurized root-zone trickle (drip) or overhead spray (sprinkler) slashing evaporation losses by 40–60% and boosting fertilizer efficiency via fertigation.",te:"నీటి ఆవిరి నష్టాన్ని 40–60% తగ్గించి మొక్కల వేర్లకు లేదా పైనుండి చిలకరింపు ద్వారా అధిక దిగుబడినిస్తుంది."},
+ key:{en:"Drip leaders: Maharashtra, Karnataka, AP & Gujarat; Sprinkler leader: Rajasthan.",te:"డ్రిప్: మహారాష్ట్ర, కర్ణాటక, AP, గుజరాత్; స్ప్రింక్లర్: రాజస్థాన్."}}
+];
+
+const IRRI_CHART=[
+{n:{en:"Punjab % NSA Irrigated",te:"పంజాబ్ సాగు భూమి %"},v:98,max:100,col:"--c-1",r:{en:"#1 State Intensity (Tube-Wells + Canals, High Overdraw)",te:"సాగు భూమిలో అత్యధిక నీటిపారుదల శాతం (#1)"}},
+{n:{en:"Drip Water Efficiency",te:"డ్రిప్ నీటి సామర్థ్యం"},v:90,max:100,col:"--c-2",r:{en:"Up to 90% Water-Use Efficiency + Fertigation Savings",te:"90% వరకు నీటి పొదుపు & ఫెర్టిగేషన్ లాభం"}},
+{n:{en:"CGWB 2024 Safe Units",te:"CGWB సురక్షిత యూనిట్లు"},v:73.4,max:100,col:"--c-8",r:{en:"4,951 Safe Units (≤70%) of 6,746 Assessed",te:"6,746 లో 4,951 సురక్షిత యూనిట్లు (≤70%)"}},
+{n:{en:"Wells & Tube-Wells NIA",te:"బావులు & బోర్ల వాటా"},v:63,max:100,col:"--c-1",r:{en:"#1 Source (~63% of ~77–78 Mha NIA)",te:"భారత నికర సాగునీటిలో ~63% ప్రధాన వాటా"}},
+{n:{en:"CGWB Extraction Stage",te:"భూగర్భజల వెలికితీత %"},v:60.5,max:100,col:"--c-3",r:{en:"245.64 ÷ 406.19 BCM (2024 National Stage)",te:"245.64 BCM వాడకం ÷ 406.19 BCM లభ్యత (2024)"}},
+{n:{en:"India % NSA Irrigated",te:"భారత నికర సాగునీరు %"},v:55,max:100,col:"--c-6",r:{en:"Remaining ~45% NSA Still Relies on Monsoon Rain",te:"మిగిలిన ~45% సాగు భూమి ఇంకా వర్షాధారమే"}},
+{n:{en:"Canal Irrigation NIA",te:"కాలువల వాటా"},v:22,max:100,col:"--c-2",r:{en:"2nd Source (~21–23% NIA): Plains & Coastal Deltas",te:"రెండవ ప్రధాన వనరు (~21–23%): మైదానాలు & డెల్టాలు"}},
+{n:{en:"CGWB Over-Exploited",te:"అత్యధిక వినియోగ యూనిట్లు"},v:11.1,max:100,col:"--c-4",r:{en:"751 Dark-Zone Units (>100% Extraction) in NW/South",te:"751 యూనిట్లలో రీఛార్జ్ కంటే వాడకం ఎక్కువ (>100%)"}}
+];
+
+const R_TABS=[
+{id:"tubewell",ico:"🚰",c:"--c-1",t:{en:"Wells & Tube-Wells",te:"బావులు & బోరుబావులు"},who:{en:"~63% NIA · UP, PB, HR, GJ",te:"ప్రధాన సాగు వనరు"},
+ claim:{en:"On-demand groundwater access sparked Green Revolution yields across alluvial belts.",te:"అల్లువియల్ నేలల్లో రైతుకు కావాల్సినప్పుడు నీరు అందించే బోరుబావులు హరిత విప్లవానికి తోడ్పడ్డాయి."},
+ ev:{en:"<b>Leaders:</b> UP (#1 irrigated area), Punjab, Haryana, Gujarat; free/flat electricity spurred deep submersible pumps.",te:"<b>రాష్ట్రాలు:</b> UP, పంజాబ్, హర్యానా, గుజరాత్; ఉచిత కరెంట్ వల్ల లోతైన బోర్లు పెరిగాయి."},
+ prob:{en:"<b>Fix:</b> Solar PM-KUSUM feeders, DSR paddy & Atal Bhujal aquifer budgeting.",te:"<b>పరిష్కారం:</b> PM-KUSUM సోలార్ పంపులు, DSR వరి & అటల్ భూజల్ రీఛార్జ్."}},
+{id:"canal",ico:"🌊",c:"--c-2",t:{en:"Canals & Waterlogging",te:"కాలువలు & చౌడు సమస్య"},who:{en:"~21–23% NIA · Ganga & Deltas",te:"ఉపరితల జల రవాణా"},
+ claim:{en:"Gravity canals transform arid plains and deltas when reservoirs have lined distributaries.",te:"నదులు, డ్యామ్ల నుండి మైదానాలు & డెల్టాలకు గురుత్వాకర్షణ ద్వారా సాగునీరు అందిస్తాయి."},
+ ev:{en:"<b>Icons:</b> Indira Gandhi Canal (Harike → Thar), Upper Ganga, Sirhind, Krishna–Godavari & Cauvery systems.",te:"<b>ప్రధానవి:</b> ఇందిరాగాంధీ కాలువ, ఎగువ గంగా, కృష్ణా–గోదావరి & కావేరి డెల్టాలు."},
+ prob:{en:"<b>Fix:</b> Unlined seepage causes salinity (reh/usar); cured via CADWM lining & subsurface drains.",te:"<b>సమస్య:</b> లైనింగ్ లేక నీరు ఇంకి చౌడు భూములు ఏర్పడతాయి; CADWM డ్రెయిన్లతో నివారణ."}},
+{id:"tank",ico:"🏞️",c:"--c-3",t:{en:"Peninsular Tanks",te:"దక్షిణాది చెరువులు"},who:{en:"~3% NIA · AP, TN, TS, KA",te:"కఠిన శిలా పీఠభూమి"},
+ claim:{en:"Traditional village tanks store erratic monsoon spikes and recharge shallow hard-rock wells.",te:"వర్షపు నీటిని నిల్వ చేసి కఠిన శిలా పీఠభూమిలో భూగర్భజలాన్ని పెంచే సంప్రదాయ జలాశయాలు."},
+ ev:{en:"<b>Leaders:</b> Andhra Pradesh (#1 tank area), Tamil Nadu (#1 density/Ery), Telangana (Mission Kakatiya).",te:"<b>అగ్ర రాష్ట్రాలు:</b> ఆంధ్రప్రదేశ్ (విస్తీర్ణం), తమిళనాడు (సాంద్రత), తెలంగాణ."},
+ prob:{en:"<b>Threat:</b> Siltation, weed choke & urban encroachment cut tank capacity unless periodically desilted.",te:"<b>సవాలు:</b> పూడికతీత, ఆక్రమణల వల్ల సామర్థ్యం తగ్గకుండా మిషన్ కాకతీయ వంటి పునరుద్ధరణ అవసరం."}},
+{id:"micro",ico:"💦",c:"--c-4",t:{en:"Drip & Sprinkler",te:"డ్రిప్ & స్ప్రింక్లర్"},who:{en:"95.58+ Lakh ha · PDMC",te:"సూక్ష్మ నీటిపారుదల"},
+ claim:{en:"Precision irrigation aligns perfectly with 'Per Drop More Crop' under PMKSY / PM-RKVY.",te:"తక్కువ నీటితో ఎక్కువ దిగుబడినిచ్చే 'పర్ డ్రాప్ మోర్ క్రాప్' ఆధునిక పద్ధతి."},
+ ev:{en:"<b>Split:</b> Drip (~90% WUE) led by MH, KA, AP, GJ; Sprinkler led by undulating arid Rajasthan.",te:"<b>రాష్ట్రాలు:</b> డ్రిప్‌లలో మహారాష్ట్ర, కర్ణాటక, AP, గుజరాత్; స్ప్రింక్లర్‌లలో రాజస్థాన్ #1."},
+ prob:{en:"<b>Scale-Up:</b> Micro Irrigation Fund (MIF with NABARD) lowers small-farmer upfront cost.",te:"<b>మద్దతు:</b> నాబార్డ్ Micro Irrigation Fund ద్వారా చిన్న రైతులకు సబ్సిడీ & రుణాలు."}},
+{id:"cadwm",ico:"🧭",c:"--c-8",t:{en:"CADWM (IPC vs IPU)",te:"ఆయకట్టు అభివృద్ధి (CADWM)"},who:{en:"Est. 1974–75 → PMKSY HKKP",te:"చివరి భూమికి నీరు"},
+ claim:{en:"Dams fail farmers if tail-end minors, field channels & drainage networks remain unbuilt.",te:"డ్యామ్‌లో నీరు ఉన్నా చివరి పొలానికి కాలువలు లేకపోతే రైతుకు లాభం ఉండదు."},
+ ev:{en:"<b>Scope:</b> Micro-level field channels, Warabandi scheduling, land levelling & Water Users' Associations.",te:"<b>పని:</b> ఫీల్డ్ ఛానళ్లు, వారాబంది పద్ధతి, భూమి చదును & రైతు సంఘాల భాగస్వామ్యం."},
+ prob:{en:"<b>Goal:</b> Eliminate conveyance waste between Potential Created (IPC) and Potential Utilised (IPU).",te:"<b>లక్ష్యం:</b> సృష్టించిన ఆయకట్టు (IPC) కు, వినియోగించిన ఆయకట్టు (IPU) కు ఉన్న అంతరాన్ని పూడ్చడం."}},
+{id:"dispute",ico:"⚖️",c:"--c-5",t:{en:"Art. 262 & Tribunals",te:"ఆర్టికల్ 262 & ట్రైబ్యునళ్ళు"},who:{en:"ISRWD Act 1956 · CWMA",te:"నదీ జల వివాదాలు"},
+ claim:{en:"Entry 17 (State) vs Entry 56 (Union) jurisdiction tension resolved via dedicated tribunals.",te:"రాష్ట్ర (17) – కేంద్ర (56) జాబితాల మధ్య జల వివాదాలను ప్రత్యేక ట్రైబ్యునళ్ళు పరిష్కరిస్తాయి."},
+ ev:{en:"<b>Cases:</b> Cauvery (CWMA 2018), Krishna (KWDT-I/II), Godavari, Narmada, Mahanadi (OD–CG 2018).",te:"<b>ప్రధాన కేసులు:</b> కావేరి, కృష్ణా, గోదావరి, నర్మదా, మహానది (ఒడిశా–ఛత్తీస్‌గఢ్)."},
+ prob:{en:"<b>Reform:</b> Shifting from adversarial litigation toward basin-level IWRM & real-time telemetry.",te:"<b>మార్పు:</b> కోర్టు వివాదాల నుండి రియల్-టైమ్ టెలిమెట్రీ & సమీకృత బేసిన్ నిర్వహణ వైపు అడుగు."}},
+{id:"rwh",ico:"🌧️",c:"--c-6",t:{en:"RWH & Watersheds",te:"వర్షపు నీటి సంరక్షణ"},who:{en:"Catch the Rain · WDC 2.0",te:"సాంప్రదాయ జల జ్ఞానం"},
+ claim:{en:"Decentralized water harvesting buffers droughts and raises local dug-well water tables.",te:"వికేంద్రీకృత వర్షపు నీటి నిల్వ కరువును తట్టుకుని బావులలో నీటి మట్టాన్ని పెంచుతుంది."},
+ ev:{en:"<b>Heritage:</b> Khadin/Johad (RJ), Zing (Ladakh), Kul (HP), Ahar-Pyne (BR), Zabo (NL), Bamboo Drip (ML).",te:"<b>వారసత్వం:</b> ఖాదిన్, జోహడ్ (RJ), జింగ్, కుల్, ఆహార్–పైన్, జాబో, వెదురు డ్రిప్ (మేఘాలయ)."},
+ prob:{en:"<b>Scale:</b> Mission Amrit Sarovar & TN mandatory urban rooftop RWH revive local storage.",te:"<b>విస్తరణ:</b> అమృత్ సరోవర్ & పట్టణ రూఫ్‌టాప్ RWH నిబంధనలు స్థానిక నిల్వను పెంచుతున్నాయి."}}
+];
+
+const DAM_ROWS=[
+[{en:"Damodar Valley Corp. (DVC, 1948)",te:"దామోదర్ వ్యాలీ (1948)"},{en:"Damodar &amp; Barakar",te:"దామోదర్ &amp; బరాకర్"},{en:"Jharkhand &amp; West Bengal",te:"జార్ఖండ్ &amp; పశ్చిమ బెంగాల్"},{en:"<b>India's 1st multipurpose project</b> (TVA model); Tilaiya, Konar, Maithon &amp; Panchet dams",te:"<b>భారతదేశపు తొలి బహుళార్థసాధక ప్రాజెక్టు</b> (TVA నమూనా); తిలైయా, కోనార్, మైథాన్ &amp; పంచెట్ ఆనకట్టలు"}],
+[{en:"Bhakra–Nangal Project",te:"భాక్రా–నంగల్"},{en:"Sutlej River",te:"సట్లెజ్"},{en:"HP, Punjab, Haryana, Rajasthan",te:"హిమాచల్, పంజాబ్, హర్యానా, RJ"},{en:"Highest gravity dam (~226m); <b>Govind Sagar</b> reservoir; 'Temple of Modern India'",te:"అత్యంత ఎత్తైన గ్రావిటీ డ్యామ్ (~226 మీ.); <b>గోవింద్ సాగర్</b> జలాశయం; 'ఆధునిక భారత దేవాలయం'"}],
+[{en:"Tehri Dam",te:"తెహ్రీ డ్యామ్"},{en:"Bhagirathi (Ganga)",te:"భాగీరథి"},{en:"Uttarakhand, UP &amp; Delhi",te:"ఉత్తరాఖండ్, UP, ఢిల్లీ"},{en:"<b>India's highest dam (~260.5 m)</b> rockfill structure in Seismic Zone IV–V",te:"<b>భారతదేశపు అత్యంత ఎత్తైన ఆనకట్ట (~260.5 మీ.)</b> — భూకంప జోన్ IV–V లో రాక్‌ఫిల్ నిర్మాణం"}],
+[{en:"Hirakud Dam",te:"హీరాకుడ్ డ్యామ్"},{en:"Mahanadi",te:"మహానది"},{en:"Odisha",te:"ఒడిశా"},{en:"<b>World's longest earthen/composite dam</b> (~4.8 km main dam / ~25.8 km total)",te:"<b>ప్రపంచంలో అత్యంత పొడవైన మట్టి/మిశ్రమ ఆనకట్ట</b> (~4.8 కి.మీ ప్రధాన / ~25.8 కి.మీ మొత్తం)"}],
+[{en:"Indira Gandhi Canal",te:"ఇందిరాగాంధీ కాలువ"},{en:"Sutlej–Beas (Harike)",te:"సట్లెజ్–బియాస్"},{en:"Punjab &amp; NW Rajasthan",te:"పంజాబ్ &amp; పశ్చిమ రాజస్థాన్"},{en:"Longest irrigation canal system (~649 km); greens arid Thar districts",te:"అత్యంత పొడవైన నీటిపారుదల కాలువ (~649 కి.మీ); శుష్క థార్ జిల్లాలను సస్యశ్యామలం చేస్తుంది"}],
+[{en:"Sardar Sarovar Project",te:"సర్దార్ సరోవర్"},{en:"Narmada",te:"నర్మదా"},{en:"Gujarat, MP, Maharashtra, RJ",te:"గుజరాత్, MP, MH, రాజస్థాన్"},{en:"Lifeline to Saurashtra/Kutch; focal point of Narmada Bachao environmental debates",te:"సౌరాష్ట్ర/కచ్ జీవనాడి; నర్మదా బచావో పర్యావరణ చర్చలకు కేంద్రబిందువు"}],
+[{en:"Nagarjuna Sagar",te:"నాగార్జున సాగర్"},{en:"Krishna River",te:"కృష్ణా నది"},{en:"Telangana &amp; Andhra Pradesh",te:"తెలంగాణ &amp; ఆంధ్రప్రదేశ్"},{en:"One of the world's largest masonry dams powering Guntur–Nalgonda rice bowls",te:"గుంటూరు–నల్గొండ వరి ధాన్యాగారాలకు నీరందించే ప్రపంచంలోని అతిపెద్ద రాతి ఆనకట్టలలో ఒకటి"}],
+[{en:"Polavaram &amp; Kaleshwaram",te:"పోలవరం &amp; కాళేశ్వరం"},{en:"Godavari River",te:"గోదావరి నది"},{en:"Andhra Pradesh &amp; Telangana",te:"ఆంధ్రప్రదేశ్ &amp; తెలంగాణ"},{en:"Polavaram = declared <b>National Project</b>; Kaleshwaram = multi-stage Lift Irrigation",te:"పోలవరం = ప్రకటిత <b>జాతీయ ప్రాజెక్టు</b>; కాళేశ్వరం = బహుళ-దశల ఎత్తిపోతల పథకం"}]
+];
+
+const PLAN_FLOW=[
+{c:"var(--c-1)",t:{en:"1. Catch & Harvest",te:"1. వర్షపు నీటి నిల్వ"},p:{en:"Capture monsoon runoff via rooftops, Khadins, Johads & Amrit Sarovars.",te:"రూఫ్‌టాప్ RWH, చెరువులు & అమృత్ సరోవర్లలో వర్షపు నీటిని నిల్వ చేయడం."},k:{en:"Storage",te:"నిల్వ"}},
+{c:"var(--c-2)",t:{en:"2. Ridge-to-Valley Recharge",te:"2. భూగర్భజల రీఛార్జ్"},p:{en:"Treat watersheds (WDC 2.0) & recharge Atal Bhujal community aquifers.",te:"వాటర్‌షెడ్ చెక్-డ్యామ్లతో అటల్ భూజల్ ఆక్విఫర్లను నింపడం."},k:{en:"Aquifer",te:"ఆక్విఫర్"}},
+{c:"var(--c-8)",t:{en:"3. CADWM Last-Mile",te:"3. చివరి పొలానికి నీరు"},p:{en:"Line canals, build warabandi field channels & empower WUAs to close IPC–IPU gap.",te:"కాలువల లైనింగ్ & వారాబంది ద్వారా ఆయకట్టు అంతరాన్ని తగ్గించడం."},k:{en:"Conveyance",te:"సరఫరా"}},
+{c:"var(--c-3)",t:{en:"4. Drip / Sprinkler + DSR",te:"4. సూక్ష్మ సాగు & DSR"},p:{en:"Expand PMKSY-PDMC (~90% drip efficiency), DSR paddy (-30% water) & millets.",te:"డ్రిప్, స్ప్రింక్లర్ & DSR వరితో తక్కువ నీటిలో అధిక దిగుబడి సాధించడం."},k:{en:"Efficiency",te:"సామర్థ్యం"}},
+{c:"var(--c-5)",t:{en:"5. PM-KUSUM & Basin Peace",te:"5. సోలార్ & నదీ సమన్వయం"},p:{en:"Use solar feeders, treated urban reuse & NWP/Art. 262 cooperative basin boards.",te:"సోలార్ పంపులు, జల పునర్వినియోగం & బేసిన్ సహకార బోర్డులు."},k:{en:"Sustainability",te:"సుస్థిరత"}}
+];
+
+const PROPS=[
+{w:"IPC vs IPU (CADWM)",t:"సృష్టించిన vs వినియోగించిన ఆయకట్టు",c:"--c-1",m:{en:"IPC (Irrigation Potential Created) is total area a dam/canal can irrigate; IPU (Utilised) is acreage actually irrigated after field-channel losses.",te:"డ్యామ్/కాలువ సామర్థ్యం IPC; వాస్తవంగా పొలానికి అందిన నీటి విస్తీర్ణం IPU. ఈ అంతరాన్ని CADWM తగ్గిస్తుంది."}},
+{w:"Perennial vs Inundation Canal",t:"శాశ్వత vs వరద కాలువ",c:"--c-2",m:{en:"Perennial canals have headworks/barrages supplying water year-round; Inundation canals only flow during peak river floods.",te:"శాశ్వత కాలువలకు బ్యారేజీ ద్వారా ఏడాదంతా నీరు వస్తుంది; వరద కాలువలకు వరద ఉన్నప్పుడే నీరు పారుతుంది."}},
+{w:"Drip vs Sprinkler Irrigation",t:"డ్రిప్ vs స్ప్రింక్లర్ పద్ధతి",c:"--c-4",m:{en:"Drip delivers drops at the root zone (highest WUE ~90%, best for orchards/cotton); Sprinkler sprays overhead like rain (best for sandy slopes/millets).",te:"డ్రిప్ వేర్ల వద్దకు నీరు ఇస్తుంది (~90% సామర్థ్యం); స్ప్రింక్లర్ వర్షంలా చిలకరిస్తుంది (రాజస్థాన్ ఇసుక భూములకు ఉత్తమం)."}},
+{w:"Confined vs Unconfined Aquifer",t:"కన్ఫైన్డ్ vs అన్‌కన్ఫైన్డ్ ఆక్విఫర్",c:"--c-3",m:{en:"Unconfined aquifers sit beneath permeable soil with a fluctuating water table; Confined aquifers lie trapped under pressure between rock/clay beds.",te:"పైభాగంలో నీరు స్వేచ్ఛగా కదిలేది అన్‌కన్ఫైన్డ్; కఠిన శిలా పొరల మధ్య పీడనంతో బంధించబడింది కన్ఫైన్డ్ ఆక్విఫర్."}},
+{w:"Entry 17 vs Entry 56 / Art. 262",t:"ఎంట్రీ 17 vs ఎంట్రీ 56 & ఆర్టికల్ 262",c:"--c-5",m:{en:"Water supply/irrigation belongs to State List (Entry 17); Inter-state rivers come under Union List (Entry 56) & Tribunal adjudication (Art. 262).",te:"సాధారణ నీటిపారుదల రాష్ట్ర జాబితా (17); అంతర్-రాష్ట్ర నదీ వివాదాల ట్రైబ్యునళ్ళు కేంద్రం పరిధిలోకి (56 / ఆర్టికల్ 262) వస్తాయి."}},
+{w:"Basin IWRM vs Virtual Water",t:"బేసిన్ IWRM vs వర్చువల్ వాటర్",c:"--c-8",m:{en:"IWRM plans water across whole river basins rather than state lines; Virtual Water tracks hidden water embedded in water-heavy crops exported from dry states.",te:"IWRM మొత్తం నదీ పరీవాహక నిర్వహణ; వర్చువల్ వాటర్ అంటే కరువు ప్రాంతాల పంటలలో దాగి ఉన్న నీటి ఎగుమతి లెక్క."}}
+];
+
+const GW_ROWS=[
+[{en:"Safe Category",te:"సురక్షిత వర్గం"},{en:"Stage of Extraction &le; 70%",te:"వెలికితీత &le; 70%"},{en:"<b>4,951 Units (73.39%)</b>",te:"4,951 యూనిట్లు (73.39%)"},{en:"Mostly Eastern, Central &amp; NE alluvial/humid river basins",te:"ప్రధానంగా తూర్పు, మధ్య &amp; ఈశాన్య ఒండ్రు/తేమ నదీ బేసిన్లు"}],
+[{en:"Semi-Critical",te:"సెమీ-క్రిటికల్"},{en:"&gt; 70% to &le; 90% Extraction",te:"&gt; 70% – 90%"},{en:"<b>711 Units (10.54%)</b>",te:"711 యూనిట్లు (10.54%)"},{en:"Early warning blocks; target for WDC 2.0 check-dams &amp; PDMC drip shift",te:"ముందస్తు హెచ్చరిక బ్లాకులు; WDC 2.0 చెక్-డ్యామ్‌లు &amp; PDMC డ్రిప్ మార్పుకు లక్ష్యం"}],
+[{en:"Critical",te:"క్రిటికల్"},{en:"&gt; 90% to &le; 100% Extraction",te:"&gt; 90% – 100%"},{en:"<b>206 Units (3.05%)</b>",te:"206 యూనిట్లు (3.05%)"},{en:"Near-exhaustion; requires strict aquifer budgeting &amp; cropping shift",te:"దాదాపు క్షీణత దశ; కఠిన భూగర్భజల బడ్జెటింగ్ &amp; పంట మార్పిడి అవసరం"}],
+[{en:"Over-Exploited ('Dark')",te:"అత్యధిక వినియోగం"},{en:"<b>Extraction &gt; 100% Recharge</b>",te:"రీఛార్జ్ కంటే వాడకం ఎక్కువ (&gt;100%)"},{en:"<b>751 Units (11.13%)</b>",te:"751 యూనిట్లు (11.13%)"},{en:"Concentrated in <b>Punjab, Haryana, Rajasthan, Delhi, TN, KA, TS &amp; GJ</b> (Atal Bhujal focus)",te:"<b>పంజాబ్, హర్యానా, రాజస్థాన్, ఢిల్లీ, TN, KA, TS &amp; GJ</b> లలో కేంద్రీకృతం (అటల్ భూజల్ దృష్టి)"}],
+[{en:"Saline Units",te:"లవణీయ యూనిట్లు"},{en:"Brackish Phreatic Aquifers",te:"ఉప్పు నీటి ఆక్విఫర్లు"},{en:"<b>127 Units (1.88%)</b>",te:"127 యూనిట్లు (1.88%)"},{en:"Coastal ingress &amp; arid western Rajasthan/Haryana salinity belts",te:"తీరప్రాంత ఉప్పునీటి చొరబాటు &amp; పశ్చిమ రాజస్థాన్/హర్యానా లవణీయత ప్రాంతాలు"}]
+];
+
+const POLICY_ROWS=[
+[{en:"Cauvery Water Tribunal &amp; CWMA",te:"కావేరి ట్రైబ్యునల్ &amp; CWMA"},{en:"Cauvery (ISRWD 1956)",te:"కావేరి నది"},{en:"Karnataka, Tamil Nadu, Kerala, Puducherry",te:"KA, TN, KL, పుదుచ్చేరి"},{en:"2007 Award modified by SC (2018); created permanent <b>CWMA</b> authority",te:"2007 తీర్పును సుప్రీంకోర్టు (2018) సవరించింది; శాశ్వత <b>CWMA</b> సంస్థను ఏర్పాటు చేసింది"}],
+[{en:"Krishna &amp; Godavari Tribunals",te:"కృష్ణా &amp; గోదావరి ట్రైబ్యునళ్ళు"},{en:"Krishna &amp; Godavari",te:"కృష్ణా &amp; గోదావరి"},{en:"MH, KA, AP, TS (+ MP/OD Godavari)",te:"MH, KA, AP, TS"},{en:"KWDT-I (Bachawat 1976) &amp; KWDT-II (Telangana apportionment); Godavari 1980 award",te:"KWDT-I (బచావత్ 1976) &amp; KWDT-II (తెలంగాణ వాటా పంపిణీ); గోదావరి 1980 తీర్పు"}],
+[{en:"Mahanadi &amp; Narmada Tribunals",te:"మహానది &amp; నర్మదా"},{en:"Mahanadi / Narmada",te:"మహానది / నర్మదా"},{en:"OD–CG (Mahanadi) · MP–GJ–MH–RJ (Narmada)",te:"ఒడిశా–ఛత్తీస్‌గఢ్ · MP–GJ–MH–RJ"},{en:"Mahanadi (2018) over upstream barrages; Narmada (1979) enabled Sardar Sarovar",te:"ఎగువ బ్యారేజీలపై మహానది (2018); సర్దార్ సరోవర్‌కు మార్గం వేసిన నర్మదా (1979) తీర్పు"}],
+[{en:"Ken–Betwa Link Project (KBLP)",te:"కేన్–బెత్వా నదుల అనుసంధానం"},{en:"Ken → Betwa (Yamuna)",te:"కేన్ → బెత్వా"},{en:"Madhya Pradesh &amp; Uttar Pradesh",te:"MP &amp; UP (బుందేల్‌ఖండ్)"},{en:"<b>India's 1st active interstate link</b> under NWDA's 30-link National Perspective Plan",te:"NWDA 30-అనుసంధానాల జాతీయ ప్రణాళిక కింద <b>భారతదేశపు తొలి క్రియాశీల అంతర్రాష్ట్ర నదీ అనుసంధానం</b>"}],
+[{en:"Atal Bhujal, JJM &amp; NWP 2012",te:"అటల్ భూజల్, JJM &amp; NWP 2012"},{en:"Ministry of Jal Shakti",te:"జల్ శక్తి మంత్రిత్వ శాఖ"},{en:"Atal Jal: 7 States (GJ, HR, KA, MP, MH, RJ, UP)",te:"7 రాష్ట్రాలు + గ్రామీణ హర్ ఘర్ జల్"},{en:"Community groundwater budgets (₹6,000 Cr), rural tap water &amp; NWP 2012 Water Framework Law",te:"కమ్యూనిటీ భూగర్భజల బడ్జెట్లు (₹6,000 కోట్లు), గ్రామీణ కుళాయి నీరు &amp; NWP 2012 జల చట్టం"}]
+];
+
+/* ═════════ QUIZ (18 — BALANCED KEYS A/B/C/D: 5/4/5/4) ═════════ */
+const QUIZ=[
+{q:{en:"Which irrigation source supplies the LARGEST share (~63%) of India's Net Irrigated Area (~77–78 Mha)?",te:"భారతదేశ నికర సాగునీటి విస్తీర్ణంలో (~77–78 Mha) అత్యధిక వాటా (~63%) అందిస్తున్న వనరు ఏది?"},o:[{en:"Wells and Tube-wells (Groundwater)",te:"బావులు & బోరుబావులు (భూగర్భజలం)"},{en:"River Canals",te:"నదీ కాలువలు"},{en:"Peninsular Tanks",te:"చెరువులు"},{en:"Sprinkler Systems alone",te:"కేవలం స్ప్రింక్లర్‌లు"}],a:0,e:{en:"Per MoA Land Use Statistics, Wells & Tube-wells irrigate ~63% of India's NIA, followed by Canals (~21–23%), Other Sources (~10–11%), and Tanks (~3%).",te:"నికర సాగునీటిలో బావులు & బోరుబావులు ~63%, కాలువలు ~21–23% & చెరువులు ~3% వాటా కలిగి ఉన్నాయి."}},
+{q:{en:"Contrast India's #1 state in ABSOLUTE Net Irrigated Area with the #1 state in PERCENTAGE of Net Sown Area irrigated:",te:"మొత్తం సాగునీటి విస్తీర్ణంలో #1 రాష్ట్రం మరియు నికర సాగు భూమి శాతంలో #1 రాష్ట్రం జత ఏది?"},o:[{en:"Kerala & Assam",te:"కేరళ & అస్సాం"},{en:"Bihar & Odisha",te:"బీహార్ & ఒడిశా"},{en:"Uttar Pradesh (#1 absolute area) & Punjab (~98%+ of NSA irrigated)",te:"ఉత్తరప్రదేశ్ (మొత్తం విస్తీర్ణం #1) & పంజాబ్ (శాతంలో ~98%+ #1)"},{en:"Rajasthan & Jharkhand",te:"రాజస్థాన్ & జార్ఖండ్"}],a:2,e:{en:"Uttar Pradesh has the largest absolute irrigated area (~tube-wells + canals), while Punjab (~98%+) leads in proportion of cropped land irrigated.",te:"మొత్తం విస్తీర్ణంలో ఉత్తరప్రదేశ్ ప్రథమం కాగా, సాగు భూమి శాతంలో పంజాబ్ (~98%+) అగ్రగామి."}},
+{q:{en:"Why is Tank Irrigation (~3% nationally) heavily concentrated in Andhra Pradesh, Tamil Nadu and Telangana?",te:"చెరువుల నీటిపారుదల ఆంధ్రప్రదేశ్, తమిళనాడు మరియు తెలంగాణ వంటి దక్షిణ రాష్ట్రాలలో ఎక్కువగా ఎందుకు ఉంది?"},o:[{en:"Because perennial snow-fed glaciers flow there",te:"అక్కడ హిమనదీయ ప్రవాహాలు ఉండటం వల్ల"},{en:"Impervious Peninsular hard-rock granite/gneiss makes digging deep canals/wells costly while natural depressions store monsoon runoff",te:"కఠిన శిలా పీఠభూమిలో కాలువలు/బావులు కష్టం కనుక వర్షపు నీటిని సహజ లోయల్లో నిల్వ చేయడం సులభం"},{en:"Because rainfall is zero all year",te:"వర్షపాతం అస్సలు లేకపోవడం వల్ల"},{en:"Due to permafrost soil",te:"మంచు నేలల వల్ల"}],a:1,e:{en:"Crystalline hard rocks hinder canal excavation and deep drilling, making tank bunds vital (AP = largest tank area; TN = highest tank density).",te:"కఠిన గ్రానైట్ శిలల వల్ల దక్షిణ భారతదేశంలో చెరువుల సాగు అభివృద్ధి చెందింది (AP విస్తీర్ణం #1, TN సాంద్రత #1)."}},
+{q:{en:"Which combination accurately describes Drip vs Sprinkler micro-irrigation under PMKSY–Per Drop More Crop (PDMC)?",te:"PMKSY–PDMC కింద డ్రిప్ & స్ప్రింక్లర్ సూక్ష్మ నీటిపారుదలకు సంబంధించిన సరైన వాక్యం ఏది?"},o:[{en:"Drip floods paddies; Sprinkler is banned",te:"డ్రిప్ వరికి వాడతారు"},{en:"Both waste 80% water via evaporation",te:"రెండూ 80% నీటిని వృథా చేస్తాయి"},{en:"Sprinkler works only inside Himalayas",te:"స్ప్రింక్లర్ కేవలం హిమాలయాలలోనే"},{en:"Drip reaches ~90% efficiency at root zones (MH/KA/AP); Sprinkler suits undulating arid fields (Rajasthan #1); PDMC crossed 95.58+ lakh ha",te:"డ్రిప్ (~90% సామర్థ్యం — మహారాష్ట్ర/కర్ణాటక/AP) వేర్ల వద్దకు నీరు ఇస్తుంది; స్ప్రింక్లర్ ఎగుడుదిగుడు భూములకు (రాజస్థాన్ #1); PDMC 95.58+ లక్షల హెక్టార్లకు చేరింది"}],a:3,e:{en:"Economic Survey 2024–25 reports 95.58 lakh ha covered under PDMC up to Dec 2024 (advancing past 110 lakh ha), saving 40–60% water.",te:"డ్రిప్–స్ప్రింక్లర్లు నీటి ఆవిరి నష్టాన్ని తగ్గిస్తాయి; PDMC కింద 95.58+ లక్షల హెక్టార్లు సూక్ష్మ సాగు కిందకు వచ్చాయి."}},
+{q:{en:"Which project established in 1948 on the Tennessee Valley Authority (TVA) model was India's FIRST multipurpose river valley project?",te:"1948లో అమెరికా టెన్నెస్సీ వ్యాలీ అథారిటీ (TVA) నమూనాలో ఏర్పాటైన భారతదేశపు మొట్టమొదటి బహుళార్థసాధక ప్రాజెక్టు ఏది?"},o:[{en:"Damodar Valley Corporation (DVC — Jharkhand & West Bengal)",te:"దామోదర్ వ్యాలీ కార్పొరేషన్ (DVC — జార్ఖండ్ & పశ్చిమ బెంగాల్)"},{en:"Tehri Dam",te:"తెహ్రీ డ్యామ్"},{en:"Polavaram Project",te:"పోలవరం ప్రాజెక్టు"},{en:"Kaleshwaram Lift",te:"కాళేశ్వరం"}],a:0,e:{en:"DVC (May 1948) built Tilaiya, Konar, Maithon & Panchet dams across the Damodar/Barakar system for flood control, irrigation & power.",te:"1948లో దామోదర్ నదిపై DVC భారతదేశపు తొలి బహుళార్థసాధక ప్రాజెక్టుగా ఏర్పడింది."}},
+{q:{en:"Match India's Highest Dam, World's Longest Earthen Dam, and India's Longest Irrigation Canal accurately:",te:"భారతదేశపు అత్యధిక ఎత్తైన డ్యామ్, ప్రపంచంలోనే పొడవైన మట్టి డ్యామ్ & పొడవైన కాలువ సరైన వరుస క్రమం ఏది?"},o:[{en:"Hirakud — Tehri — Cauvery",te:"హీరాకుడ్ — తెహ్రీ — కావేరి"},{en:"Nagarjuna Sagar — Bhakra — Narmada",te:"నాగార్జున సాగర్ — భాక్రా — నర్మదా"},{en:"Tehri (Bhagirathi, ~260.5 m) — Hirakud (Mahanadi, Odisha) — Indira Gandhi Canal (Harike Barrage → Thar)",te:"తెహ్రీ (భాగీరథి) — హీరాకుడ్ (మహానది, ఒడిశా) — ఇందిరాగాంధీ కాలువ (హరికే బ్యారేజీ)"},{en:"Mettur — Idukki — Tungabhadra",te:"మెట్టూరు — ఇడుక్కి — తుంగభద్ర"}],a:2,e:{en:"Tehri on Bhagirathi (Uttarakhand) is India's highest dam; Hirakud on Mahanadi (Odisha) is the longest earthen dam; Indira Gandhi Canal greens NW Rajasthan.",te:"భాగీరథిపై తెహ్రీ అత్యధిక ఎత్తు, మహానదిపై హీరాకుడ్ పొడవైన మట్టి డ్యామ్, హరికే నుండి ఇందిరాగాంధీ కాలువ వెళుతుంది."}},
+{q:{en:"What core bottleneck was India's Command Area Development & Water Management (CADWM) programme created to solve?",te:"భారతదేశంలో కమాండ్ ఏరియా డెవలప్‌మెంట్ & వాటర్ మేనేజ్‌మెంట్ (CADWM) కార్యక్రమం ఏ సమస్యను పరిష్కరించడానికి ప్రారంభించబడింది?"},o:[{en:"Desalinating ocean seawater",te:"సముద్రపు నీటిని మంచినీరుగా మార్చడం"},{en:"Bridging the lag between Irrigation Potential Created (IPC) at dams and Potential Utilised (IPU) at farms via field channels & WUAs",te:"డ్యామ్‌లో సృష్టించిన ఆయకట్టు (IPC) కు మరియు పొలాల్లో వాస్తవంగా వినియోగించే ఆయకట్టు (IPU) కు మధ్య ఉన్న అంతరాన్ని పూడ్చడం"},{en:"Exporting bottled river water",te:"నీటి ఎగుమతి"},{en:"Stopping monsoon clouds",te:"రుతుపవనాలను ఆపడం"}],a:1,e:{en:"CADWM (1974/2004, now inside PMKSY Har Khet Ko Pani) builds warabandi field channels, land levelling, drains & Water Users' Associations.",te:"డ్యామ్ల నుండి చివరి పొలానికి కాలువలు, వారాబంది & రైతు సంఘాల ద్వారా నీరు అందేలా CADWM పనిచేస్తుంది."}},
+{q:{en:"Match India's traditional rainwater harvesting structures: Rajasthan — Ladakh — Bihar — Meghalaya:",te:"భారతదేశ సాంప్రదాయ వర్షపు నీటి నిల్వ పద్ధతులు: రాజస్థాన్ — లడఖ్ — బీహార్ — మేఘాలయ సరైన జత ఏది?"},o:[{en:"Ahar–Pyne — Bamboo — Khadin — Zing",te:"ఆహార్ — వెదురు — ఖాదిన్ — జింగ్"},{en:"Zing — Khadin — Kul — Surangam",te:"జింగ్ — ఖాదిన్ — కుల్ — సురంగం"},{en:"Kul — Baori — Tank — Drip",te:"కుల్ — బావోరి — చెరువు — డ్రిప్"},{en:"Khadin/Johad (RJ) — Zing (Ladakh) — Ahar–Pyne (Bihar) — Bamboo Drip (Meghalaya)",te:"ఖాదిన్/జోహడ్ (రాజస్థాన్) — జింగ్ (లడఖ్) — ఆహార్–పైన్ (బీహార్) — వెదురు డ్రిప్ (మేఘాలయ)"}],a:3,e:{en:"Khadins/Johads harvest desert rain (RJ), Zings collect glacier melt (Ladakh), Ahar–Pynes serve South Bihar, and Bamboo Drip waters betel in Meghalaya.",te:"జోహడ్/ఖాదిన్ రాజస్థాన్‌లో, జింగ్ లడఖ్‌లో, ఆహార్–పైన్ బీహార్‌లో & వెదురు డ్రిప్ మేఘాలయలో ప్రసిద్ధి."}},
+{q:{en:"In CGWB's 2024 Dynamic Ground Water Resource Assessment, what is India's average Stage of Extraction & Over-Exploited count?",te:"CGWB 2024 జాతీయ భూగర్భజల అంచనా ప్రకారం భారతదేశ సగటు వెలికితీత శాతం & అత్యధిక వినియోగ (Over-Exploited) యూనిట్ల సంఖ్య ఎంత?"},o:[{en:"60.47% extraction stage (245.64 / 406.19 BCM); 751 Over-Exploited units (11.13%) out of 6,746 units",te:"60.47% వెలికితీత (245.64 / 406.19 BCM); మొత్తం 6,746 లో 751 (11.13%) అత్యధిక వినియోగ యూనిట్లు"},{en:"5% extraction; zero over-exploited",te:"5% మాత్రమే; సున్నా యూనిట్లు"},{en:"99% extraction; all units flooded",te:"99% వెలికితీత"},{en:"15% extraction; 10 units",te:"15% వెలికితీత; 10 యూనిట్లు"}],a:0,e:{en:"CGWB 2024 evaluated 6,746 units: 446.90 BCM recharge, 406.19 BCM extractable, 245.64 BCM extraction (60.47%), with 751 units (>100%) in NW/South hotspots.",te:"2024 నివేదిక ప్రకారం 60.47% జాతీయ సగటు కాగా, పంజాబ్, హర్యానా, రాజస్థాన్, TN, KA, TSలలో 751 యూనిట్లు ప్రమాద స్థాయి (>100%) లో ఉన్నాయి."}},
+{q:{en:"What distinguishes a 'Perennial Canal' from an 'Inundation Canal' in Indian agriculture?",te:"భారతదేశంలో 'శాశ్వత కాలువ' (Perennial) మరియు 'వరద కాలువ' (Inundation) మధ్య ప్రధాన తేడా ఏమిటి?"},o:[{en:"Inundation canals use plastic pipes",te:"వరద కాలువలు ప్లాస్టిక్ పైపులు వాడతాయి"},{en:"Perennial canals only carry saline water",te:"శాశ్వత కాలువల్లో ఉప్పునీరు ఉంటుంది"},{en:"Perennial canals have barrage/dam headworks supplying water all year; Inundation canals rely purely on seasonal river flood levels",te:"శాశ్వత కాలువలకు బ్యారేజీ/డ్యామ్ ద్వారా ఏడాదంతా నీరు వస్తుంది; వరద కాలువలు కేవలం నది వరద మట్టంపై ఆధారపడతాయి"},{en:"Both dry up every February",te:"రెండూ ఫిబ్రవరిలో ఎండిపోతాయి"}],a:2,e:{en:"Headworks regulators allow year-round discharge in perennial canals (Ganga/Indira Gandhi), whereas inundation canals only draw water when rivers overflow.",te:"నియంత్రణ ఆనకట్టల వల్ల శాశ్వత కాలువలలో ఏడాదంతా నీరు పారుతుంది; వరద కాలువలు వర్షాకాలంలోనే పనిచేస్తాయి."}},
+{q:{en:"Which Constitutional Article empowers Parliament to adjudicate interstate river disputes & bar ordinary court jurisdiction?",te:"అంతర్-రాష్ట్ర నదీ జల వివాదాల పరిష్కారానికి ట్రైబ్యునళ్ళను ఏర్పాటు చేసి సాధారణ కోర్టుల పరిధిని నిరోధించే రాజ్యాంగ అధికరణ ఏది?"},o:[{en:"Article 356",te:"ఆర్టికల్ 356"},{en:"Article 262 (Operationalized via ISRWD Act, 1956)",te:"ఆర్టికల్ 262 (ISRWD చట్టం 1956 ద్వారా)"},{en:"Article 110",te:"ఆర్టికల్ 110"},{en:"Article 368",te:"ఆర్టికల్ 368"}],a:1,e:{en:"Article 262 + ISRWD Act 1956 govern interstate water tribunals (Cauvery, Krishna, Godavari, Narmada, Mahanadi) balancing Entry 17 (State) & Entry 56 (Union).",te:"ఆర్టికల్ 262 ప్రకారం పార్లమెంటు ISRWD 1956 చట్టం ద్వారా అంతర్-రాష్ట్ర జల ట్రైబ్యునళ్ళను నియమిస్తుంది."}},
+{q:{en:"Which river dispute involves Odisha and Chhattisgarh over upstream barrages like Kalma reducing non-monsoon downstream flows?",te:"వేసవిలో దిగువ ప్రవాహాన్ని తగ్గించే కల్మా బ్యారేజీ వంటి ఎగువ నిర్మాణాలపై ఒడిశా మరియు ఛత్తీస్‌గఢ్ మధ్య నెలకొన్న నదీ వివాదం ఏది?"},o:[{en:"Cauvery Dispute",te:"కావేరి వివాదం"},{en:"Narmada Dispute",te:"నర్మదా వివాదం"},{en:"Sutlej–Yamuna Link",te:"సట్లెజ్–యమునా"},{en:"Mahanadi Water Disputes Tribunal (constituted 2018)",te:"మహానది జల వివాద ట్రైబ్యునల్ (2018)"}],a:3,e:{en:"The Mahanadi Tribunal (2018) adjudicates sharing between upstream Chhattisgarh and downstream Odisha (Hirakud & delta).",te:"ఛత్తీస్‌గఢ్ ఎగువ బ్యారేజీలు మరియు ఒడిశా హీరాకుడ్ ప్రయోజనాల మధ్య 2018లో మహానది ట్రైబ్యునల్ ఏర్పడింది."}},
+{q:{en:"Which project is India's FIRST active interstate river interlinking project under the National Perspective Plan (NWDA)?",te:"జాతీయ నదుల అనుసంధాన ప్రణాళిక (NPP) కింద భారతదేశంలో అమలవుతున్న మొట్టమొదటి అంతర్-రాష్ట్ర ప్రాజెక్టు ఏది?"},o:[{en:"Ken–Betwa Link Project (KBLP — Madhya Pradesh to Uttar Pradesh for Bundelkhand)",te:"కేన్–బెత్వా లింక్ ప్రాజెక్టు (మధ్యప్రదేశ్ నుండి ఉత్తరప్రదేశ్ బుందేల్‌ఖండ్‌కు)"},{en:"Ganga–Cauvery 1972 draft canal",te:"గంగా–కావేరి 1972 ముసాయిదా"},{en:"Indus–Brahmaputra tunnel",te:"సింధు–బ్రహ్మపుత్ర సొరంగం"},{en:"Luni–Periyar canal",te:"లూనీ–పెరియార్"}],a:0,e:{en:"Ken–Betwa transfers surplus Ken water (MP) to water-deficit Betwa (UP) under a tripartite MoU to relieve drought-prone Bundelkhand.",te:"మధ్యప్రదేశ్ కేన్ నది మిగులు నీటిని ఉత్తరప్రదేశ్ బెత్వా నదికి తరలించే కేన్–బెత్వా దేశపు తొలి అనుసంధాన ప్రాజెక్టు."}},
+{q:{en:"Which 7 water-stressed Indian states are targeted under the World Bank-assisted Atal Bhujal Yojana (Atal Jal)?",te:"ప్రపంచ బ్యాంకు సహాయంతో అమలవుతున్న అటల్ భూజల్ యోజన (అటల్ జల్) ఏ 7 నీటి కొరత రాష్ట్రాలలో అమలులో ఉంది?"},o:[{en:"Kerala, Assam, Sikkim, Goa, Bihar, Odisha, WB",te:"కేరళ, అస్సాం, సిక్కిం, గోవా, బీహార్, ఒడిశా, WB"},{en:"Ladakh, J&K, HP, Manipur, Mizoram, Tripura, Nagaland",te:"లడఖ్ & ఈశాన్య రాష్ట్రాలు"},{en:"Gujarat, Haryana, Karnataka, Madhya Pradesh, Maharashtra, Rajasthan & Uttar Pradesh",te:"గుజరాత్, హర్యానా, కర్ణాటక, మధ్యప్రదేశ్, మహారాష్ట్ర, రాజస్థాన్ & ఉత్తరప్రదేశ్"},{en:"Punjab & Tamil Nadu only",te:"పంజాబ్ & తమిళనాడు మాత్రమే"}],a:2,e:{en:"Atal Jal (₹6,000 Cr) empowers gram panchayat water budgets in GJ, HR, KA, MP, MH, RJ & UP.",te:"గుజరాత్, హర్యానా, కర్ణాటక, MP, మహారాష్ట్ర, రాజస్థాన్ & UP రాష్ట్రాలలో గ్రామ పంచాయతీల ద్వారా భూగర్భజల నిర్వహణ జరుగుతుంది."}},
+{q:{en:"What core hierarchy does India's National Water Policy (2012) establish before treating extra water allocation as an economic good?",te:"భారత జాతీయ జల విధానం (2012) ప్రకారం నీటి కేటాయింపులో అత్యున్నత ప్రాధాన్యత దేనికి ఇవ్వాలి?"},o:[{en:"Golf courses & luxury bottling first",te:"గోల్ఫ్ మైదానాలు"},{en:"Safe drinking water, sanitation & minimum ecological river needs come first; remaining allocation priced scientifically",te:"సురక్షిత తాగునీరు, పారిశుద్ధ్యం & పర్యావరణ నదీ ప్రవాహాలకు తొలి ప్రాధాన్యత; మిగిలిన దానికి శాస్త్రీయ ధర"},{en:"Unmetered free industrial extraction",te:"పరిశ్రమలకు ఉచిత నీరు"},{en:"Abolishing all drinking water priority",te:"తాగునీటి ప్రాధాన్యత రద్దు"}],a:1,e:{en:"NWP 2012 calls for a National Water Framework Law, safeguarding drinking & ecosystem needs before volumetric pricing and treated wastewater reuse.",te:"తాగునీరు & నదీ పర్యావరణ అవసరాలు తీరిన తర్వాతే నీటిని ఆర్థిక వనరుగా పరిగణించి వృథాను తగ్గించాలని NWP 2012 చెబుతుంది."}},
+{q:{en:"What is meant by 'Virtual Water Export' in India's irrigation debate, and how do DSR + PM-KUSUM help solve it?",te:"నీటిపారుదల చర్చలో 'వర్చువల్ వాటర్ ఎగుమతి' అంటే ఏమిటి? DSR & PM-KUSUM దీనికి ఎలా సహాయపడతాయి?"},o:[{en:"Shipping glacier icebergs abroad",te:"మంచు కొండలను ఎగుమతి చేయడం"},{en:"Cloud seeding via satellites",te:"శాటిలైట్ మేఘమథనం"},{en:"Selling irrigation software apps",te:"సాఫ్ట్‌వేర్ అమ్మకం"},{en:"Exporting water-intensive crops (paddy/sugar) from dry NW/Marathwada basins; cured by DSR (-30% paddy water), millets & solar feeders allowing surplus power sale",te:"నీటి కొరత గల పంజాబ్/మరాఠ్వాడాలో వరి–చెరకు పండించి పంటల రూపంలో నీటిని బయటకు పంపడం; DSR (-30% నీరు), చిరుధాన్యాలు & PM-KUSUM సోలార్ దీన్ని తగ్గిస్తాయి"}],a:3,e:{en:"Moving rice toward water-surplus eastern states, scaling DSR & drip, and buying solar surplus via PM-KUSUM curtails groundwater mining.",te:"DSR వరి, శ్రీ అన్న చిరుధాన్యాలు & PM-KUSUM సోలార్ పంపులు భూగర్భజల దోపిడీని అరికడతాయి."}},
+{q:{en:"Which pairing accurately matches an Indian river project with its river and beneficiary state?",te:"భారత నదీ ప్రాజెక్టు — నది — ప్రయోజనం పొందే రాష్ట్రం జతలలో 100% సరైనది ఏది?"},o:[{en:"Polavaram (Godavari — AP) · Sardar Sarovar (Narmada — GJ/MP/MH/RJ) · Nagarjuna Sagar (Krishna — TS/AP)",te:"పోలవరం (గోదావరి — AP) · సర్దార్ సరోవర్ (నర్మదా — గుజరాత్) · నాగార్జున సాగర్ (కృష్ణా — TS/AP)"},{en:"Bhakra (Cauvery — Kerala)",te:"భాక్రా (కావేరి — కేరళ)"},{en:"Hirakud (Sutlej — Goa)",te:"హీరాకుడ్ (సట్లెజ్ — గోవా)"},{en:"Tehri (Krishna — Tamil Nadu)",te:"తెహ్రీ (కృష్ణా — తమిళనాడు)"}],a:0,e:{en:"Polavaram spans Godavari (AP), Sardar Sarovar dams Narmada (GJ/MP/MH/RJ), and Nagarjuna Sagar harnesses Krishna (TS/AP).",te:"గోదావరిపై పోలవరం (AP), నర్మదాపై సర్దార్ సరోవర్ & కృష్ణాపై నాగార్జున సాగర్ (TS/AP) ఉన్నాయి."}},
+{q:{en:"How does a 'Watershed Ridge-to-Valley' treatment differ from building a single mega-dam?",te:"ఒక పెద్ద ఆనకట్ట కట్టడానికీ 'వాటర్‌షెడ్ రిడ్జ్-టు-వ్యాలీ' పద్ధతికీ మధ్య ప్రధాన తేడా ఏమిటి?"},o:[{en:"Watershed forbids planting trees",te:"వాటర్‌షెడ్‌లో చెట్లు నాటకూడదు"},{en:"Mega-dams use zero concrete",te:"పెద్ద డ్యామ్లలో కాంక్రీటు ఉండదు"},{en:"Ridge-to-Valley captures rain in situ from hilltops down to valleys via contour bunds, trenches & check dams, directly boosting local dryland moisture & well recharge",te:"రిడ్జ్-టు-వ్యాలీ కొండ పైనుండి లోయ వరకు కందకాలు & చెక్-డ్యామ్లతో వర్షపు నీటిని అక్కడే ఇంకింపజేసి స్థానిక బావులు & మెట్ట భూములకు జీవం పోస్తుంది"},{en:"Watershed works only in deserts",te:"ఎడారులలో మాత్రమే పనిచేస్తుంది"}],a:2,e:{en:"PMKSY–WDC 2.0 treats micro-watersheds sequentially from upper ridges downward, halting soil erosion and recharging rural dug wells.",te:"కొండ వాలు నుండి లోయ వరకు వర్షపు నీటిని నిలువరించి మట్టి కోతను ఆపడం రిడ్జ్-టు-వ్యాలీ వాటర్‌షెడ్ ప్రత్యేకత."}}
+];
+
+/* ═════════ FLASHCARDS (18) ═════════ */
+const FC=[
+{f:{en:"Rank India's 4 irrigation sources by % of Net Irrigated Area (~77–78 Mha).",te:"భారతదేశ నికర సాగునీటిలో 4 ప్రధాన వనరుల వాటా క్రమం?"},b:{en:"Wells & Tube-wells (~63%) > Canals (~21–23%) > Other Sources (~10–11%) > Tanks (~3%). NIA covers ~55% of Net Sown Area.",te:"బావులు & బోర్లు (~63%) > కాలువలు (~21–23%) > ఇతర (~10–11%) > చెరువులు (~3%)."}},
+{f:{en:"State #1 in Total Irrigated Area vs #1 in % of Net Sown Area irrigated?",te:"మొత్తం సాగునీటి విస్తీర్ణంలో #1 & సాగు భూమి శాతంలో #1 రాష్ట్రాలు?"},b:{en:"Uttar Pradesh = #1 total Net & Gross Irrigated Area; Punjab (~98%+) & Haryana (~90%+) lead in percentage irrigated.",te:"మొత్తం విస్తీర్ణంలో ఉత్తరప్రదేశ్ (#1); శాతంలో పంజాబ్ (~98%+) ప్రథమం."}},
+{f:{en:"Perennial vs Inundation Canals & why unlined canals cause salinity?",te:"శాశ్వత vs వరద కాలువలు & లైనింగ్ లేని కాలువల వల్ల చౌడు ఎందుకు వస్తుంది?"},b:{en:"Perennial = barrage-fed year-round; Inundation = flood-only. Unlined seepage raises water table, bringing dissolved salts up (reh/usar).",te:"శాశ్వత=ఏడాదంతా నీరు; వరద=వరదలప్పుడే. సీపేజీ వల్ల భూగర్భజలం పైకి వచ్చి లవణీయత (రెహ్/ఉసర్) పెరుగుతుంది."}},
+{f:{en:"Why do Tanks concentrate in AP, Tamil Nadu & Telangana (~3% NIA)?",te:"చెరువుల నీటిపారుదల ఆంధ్రప్రదేశ్, తమిళనాడు, తెలంగాణలో ఎక్కువగా ఎందుకు ఉంది?"},b:{en:"Impermeable hard-rock granite plateau hinders deep canals/wells & forms natural depressions. AP = largest area; TN = highest density (Ery); TS = Mission Kakatiya.",te:"కఠిన శిలా పీఠభూమిలో సహజ లోయలు & వర్షపు నీటి నిల్వ సులభం; AP (#1 విస్తీర్ణం), TN (#1 సాంద్రత)."}},
+{f:{en:"Drip vs Sprinkler Irrigation + PMKSY–PDMC cumulative coverage?",te:"డ్రిప్ vs స్ప్రింక్లర్ తేడా & PMKSY–PDMC విస్తీర్ణం?"},b:{en:"Drip = root trickle (~90% WUE, MH/KA/AP/GJ); Sprinkler = overhead spray (Rajasthan #1). PDMC covered 95.58 lakh ha (FY16–Dec 2024, advancing >110 Lha).",te:"డ్రిప్ వేర్ల వద్ద (~90%, MH/KA/AP); స్ప్రింక్లర్ ఇసుక నేలలకు (రాజస్థాన్ #1); PDMC 95.58+ లక్షల హెక్టార్లు."}},
+{f:{en:"Why is Damodar Valley Corporation (1948) historic in Indian irrigation?",te:"1948 నాటి దామోదర్ వ్యాలీ కార్పొరేషన్ (DVC) ప్రాముఖ్యత ఏమిటి?"},b:{en:"India's 1st multipurpose river valley project (modeled on US TVA) across Jharkhand & West Bengal: Tilaiya, Konar, Maithon & Panchet dams.",te:"అమెరికా TVA నమూనాలో ఏర్పడిన భారత తొలి బహుళార్థసాధక ప్రాజెక్టు (తిలైయా, కోనార్, మైథాన్, పంచెట్)."}},
+{f:{en:"Match River + Specialty: Tehri, Hirakud, Bhakra-Nangal, Idukki, Polavaram.",te:"నది & ప్రత్యేకత జతపరచండి: తెహ్రీ, హీరాకుడ్, భాక్రా, ఇడుక్కి, పోలవరం."},b:{en:"Tehri (Bhagirathi, Highest ~260.5m); Hirakud (Mahanadi, Longest earthen); Bhakra (Sutlej, Gravity/Govind Sagar); Idukki (Periyar Arch); Polavaram (Godavari National Project).",te:"తెహ్రీ (అత్యధిక ఎత్తు), హీరాకుడ్ (పొడవైన మట్టి డ్యామ్), భాక్రా (సట్లెజ్), ఇడుక్కి (ఆర్చ్), పోలవరం (గోదావరి)."}},
+{f:{en:"Explain Indira Gandhi Canal's headworks & geographic impact.",te:"ఇందిరాగాంధీ కాలువ జన్మస్థలం & భౌగోళిక ప్రభావం?"},b:{en:"Originates at Harike Barrage (Sutlej–Beas confluence, Punjab) and runs ~649 km to green arid Thar desert districts (Ganganagar, Bikaner, Jaisalmer) of Rajasthan.",te:"పంజాబ్ హరికే బ్యారేజీ (సట్లెజ్–బియాస్) వద్ద మొదలై రాజస్థాన్ థార్ ఎడారిని సస్యశ్యామలం చేస్తోంది."}},
+{f:{en:"What does CADWM fix using Warabandi & WUAs?",te:"వారాబంది & రైతు సంఘాల ద్వారా CADWM ఏ సమస్యను పరిష్కరిస్తుంది?"},b:{en:"Bridges gap between Irrigation Potential Created (IPC) at dams and Potential Utilised (IPU) at farms via lined field channels, drains & rotational Warabandi.",te:"సృష్టించిన ఆయకట్టు (IPC) కి, వినియోగించిన ఆయకట్టు (IPU) కి మధ్య ఉన్న అంతరాన్ని ఫీల్డ్ కాలువలతో తగ్గిస్తుంది."}},
+{f:{en:"Define Watershed 'Ridge-to-Valley' engineering & 2 Indian success stories.",te:"వాటర్‌షెడ్ 'రిడ్జ్-టు-వ్యాలీ' పద్ధతి & 2 భారతీయ ఉదాహరణలు?"},b:{en:"Treating basins top-down: contour trenches upslope, gully plugs mid-slope, check dams below (PMKSY–WDC 2.0). Models: Ralegan Siddhi & Hiware Bazar (MH), Mission Kakatiya (TS).",te:"కొండ పైనుండి లోయ వరకు కందకాలు, చెక్-డ్యామ్లు నిర్మించడం; ఉదా: రాలెగావ్ సిద్ధి, హివారే బజార్, మిషన్ కాకతీయ."}},
+{f:{en:"Name 6 Indian traditional rainwater harvesting systems by state.",te:"భారతదేశ 6 సాంప్రదాయ వర్షపు నీటి నిల్వ పద్ధతులు & రాష్ట్రాలు?"},b:{en:"Khadins/Johads/Baoris (Rajasthan), Zings (Ladakh), Kuls (Himachal), Ahar–Pynes (Bihar), Zabo (Nagaland), Bamboo Drip (Meghalaya), Surangams (Kerala).",te:"ఖాదిన్/జోహడ్ (RJ), జింగ్స్ (లడఖ్), కుల్స్ (HP), ఆహార్–పైన్ (బీహార్), జాబో (NL), వెదురు డ్రిప్ (ML), సురంగం (KL)."}},
+{f:{en:"Quote CGWB 2024 Dynamic Ground Water key national figures.",te:"CGWB 2024 జాతీయ భూగర్భజల గణాంకాలు తెలపండి."},b:{en:"Recharge = 446.90 BCM, Extractable = 406.19 BCM, Extraction = 245.64 BCM, Stage = 60.47%. Out of 6,746 units: Safe 4,951 (73.39%); Over-Exploited 751 (11.13%).",te:"రీఛార్జ్ 446.90 BCM, వాడకం 245.64 BCM (60.47%); మొత్తం 6,746 లో 751 (11.13%) అత్యధిక వినియోగం."}},
+{f:{en:"Confined vs Unconfined Aquifers — where is groundwater stored?",te:"కన్ఫైన్డ్ vs అన్‌కన్ఫైన్డ్ ఆక్విఫర్ల మధ్య తేడా ఏమిటి?"},b:{en:"Unconfined aquifers sit beneath permeable soil with a free water table; Confined aquifers are trapped under pressure between impermeable rock/clay layers.",te:"పైభాగంలో స్వేచ్ఛా జలతలం ఉన్నవి అన్‌కన్ఫైన్డ్; కఠిన శిలల మధ్య పీడనంతో ఉన్నవి కన్ఫైన్డ్ ఆక్విఫర్లు."}},
+{f:{en:"Constitutional provisions governing Interstate Water Disputes?",te:"అంతర్-రాష్ట్ర నదీ జల వివాదాలను నియంత్రించే రాజ్యాంగ అంశాలు?"},b:{en:"State List Entry 17 (irrigation/water); Union List Entry 56 (inter-state rivers); Article 262 + ISRWD Act 1956 create specialized Tribunals barring SC/High Court jurisdiction.",te:"రాష్ట్ర జాబితా 17, కేంద్ర జాబితా 56, ఆర్టికల్ 262 & ISRWD చట్టం 1956 ద్వారా ట్రైబ్యునళ్ళు ఏర్పడతాయి."}},
+{f:{en:"Match Cauvery (CWMA), Krishna (KWDT) & Mahanadi (2018) disputant states.",te:"కావేరి, కృష్ణా & మహానది వివాదాలలోని రాష్ట్రాలు ఏవి?"},b:{en:"Cauvery: KA, TN, KL, PY (CWMA 2018); Krishna: MH, KA, AP, TS (KWDT-I & II); Mahanadi: Odisha & Chhattisgarh (2018); Narmada: MP, GJ, MH, RJ.",te:"కావేరి (KA, TN, KL, PY); కృష్ణా (MH, KA, AP, TS); మహానది (ఒడిశా–ఛత్తీస్‌గఢ్); నర్మదా (MP, GJ, MH, RJ)."}},
+{f:{en:"Status of River Interlinking: NWDA 30 links & Ken–Betwa (KBLP)?",te:"నదుల అనుసంధానం (NWDA 30 లింకులు) & కేన్–బెత్వా ప్రాజెక్టు?"},b:{en:"National Perspective Plan proposes 14 Himalayan + 16 Peninsular links. Ken–Betwa (Ken MP → Betwa UP for Bundelkhand) is India's 1st active interstate link.",te:"14 హిమాలయ + 16 ద్వీపకల్ప లింకులు; కేన్–బెత్వా (MP–UP బుందేల్‌ఖండ్) తొలి అంతర్-రాష్ట్ర అనుసంధాన ప్రాజెక్టు."}},
+{f:{en:"Atal Bhujal Yojana: funding, focus & which 7 states?",te:"అటల్ భూజల్ యోజన నిధులు, లక్ష్యం & 7 రాష్ట్రాలు ఏవి?"},b:{en:"₹6,000 Cr World Bank-backed community groundwater budgeting scheme in 7 water-stressed states: Gujarat, Haryana, Karnataka, MP, Maharashtra, Rajasthan & UP.",te:"₹6,000 కోట్ల పథకం; గుజరాత్, హర్యానా, కర్ణాటక, MP, మహారాష్ట్ర, రాజస్థాన్ & UP లలో అమలు."}},
+{f:{en:"How do NWP 2012, DSR, PM-KUSUM & Virtual Water reform irrigation?",te:"NWP 2012, DSR, PM-KUSUM & వర్చువల్ వాటర్ సాగును ఎలా మెరుగుపరుస్తాయి?"},b:{en:"NWP 2012 puts drinking & e-flows before economic pricing; DSR saves ~30% rice water; PM-KUSUM solar pumps stop flat-grid overdraw; crop shifts curb virtual water export.",te:"NWP 2012 తాగునీరు–పర్యావరణం తొలి ప్రాధాన్యత; DSR 30% నీటి ఆదా; PM-KUSUM సోలార్ పంపులు భూగర్భజల రక్షణ ఇస్తాయి."}}
+];
+
+/* ═════════ MNEMONICS (15) ═════════ */
+const MN=[
+{t:{en:"4-Source Share Ladder",te:"4 వనరుల వాటా క్రమం"},code:"Wells 63% > Canals 22% > Other 11% > Tanks 3%",p:{en:"NIA ~77–78 Mha (~55% NSA); Rice & Wheat consume >55% of GIA.",te:"బావులు (~63%) > కాలువలు (~22%) > ఇతర (~11%) > చెరువులు (~3%)."}},
+{t:{en:"Area vs % Leaders",te:"విస్తీర్ణం vs శాతం అగ్రగాములు"},code:"UP = #1 Area · Punjab = #1 % (~98%+)",p:{en:"Never confuse absolute hectares (UP) with proportional coverage (PB/HR).",te:"మొత్తం విస్తీర్ణంలో UP, సాగు భూమి శాతంలో పంజాబ్ ప్రథమం."}},
+{t:{en:"Tank Triangle Code",te:"చెరువుల త్రికోణం"},code:"Hard Rock = AP (Area) · TN (Density) · TS (Kakatiya)",p:{en:"Granite/gneiss Peninsular belt harvests seasonal rain in Ery/Cheruvu tanks.",te:"AP విస్తీర్ణంలో, TN సాంద్రతలో, తెలంగాణ మిషన్ కాకతీయతో ముందున్నాయి."}},
+{t:{en:"Micro-Irrigation Split",te:"సూక్ష్మ సాగు విభజన"},code:"Drip = Roots (MH/KA/AP) · Sprinkler = Sand (RJ)",p:{en:"Drip saves ~90% water efficiency; PMKSY–PDMC crossed 95.58+ lakh ha.",te:"డ్రిప్ మహారాష్ట్ర/కర్ణాటక/AP లో; స్ప్రింక్లర్ రాజస్థాన్ లో #1."}},
+{t:{en:"Record Dams Quartet",te:"రికార్డు ఆనకట్టల కోడ్"},code:"DVC '48 First · Tehri High · Hirakud Long · Idukki Arch",p:{en:"Bhakra (Sutlej), Nagarjuna Sagar (Krishna), Polavaram (Godavari National).",te:"DVC 1948 తొలి, తెహ్రీ ఎత్తు, హీరాకుడ్ పొడవు, ఇడుక్కి ఆర్చ్."}},
+{t:{en:"CADWM Bridge Rule",te:"CADWM సూత్రం"},code:"IPC (Dam) → Warabandi & Lining → IPU (Farm)",p:{en:"Launched 1974–75; inside PMKSY Har Khet Ko Pani to cure tail-end dryness.",te:"డ్యామ్ ఆయకట్టు (IPC) ని పొలం ఆయకట్టు (IPU) గా మార్చేది CADWM."}},
+{t:{en:"Watershed Flow Code",te:"వాటర్‌షెడ్ క్రమం"},code:"Ridge Trenches → Gully Plugs → Valley Check-Dams",p:{en:"Halts erosion & lifts dug-well water tables under PMKSY–WDC 2.0.",te:"కొండ పైనుండి లోయ వరకు నీటిని ఆపి భూగర్భజలాన్ని పెంచే పద్ధతి."}},
+{t:{en:"Traditional RWH Map",te:"సాంప్రదాయ వర్షపు నీటి మ్యాప్"},code:"Johad RJ · Zing LK · Kul HP · Ahar BR · Bamboo ML",p:{en:"Tamil Nadu became 1st state to mandate rooftop RWH on urban buildings.",te:"జోహడ్ RJ, జింగ్ లడఖ్, కుల్ HP, ఆహార్ బీహార్, వెదురు డ్రిప్ మేఘాలయ."}},
+{t:{en:"CGWB 2024 Snapshot",te:"CGWB 2024 గణాంకాలు"},code:"446.9 Recharge · 406.2 Avail · 245.6 Used (60.47%)",p:{en:"751 Over-Exploited units (11.13%) out of 6,746; 4,951 Safe (73.39%).",te:"సగటు వెలికితీత 60.47%; 751 (11.13%) అత్యధిక వినియోగ యూనిట్లు."}},
+{t:{en:"Constitutional Triad",te:"రాజ్యాంగ త్రయం"},code:"State 17 · Union 56 · Art. 262 (ISRWD '56)",p:{en:"Bars SC/High Court interference once an Interstate Tribunal is notified.",te:"రాష్ట్ర 17, కేంద్ర 56, ఆర్టికల్ 262 ట్రైబ్యునళ్ళు (ISRWD 1956)."}},
+{t:{en:"Basin Dispute Pairs",te:"జల వివాద జతలు"},code:"Cauvery CWMA · Mahanadi OD–CG · Krishna KWDT",p:{en:"Godavari (1980) & Narmada (1979) complete the classic Big-5 tribunal list.",te:"కావేరి, మహానది (ఒడిశా–ఛత్తీస్‌గఢ్), కృష్ణా, గోదావరి, నర్మదా."}},
+{t:{en:"Interlinking First Link",te:"నదుల అనుసంధాన తొలి లింక్"},code:"30 NWDA Links (14 Him + 16 Pen) → Ken–Betwa #1",p:{en:"Transfers Ken (MP) surplus to Betwa (UP) to rescue Bundelkhand.",te:"30 లింకులలో మధ్యప్రదేశ్–ఉత్తరప్రదేశ్ కేన్–బెత్వా తొలి ప్రాజెక్టు."}},
+{t:{en:"Atal Bhujal 7 States",te:"అటల్ భూజల్ 7 రాష్ట్రాలు"},code:"G-H-K-M-M-R-U (Atal Jal ₹6,000 Cr)",p:{en:"Gujarat, Haryana, Karnataka, MP, Maharashtra, Rajasthan & Uttar Pradesh.",te:"గుజరాత్, హర్యానా, కర్ణాటక, MP, మహారాష్ట్ర, రాజస్థాన్ & UP."}},
+{t:{en:"NWP 2012 Priority",te:"జల విధానం 2012 ప్రాధాన్యత"},code:"Drink & Sanitation + E-Flow → Then Economic Price",p:{en:"Mihir Shah Committee also recommended merging CWC & CGWB.",te:"తాగునీరు & నదీ పర్యావరణం తర్వాతే నీటికి ఆర్థిక ధర."}},
+{t:{en:"Sustainable Aqua Quartet",te:"సుస్థిర జల చతుష్టయం"},code:"DSR (-30%) + PDMC + PM-KUSUM + Virtual Water",p:{en:"Shifts water-heavy rice out of dark-zone NW states toward eastern plains.",te:"DSR వరి, డ్రిప్, సోలార్ పంపులు & తూర్పు భారత్ వరి విస్తరణ."}}
+];
+
+/* ═════════ STATE ═════════ */
+let lang=store.en("lang",["en","te","both"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=typeof store.get("sound",true)==="boolean"?store.get("sound",true):true;
+let done=new Set(store.arr("done")),marks=new Set(store.arr("marks")),known=new Set(store.arr("known"));
+let best=(()=>{const b=store.get("best",null);return typeof b==="number"&&Number.isFinite(b)&&b>=0&&b<=100?b:null})(),filter="all",term="",mapsPlayed=false,cardsInView=false,chartPlayed=false;
+let curTier="WT";
+
+/* ═════════ RENDER TOPICS ═════════ */
+function card(t){
+ const f=t.f.map(x=>`<li>${bi(x)}</li>`).join("");
+ const tip=t.tip?`<div class="tip"><b>📝 Exam tip · పరీక్ష చిట్కా</b>${bi(t.tip)}</div>`:"";
+ const mn=t.m?`<div class="mn"><b>💡 Shortcut · షార్ట్‌కట్</b><span class="code">${t.m.code}</span> — ${bi(t.m)}</div>`:"";
+ return `<article class="tc rv" id="${t.id}" data-tid="${t.id}" style="--acc:${t.acc}">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div>
+   <div class="tacts"><button class="tstar" data-star="${t.id}" aria-pressed="false" aria-label="Bookmark">★</button><button class="tchk" data-chk="${t.id}" aria-pressed="false" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${f}</ul>${tip}${mn}</article>`;
+}
+function renderTopics(){
+ const g={pillars:[],sector:[],conflicts:[]};
+ TOPICS.forEach(t=>g[t.g].push(card(t)));
+ $("#gridPillars").innerHTML=g.pillars.join("")+`<div class="empty" id="emPillars">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridSector").innerHTML=g.sector.join("")+`<div class="empty" id="emSector">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridConflicts").innerHTML=g.conflicts.join("")+`<div class="empty" id="emConflicts">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $$("[data-star]").forEach(b=>b.addEventListener("click",()=>togMark(b.dataset.star)));
+ $$("[data-chk]").forEach(b=>b.addEventListener("click",()=>togDone(b.dataset.chk)));
+ syncCards();
+}
+function togMark(id){if(marks.has(id)){marks.delete(id);toast("☆ Bookmark removed")}else{marks.add(id);toast("★ Bookmarked · బుక్‌మార్క్ అయింది")}store.set("marks",[...marks]);syncCards();applyFilter();dash();chime()}
+function togDone(id){if(done.has(id)){done.delete(id);toast("○ Marked pending")}else{done.add(id);toast("✓ Revised! · పునశ్చరించారు!")}store.set("done",[...done]);syncCards();applyFilter();dash();chime()}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.dataset.tid;c.classList.toggle("done",done.has(id));c.querySelector(".tstar").setAttribute("aria-pressed",marks.has(id));c.querySelector(".tchk").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let shown=0;
+ $$(".tc").forEach(c=>{
+  const id=c.dataset.tid;let ok=true;
+  if(filter==="marked")ok=marks.has(id);else if(filter==="done")ok=done.has(id);else if(filter==="pending")ok=!done.has(id);
+  if(ok&&term)ok=c.textContent.toLowerCase().includes(term);
+  c.style.display=ok?"":"none";if(ok)shown++;
+ });
+ [["Pillars","#emPillars"],["Sector","#emSector"],["Conflicts","#emConflicts"]].forEach(([g,sel])=>{
+  const grid=$("#grid"+g);if(!grid)return;
+  const vis=[...grid.querySelectorAll(".tc")].some(c=>c.style.display!=="none");
+  const em=$(sel);if(em)em.classList.toggle("show",!vis);
+ });
+ $("#tCount").textContent=shown+" / "+TOPICS.length+" cards shown";
+ const badge=term?shown+" results · ఫలితాలు":"";
+ $("#nMain").textContent=badge;$("#nMob").textContent=badge;
+ $("#sbMain").classList.toggle("has",!!term);$("#sbMob").classList.toggle("has",!!term);
+}
+
+/* ═════════ EXPLORERS, FLOWS & CHARTS ═════════ */
+function renderExplorers(){
+ $("#rRail").innerHTML=R_TABS.map((t,i)=>`<button class="rbtn${i===0?" active":""}" role="tab" aria-selected="${i===0}" data-ti="${i}" style="--rc:var(${t.c})">
+  <span class="ri">${t.ico}</span><b>${t.t.en}</b><span class="te">${t.t.te}</span><small>${t.who.en}</small></button>`).join("");
+ $$("#rRail .rbtn").forEach(b=>b.addEventListener("click",()=>selR(+b.dataset.ti)));selR(0);
+ $("#planFlow").innerHTML=PLAN_FLOW.map((h,i)=>`${i>0?'<span class="farrow" aria-hidden="true">➜</span>':""}
+  <div class="fstep" style="--fc:${h.c}"><b>${bi(h.t)}</b><p>${bi(h.p)}</p><span class="fk">${h.k.en} · ${h.k.te}</span></div>`).join("");
+ $("#propGrid").innerHTML=PROPS.map(t=>`<div class="term" style="--tc:var(${t.c})"><b>${t.w}</b><span class="te">${t.t}</span><p>${bi(t.m)}</p></div>`).join("");
+ $("#damTable tbody").innerHTML=DAM_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#gwTable tbody").innerHTML=GW_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#policyTable tbody").innerHTML=POLICY_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ renderIrriChart();
+}
+function selR(i){
+ const t=R_TABS[i];
+ $$("#rRail .rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+ const el=$("#rDetail");el.style.setProperty("--rc",`var(${t.c})`);
+ el.innerHTML=`<span class="rd-d">${t.ico} ${t.who.en} · ${t.who.te}</span><h3>${bi(t.t)}</h3>
+  <p style="margin-top:10px;font-size:.87rem">${bi(t.claim)}</p>
+  <div class="rd-cols two"><div class="ec"><h4>📊 Key Regions &amp; Metrics · వివరాలు</h4><p>${bi(t.ev)}</p></div>
+  <div class="ec"><h4>📌 Challenge &amp; Solution · పరిష్కారం</h4><p>${bi(t.prob)}</p></div></div>`;
+ el.style.animation="none";void el.offsetWidth;el.style.animation="";
+}
+function renderIrriChart(){
+ $("#irriChart").innerHTML=IRRI_CHART.map((d,i)=>{const pct=(d.v/d.max*100),lbl=lang==="te"?d.r.te:d.r.en,inside=pct>=60;return `<div class="cbar" style="--cc:var(${d.col});--cd:${(i*.07).toFixed(2)}s">
+  <div class="cl">${bi(d.n)}</div>
+  <div class="ctrack"><div class="cfill" data-w="${pct.toFixed(1)}" style="width:${chartPlayed?pct.toFixed(1)+"%":"0"}">${inside?`<span>${lbl}</span>`:""}</div>${inside?"":`<span class="crole-out">${lbl}</span>`}</div>
+  <div class="cn">${d.v}%</div></div>`}).join("");
+}
+function playCharts(){$$("#irriChart .cfill").forEach(f=>{f.style.width=f.dataset.w+"%"})}
+
+/* ═════════ IRRIGATION ARCHITECTURE INTERACTIVE SVG ═════════ */
+function drawIrriSvg(){
+ const svg=$("#irriSvg"),surf=cssv("--surface2"),ink=cssv("--ink"),soft=cssv("--ink-soft");
+ let g=`<rect width="680" height="420" fill="${surf}"/>`;
+ IRRI_TIERS.forEach(p=>{
+  const on=p.id===curTier,strokeCol=on?"#ffc44d":ink;
+  const lbl=lang==="te"?p.n.te.split(" (")[0]:p.n.en.split(" (")[0];
+  g+=`<g class="izone" data-ir="${p.id}" tabindex="0" role="button" aria-label="${p.n.en}">
+   <rect x="65" y="${p.y}" width="550" height="${p.h}" rx="7" fill="${p.col}" opacity="${on?1:.84}" stroke="${strokeCol}" stroke-width="${on?3.5:1.2}"/>
+   <text x="84" y="${p.y+p.h/2+4}" font-size="14" font-weight="900" fill="#fff">${p.id}</text>
+   <text x="355" y="${p.y+p.h/2+4}" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">${lbl}</text></g>`;
+ });
+ g+=`<text x="65" y="25" font-size="12" font-weight="900" fill="${ink}">${tbi("INDIA'S IRRIGATION ARCHITECTURE (CLICK TIER)","భారత నీటిపారుదల వనరుల పటం (క్లిక్ చేయండి)")}</text>`;
+ g+=`<line x1="65" y1="344" x2="615" y2="344" stroke="${soft}" stroke-width="1.2" stroke-dasharray="4 4"/>`;
+ g+=`<text x="340" y="368" text-anchor="middle" font-size="11.5" font-weight="800" fill="${ink}">${tbi("WELLS (~63%) > CANALS (~22%) > OTHER (~11%) > TANKS (~3%)","బావులు (~63%) > కాలువలు (~22%) > ఇతర (~11%) > చెరువులు (~3%)")}</text>`;
+ g+=`<text x="340" y="392" text-anchor="middle" font-size="10.5" font-weight="700" fill="${soft}">${tbi("Net Irrigated Area ~77–78 Mha (~55% NSA) · Drip WUE up to ~90%","నికర సాగునీరు ~77–78 Mha (~55% NSA) · డ్రిప్ సామర్థ్యం ~90%")}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>${g}`;
+ svg.querySelectorAll(".izone").forEach(el=>{const go=()=>selTier(el.dataset.ir);el.addEventListener("click",go);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})});
+}
+function selTier(id){
+ const p=IRRI_TIERS.find(x=>x.id===id)||IRRI_TIERS[0];curTier=p.id;
+ const el=$("#irriInfo");el.style.setProperty("--ec",`var(${p.c})`);
+ el.innerHTML=`<span class="ev-tag">${p.tag}</span><h3>${bi(p.n)}</h3><p>${bi(p.d)}</p>
+  <div class="ec" style="margin-top:12px"><h4>📍 Key States &amp; Networks · ప్రధాన రాష్ట్రాలు</h4><p>${bi(p.key)}</p></div>`;
+ drawIrriSvg();
+}
+
+/* ═════════ LIVE WATER BALANCE & SUSTAINABLE IRRIGATION STUDIO ═════════ */
+const S={preset:"atal_pdmc",pump:55,micro:70,lined:true,rwh:true,grid:true};
+const W_PRESETS={
+ atal_pdmc:{pump:55,micro:70,lined:true,rwh:true},
+ nw_overdraw:{pump:108,micro:18,lined:true,rwh:false},
+ deccan_tank:{pump:62,micro:78,lined:true,rwh:true},
+ unlined_canal:{pump:45,micro:25,lined:false,rwh:false}
+};
+let cv=null,ctx=null,CW=0,CH=0;
+function resizeCanvas(){
+ if(!cv)return;
+ const r=cv.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,Math.round(r.width));CH=Math.max(200,Math.round(CW*10/16));
+ cv.width=CW*dpr;cv.height=CH*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ drawStudio();
+}
+function computeWater(){
+ const rel=Math.max(22,Math.min(100,Math.round(S.pump*0.36+S.micro*0.36+(S.lined?18:0)+(S.rwh?12:0))));
+ const aqui=Math.max(8,Math.min(100,Math.round((120-S.pump)*0.56+S.micro*0.22+(S.rwh?20:0))));
+ const wue=Math.max(18,Math.min(100,Math.round(S.micro*0.64+(S.lined?22:6)+(S.rwh?12:0))));
+ const netStage=Math.max(20,Math.min(125,Math.round(S.pump-(S.micro*0.18)-(S.rwh?10:0))));
+ let cls="good",verEn="CGWB Safe Zone",verTe="సురక్షిత ఆక్విఫర్",noteEn,noteTe;
+ if(netStage>95||S.pump>=98){
+  cls="warn";verEn="Over-Exploited";verTe="అత్యధిక వెలికితీత";
+  noteEn=`⚠️ <b>CGWB Dark-Zone Alert (Net Stage ~${netStage}%):</b> Groundwater pumping (${S.pump}%) outpaces natural recharge! Switch paddy to DSR, scale PDMC Drip (${S.micro}%) &amp; activate Catch the Rain RWH + PM-KUSUM.`;
+  noteTe=`⚠️ <b>భూగర్భజల క్షీణత (~${netStage}%):</b> రీఛార్జ్ కంటే వెలికితీత ఎక్కువైంది; DSR వరి, డ్రిప్ (${S.micro}%) &amp; వర్షపు నీటి నిల్వ పెంచాలి.`;
+ }else if(!S.lined&&S.micro<40){
+  cls="warn";verEn="IPC–IPU & Salinity Gap";verTe="కాలువ నష్టం & చౌడు";
+  noteEn=`⚠️ <b>Unlined Conveyance Loss (${wue}/100 WUE):</b> Unlined canals &amp; flood irrigation (${S.micro}% micro) cause seepage waterlogging &amp; tail-end shortage. Enable CADWM lining + Warabandi!`;
+  noteTe=`⚠️ <b>కాలువ వృథా (${wue}/100):</b> లైనింగ్ &amp; డ్రిప్ లేక నీరు నిలిచి చౌడు సమస్య వస్తోంది; CADWM పనులు అవసరం.`;
+ }else if(aqui>=65&&wue>=65){
+  noteEn=`✅ <b>Atal Bhujal + PDMC Equilibrium (Net Stage ~${netStage}%):</b> High Drip/Watershed (${S.micro}%)${S.lined?" + CADWM Canal Lining":""}${S.rwh?" + RWH &amp; PM-KUSUM":""} secures crop reliability (${rel}%) within safe CGWB aquifer limits!`;
+  noteTe=`✅ <b>జల సమతుల్యత (నికర స్థాయి ~${netStage}%):</b> డ్రిప్, CADWM లైనింగ్ &amp; వర్షపు నీటి నిల్వతో పంట భద్రత (${rel}%) మరియు భూగర్భజలం రెండూ సురక్షితం.`;
+ }else{
+  verEn="Semi-Critical";verTe="సెమీ-క్రిటికల్";
+  noteEn=`ℹ️ <b>Semi-Critical Basin (Net Stage ~${netStage}%):</b> Raise Drip/Sprinkler + Ridge-to-Valley Watersheds above 65% and turn on RWH to restore Safe CGWB status.`;
+  noteTe=`ℹ️ <b>మధ్యస్థ స్థితి (~${netStage}%):</b> డ్రిప్ సాగు &amp; చెక్-డ్యామ్ రీఛార్జ్ పెంచితే పూర్తి సురక్షిత స్థాయికి చేరుతుంది.`;
+ }
+ return{rel,aqui,wue,netStage,cls,verEn,verTe,noteEn,noteTe};
+}
+function drawStudio(){
+ if(!ctx)return;
+ const m=computeWater(),sc=CH/500;
+ ctx.fillStyle="#091724";ctx.fillRect(0,0,CW,CH);
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,255,255,.06)";ctx.lineWidth=1;
+  for(let y=CH*.2;y<CH;y+=CH*.15){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(CW,y);ctx.stroke()}
+  for(let x=CW*.1;x<CW;x+=CW*.12){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,CH);ctx.stroke()}
+ }
+ const padX=CW*.10,baseY=CH*.84,maxH=CH*.56,colW=(CW-padX*2)/4;
+ const capY=baseY-maxH*.70;
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,196,77,.65)";ctx.setLineDash([6,5]);ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(padX*.6,capY);ctx.lineTo(CW-padX*.6,capY);ctx.stroke();ctx.setLineDash([]);
+  ctx.fillStyle="rgba(255,196,77,.92)";ctx.font=`800 ${Math.max(10,11*sc)}px Manrope,sans-serif`;ctx.textAlign="right";
+  ctx.fillText(tbi("70% CGWB Safe Benchmark","70% CGWB సురక్షిత ప్రమాణం"),CW-padX*.65,capY-7);
+ }
+ const bars=[
+  {lbl:tbi("Farm Reliability","సాగు భద్రత"),v:m.rel,c:"#66b3ff"},
+  {lbl:tbi("Aquifer Health","ఆక్విఫర్ ఆరోగ్యం"),v:m.aqui,c:m.aqui>=60?"#42d9be":"#ff8266"},
+  {lbl:tbi("Water Efficiency","నీటి సామర్థ్యం"),v:m.wue,c:"#ffc44d"},
+  {lbl:tbi("Extraction Stress","వెలికితీత ఒత్తిడి"),v:Math.min(100,m.netStage),c:m.netStage<=70?"#42d9be":m.netStage<=90?"#ffc44d":"#ff8266"}
+ ];
+ bars.forEach((b,i)=>{
+  const bw=Math.min(92*sc,colW*.58),x=padX+i*colW+(colW-bw)/2,bh=maxH*(b.v/100),y=baseY-bh;
+  const g=ctx.createLinearGradient(0,y,0,baseY);g.addColorStop(0,b.c);g.addColorStop(1,"rgba(10,25,38,.78)");
+  ctx.fillStyle=g;ctx.fillRect(x,y,bw,bh);
+  ctx.strokeStyle=b.c;ctx.lineWidth=2;ctx.strokeRect(x,y,bw,bh);
+  ctx.fillStyle="#fff";ctx.font=`900 ${Math.max(12,15*sc)}px Fraunces,serif`;ctx.textAlign="center";
+  ctx.fillText(b.v+"%",x+bw/2,y-9);
+  ctx.fillStyle="rgba(236,243,248,.92)";ctx.font=`800 ${Math.max(10,12*sc)}px Manrope,'Noto Sans Telugu',sans-serif`;
+  ctx.fillText(b.lbl,x+bw/2,baseY+22*sc);
+ });
+ ctx.fillStyle="rgba(255,255,255,.92)";ctx.font=`900 ${Math.max(12,14*sc)}px Fraunces,sans-serif`;ctx.textAlign="left";
+ ctx.fillText(tbi("INDIA WATER BALANCE · PUMPING vs RECHARGE","భారత జల సమతుల్యత · వినియోగం vs రీఛార్జ్"),CW*.04,CH*.10);
+ ctx.fillStyle="rgba(102,179,255,.95)";ctx.font=`800 ${Math.max(10,12*sc)}px Manrope,sans-serif`;
+ ctx.fillText(tbi(`Pumping: ${S.pump}% | Micro+WDC: ${S.micro}% | CADWM: ${S.lined?"ON":"OFF"} | RWH: ${S.rwh?"ON":"OFF"}`,`పంపింగ్: ${S.pump}% | సూక్ష్మ: ${S.micro}% | CADWM: ${S.lined?"ON":"OFF"} | RWH: ${S.rwh?"ON":"OFF"}`),CW*.04,CH*.18);
+}
+function updateStudioUI(){
+ const m=computeWater();
+ $("#vPump").textContent=S.pump+"%";$("#vMicro").textContent=S.micro+"%";
+ $("#roRel").textContent=m.rel+"%";
+ $("#roAqui").textContent=m.aqui+"/100";
+ $("#roWue").textContent=m.wue+"/100";
+ $("#roVerdict").textContent=tbi(m.verEn,m.verTe);
+ const note=$("#studioNote");note.className="verdict "+m.cls;note.innerHTML=lang==="te"?m.noteTe:m.noteEn;
+ $("#studioLegend").innerHTML=`<span class="lg">🟦 Reliability ${m.rel}%</span><span class="lg">🟩 Aquifer ${m.aqui}/100</span><span class="lg">🟨 Efficiency ${m.wue}/100</span><span class="lg">🚨 Net Stage ~${m.netStage}%</span>`;
+}
+function studioSync(){$("#wPreset").value=S.preset;$("#wPump").value=S.pump;$("#wMicro").value=S.micro;$("#tgLined").setAttribute("aria-pressed",S.lined);$("#tgRwh").setAttribute("aria-pressed",S.rwh);$("#tgGrid").setAttribute("aria-pressed",S.grid);updateStudioUI();drawStudio()}
+function initStudio(){cv=$("#waterCanvas");ctx=cv.getContext("2d");resizeCanvas();window.addEventListener("resize",resizeCanvas);studioSync()}
+
+/* ═════════ MIND MAPS ═════════ */
+const MAPS={
+master:{center:{en:"SOURCES & DAMS",te:"వనరులు & డ్యామ్‌లు"},sub:"Wells 63% · Canals 22% · PDMC · Dams",c1:"--cobalt",c2:"--emerald",nodes:[
+ {t:{en:"Irrigation Sources",te:"సాగు వనరుల వాటా"},s:{en:"63% Wells · 22% Canal · 3% Tank",te:"NIA ~77–78 Mha (~55% NSA)"},tgt:"t1",c:"--c-1"},
+ {t:{en:"Canal Systems",te:"కాలువ నీటిపారుదల"},s:{en:"Perennial vs Inundation · IG Canal",te:"సీపేజీ & లవణీయత (రెహ్/ఉసర్)"},tgt:"t2",c:"--c-2"},
+ {t:{en:"Wells & Deccan Tanks",te:"బావులు & చెరువులు"},s:{en:"UP/PB Tube-Wells · AP/TN Tanks",te:"కఠిన శిలపై చెరువుల సాగు (~3%)"},tgt:"t3",c:"--c-3"},
+ {t:{en:"Sources Diagram",te:"వనరుల చార్ట్"},s:{en:"Click 4-Tier Hydro Stack",te:"4 అంతస్తుల ఇంటరాక్టివ్ పటం"},tgt:"irriSvg",c:"--c-8"},
+ {t:{en:"Drip & Sprinkler",te:"డ్రిప్ & స్ప్రింక్లర్"},s:{en:"Drip ~90% (MH/KA) · Sprinkler (RJ)",te:"PMKSY–PDMC 95.58+ లక్షల హెక్టార్లు"},tgt:"t4",c:"--c-4"},
+ {t:{en:"North/West Projects",te:"ఉత్తర/పశ్చిమ ప్రాజెక్టులు"},s:{en:"DVC '48 · Bhakra · Tehri 260m",te:"ఇందిరాగాంధీ & సర్దార్ సరోవర్"},tgt:"t5",c:"--c-5"},
+ {t:{en:"East/South Dams",te:"తూర్పు/దక్షిణ ఆనకట్టలు"},s:{en:"Hirakud · Nagarjuna · Polavaram",te:"కాళేశ్వరం, మెట్టూరు & ఇడుక్కి"},tgt:"damTable",c:"--c-7"},
+ {t:{en:"Irrigation Metrics",te:"ముఖ్య గణాంకాలు"},s:{en:"Punjab 98% · Drip 90% · 60.5% GW",te:"MoA LUS & CGWB 2024 పోలిక"},tgt:"irriChart",c:"--c-6"}]},
+south:{center:{en:"BASINS & POLICY",te:"ఆక్విఫర్ & విధానం"},sub:"CGWB 2024 · Art. 262 · Jal Shakti",c1:"--emerald",c2:"--gold",nodes:[
+ {t:{en:"State Disparities",te:"రాష్ట్రాల సరళి"},s:{en:"UP #1 Area · Punjab ~98% NSA",te:"దక్కన్ వర్షాధార ప్రాంతపు వ్యత్యాసం"},tgt:"t7",c:"--c-1"},
+ {t:{en:"CADWM (IPC vs IPU)",te:"ఆయకట్టు (CADWM)"},s:{en:"Warabandi · Lining · WUAs",te:"డ్యామ్ నుండి చివరి పొలానికి నీరు"},tgt:"t8",c:"--c-8"},
+ {t:{en:"Watershed (WDC 2.0)",te:"వాటర్‌షెడ్ నిర్వహణ"},s:{en:"Ridge-to-Valley · Kakatiya",te:"చెక్-డ్యామ్లు, రాలెగావ్ సిద్ధి"},tgt:"t9",c:"--c-2"},
+ {t:{en:"Rainwater Harvesting",te:"వర్షపు నీటి సంరక్షణ"},s:{en:"TN RWH · Khadin · Ahar · Bamboo",te:"అమృత్ సరోవర్ & క్యాచ్ ద రెయిన్"},tgt:"t10",c:"--c-3"},
+ {t:{en:"CGWB 2024 Aquifers",te:"CGWB 2024 భూగర్భజలం"},s:{en:"60.47% Stage · 751 Over-Exploited",te:"446.9 BCM రీఛార్జ్ / 245.6 వాడకం"},tgt:"gwTable",c:"--c-4"},
+ {t:{en:"Art. 262 Disputes",te:"ఆర్టికల్ 262 వివాదాలు"},s:{en:"Cauvery · Krishna · Mahanadi",te:"ఎంట్రీ 17/56 & ISRWD చట్టం 1956"},tgt:"policyTable",c:"--c-5"},
+ {t:{en:"Interlinking & NWP '12",te:"అనుసంధానం & NWP '12"},s:{en:"Ken–Betwa #1 · Mihir Shah IWRM",te:"30 లింకులు & జాతీయ జల విధానం"},tgt:"t13",c:"--c-7"},
+ {t:{en:"Jal Shakti & KUSUM",te:"జల్ శక్తి & PM-KUSUM"},s:{en:"Atal Bhujal 7 States · DSR -30%",te:"జల్ జీవన్ & వర్చువల్ వాటర్"},tgt:"t15",c:"--c-6"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=386,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=206,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10.2" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="11" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="14" font-weight="700" fill="#ffe6c4">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="11" font-weight="700" fill="#ffe6c4">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="142" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--cobalt)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("south");if(mapsPlayed)playLinks();
+ drawIrriSvg();selTier(curTier);renderIrriChart();if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.15});
+ co.observe($("#irriChart"));
+ const ids=["maps","pillars","sector","conflicts","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"unit14-sources-dams":"unit14-aquifers-policy")+".svg")));
+ // studio controls
+ $("#wPreset").addEventListener("change",e=>{S.preset=e.target.value;const pr=W_PRESETS[S.preset];S.pump=pr.pump;S.micro=pr.micro;S.lined=pr.lined;S.rwh=pr.rwh;studioSync()});
+ $("#wPump").addEventListener("input",e=>{S.pump=+e.target.value;studioSync()});
+ $("#wMicro").addEventListener("input",e=>{S.micro=+e.target.value;studioSync()});
+ $("#tgLined").addEventListener("click",()=>{S.lined=!S.lined;studioSync()});
+ $("#tgRwh").addEventListener("click",()=>{S.rwh=!S.rwh;studioSync()});
+ $("#tgGrid").addEventListener("click",()=>{S.grid=!S.grid;studioSync()});
+ $("#btnSust").addEventListener("click",()=>{S.preset="atal_pdmc";S.pump=52;S.micro=75;S.lined=true;S.rwh=true;studioSync();toast("💧 Safe CGWB Balance Achieved!")});
+ $("#btnOver").addEventListener("click",()=>{S.preset="nw_overdraw";S.pump=108;S.micro=18;S.lined=true;S.rwh=false;studioSync();toast("⚠️ Aquifer Over-Exploitation Alert!")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`india-irrigation-${S.preset}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>

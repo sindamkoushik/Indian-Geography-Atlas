@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Māpa-Bhū-Jñāna — Unit 31: Geographical Techniques &amp; Research Methods (UPSC Optional) | భౌగోళిక సాంకేతికతలు &amp; పరిశోధన పద్ధతులు</title>
+<meta name="description" content="Bilingual English-Telugu UPSC Geography Optional atlas for Unit 31 Geographical Techniques and Research Methods: Cartography & SoI OSM (WGS84/UTM), Conformal vs Equal-Area Projections, Choropleth/Isopleth Thematic Maps, Lorenz/CV/Chi-Square Statistics, Raster/Vector GIS, Remote Sensing EMR & NDVI (Landsat-8/Sentinel-2), GNSS/NavIC Trilateration, CartoDEM & SRTM DEMs, LULC Kappa Matrix, Clark-Evans Nearest Neighbor Index, Field Surveys, Mixed Research & Disaster GIS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — Satellite sapphire, Lidar cyan-teal, Thermal amber, SAR coral, Cartographic slate ═════════ */
+:root{
+  --bg:#f4f7f9; --bg2:#e3e9ef; --surface:#ffffff; --surface2:#edf2f7; --overlay:rgba(255,255,255,.93);
+  --ink:#121b26; --ink-soft:#3d4d5e; --ink-faint:#6b7c8e; --line:rgba(18,27,38,.15);
+  --gold:#c2780c; --brick:#b83c2a; --indigo:#1b4b8a; --teal:#0d7a69; --olive:#4f6d24; --slate:#4a5a6e;
+  --success:#0d7a69; --warn:#c2780c; --danger:#b83c2a; --info:#1b4b8a;
+  --c-1:#1b4b8a; --c-2:#c2780c; --c-3:#0d7a69; --c-4:#b83c2a;
+  --c-5:#4f6d24; --c-6:#5e3c8a; --c-7:#7a4e26; --c-8:#4a5a6e;
+  --shadow:0 10px 28px rgba(18,27,38,.10); --shadow-lg:0 26px 62px rgba(18,27,38,.17);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#071324 0%,#1b4b8a 28%,#0d7a69 56%,#5e3c8a 80%,#b83c2a 100%);
+  --grad-fire:linear-gradient(120deg,#1b4b8a,#0d7a69);
+  --grad-cool:linear-gradient(120deg,#c2780c,#b83c2a);
+  --grad-dawn:linear-gradient(120deg,#5e3c8a,#1b4b8a 54%,#0d7a69);
+  --grain:.05;
+}
+[data-theme="night"]{
+  --bg:#090d14; --bg2:#04060a; --surface:#121924; --surface2:#0c131d; --overlay:rgba(18,25,36,.94);
+  --ink:#edf2f8; --ink-soft:#b0bfd1; --ink-faint:#707f96; --line:rgba(237,242,248,.16);
+  --gold:#ffc44d; --brick:#ff826c; --indigo:#7eb2ff; --teal:#4de2c7; --olive:#a2cc5e; --slate:#9db1c7;
+  --success:#4de2c7; --warn:#ffc44d; --danger:#ff826c; --info:#7eb2ff;
+  --c-1:#7eb2ff; --c-2:#ffc44d; --c-3:#4de2c7; --c-4:#ff826c;
+  --c-5:#a2cc5e; --c-6:#cc99f4; --c-7:#dfa972; --c-8:#9db1c7;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#040b17 0%,#123666 28%,#085648 56%,#402563 80%,#782419 100%);
+  --grain:.08;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--indigo)}
+a{color:var(--indigo)}
+::selection{background:var(--gold);color:#121b26}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--indigo),var(--teal),var(--gold));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--indigo) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.26;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--indigo),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--teal),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--gold),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--brick),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold),var(--brick),var(--olive));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-fire)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--indigo);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--indigo);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-fire);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--indigo);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-cool);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border:1px solid color-mix(in srgb,var(--indigo) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--indigo),var(--teal) 36%,var(--gold) 68%,var(--brick));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--indigo);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--indigo) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--gold) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--indigo);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--indigo) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--gold) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--indigo);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--teal);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--brick);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--gold);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-fire)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.cool i{background:var(--grad-cool)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--indigo);color:var(--indigo)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--gold);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-fire))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--gold),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-fire));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--gold);color:var(--gold)}
+.tstar[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"◆";position:absolute;left:2px;top:8px;font-size:.64rem;color:var(--indigo)}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--gold) 15%,transparent);border:1px dashed color-mix(in srgb,var(--gold) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--indigo)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--indigo);color:var(--ink)}
+.chip.active{background:var(--grad-fire);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--indigo));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--indigo));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--gold);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--indigo));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--indigo));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (NDVI, CLARK-EVANS, CARTODEM & NAVIC TRILATERATION) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--indigo);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--indigo);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--indigo)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.01rem;line-height:1.25;color:var(--indigo)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#091322;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.verdict.warn{border-left-color:var(--warn)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:206px 1fr 84px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0;overflow:hidden}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.85rem;color:var(--cc);text-align:right;white-space:nowrap}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--indigo);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--gold)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-fire)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--indigo)}
+.fcd.cur{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-fire);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--gold) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--gold) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--indigo);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-fire);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--indigo)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:120px 1fr 74px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Mapa-Bhu-Jnana — home">
+      <span class="bmark">🛰️</span>
+      <span><b>Māpa-Bhū-Jñāna</b><small>Unit 31 · GIS &amp; Research</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#pillars" data-spy="pillars">Maps &amp; Stats</a>
+      <a href="#sector" data-spy="sector">RS, GIS &amp; DEM</a>
+      <a href="#conflicts" data-spy="conflicts">Analysis &amp; DRR</a>
+      <a href="#studio" data-spy="studio">GeoTech Lab</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain"><span class="si">🔍</span><input type="search" id="sMain" placeholder="Search NDVI, NavIC, DEM…" aria-label="Search syllabus"><button class="sc" id="cMain" aria-label="Clear search">✕</button><span class="scount" id="nMain"></span></div>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <div class="lseg" role="group" aria-label="Language mode">
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false">తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-label="Toggle sound" aria-pressed="true">🔔</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle daylight or night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+
+<div class="srow" id="sRow"><div class="sbox" id="sbMob"><span class="si">🔍</span><input type="search" id="sMob" placeholder="Search Mercator, Rn, Sentinel…"><button class="sc" id="cMob" aria-label="Clear">✕</button><span class="scount" id="nMob"></span></div></div>
+<div class="mpanel" id="mPanel"><nav aria-label="Mobile menu"><a href="#maps">Mind Maps · మ్యాప్‌లు</a><a href="#pillars">Cartography &amp; Statistics · కార్టోగ్రఫీ–గణాంకాలు</a><a href="#sector">RS, GIS, NavIC &amp; DEM · రిమోట్ సెన్సింగ్–GIS</a><a href="#conflicts">LULC, Spatial Analysis &amp; DRR · విశ్లేషణ–విపత్తు నిర్వహణ</a><a href="#studio">GeoTech Lab · సిమ్యులేటర్</a><a href="#practice">Quiz · క్విజ్ (18)</a><a href="#cards">Flashcards · ఫ్లాష్‌కార్డ్‌లు</a><a href="#revision">Revision · పునశ్చరణ</a></nav></div>
+
+<!-- ═════════ HERO ═════════ -->
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 9 · UPSC Geography Optional · Unit 31: Geographical Techniques &amp; Research Methods (15 Topics)</span>
+        <h1 class="rv" style="--d:.07s">GeoTechniques <span class="gr">&amp; Research</span></h1>
+        <p class="tl te-font rv" style="--d:.13s">కార్టోగ్రఫీ, ప్రొజెక్షన్లు, గణాంకాలు, రిమోట్ సెన్సింగ్–NDVI, GIS, NavIC–GPS, CartoDEM, LULC, క్లార్క్–ఎవాన్స్ Rₙ &amp; విపత్తు నిర్వహణ</p>
+        <p class="lede rv" style="--d:.19s">
+          <span class="en">Final Capstone Unit for <b>UPSC Geography Optional Paper-I/II &amp; Practicals</b>: master all <b>15 technical topics</b> — <b>SoI OSM Cartography</b>, <b>Conformal vs Equal-Area Projections &amp; UTM Zones 42N–47N</b>, <b>Thematic Mapping</b>, <b>CV, Lorenz &amp; &chi;<sup>2</sup> Stats</b>, <b>Raster vs Vector Databases</b>, <b>Remote Sensing &amp; Spectral Signatures</b>, <b>NDVI (Landsat-8 B5/B4 30m · Sentinel-2 B8/B4 10m)</b>, <b>GIS Overlay/Buffer</b>, <b>GPS &amp; India's 7-Satellite NavIC (+1,500 km)</b>, <b>CartoDEM (10m) &amp; SRTM</b>, <b>LULC &amp; Kappa Accuracy</b>, <b>Clark–Evans Nearest Neighbor R<sub>n</sub></b>, <b>Field Surveys</b>, <b>Quantitative/Qualitative Methods</b>, and <b>Disaster GIS</b>.</span>
+          <span class="te"><b>UPSC ఆప్షనల్ &amp; ప్రాక్టికల్స్</b> తుది అధ్యాయం (<b>15 అంశాలు</b>): సర్వే ఆఫ్ ఇండియా OSM, ప్రొజెక్షన్లు (మెర్కేటర్/మాల్వీడ్/UTM), థీమాటిక్ మ్యాపులు, గణాంక పద్ధతులు, రాస్టర్–వెక్టర్, <b>రిమోట్ సెన్సింగ్ &amp; NDVI (లాండ్‌శాట్ 30m / సెంటినెల్ 10m)</b>, GIS, <b>7-ఉపగ్రహ NavIC</b>, <b>CartoDEM</b>, LULC–కప్పా, <b>క్లార్క్–ఎవాన్స్ R<sub>n</sub></b>, క్షేత్ర సర్వేలు &amp; విపత్తు నిర్వహణ.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">🛰️ Interactive GeoTech Lab <span class="te">జియోటెక్ ల్యాబ్</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>15 Topics</b>Carto + RS + GIS</span>
+          <span class="chip-s"><b>(NIR-R)/(NIR+R)</b>NDVI Index</span>
+          <span class="chip-s"><b>7 Sats · 1,500 km</b>NavIC IRNSS</span>
+          <span class="chip-s"><b>10m CartoDEM</b>ISRO Bhuvan</span>
+          <span class="chip-s"><b>R<sub>n</sub> = 2r̄√(n/A)</b>Clark–Evans</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Unit 31 Geospatial Techniques Pentagon linking Cartography & Projections, Quantitative Stats & Surveys, Remote Sensing & NDVI, GIS, NavIC & CartoDEM, and LULC, Spatial Analysis & Disaster GIS">
+            <text x="150" y="22" text-anchor="middle" font-size="9.8" font-weight="900" fill="var(--indigo)" letter-spacing=".8">GEOTECHNIQUES · భౌగోళిక సాంకేతికత</text>
+            <circle cx="150" cy="152" r="95" fill="none" stroke="var(--indigo)" stroke-width="2" stroke-dasharray="5 4"/>
+            <circle cx="150" cy="60" r="25" fill="#1b4b8a"/><text x="150" y="59" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">CARTO</text><text x="150" y="70" text-anchor="middle" font-size="6.1" fill="#ffe6c4">OSM · UTM</text>
+            <circle cx="240" cy="122" r="25" fill="#c2780c"/><text x="240" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">STATS</text><text x="240" y="132" text-anchor="middle" font-size="6.1" fill="#ffe6c4">CV · Rn · PRA</text>
+            <circle cx="206" cy="226" r="25" fill="#0d7a69"/><text x="206" y="225" text-anchor="middle" font-size="6.6" font-weight="900" fill="#fff">REM-SENS</text><text x="206" y="236" text-anchor="middle" font-size="6.1" fill="#ffe6c4">NDVI · SAR</text>
+            <circle cx="94" cy="226" r="25" fill="#5e3c8a"/><text x="94" y="225" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">GIS-GNSS</text><text x="94" y="236" text-anchor="middle" font-size="6.1" fill="#ffe6c4">NavIC · DEM</text>
+            <circle cx="60" cy="122" r="25" fill="#b83c2a"/><text x="60" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">DRR-LULC</text><text x="60" y="132" text-anchor="middle" font-size="6.1" fill="#ffe6c4">LISS · Flood</text>
+            <circle cx="150" cy="152" r="36" fill="#4f6d24" stroke="#fff" stroke-width="2"/>
+            <text x="150" y="149" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">SPATIAL</text>
+            <text x="150" y="162" text-anchor="middle" font-size="6.4" font-weight="700" fill="#ffe6c4">DECISION LAB</text>
+            <text x="150" y="286" text-anchor="middle" font-size="7.5" font-weight="800" fill="var(--ink-soft)">WGS84 · SENTINEL-2 · NAVIC · CARTODEM · BHUVAN</text>
+          </svg>
+        </div>
+        <span class="ftag f1">UTM Zones 42N–47N</span>
+        <span class="ftag f2">NDVI B8/B4 10m</span>
+        <span class="ftag f3">NavIC 7 Sats · 1,500km</span>
+        <span class="ftag f4">CartoDEM · R<sub>n</sub></span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b4b8a"/><stop offset="1" stop-color="#0d7a69"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 16</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--gold),var(--brick))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Cartography, Projections, Quantitative Stats &amp; Geodatabases (Topics 1–5) — Map Design &amp; SoI OSM, Conformal vs Equal-Area Projections (Mercator/Mollweide/UTM), Thematic Maps, Quantitative Statistics, and Raster/Vector GIS Databases. Right: Remote Sensing, GNSS, DEMs, LULC, Field Surveys &amp; Disaster GIS (Topics 6–15) — EMR &amp; NDVI, Satellite Interpretation, GIS Overlay, NavIC/GPS Trilateration, CartoDEM/SRTM, LULC Kappa Matrix, Clark–Evans R<sub>n</sub>, Field/Mixed Methods, and Disaster Planning.</span>
+      <span class="te">ఎడమ: కార్టోగ్రఫీ, ప్రొజెక్షన్లు, గణాంక &amp; డేటాబేస్ పద్ధతులు (1–5) — OSM (WGS84/UTM), మెర్కేటర్/మాల్వీడ్, థీమాటిక్ మ్యాపులు, గణాంకాలు &amp; రాస్టర్–వెక్టర్. కుడి: రిమోట్ సెన్సింగ్, GIS, NavIC, DEM, విశ్లేషణ &amp; విపత్తు నిర్వహణ (6–15) — NDVI, NavIC, CartoDEM, కప్పా, క్లార్క్–ఎవాన్స్ R<sub>n</sub> &amp; విపత్తు GIS.</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Cartography, Projections, Stats &amp; GIS DBs (1–5) <span class="te">కార్టోగ్రఫీ, ప్రొజెక్షన్లు, గణాంకాలు &amp; డేటాబేసులు</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Cartography, scale and projections, thematic mapping, statistical methods and spatial geodatabase mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card / explorer · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Remote Sensing, NavIC, DEM, Spatial Analysis &amp; DRR (6–15) <span class="te">రిమోట్ సెన్సింగ్, NavIC, DEM, క్షేత్ర సర్వే &amp; విపత్తు GIS</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Remote sensing, satellite interpretation, GIS, GPS NavIC, DEMs, LULC, spatial analysis, field surveys, research methods and disaster GIS mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → table / chart · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 1–5: CARTOGRAPHY, PROJECTIONS, THEMATIC, STATS & SPATIAL DB ═════════ -->
+<section id="pillars">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 34%,transparent)">Topics 1–5 · కార్టోగ్రఫీ, స్కేల్–ప్రొజెక్షన్లు, థీమాటిక్ మ్యాపులు, గణాంకాలు & డేటాబేసులు</span>
+      <h2>Cartography, Map Projections, Statistics &amp; Spatial Databases <span class="te">మ్యాప్ రూపకల్పన, ప్రొజెక్షన్లు, గణాంకాలు &amp; ప్రాదేశిక డేటాబేసులు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any pillar of the 4-Tier Geospatial Pipeline (<b>CARTO_STATS</b> OSM Design, Projections &amp; Stats → <b>RS_SPECTRAL</b> EMR Physics, NDVI &amp; Visual Elements → <b>GIS_NAVIC_DEM</b> Overlay, NavIC 7-Sat &amp; CartoDEM → <b>LULC_RESEARCH_DRR</b> Kappa, Clark–Evans R<sub>n</sub>, Surveys &amp; Disasters) to inspect technical rules.</span>
+      <span class="te">క్రింది 4-స్థాయి జియోస్పేషియల్ వ్యవస్థపై (<b>CARTO_STATS, RS_SPECTRAL, GIS_NAVIC_DEM, LULC_RESEARCH_DRR</b>) క్లిక్ చేసి వివరాలు చూడండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="mapSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive 4-tier Geospatial Pipeline: Cartography & Stats, Remote Sensing & NDVI, GIS/NavIC/DEMs, and LULC, Spatial Analysis & Disaster Planning"></svg></div>
+      <div class="expinfo rv" id="mapInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">🛰️ Verified Operational Satellite &amp; DEM Pixel Grid Resolutions (m) <span class="te">ప్రధాన ఉపగ్రహ సెన్సార్లు &amp; DEM స్పేషియల్ రిజల్యూషన్ (మీటర్లలో)</span></h2></div>
+    <div class="chart rv" id="locChart"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 16 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridPillars"></div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 6–10: REMOTE SENSING, IMAGERY, GIS, GPS/NAVIC & DEMS ═════════ -->
+<section id="sector">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent);border-color:color-mix(in srgb,var(--gold) 40%,transparent)">Topics 6–10 · రిమోట్ సెన్సింగ్, ఉపగ్రహ చిత్రాలు, GIS, NavIC–GPS & డిజిటల్ ఎలివేషన్ మోడల్స్</span>
+      <h2>Remote Sensing, Imagery Indices, GIS, NavIC &amp; DEMs <span class="te">రిమోట్ సెన్సింగ్, NDVI, GIS, NavIC–GPS &amp; CartoDEM నమూనాలు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="rRail" role="tablist" aria-label="8 advanced geospatial techniques and research panels"></div>
+    <div class="rdetail rv" id="rDetail" style="--d:.06s"></div>
+
+    <div class="tgrid" id="gridSector" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🗺️ Map Projections, Thematic Schemes &amp; SoI OSM Standards <span class="te">మ్యాప్ ప్రొజెక్షన్లు, థీమాటిక్ మ్యాపులు &amp; సర్వే ఆఫ్ ఇండియా ప్రమాణాలు</span></h2></div>
+    <div class="tw rv"><table id="physTable"><thead><tr><th>Projection / Technique · ప్రొజెక్షన్</th><th>Preserved Property · నిలుపుదల</th><th>Geometric Family · ఆకృతి</th><th>Best Geographical Use · ఉపయోగం</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🛰️ Operational Remote Sensing Sensors, Bands &amp; DEM Platforms <span class="te">ఉపగ్రహ సెన్సార్లు, బ్యాండ్‌లు &amp; డిజిటల్ ఎలివేషన్ వేదికలు</span></h2></div>
+    <div class="tw rv"><table id="infraTable"><thead><tr><th>Sensor / Platform · సెన్సార్</th><th>Spatial Grid · రిజల్యూషన్</th><th>Spectral / Orbit Specs · విశిష్టత</th><th>Key Indian Application · భారత అనువర్తనం</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 11–16: LULC, SPATIAL ANALYSIS, SURVEYS, RESEARCH & DISASTER GIS ═════════ -->
+<section id="conflicts">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,transparent);border-color:color-mix(in srgb,var(--teal) 34%,transparent)">Topics 11–15 + Synthesis · LULC, క్లార్క్–ఎవాన్స్ Rₙ, క్షేత్ర సర్వేలు, పరిశోధన & విపత్తు GIS</span>
+      <h2>LULC Mapping, Spatial Analysis, Field Surveys &amp; Disaster GIS <span class="te">LULC మ్యాపింగ్, క్లార్క్–ఎవాన్స్, క్షేత్ర సర్వేలు &amp; విపత్తు నిర్వహణ</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="flow rv" id="planFlow"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🔑 High-Yield Geospatial &amp; Research Contrast Pairs <span class="te">కీలక జియోస్పేషియల్ &amp; పరిశోధన వ్యత్యాసాలు</span></h2></div>
+    <div class="termgrid rv" id="propGrid"></div>
+
+    <div class="tgrid" id="gridConflicts" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🧮 Core Formulas: NDVI, Clark–Evans R<sub>n</sub>, Kappa (&kappa;) &amp; NavIC <span class="te">కీలక సూత్రాలు: NDVI, క్లార్క్–ఎవాన్స్ Rₙ, కప్పా &amp; NavIC</span></h2></div>
+    <div class="tw rv"><table id="borderTable"><thead><tr><th>Index / System · సూచిక</th><th>Mathematical Formula / Specs · సూత్రం</th><th>Range &amp; Thresholds · పరిమితి</th><th>Applied Planning / DRR Use · అనువర్తనం</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ INTERACTIVE GEOTECH & RESEARCH LAB ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Interactive GeoTechniques Studio · జియోస్పేషియల్ &amp; పరిశోధన ప్రయోగశాల</span>
+      <h2>NDVI Spectral, Clark–Evans R<sub>n</sub>, DEM Flood &amp; NavIC Lab <span class="te">NDVI వర్ణపట, క్లార్క్–ఎవాన్స్ Rₙ, DEM వరద &amp; NavIC సిమ్యులేటర్</span></h2>
+      <p><span class="en">Explore 4 interactive spatial-method models live: <b>NDVI Spectral Vegetation Signature</b>, <b>Clark–Evans Nearest Neighbor Point Pattern (R<sub>n</sub>)</b>, <b>CartoDEM Terrain Cross-Section &amp; Flood Simulation</b>, and <b>NavIC / GNSS 4-Satellite Trilateration</b>!</span>
+      <span class="te">NDVI వర్ణపట సూచిక, క్లార్క్–ఎవాన్స్ బిందు నమూనా (R<sub>n</sub>), CartoDEM ఎత్తు–వరద ప్రొఫైల్ &amp; 4-ఉపగ్రహ NavIC ట్రైలాటరేషన్‌లను ప్రత్యక్షంగా చూడండి.</span></p>
+    </div>
+
+    <div class="lab rv">
+      <div class="lab-ctrl">
+        <h3>🎛️ GeoTech Lab Controls <span class="te">జియోటెక్ నియంత్రణలు</span></h3>
+        <p>Select a geospatial simulator and adjust canopy density, point dispersion Rₙ, flood stage, or satellite clock/PDOP.</p>
+        <div class="ctrl">
+          <label for="uPreset">Geospatial Tool · నమూనా</label>
+          <select id="uPreset">
+            <option value="ndvi_spectral">NDVI Spectral Signature (Landsat-8 / Sentinel-2)</option>
+            <option value="clark_evans">Clark–Evans Nearest Neighbor Index (Rₙ)</option>
+            <option value="dem_terrain">CartoDEM Relief Cross-Section &amp; Flood Model</option>
+            <option value="gnss_trilat">NavIC / GNSS 4-Satellite Trilateration</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="uStage"><span id="lblStage">Vegetation Canopy Density (%)</span> <span class="val" id="vStage">50%</span></label><input type="range" id="uStage" min="0" max="100" step="1" value="50"></div>
+        <div class="ctrl"><label for="uForce"><span id="lblForce">Signal Gain / Scale Multiplier</span> <span class="val" id="vForce">1.0×</span></label><input type="range" id="uForce" min="0.5" max="2.0" step="0.1" value="1.0"></div>
+        <div class="toggles">
+          <button class="tg" id="tgGrid" aria-pressed="true"><span>Show Coordinate Raster &amp; Elevation Grid · గ్రిడ్ &amp; రాస్టర్</span><span class="sw"></span></button>
+          <button class="tg" id="tgLabs" aria-pressed="true"><span>Show Band Thresholds &amp; Vector Labels · పేర్లు &amp; సూత్రాలు</span><span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b1" id="btnForest">🌿 Dense Forest (NDVI &gt; 0.65)</button>
+          <button class="btn b3" id="btnHex">📍 Hexagonal Lattice (Rₙ ≈ 2.1)</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+
+      <div class="lab-view">
+        <div class="readouts">
+          <div class="ro"><b id="roMode">NDVI Spectral</b><span>Active Module · విభాగం</span></div>
+          <div class="ro"><b id="roParam">50% Canopy</b><span>Driver Input · కారకం</span></div>
+          <div class="ro"><b id="roMetric">—</b><span>Computed Index · ఫలితం</span></div>
+          <div class="ro"><b id="roKey">—</b><span>Sensor / Law · సూత్రం</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="geoCanvas" aria-label="Interactive geospatial canvas displaying NDVI spectra, Clark-Evans point patterns, DEM flood profiles, and GNSS trilateration"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Exam Practice · పరీక్షా సాధన (18 Questions)</span>
+      <h2>18 Bilingual GeoTechniques &amp; Research MCQs <span class="te">18 ద్విభాషా భౌగోళిక సాంకేతికత పరీక్షా ప్రశ్నలు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="qshell rv">
+      <div class="qmain">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts"><button class="btn b1" id="qNext" style="display:none">Next →</button><button class="btn b3" id="qRestart">↺ Restart</button></div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT"></h3><p class="te" id="qrTt"></p><p id="qrS"></p>
+          <div class="qrbar"><i id="qrBar"></i></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">Try again · మళ్లీ</button><button class="btn b2" id="qShuf">🔀 Shuffle</button></div>
+          <div class="qrev" id="qrRev"></div>
+        </div>
+      </div>
+      <aside class="qside">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18</small></div>
+        <div class="qinfo">🏅 <b>Best score:</b> <span id="qBest">—</span><p style="margin-top:8px">Drills SoI OSM (WGS84/UTM 42N–47N), Mercator vs Mollweide/Albers/LCC, Choropleth vs Isopleth, Lorenz/CV/χ², Raster vs Vector topology, 4 RS resolutions, NDVI (Landsat-8 B5/B4 vs Sentinel-2 B8/B4), GIS overlay, NavIC 7-sat trilateration, CartoDEM 10m vs DSM, Kappa accuracy, Clark–Evans Rₙ, field surveys, sampling &amp; Sentinel-1 SAR flood GIS.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Active Recall · ఫ్లాష్‌కార్డ్‌లు</span>
+      <h2>18 GeoTechniques &amp; Research Flashcards <span class="te">18 రివిజన్ ఫ్లాష్‌కార్డ్‌లు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="fcshell rv">
+      <div class="fcstage">
+        <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click or press Space to flip">
+          <span class="fcknown">KNOWN ✓</span>
+          <div class="fcf fcfront"><span class="fcl">Front · ప్రశ్న (click / Space to flip)</span><div class="fct" id="fcF"></div></div>
+          <div class="fcf fcback"><span class="fcl">Back · సమాధానం</span><div class="fct" id="fcB"></div></div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">↻ Flip</button><button class="btn b3" id="fcNext">Next →</button>
+          <button class="btn b2" id="fcKnow">✓ I know this</button><button class="btn b3" id="fcShuf">🔀 Shuffle</button>
+          <span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <aside class="fcside">
+        <h3>Card Navigator · కార్డులు</h3>
+        <div class="fcdots" id="fcDots"></div>
+        <p class="fchint">Shortcuts: <kbd>←</kbd> <kbd>→</kbd> navigate, <kbd>Space</kbd> flip.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION + MNEMONICS ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Final 15-Minute Sheet · తుది పునశ్చరణ</span>
+      <h2>Master Concept Table &amp; 15 Memory Mnemonics <span class="te">మాస్టర్ పట్టిక &amp; 15 మెమరీ ట్రిక్స్</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Unit 31 Theme · అంశం</th><th>Optional Bullseye · పరీక్షా సారాంశం</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv">
+      <h3>🏆 Final Atlas Capstone: Applied GeoTech &amp; Disaster Strategy <span class="te">తుది వ్యూహం: జియోటెక్నిక్స్ &amp; విపత్తు నిర్వహణలో పూర్తి మార్కులు</span></h3>
+      <ol>
+        <li><b>Precision Projections &amp; SoI OSM Specs:</b> Pair <b>Conformal (Mercator/LCC)</b> vs <b>Equal-Area (Mollweide/Albers)</b> and note India's post-2005 <b>Open Series Maps (OSM)</b> run on <b>WGS84 + UTM Zones 42N–47N</b>. <span class="te">మెర్కేటర్/మాల్వీడ్ తేడా &amp; సోఐ OSM (WGS84 / UTM 42N–47N) ప్రమాణాలు తప్పక రాయండి.</span></li>
+        <li><b>Master Spectral Indices &amp; Resolutions:</b> Quote <b>NDVI = (NIR &minus; Red) / (NIR + Red)</b> with exact operational bands — <b>Landsat-8 (B5/B4, 30 m)</b> and <b>Sentinel-2 (B8/B4, 10 m)</b> — plus ISRO's <b>LISS-III (23.5 m) &amp; LISS-IV (5.8 m)</b>. <span class="te">NDVI సూత్రంతో లాండ్‌శాట్ 30m, సెంటినెల్ 10m &amp; LISS-III/IV వివరాలు రాయండి.</span></li>
+        <li><b>Differentiate Optical Passive vs All-Weather SAR:</b> Stress why <b>Sentinel-1 / NISAR Microwave SAR</b> penetrates monsoon clouds for flood mapping while optical sensors stall under storms. <span class="te">వర్షాకాల వరదల మ్యాపింగ్‌లో మేఘాలను చీల్చుకుని పనిచేసే SAR రాడార్ ప్రాముఖ్యతను చూపండి.</span></li>
+        <li><b>Cite India's Indigenous Stack (NavIC, Bhuvan &amp; CartoDEM):</b> Highlight <b>NavIC (7 GEO+GSO satellites, +1,500 km footprint, 4-satellite trilateration)</b>, <b>CartoDEM (10 m / 1 arc-sec)</b>, &amp; SVAMITVA drone surveying. <span class="te">7 ఉపగ్రహాల NavIC, 10 మీటర్ల CartoDEM &amp; స్వామిత్వ డ్రోన్ మ్యాపింగ్‌ను జతచేయండి.</span></li>
+        <li><b>Use Exact Quantitative &amp; Spatial Statistics:</b> Quote <b>Clark–Evans Nearest Neighbor</b> <i>R</i><sub>n</sub> = 2<i>r̄</i><sub>O</sub>&radic;(<i>n</i>/<i>A</i>) (0–2.15), Lorenz/Gini, and Kappa (&kappa;) error matrix in research design answers. <span class="te">క్లార్క్–ఎవాన్స్ R<sub>n</sub>, లోరెంజ్/జిని &amp; కప్పా (&kappa;) సూచికలను గణాంక సమాధానాల్లో రాయండి.</span></li>
+        <li><b>Synthesize Field Surveys + Mixed Methods:</b> Combine objective GIS/Remote Sensing overlays with <b>PRA participatory surveys</b> &amp; stratified ground-truthing for holistic planning! <span class="te">GIS ఉపగ్రహ డేటాను క్షేత్ర స్థాయి PRA సర్వేలతో కలిపి సమగ్ర ప్రణాళిక రాయండి.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><span class="fbrand">Māpa-Bhū-Jñāna · Indian Geography Syllabus Atlas (Unit 31 — Complete Series Finale)</span><p>Part 9 Geographical Techniques &amp; Research Methods (UPSC Optional) · Self-contained, offline-ready, print-friendly.</p></div>
+    <p><kbd>←</kbd> <kbd>→</kbd> flip deck · <kbd>Esc</kbd> clear search · <a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+<button class="fab" id="fab" aria-label="Scroll to top">↑</button>
+<div class="twrap" id="twrap" aria-live="polite"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const PFX="geoU31_";
+const store={get:(k,d)=>{try{const v=localStorage.getItem(PFX+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(PFX+k,JSON.stringify(v))}catch(e){}},arr:(k)=>{const v=store.get(k,[]);return Array.isArray(v)?v.filter(x=>typeof x==="string"||typeof x==="number"):[]},en:(k,a,d)=>{const v=store.get(k,d);return a.includes(v)?v:d},num:(k,d)=>{const v=store.get(k,d);return typeof v==="number"&&Number.isFinite(v)?v:d},bool:(k,d)=>{const v=store.get(k,d);return typeof v==="boolean"?v:d}};
+function cssv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function bi(x){if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`}
+function tbi(e,t){return lang==="te"?t:e}
+function toast(msg){const el=document.createElement("div");el.className="toast";el.textContent=msg;$("#twrap").appendChild(el);setTimeout(()=>{el.classList.add("out");setTimeout(()=>el.remove(),320)},2600)}
+function dlSvg(svg,name){try{const b=new Blob([new XMLSerializer().serializeToString(svg)],{type:"image/svg+xml"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);toast("⬇ SVG downloaded")}catch(e){toast("Export failed")}}
+
+let lang=store.en("lang",["both","en","te"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=store.bool("sound",true);
+let filter="all",term="",marks=new Set(store.arr("marks")),done=new Set(store.arr("done")),known=new Set(store.arr("known")),best=store.num("best",null);
+let mapsPlayed=false,chartPlayed=false,cardsInView=false,curTier="CARTO_STATS";
+const S={preset:"ndvi_spectral",stage:50,force:1.0,grid:true,labs:true};
+
+/* ═════════ TOPIC DATA (16 CARDS · UNIT 31 TOPICS 1–15 + SYNTHESIS) ═════════ */
+const TOPICS=[
+{id:"t1",sec:"pillars",n:"01",c:"--c-1",cat:"Cartography",
+ t:{en:"Cartography, Visual Design & SoI OSM Maps (Topic 1)",te:"కార్టోగ్రఫీ, మ్యాప్ రూపకల్పన & సర్వే ఆఫ్ ఇండియా OSM"},
+ f:[{en:"<b>Cartographic Design &amp; Bertin's Visual Variables:</b> Maps communicate spatial patterns using 6 visual variables — <b>Size, Value (lightness), Hue, Shape, Orientation &amp; Texture</b> — combined with selective simplification, exaggeration, &amp; symbol hierarchy.",te:"<b>దృశ్య చరరాశులు:</b> పరిమాణం, విలువ, రంగు, ఆకారం, దిశ &amp; ఆకృతి ద్వారా మ్యాప్‌లు సమాచారాన్ని అందిస్తాయి."},
+    {en:"<b>Survey of India Open Series Maps (OSM, National Map Policy 2005):</b> Replaced legacy Everest Datum + Polyconic maps with unrestricted civilian <b>WGS84 datum + UTM projection</b> across India's <b>Zones 42N–47N</b>.",te:"<b>SoI OSM (2005 విధానం):</b> పాత ఎవరెస్ట్ డేటమ్ స్థానంలో పౌర వినియోగానికి <b>WGS84 &amp; UTM (42N–47N జోన్లు)</b> ప్రవేశపెట్టారు."},
+    {en:"<b>Standard Toposheet Scales:</b> <b>1:250,000</b> (regional 4°&times;4°), <b>1:50,000</b> (core 15'&times;15' planning base, e.g., G43X10), &amp; <b>1:25,000</b> (5'&times;5' local engineering).",te:"<b>ప్రమాణ స్కేల్స్:</b> 1:250,000 (ప్రాంతీయ), 1:50,000 (15'&times;15' ప్రధాన టోపోషీట్) &amp; 1:25,000 (స్థానిక)."}],
+ tip:{en:"Always distinguish civilian OSM (WGS84/UTM) from Defence Series Maps (DSM, Everest/LCC or restricted grid) in SoI map questions!",te:"పౌర OSM (WGS84/UTM) మరియు రక్షణ DSM మ్యాపుల మధ్య తేడాను స్పష్టంగా రాయండి."},
+ mn:{code:"OSM-05 · WGS84 · 42N–47N",te:"OSM-2005 · WGS84 · 42N–47N",en:"2005 Policy = civilian OSM; Datum WGS84; India spans UTM Zones 42N to 47N; core sheet 1:50k (15'x15')."}},
+
+{id:"t2",sec:"pillars",n:"02",c:"--c-2",cat:"Projections",
+ t:{en:"Scale & Map Projections: Conformal vs Equal-Area (Topic 2)",te:"స్కేల్ & మ్యాప్ ప్రొజెక్షన్లు: కన్ఫార్మల్ vs ఈక్వల్-ఏరియా"},
+ f:[{en:"<b>Three Scale Forms &amp; Transformation:</b> Statement, Graphic/Bar (survives photocopying zoom!), &amp; unit-free <b>Representative Fraction (RF = Map Dist / Ground Dist)</b>. Small scale (1:1M) shows wide regions; large scale (1:10k) shows high detail.",te:"<b>స్కేల్ రకాలు:</b> వాక్య రూపం, గ్రాఫిక్ బార్ స్కేల్ (జూమ్ చేసినా మారదు) &amp; RF నిష్పత్తి."},
+    {en:"<b>Conformal (Orthomorphic) vs Equal-Area (Equivalent):</b> No 2D projection preserves both area and shape! <b>Conformal</b> preserves local angles/shapes (<b>Mercator</b> rhumb-line navigation, extreme polar stretch; <b>Lambert Conformal Conic LCC</b> mid-latitude E–W), whereas <b>Equal-Area</b> preserves true proportional size (<b>Mollweide</b> global ellipse; <b>Albers Conic</b>).",te:"<b>ప్రొజెక్షన్ల పోలిక:</b> <b>కన్ఫార్మల్</b> (మెర్కేటర్, LCC) ఆకారం–కోణాలను నిలుపుతుంది; <b>ఈక్వల్-ఏరియా</b> (మాల్వీడ్, ఆల్బర్స్) వైశాల్యాన్ని సరిగ్గా చూపుతుంది."},
+    {en:"<b>Universal Transverse Mercator (UTM):</b> Divides globe into 60 N–S conformal strips (6° longitude each) giving flat metric Easting/Northing coordinates for engineering &amp; GIS.",te:"<b>UTM వ్యవస్థ:</b> భూమిని 60 రేఖాంశ జోన్లుగా (6° చొప్పున) విభజించి మీటర్లలో ఖచ్చితమైన దూరాలను కొలుస్తుంది."}],
+ tip:{en:"Mercator inflates Greenland to look nearly as large as Africa (actually ~14× smaller!); choose Mollweide or Albers for statistical area density!",te:"మెర్కేటర్ గ్రీన్‌లాండ్‌ను ఆఫ్రికాంత పెద్దదిగా చూపుతుంది; సాంద్రత/విస్తీర్ణ మ్యాపులకు మాల్వీడ్/ఆల్బర్స్ వాడాలి."},
+ mn:{code:"Mer/LCC=Shape · Mol/Alb=Area",te:"మెర్కేటర్=ఆకారం · మాల్వీడ్=వైశాల్యం",en:"Mercator/LCC preserve angles & shapes; Mollweide/Albers preserve area; UTM = 60 metric 6° zones."}},
+
+{id:"t3",sec:"pillars",n:"03",c:"--c-3",cat:"Thematic Mapping",
+ t:{en:"Thematic Mapping: Choropleth, Isopleth & Dasymetric (Topic 3)",te:"థీమాటిక్ మ్యాపింగ్: కోరోప్లెత్, ఐసోప్లెత్ & డాట్ మ్యాపులు"},
+ f:[{en:"<b>Choropleth Mapping:</b> Shades pre-defined administrative polygons (districts/states) by <b>standardized relative values</b> (density, % literacy, per-capita income — NEVER raw totals!), classified via Equal Interval, Quantile, or <b>Jenks Natural Breaks</b>.",te:"<b>కోరోప్లెత్ మ్యాప్:</b> జిల్లా/రాష్ట్ర సరిహద్దుల లోపల సాంద్రత లేదా శాతం వంటి నిష్పత్తి విలువలను రంగులతో చూపిస్తుంది (మొత్తం సంఖ్యలు కాదు)."},
+    {en:"<b>Isopleth (Isoline) Mapping:</b> Interpolates continuous surfaces (isotherms, isobars, isohyets, contours) from point sample stations across boundaries without abrupt polygon edges.",te:"<b>ఐసోప్లెత్ మ్యాప్:</b> వర్షపాతం, ఉష్ణోగ్రత వంటి నిరంతర దృగ్విషయాలను సమాన విలువ రేఖలతో (Contours/Isobars) కలుపుతుంది."},
+    {en:"<b>Dot Density, Flow-Line &amp; Dasymetric Refinement:</b> Dot maps display absolute counts cleanly; Flow lines vary arrow thickness by freight/migration volume; <b>Dasymetric mapping</b> clips administrative polygons using ancillary land-cover masks (excluding uninhabited lakes/forests).",te:"<b>డాట్ &amp; డాసిమెట్రిక్:</b> జనాభా సంఖ్యను చుక్కలతో చూపడానికి డాట్ మ్యాప్, అవాసిత ప్రాంతాలను మినహాయించడానికి డాసిమెట్రిక్ పద్ధతి వాడతారు."}],
+ tip:{en:"Never map raw population totals on a Choropleth (large empty districts dominate visually) — always normalize by area or population!",te:"కోరోప్లెత్ మ్యాప్‌లో ముడి జనాభాను కాకుండా జనసాంద్రత లేదా శాతాన్ని మాత్రమే ఉపయోగించాలి."},
+ mn:{code:"Choro-Ratio · Iso-Cont · Dot-Abs",te:"కోరో-నిష్పత్తి · ఐసో-నిరంతర · డాట్-సంఖ్య",en:"Choropleth = normalized polygon ratios; Isopleth = interpolated continuous lines; Dot = absolute counts."}},
+
+{id:"t4",sec:"pillars",n:"04",c:"--c-6",cat:"Statistics",
+ t:{en:"Statistical Methods, Lorenz Curve & Spatial Regression (Topic 4)",te:"భౌగోళిక గణాంక పద్ధతులు: CV, లోరెంజ్ వక్రం & రిగ్రెషన్"},
+ f:[{en:"<b>Central Tendency, Dispersion &amp; Relative Spread:</b> Mean, Median (skew-resistant income), Standard Deviation (&sigma;), and unit-free <b>Coefficient of Variation (<i>CV</i> = &sigma;/<i>x̄</i> &times; 100%)</b> comparing monsoon rainfall variability across regions.",te:"<b>కేంద్రీయ స్థానం &amp; CV:</b> సగటు, మధ్యగతం, ప్రామాణిక విచలనం &amp; వర్షపాత వైవిధ్యాన్ని పోల్చే <b>CV (&sigma;/x̄ &times; 100)</b>."},
+    {en:"<b>Lorenz Curve &amp; Gini Coefficient:</b> Plots cumulative % population vs cumulative % wealth/landholding against a 45° Line of Equality; enclosed area/total yields Gini (0 equality → 1 monopoly).",te:"<b>లోరెంజ్ వక్రం &amp; జిని:</b> ఆదాయ లేదా భూమి అసమానతలను 45° సమానత్వ రేఖ నుండి విచలనం ద్వారా కొలుస్తుంది."},
+    {en:"<b>Bivariate &amp; Multivariate Tests:</b> Pearson's <i>r</i> / Spearman &rho;, OLS Linear Regression (<i>Y = a + bX</i>), <b>Chi-Square (&chi;<sup>2</sup>)</b> categorical independence test, plus Principal Component Analysis (PCA) &amp; Cluster Analysis for regionalization.",te:"<b>సహసంబంధం &amp; &chi;<sup>2</sup>:</b> పియర్సన్ r, రిగ్రెషన్, కై-స్క్వేర్ (&chi;<sup>2</sup>) పరీక్ష &amp; PCA ద్వారా ప్రాంతీయీకరణ."}],
+ tip:{en:"Always mention Coefficient of Variation (CV) in Indian monsoon/arid agriculture answers — low mean rainfall + high CV defines drought risk!",te:"తక్కువ వర్షపాతం + అధిక CV (వైవిధ్య గుణకం) కరువు ప్రమాదాన్ని కొలవడానికి ఉత్తమ గణాంక సూచిక."},
+ mn:{code:"CV=σ/x̄ · Lor-45° · χ²-Cat",te:"CV=σ/x̄ · లోరెంజ్-45° · χ²",en:"CV compares variability across scales; Lorenz measures inequality vs 45° line; Chi-square tests categorical counts."}},
+
+{id:"t5",sec:"pillars",n:"05",c:"--c-5",cat:"Spatial Data",
+ t:{en:"Spatial Data Models: Raster, Vector Topology & Geodatabases (Topic 5)",te:"ప్రాదేశిక డేటా నమూనాలు: రాస్టర్, వెక్టర్ టోపాలజీ & డేటాబేస్"},
+ f:[{en:"<b>Vector Model (Points, Lines, Polygons):</b> Stores discrete geometric coordinates (X, Y) + explicit <b>Topology</b> (adjacency, connectivity, containment) enabling precise network routing and parcel/administrative accuracy.",te:"<b>వెక్టర్ మోడల్:</b> బిందువు, రేఖ, బహుభుజి రూపంలో ఖచ్చితమైన సరిహద్దులు &amp; టోపాలజీ సంబంధాలను భద్రపరుస్తుంది."},
+    {en:"<b>Raster Model (Tessellated Pixel Matrix):</b> Divides continuous space into uniform rows/columns of cells; ideal for continuous elevation (DEM), satellite reflectance, slope &amp; fast cell-by-cell map algebra, though pixel size governs accuracy.",te:"<b>రాస్టర్ మోడల్:</b> గ్రిడ్/పిక్సెల్ రూపంలో ఎత్తు, ఉష్ణోగ్రత, ఉపగ్రహ చిత్రాల నిరంతర డేటాకు అనువైనది."},
+    {en:"<b>Geodatabases (RDBMS + Spatial SQL):</b> Links geometric primitives seamlessly to multi-table attribute records via Primary/Foreign Keys inside <b>PostGIS / GeoPackage</b>, enforcing topological validation &amp; spatial indexing (R-trees).",te:"<b>జియోడేటాబేసులు:</b> PostGIS/GeoPackage ద్వారా మ్యాప్ ఆకారాలను పెద్ద ఆట్రిబ్యూట్ పట్టికలతో అనుసంధానించి వేగవంతమైన శోధనను అందిస్తాయి."}],
+ tip:{en:"Always summarize the golden split: Vector = discrete boundaries & network topology; Raster = continuous surfaces, DEMs & satellite pixels!",te:"ఖచ్చితమైన సరిహద్దులు/రోడ్లకు వెక్టర్; ఉపగ్రహ చిత్రాలు/ఎత్తు/వర్షానికి రాస్టర్ వాడాలని గుర్తుంచుకోండి."},
+ mn:{code:"Vec-Disc-Topo · Ras-Cont-Grid",te:"వెక్టర్-సరిహద్దు · రాస్టర్-గ్రిడ్",en:"Vector = discrete objects + topology; Raster = continuous grid pixels; PostGIS links geometry + tables."}},
+
+{id:"t6",sec:"sector",n:"06",c:"--c-4",cat:"Remote Sensing",
+ t:{en:"Remote Sensing Physics, Orbits & 4 Resolutions (Topic 6)",te:"రిమోట్ సెన్సింగ్ భౌతికశాస్త్రం, కక్ష్యలు & 4 రిజల్యూషన్లు"},
+ f:[{en:"<b>EMR &amp; Spectral Signatures:</b> Sensors measure reflected sunlight or emitted thermal/microwave energy across atmospheric windows; <b>Healthy vegetation</b> absorbs Red (chlorophyll) and strongly reflects <b>NIR (cell structure)</b>, while clear <b>Water absorbs NIR</b> completely.",te:"<b>వర్ణపట సంతకం:</b> పచ్చని మొక్కలు ఎరుపును గ్రహించి <b>NIR</b> ను ఎక్కువగా ప్రతిఫలిస్తాయి; నీరు NIR ను పూర్తిగా గ్రహిస్తుంది."},
+    {en:"<b>Passive Optical vs Active SAR / LiDAR:</b> Optical sensors require daytime &amp; cloud-free skies; <b>Active Synthetic Aperture Radar (SAR — Sentinel-1, NISAR)</b> emits microwaves penetrating thick monsoon clouds day &amp; night!",te:"<b>నిష్క్రియ ఆప్టికల్ vs క్రియాశీల SAR:</b> ఆప్టికల్ మేఘాల్లో పనిచేయదు; SAR మైక్రోవేవ్ రాడార్ పగలు–రాత్రి మేఘాలను చీల్చుకుని చూస్తుంది."},
+    {en:"<b>Orbits &amp; Four Sensor Resolutions:</b> <b>Sun-Synchronous Polar (~700–850 km)</b> for consistent solar illumination vs <b>Geostationary (~35,786 km, INSAT)</b> for weather; balanced across <b>Spatial</b> (pixel size), <b>Spectral</b> (bands), <b>Radiometric</b> (bit depth), &amp; <b>Temporal</b> (revisit) resolutions.",te:"<b>కక్ష్యలు &amp; 4 రిజల్యూషన్లు:</b> ధ్రువ సూర్య-సమకాలీన vs భూస్థిర (INSAT) కక్ష్యలు; స్పేషియల్, స్పెక్ట్రల్, రేడియోమెట్రిక్ &amp; టెంపోరల్."}],
+ tip:{en:"Always mention NISAR (NASA–ISRO Dual-Band SAR) & Sentinel-1 as all-weather cloud-penetrating sensors critical for Indian flood mapping!",te:"భారత వరదల పర్యవేక్షణలో NISAR & Sentinel-1 ఆల్-వెదర్ SAR పాత్రను తప్పక రాయండి."},
+ mn:{code:"Veg=NIR↑ Red↓ · 4Res=S-S-R-T",te:"మొక్క=NIR↑ · 4 రిజల్యూషన్లు",en:"Plants reflect NIR / absorb Red; Active SAR penetrates clouds; 4 Resolutions: Spatial, Spectral, Radiometric, Temporal."}},
+
+{id:"t7",sec:"sector",n:"07",c:"--c-2",cat:"Imagery & NDVI",
+ t:{en:"Satellite Imagery Interpretation & NDVI Index (Topic 7)",te:"ఉపగ్రహ చిత్ర విశ్లేషణ & NDVI వృక్ష సూచిక"},
+ f:[{en:"<b>8 Visual Interpretation Elements:</b> Analysts decode False Color Composites (FCC — where healthy vegetation turns bright red!) using <b>Tone/Color, Size, Shape, Texture, Pattern, Shadow, Site &amp; Association</b>.",te:"<b>8 దృశ్య అంశాలు:</b> FCC చిత్రంలో పచ్చని చెట్లు ఎరుపులో కనిపిస్తాయి; టోన్, ఆకారం, ఆకృతి, నీడ &amp; సాహచర్యం ద్వారా విశ్లేషిస్తారు."},
+    {en:"<b>Normalized Difference Vegetation Index (NDVI):</b> <b>NDVI = (NIR &minus; Red) / (NIR + Red)</b> spanning <b>-1 to +1</b> (Water &lt; 0, Barren ~0–0.2, Dense canopy 0.6–0.9). Operational formulas: <b>Landsat-8 (B5 &minus; B4)/(B5 + B4) at 30 m</b>; <b>Sentinel-2 (B8 &minus; B4)/(B8 + B4) at 10 m</b>.",te:"<b>NDVI సూత్రం:</b> (NIR - Red)/(NIR + Red) (-1 నుండి +1 వరకు). <b>లాండ్‌శాట్-8 (B5/B4, 30 మీ)</b> &amp; <b>సెంటినెల్-2 (B8/B4, 10 మీ)</b>."},
+    {en:"<b>Digital Classification:</b> <b>Unsupervised (ISODATA / K-means)</b> clusters spectral pixels blindly vs <b>Supervised (Maximum Likelihood / Random Forest)</b> trained on field ROI signatures.",te:"<b>డిజిటల్ వర్గీకరణ:</b> అన్-సూపర్‌వైజ్డ్ (K-means) vs క్షేత్ర నమూనాలతో శిక్షణ ఇచ్చిన సూపర్‌వైజ్డ్ వర్గీకరణ."}],
+ tip:{en:"False Color Composite (FCC) displays NIR in Red, Red in Green, and Green in Blue — making thriving forests glow vivid crimson!",te:"FCC చిత్రంలో NIR ను ఎరుపు రంగులో చూపడం వల్ల పచ్చని అడవులు ప్రకాశవంతమైన ఎరుపులో కనిపిస్తాయి."},
+ mn:{code:"L8=B5-B4 (30m) · S2=B8-B4 (10m)",te:"L8=B5-B4 (30m) · S2=B8-B4 (10m)",en:"NDVI = (NIR - Red)/(NIR + Red): Landsat-8 uses 30m B5/B4; Sentinel-2 uses 10m B8/B4."}},
+
+{id:"t8",sec:"sector",n:"08",c:"--c-3",cat:"GIS",
+ t:{en:"Geographic Information Systems (GIS) & Spatial Modeling (Topic 8)",te:"భౌగోళిక సమాచార వ్యవస్థ (GIS) & ప్రాదేశిక ఓవర్‌లే"},
+ f:[{en:"<b>5 Core GIS Components:</b> Integrated synergy of <b>Hardware, Software (QGIS/ArcGIS), Spatial/Attribute Data, Skilled People &amp; Standard Methods</b> transforming raw layers into spatial decisions.",te:"<b>GIS 5 భాగాలు:</b> హార్డ్‌వేర్, సాఫ్ట్‌వేర్ (QGIS), డేటా, నిపుణులు &amp; విధానాలు."},
+    {en:"<b>Vector Geoprocessing Operations:</b> <b>Buffer</b> (proximity zones around rivers/highways), <b>Clip</b> (cookie-cutter extent), <b>Intersect</b> (AND overlap), <b>Union</b> (OR combined attributes), &amp; Dissolve.",te:"<b>వెక్టర్ ఆపరేషన్లు:</b> బఫర్ (దూర మండలం), క్లిప్, ఇంటర్‌సెక్ట్ (రెండూ ఉన్న ప్రాంతం) &amp; యూనియన్."},
+    {en:"<b>Raster Map Algebra &amp; Weighted Overlay:</b> Multi-Criteria Decision Analysis (MCDA) combines slope, soil, rainfall &amp; road-buffer layers via weighted linear summation for industrial siting, groundwater recharge, &amp; Indian Bhuvan portals.",te:"<b>మ్యాప్ ఆల్జీబ్రా &amp; భువన్:</b> వాలు, నేల, వర్షపాతం &amp; రోడ్ల పొరలను కలిపి స్థల ఎంపిక (MCDA) చేస్తారు."}],
+ tip:{en:"Always clarify Vector Intersect (strict logical AND keeping only shared overlapping features) vs Union (logical OR preserving full extent)!",te:"ఇంటర్‌సెక్ట్ (AND - ఉమ్మడి ప్రాంతం మాత్రమే) vs యూనియన్ (OR - మొత్తం ప్రాంతం) తేడా గుర్తుంచుకోండి."},
+ mn:{code:"Clip·Buf·Int(AND)·Uni(OR)",te:"బఫర్·క్లిప్·ఇంటర్‌సెక్ట్(AND)·యూనియన్(OR)",en:"Buffer = proximity ring; Intersect = shared AND area; Union = combined OR layers; MCDA = weighted suitability."}},
+
+{id:"t9",sec:"sector",n:"09",c:"--c-1",cat:"GPS & NavIC",
+ t:{en:"GNSS, GPS Trilateration & India's NavIC / IRNSS (Topic 9)",te:"GNSS, GPS ట్రైలాటరేషన్ & భారత NavIC (IRNSS) వ్యవస్థ"},
+ f:[{en:"<b>Three Segments &amp; 4-Satellite Math:</b> GNSS comprises <b>Space</b>, Ground <b>Control</b>, &amp; <b>User</b> segments. Distance = <i>c &times; &Delta;t</i>; solving 3D coordinates (<i>X, Y, Z</i>) PLUS receiver clock bias requires simultaneous range signals from <b>at least 4 satellites</b> (Trilateration).",te:"<b>ట్రైలాటరేషన్ గణితం:</b> 3D స్థానం (X, Y, Z) &amp; గడియార లోపాన్ని సరిచేయడానికి కనీసం <b>4 ఉపగ్రహాల</b> సిగ్నల్స్ అవసరం."},
+    {en:"<b>India's NavIC (IRNSS):</b> ISRO's indigenous constellation of <b>7 satellites</b> (3 GEO + 4 inclined GSO) delivering real-time positioning over India and <b>1,500 km beyond borders</b> via Standard (SPS) &amp; encrypted Restricted (RS) services (L5, S &amp; new L1 bands).",te:"<b>భారత NavIC (IRNSS):</b> 3 GEO + 4 GSO = <b>7 ఉపగ్రహాల</b> ద్వారా భారత్ &amp; సరిహద్దు నుండి <b>1,500 కి.మీ</b> వరకు ఖచ్చితమైన సేవలు అందిస్తుంది."},
+    {en:"<b>High-Precision Augmentation:</b> <b>DGPS</b> &amp; <b>RTK-CORS</b> ground reference stations correct atmospheric ionospheric/multipath errors from ~5–10 m down to centimeter survey grade (SVAMITVA &amp; GAGAN aviation).",te:"<b>DGPS &amp; GAGAN:</b> భూమిపై ఉన్న సూచన కేంద్రాల ద్వారా లోపాలను సరిచేసి సెంటీమీటర్ స్థాయి ఖచ్చితత్వాన్ని ఇస్తాయి."}],
+ tip:{en:"Exams frequently trap students on '3 vs 4 satellites': 3 intersect 3D position ONLY if clocks match — a 4th satellite is mandatory to solve receiver clock offset!",te:"ఖచ్చితమైన 3D స్థానం + గడియార సమయం సరిచేయడానికి 3 కాదు, <b>4 ఉపగ్రహాలు</b> తప్పనిసరి!"},
+ mn:{code:"4 Sats (X,Y,Z+t) · NavIC=7+1500",te:"4 ఉపగ్రహాలు · NavIC=7 (1,500km)",en:"4 satellites solve X, Y, Z + clock error; India NavIC = 7 satellites (3 GEO + 4 GSO) covering +1,500 km."}},
+
+{id:"t10",sec:"sector",n:"10",c:"--c-7",cat:"DEMs",
+ t:{en:"Digital Elevation Models (DEM, DSM, DTM) & CartoDEM (Topic 10)",te:"డిజిటల్ ఎలివేషన్ మోడల్ (DEM / DSM / DTM) & CartoDEM"},
+ f:[{en:"<b>DEM vs DSM vs DTM Distinction:</b> <b>DSM (Surface Model)</b> captures roofs &amp; tree canopies; <b>DTM (Terrain Model)</b> strips objects to bare earth; <b>TIN</b> uses adaptive Delaunay triangles preserving ridge/valley breaklines.",te:"<b>DEM భేదాలు:</b> DSM చెట్లు/భవనాల ఎత్తును, DTM కేవలం భూమి ఉపరితలాన్ని మాత్రమే చూపుతాయి; TIN త్రిభుజాలతో గట్లు–లోయలను చూపుతుంది."},
+    {en:"<b>Primary Hydro-Terrain Derivatives:</b> DEM grids directly compute <b>Slope gradient</b>, <b>Aspect</b> (solar exposure), Curvature, Viewshed line-of-sight, &amp; D8 <b>Flow Direction / Watershed Delineation</b>.",te:"<b>భూ-ఉత్పన్నాలు:</b> DEM ద్వారా వాలు, దిశ (Aspect), దృశ్య క్షేత్రం &amp; నదీ పరీవాహక సరిహద్దులను గణిస్తారు."},
+    {en:"<b>Operational Datasets:</b> ISRO's <b>CartoDEM (~10 m / 1 arc-sec posting derived from Cartosat-1 2.5 m stereo pairs)</b> on Bhuvan complements global SRTM (30 m) and high-density aerial LiDAR for floodplains.",te:"<b>ప్రధాన DEM డేటా:</b> ఇస్రో భువన్ లోని <b>CartoDEM (~10 మీ, కార్టోశాట్-1 2.5 మీ స్టీరియో నుండి)</b>, SRTM (30 మీ) &amp; LiDAR."}],
+ tip:{en:"Always clarify DSM (buildings/trees included — critical for urban 5G & flood obstacle modeling) vs bare-earth DTM (hydrological flow)!",te:"నగర వరద/టవర్ ప్రణాళికకు DSM (భవనాలతో), నదీ ప్రవాహ నమూనాలకు DTM (భూమి మాత్రమే) వాడతారు."},
+ mn:{code:"DSM=Top · DTM=Bare · Carto=10m",te:"DSM=పైభాగం · DTM=భూమి · Carto=10m",en:"DSM includes canopy/roofs; DTM = bare ground; ISRO CartoDEM (~10m) comes from Cartosat-1 (2.5m) stereo."}},
+
+{id:"t11",sec:"conflicts",n:"11",c:"--c-5",cat:"LULC Mapping",
+ t:{en:"Land-Use / Land-Cover (LULC) & Accuracy Kappa Matrix (Topic 11)",te:"భూ-వినియోగ & భూ-కవచ (LULC) మ్యాపింగ్ & కప్పా (κ)"},
+ f:[{en:"<b>Land Cover vs Land Use Taxonomy:</b> <b>Land Cover</b> describes physical surface (forest, water, asphalt), while <b>Land Use</b> captures human socio-economic purpose (timber reserve, paddy field, airport), structured via <b>Anderson Level I/II</b> hierarchy.",te:"<b>LULC తేడా:</b> భూ-కవచం (భౌతిక ఆవరణ — అడవి/నీరు) vs భూ-వినియోగం (మానవ ఉపయోగం — వ్యవసాయం/నగరం)."},
+    {en:"<b>Indian Operational LULC Sensors:</b> NRSC/ISRO maps national 1:50k/1:250k LULC cycles annually using <b>Resourcesat LISS-III (23.5 m, 4 bands)</b> and urban parcel updates with <b>LISS-IV (5.8 m)</b>.",te:"<b>భారత LULC సెన్సార్లు:</b> ఇస్రో <b>LISS-III (23.5 మీ)</b> &amp; <b>LISS-IV (5.8 మీ)</b> ఉపగ్రహాలతో వార్షిక LULC మార్పులను మ్యాప్ చేస్తుంది."},
+    {en:"<b>Confusion Matrix &amp; Kappa (&kappa;) Accuracy:</b> Evaluates classified pixels against field ground-truth via Overall Accuracy, Producer's (omission), User's (commission), &amp; chance-corrected <b>Kappa (&kappa; &gt; 0.80 strong)</b>.",te:"<b>కప్పా (&kappa;) ఖచ్చితత్వం:</b> గందరగోళ మాత్రిక ద్వారా ఉత్పత్తిదారు, వినియోగదారు &amp; కప్పా (&kappa; &gt; 0.80) ఖచ్చితత్వాన్ని పరీక్షిస్తారు."}],
+ tip:{en:"Always mention Confusion Matrix + Kappa statistic (&kappa;) alongside multi-temporal Change Detection Matrices in LULC answers!",te:"LULC సమాధానాల్లో కప్పా (&kappa;) ఖచ్చితత్వ పరీక్ష & బహుళ-కాలిక మార్పుల మాత్రికను తప్పక చేర్చండి."},
+ mn:{code:"LISS3=23.5 · LISS4=5.8 · κ>0.8",te:"LISS3=23.5m · LISS4=5.8m · κ>0.8",en:"Resourcesat LISS-III (23.5m) & LISS-IV (5.8m) map LULC change; Confusion Matrix Kappa tests accuracy."}},
+
+{id:"t12",sec:"conflicts",n:"12",c:"--c-6",cat:"Spatial Analysis",
+ t:{en:"Spatial Analysis & Clark–Evans Nearest Neighbor Rₙ (Topic 12)",te:"ప్రాదేశిక విశ్లేషణ & క్లార్క్–ఎవాన్స్ సమీప పొరుగు సూచిక Rₙ"},
+ f:[{en:"<b>Tobler's First Law &amp; Spatial Autocorrelation:</b> <i>'Everything is related to everything else, but near things are more related than distant things'</i>; measured via <b>Moran's <i>I</i></b> (+1 clustered, 0 random, -1 dispersed).",te:"<b>టోబ్లర్ మొదటి నియమం:</b> దగ్గరి ప్రాంతాల్లో సారూప్యత ఎక్కువ; దీనిని <b>మోరాన్ I</b> ద్వారా కొలుస్తారు."},
+    {en:"<b>Clark &amp; Evans (1954) Nearest Neighbor Index (<i>R</i><sub>n</sub>):</b> Tests settlement point patterns via <b><i>R</i><sub>n</sub> = <i>r̄</i><sub>O</sub> / <i>r̄</i><sub>E</sub> = 2<i>r̄</i><sub>O</sub>&radic;(<i>n</i>/<i>A</i>)</b>: <b><i>R</i> = 0</b> maximum clustering, <b><i>R</i> &lt; 1</b> clustered, <b><i>R</i> = 1</b> Poisson random, <b><i>R</i> &gt; 1</b> dispersed up to <b>2.1491</b> regular hexagonal lattice!",te:"<b>క్లార్క్–ఎవాన్స్ సూచిక (1954):</b> <i>R</i><sub>n</sub> = 2<i>r̄</i><sub>O</sub>&radic;(<i>n</i>/<i>A</i>); <b>0</b> సంపుటి, <b>1</b> యాదృచ్ఛికం, <b>2.15</b> సమాన షడ్భుజి పంపిణీ."},
+    {en:"<b>Surface Interpolation &amp; Hotspots:</b> <b>IDW</b> (deterministic inverse-distance weighting) vs <b>Kriging</b> (semivariogram geostatistical error estimation), plus Getis-Ord Gi* crime/disease hotspots.",te:"<b>ఇంటర్‌పోలేషన్:</b> IDW &amp; క్రిగింగ్ ద్వారా బిందువుల నుండి నిరంతర ఉపరితలాలను అంచనా వేస్తారు."}],
+ tip:{en:"Remember the exact upper bound Rₙ ≈ 2.15 corresponds to Christaller's uniform triangular/hexagonal central place spacing!",te:"Rₙ = 2.15 విలువ క్రిస్టాలర్ షడ్భుజి క్రమబద్ధమైన ఆవాస పంపిణీని సూచిస్తుందని గుర్తుంచుకోండి!"},
+ mn:{code:"Rn=2r̄√(n/A) · 0–1–2.15",te:"Rn=2r̄√(n/A) · 0–1–2.15",en:"R=0 Clustered, R=1 Random, R=2.15 Uniform Hexagon; Kriging fits semivariograms; Moran's I tracks clustering."}},
+
+{id:"t13",sec:"conflicts",n:"13",c:"--c-7",cat:"Field Surveys",
+ t:{en:"Geographical Field Surveys, Instruments & PRA (Topic 13)",te:"భౌగోళిక క్షేత్ర సర్వేలు, పరికరాలు & PRA పద్ధతి"},
+ f:[{en:"<b>Classical Surveying Instruments:</b> <b>Prismatic Compass</b> (magnetic bearings + Bowditch closing error), <b>Plane Table</b> (simultaneous graphical plotting via Radiation, Intersection, &amp; Resection), <b>Dumpy/Auto Level</b> (benchmark elevation), &amp; electronic <b>Total Station</b>.",te:"<b>సర్వే పరికరాలు:</b> ప్రిస్మాటిక్ కంపాస్, ప్లేన్ టేబుల్ (రేడియేషన్, ఇంటర్‌సెక్షన్), డంపీ లెవెల్ &amp; టోటల్ స్టేషన్."},
+    {en:"<b>Participatory Rural Appraisal (PRA):</b> Engages local communities in transect walks, seasonal calendars, resource mapping, &amp; social stratification to capture indigenous knowledge missed by satellites.",te:"<b>భాగస్వామ్య గ్రామీణ అంచనా (PRA):</b> స్థానిక ప్రజలతో కలిసి వనరుల మ్యాపింగ్, ట్రాన్సెక్ట్ వాక్ &amp; సామాజిక అంచనా వేస్తారు."},
+    {en:"<b>Ground-Truthing Protocol:</b> Combines handheld GNSS waypoints, soil/water lab samples, &amp; stratified field checks to validate satellite classifications &amp; local land-tenure boundaries.",te:"<b>క్షేత్ర నిర్ధారణ:</b> ఉపగ్రహ మ్యాపులను ఖచ్చితమైన GPS బిందువులు &amp; నేల నమూనాలతో సరిపోల్చి నిర్ధారిస్తారు."}],
+ tip:{en:"Always integrate PRA (social ground insight) with GNSS/Total Station measurements — UPSC loves socio-technical synergy!",te:"ఆధునిక టోటల్ స్టేషన్/GPS తో పాటు సామాజిక PRA పద్ధతిని కలపడం పరీక్షలో మంచి మార్కులు తెస్తుంది."},
+ mn:{code:"Comp·PT(Rad/Int)·TS·PRA",te:"కంపాస్·ప్లేన్ టేబుల్·PRA",en:"Prismatic Compass (bearings), Plane Table (Radiation/Intersection/Resection), Total Station & PRA."}},
+
+{id:"t14",sec:"conflicts",n:"14",c:"--c-8",cat:"Research Methods",
+ t:{en:"Quantitative, Qualitative & Mixed Research Methods (Topic 14)",te:"పరిమాణాత్మక, గుణాత్మక & మిశ్రమ పరిశోధన పద్ధతులు"},
+ f:[{en:"<b>Positivist Quantitative Framework:</b> Deductive hypothesis testing (H<sub>0</sub> vs H<sub>1</sub>) using <b>Probability Sampling</b> — Simple Random, Systematic, <b>Stratified</b> (agro-climatic zones), &amp; Multi-stage Cluster — maximizing statistical generalizability.",te:"<b>పరిమాణాత్మక పద్ధతి:</b> పరికల్పన పరీక్ష &amp; స్తరీకృత/క్రమబద్ధమైన సంభావ్యత నమూనా సేకరణ ద్వారా సాధారణీకరణ చేస్తుంది."},
+    {en:"<b>Humanistic Qualitative Methods:</b> Inductive depth via semi-structured interviews, Focus Group Discussions (FGDs), ethnography, cognitive mental maps, &amp; textual discourse analysis explaining <i>why</i> actors behave subjectively.",te:"<b>గుణాత్మక పద్ధతి:</b> ఇంటర్వ్యూలు, ఫోకస్ గ్రూపులు, ఎథ్నోగ్రఫీ ద్వారా ప్రజల ప్రవర్తనకు గల లోతైన కారణాలను అన్వేషిస్తుంది."},
+    {en:"<b>Mixed-Methods Triangulation &amp; Ethics:</b> Converges quantitative GIS spatial patterns with qualitative village narratives while safeguarding respondent anonymity, informed consent, &amp; spatial privacy.",te:"<b>మిశ్రమ త్రిభుజీకరణ:</b> GIS గణాంకాలను క్షేత్ర స్థాయి కథనాలతో కలిపి గోప్యత &amp; నైతిక విలువలతో పరిశోధన చేస్తారు."}],
+ tip:{en:"For heterogeneous Indian districts, recommend Stratified Random Sampling across terrain/socio-economic strata + Mixed-Methods Triangulation!",te:"వైవిధ్యభరిత భారత జిల్లాలకు 'స్తరీకృత యాదృచ్ఛిక నమూనా' (Stratified Sampling) + మిశ్రమ పద్ధతి ఉత్తమమని రాయండి."},
+ mn:{code:"Quant-Ded-Strat · Qual-Ind-FGD",te:"పరిమాణాత్మక-స్తరీకృత · గుణాత్మక-FGD",en:"Quantitative = Deductive/Stratified sampling; Qualitative = Inductive/FGDs/Mental Maps; Triangulation merges both."}},
+
+{id:"t15",sec:"conflicts",n:"15",c:"--c-4",cat:"Disaster & Planning",
+ t:{en:"Geospatial Tech in Planning & Disaster Management (Topic 15)",te:"ప్రణాళిక & విపత్తు నిర్వహణలో జియోస్పేషియల్ సాంకేతికత"},
+ f:[{en:"<b>All-Weather Flood &amp; Cyclone Monitoring:</b> <b>Sentinel-1 / NISAR Microwave SAR</b> maps inundated Assam/Bihar floodplains right through thick monsoon clouds, while INSAT tracks cyclone eye trajectories &amp; storm surge.",te:"<b>వరద &amp; తుఫాను పర్యవేక్షణ:</b> సెంటినెల్-1/NISAR రాడార్ మేఘాల కింద వరదలను, INSAT తుఫాను మార్గాన్ని గుర్తిస్తాయి."},
+    {en:"<b>Landslide, Drought &amp; Urban Risk:</b> CartoDEM slope + rainfall thresholds zone Himalayan/Western Ghat landslide risk; NDVI anomalies monitor agricultural drought; Thermal IR detects urban heat islands.",te:"<b>కొండచరియలు &amp; కరువు:</b> CartoDEM వాలులతో కొండచరియల ప్రమాదాన్ని, NDVI తో కరువును &amp; థర్మల్ బ్యాండ్‌లతో నగర వేడిని అంచనా వేస్తారు."},
+    {en:"<b>National Spatial Infrastructure:</b> <b>ISRO Bhuvan</b>, <b>PM Gati Shakti NMP</b> (unified infrastructure GIS layers), &amp; <b>SVAMITVA</b> drone mapping modernize Indian rural/urban governance.",te:"<b>జాతీయ వేదికలు:</b> ఇస్రో భువన్, PM గతి శక్తి నేషనల్ మాస్టర్ ప్లాన్ &amp; స్వామిత్వ డ్రోన్ సర్వే."}],
+ tip:{en:"Always pair Disaster Phase with Sensor: Pre-disaster (CartoDEM/LULC hazard zonation) → Response (Sentinel-1 SAR/NavIC relief) → Recovery!",te:"విపత్తు ముందు (CartoDEM జోనేషన్) → విపత్తు సమయంలో (SAR/NavIC) → పునర్నిర్మాణం క్రమంలో రాయండి."},
+ mn:{code:"SAR-Flood · DEM-Slide · Gati-NMP",te:"SAR-వరద · DEM-కొండచరియ · గతి శక్తి",en:"SAR penetrates flood clouds; CartoDEM models landslides; Bhuvan, SVAMITVA & PM Gati Shakti scale Indian GIS."}},
+
+{id:"t16",sec:"conflicts",n:"16",c:"--c-3",cat:"Atlas Capstone",
+ t:{en:"Unit 31 Integration & Complete 31-Unit Syllabus Finale",te:"యూనిట్ 31 సమన్వయం & మొత్తం 31 యూనిట్ల సిలబస్ ముగింపు"},
+ f:[{en:"<b>End-to-End Spatial Workflow:</b> Geodetic Base (<b>SoI OSM WGS84/UTM</b>) → Multi-Sensor Earth Observation (<b>NDVI / SAR / CartoDEM</b>) → Geodatabase &amp; MCDA Overlay (<b>PostGIS / QGIS</b>) → Rigorous Verification (<b>R<sub>n</sub> / &kappa; / PRA</b>).",te:"<b>సమగ్ర వర్క్‌ఫ్లో:</b> WGS84/UTM ఆధారం → NDVI/SAR/CartoDEM డేటా → GIS విశ్లేషణ → కప్పా/R<sub>n</sub>/PRA నిర్ధారణ."},
+    {en:"<b>Bridging Paper-I Physical/Human with Unit 31 Tools:</b> Apply Unit 31 techniques directly inside drainage morphometry (CartoDEM), monsoon variability (CV), climate biomes (NDVI), &amp; network corridors (GIS + Kansky).",te:"<b>పేపర్-1, 2 అనుసంధానం:</b> డ్రైనేజీ మోర్ఫోమెట్రీకి CartoDEM, వర్షపాతానికి CV, వృక్షాలకు NDVI, కారిడార్లకు GIS వాడండి."},
+    {en:"<b>Full 31-Unit Coverage Achieved:</b> Across Parts 1–9 of this interactive atlas, every topic from Earth's Interior to Geospatial AI/DRR stands ready for rapid revision!",te:"<b>సంపూర్ణ సిలబస్:</b> పార్ట్ 1 నుండి పార్ట్ 9 (యూనిట్ 31) వరకు ప్రతి అంశం సమగ్రంగా పూర్తయింది."}],
+ tip:{en:"Always drop 1–2 quantitative indices (CV, NDVI, Rₙ, Kappa) and 1 Indian platform (NavIC, Bhuvan, OSM) in applied UPSC Mains answers!",te:"UPSC మెయిన్స్ సమాధానాల్లో కనీసం ఒక సూచిక (NDVI, CV, Rₙ, κ) & ఒక భారత వేదిక (NavIC, భువన్) చేర్చండి."},
+ mn:{code:"OSM → NDVI/SAR → GIS → Rₙ/κ",te:"OSM → NDVI/SAR → GIS → Rₙ/κ",en:"Datum Base (OSM) → Satellite (NDVI/SAR) → Overlay (GIS) → Validation (Clark–Evans, Kappa & PRA)."}}
+];
+
+const KEYS={
+ t1:{en:"Bertin 6 visual variables; SoI 2005 OSM (WGS84 + UTM Zones 42N–47N); 1:50k (15'x15') core",te:"బెర్టిన్ 6 అంశాలు; SoI OSM (WGS84, UTM 42N–47N); 1:50k ముఖ్య షీట్"},
+ t2:{en:"Bar scale zoom-safe; Conformal (Mercator/LCC shape) vs Equal-Area (Mollweide/Albers size)",te:"బార్ స్కేల్; కన్ఫార్మల్ (మెర్కేటర్-ఆకారం) vs ఈక్వల్-ఏరియా (మాల్వీడ్-వైశాల్యం)"},
+ t3:{en:"Choropleth (normalized ratios/Jenks), Isopleth (interpolated lines), Dot, Dasymetric",te:"కోరోప్లెత్ (నిష్పత్తులు), ఐసోప్లెత్ (సమరేఖలు), డాట్ & డాసిమెట్రిక్"},
+ t4:{en:"CV = (σ/x̄)×100; Lorenz/Gini inequality vs 45°; r, Regression, Chi-Square & PCA",te:"CV=(σ/x̄)×100, లోరెంజ్–జిని, రిగ్రెషన్, కై-స్క్వేర్ & PCA"},
+ t5:{en:"Vector (Points/Lines/Polygons + Topology) vs Raster (Pixels/DEMs); PostGIS Spatial SQL",te:"వెక్టర్ (సరిహద్దు–టోపాలజీ) vs రాస్టర్ (పిక్సెల్స్); PostGIS డేటాబేస్"},
+ t6:{en:"Veg reflects NIR / absorbs Red; Active SAR penetrates clouds; Spatial/Spectral/Radiometric/Temporal",te:"మొక్కలు NIR ప్రతిఫలిస్తాయి; SAR మేఘాలను చీల్చుతుంది; 4 రిజల్యూషన్లు"},
+ t7:{en:"8 FCC elements; NDVI=(NIR-R)/(NIR+R) Landsat-8 (B5/B4 30m) vs Sentinel-2 (B8/B4 10m)",te:"8 FCC అంశాలు; NDVI లాండ్‌శాట్ 30m (B5/B4) vs సెంటినెల్ 10m (B8/B4)"},
+ t8:{en:"5 GIS components; Buffer, Clip, Intersect (AND), Union (OR), Map Algebra MCDA",te:"5 GIS భాగాలు; బఫర్, క్లిప్, ఇంటర్‌సెక్ట్ (AND), యూనియన్ (OR)"},
+ t9:{en:"4-Satellite Trilateration (X,Y,Z + clock); India NavIC = 7 sats (3 GEO+4 GSO) +1,500 km",te:"4 ఉపగ్రహాల ట్రైలాటరేషన్; భారత NavIC = 7 ఉపగ్రహాలు (+1,500 కి.మీ)"},
+ t10:{en:"DSM (canopy/roofs) vs DTM (bare earth) vs TIN; ISRO CartoDEM (~10m) & SRTM (30m)",te:"DSM (పైభాగం) vs DTM (భూమి) vs TIN; ఇస్రో CartoDEM (~10m)"},
+ t11:{en:"Anderson LULC taxonomy; LISS-III (23.5m) / LISS-IV (5.8m); Confusion Matrix Kappa (κ)",te:"LISS-III (23.5m), LISS-IV (5.8m); కప్పా (κ) ఖచ్చితత్వ పరీక్ష"},
+ t12:{en:"Tobler's Law (Moran's I); Clark–Evans Rₙ=2r̄√(n/A) (0 clustered, 1 random, 2.15 regular)",te:"టోబ్లర్ నియమం; క్లార్క్–ఎవాన్స్ Rₙ (0 సంపుటి, 1 యాదృచ్ఛికం, 2.15 క్రమబద్ధం)"},
+ t13:{en:"Prismatic Compass, Plane Table (Rad/Int/Resect), Total Station & Participatory PRA",te:"ప్రిస్మాటిక్ కంపాస్, ప్లేన్ టేబుల్, టోటల్ స్టేషన్ & PRA"},
+ t14:{en:"Quant (Deductive, Stratified sampling) vs Qual (Inductive, FGD/Ethnography) + Triangulation",te:"పరిమాణాత్మక (స్తరీకృత) vs గుణాత్మక (FGD) + మిశ్రమ త్రిభుజీకరణ"},
+ t15:{en:"Sentinel-1/NISAR Flood SAR, CartoDEM landslides, Bhuvan, SVAMITVA & PM Gati Shakti NMP",te:"SAR వరదలు, CartoDEM కొండచరియలు, భువన్, స్వామిత్వ & PM గతి శక్తి"},
+ t16:{en:"Complete Unit 31 stack linking OSM→NDVI/SAR→GIS→Validation across India's 31-unit syllabus",te:"OSM→NDVI/SAR→GIS→క్షేత్ర నిర్ధారణతో 31 యూనిట్ల సంపూర్ణ ముగింపు"}
+};
+
+/* ═════════ 4-TIER ARCHITECTURE EXPLORER ═════════ */
+const TIER_DATA={
+ CARTO_STATS:{c:"--indigo",tag:"Topics 1–5 · Cartography, Projections, Thematic, Statistics & Geodatabases",t:{en:"Cartography, Projections, Stats & Spatial DBs",te:"కార్టోగ్రఫీ, ప్రొజెక్షన్లు, గణాంకాలు & డేటాబేసులు"},
+  b:{en:"<b>Mapping:</b> Bertin 6 visual variables; post-2005 SoI <b>OSM (WGS84 + UTM 42N–47N)</b>; Conformal (Mercator/LCC) vs Equal-Area (Mollweide/Albers); Choropleth ratios vs Isopleth contours. <b>Stats &amp; Data:</b> CV (&sigma;/<i>x̄</i>), Lorenz/Gini, &chi;<sup>2</sup>, Vector Topology vs Raster grids &amp; PostGIS.",
+     te:"<b>మ్యాపింగ్ &amp; డేటా:</b> SoI OSM (WGS84/UTM), మెర్కేటర్ vs మాల్వీడ్, కోరోప్లెత్ vs ఐసోప్లెత్, CV–లోరెంజ్–&chi;<sup>2</sup>, వెక్టర్ టోపాలజీ vs రాస్టర్ గ్రిడ్."}},
+ RS_SPECTRAL:{c:"--gold",tag:"Topics 6–7 · Remote Sensing EMR, 4 Resolutions, FCC & NDVI",t:{en:"Remote Sensing Physics, Spectral Signatures & NDVI",te:"రిమోట్ సెన్సింగ్, వర్ణపట సంతకాలు & NDVI"},
+  b:{en:"<b>Physics:</b> Vegetation reflects NIR / absorbs Red while water absorbs NIR; Passive Optical vs Cloud-penetrating Active SAR (<b>Sentinel-1 / NISAR</b>); 4 Resolutions (Spatial, Spectral, Radiometric, Temporal). <b>NDVI:</b> (NIR&minus;Red)/(NIR+Red) on <b>Landsat-8 (30m B5/B4)</b> &amp; <b>Sentinel-2 (10m B8/B4)</b>.",
+     te:"<b>సెన్సింగ్:</b> మొక్కలు NIR ప్రతిఫలిస్తాయి; SAR మేఘాలను చీల్చుతుంది; 4 రిజల్యూషన్లు; లాండ్‌శాట్ 30m (B5/B4) &amp; సెంటినెల్ 10m (B8/B4) NDVI."}},
+ GIS_NAVIC_DEM:{c:"--c-6",tag:"Topics 8–10 · GIS Overlay, NavIC 7-Sat Trilateration & CartoDEM",t:{en:"GIS Modeling, NavIC GNSS & Digital Elevation Models",te:"GIS విశ్లేషణ, NavIC ట్రైలాటరేషన్ & CartoDEM"},
+  b:{en:"<b>GIS:</b> Buffer, Clip, Intersect (AND), Union (OR), Map Algebra MCDA. <b>GNSS:</b> 4-Satellite Trilateration (X,Y,Z + clock offset); India's <b>7-satellite NavIC (+1,500 km)</b>. <b>Elevation:</b> DSM (top canopy/roof) vs DTM (bare earth) vs TIN; <b>ISRO CartoDEM (~10 m)</b> &amp; SRTM (30 m).",
+     te:"<b>GIS–NavIC–DEM:</b> బఫర్/ఇంటర్‌సెక్ట్/యూనియన్, 4 ఉపగ్రహాల ట్రైలాటరేషన్, 7-ఉపగ్రహ NavIC (+1,500 కి.మీ) &amp; ఇస్రో 10m CartoDEM."}},
+ LULC_RESEARCH_DRR:{c:"--teal",tag:"Topics 11–15 · LULC Kappa, Clark–Evans Rₙ, Surveys, Research & DRR",t:{en:"LULC, Spatial Analysis, Field Methods & Disaster GIS",te:"LULC కప్పా, క్లార్క్–ఎవాన్స్, సర్వేలు & విపత్తు GIS"},
+  b:{en:"<b>LULC &amp; Spatial Stats:</b> LISS-III (23.5m) / LISS-IV (5.8m), Confusion Matrix <b>Kappa (&kappa;)</b>; Clark–Evans <b><i>R</i><sub>n</sub> = 2<i>r̄</i><sub>O</sub>&radic;(<i>n</i>/<i>A</i>)</b> (0 clustered → 1 random → 2.15 regular) &amp; Kriging. <b>Field &amp; DRR:</b> Total Station + PRA, Stratified Mixed-Methods, SAR Floods, Bhuvan &amp; PM Gati Shakti.",
+     te:"<b>LULC–పరిశోధన–DRR:</b> LISS-III/IV, కప్పా (&kappa;), క్లార్క్–ఎవాన్స్ R<sub>n</sub>, PRA, స్తరీకృత మిశ్రమ పరిశోధన, SAR వరద మ్యాపింగ్ &amp; PM గతి శక్తి."}}
+};
+
+function drawMapSvg(){
+ const svg=$("#mapSvg"),surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const layers=[
+  {k:"CARTO_STATS",y:38,h:78,c:cssv("--indigo"),t:"CARTOGRAPHY & STATS · కార్టోగ్రఫీ & గణాంకాలు (Topics 1–5)",d:"SoI OSM WGS84/UTM 42–47N · Mercator vs Mollweide · Choropleth/Isopleth · CV/Lorenz · Vector/Raster"},
+  {k:"RS_SPECTRAL",y:128,h:78,c:cssv("--gold"),t:"REMOTE SENSING & NDVI · రిమోట్ సెన్సింగ్ (Topics 6–7)",d:"EMR Veg NIR↑/Red↓ · Active SAR vs Optical · 4 Resolutions · Landsat-8 30m & Sentinel-2 10m NDVI"},
+  {k:"GIS_NAVIC_DEM",y:218,h:78,c:cssv("--c-6"),t:"GIS, NAVIC & DEMs · GIS, NavIC & ఎలివేషన్ (Topics 8–10)",d:"Buffer/Intersect/MCDA · 4-Sat Trilateration · NavIC 7-Sat (+1,500km) · DSM vs DTM · CartoDEM 10m"},
+  {k:"LULC_RESEARCH_DRR",y:308,h:78,c:cssv("--teal"),t:"LULC, ANALYSIS & DRR · LULC, క్లార్క్–ఎవాన్స్ & విపత్తులు (Topics 11–15)",d:"LISS-III/IV · Kappa (κ) · Clark–Evans Rₙ · Plane Table/PRA · Mixed Methods · SAR Flood & Gati Shakti"}
+ ];
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style><rect width="680" height="420" rx="16" fill="${surf}"/><text x="340" y="25" text-anchor="middle" font-size="11.5" font-weight="900" fill="${soft}" letter-spacing="1.2">CLICK ANY GEOSPATIAL TIER · స్థాయిని ఎంచుకోండి</text>`+
+  layers.map(l=>{const act=curTier===l.k;return`<g class="izone" data-tier="${l.k}" tabindex="0" role="button" aria-label="${l.t}">
+   <rect x="28" y="${l.y}" width="624" height="${l.h}" rx="14" fill="${act?l.c:surf}" fill-opacity="${act?".14":"1"}" stroke="${act?l.c:line}" stroke-width="${act?"3":"1.5"}"/>
+   <rect x="28" y="${l.y}" width="10" height="${l.h}" rx="5" fill="${l.c}"/>
+   <text x="52" y="${l.y+30}" font-size="13.8" font-weight="900" fill="${act?l.c:ink}">${l.t}</text>
+   <text x="52" y="${l.y+54}" font-size="11.1" font-weight="700" fill="${soft}">${l.d}</text></g>`}).join("")+
+  `<text x="340" y="407" text-anchor="middle" font-size="10.2" font-weight="800" fill="${ink}">COMPLETE GEOTECHNIQUES &amp; RESEARCH WORKFLOW (UNIT 31: TOPICS 1–15)</text>`;
+ svg.querySelectorAll(".izone").forEach(z=>{
+  const pick=()=>selTier(z.dataset.tier);
+  z.addEventListener("click",pick);z.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick()}});
+ });
+}
+function selTier(k){
+ curTier=k;const d=TIER_DATA[k],el=$("#mapInfo");el.style.setProperty("--ec",cssv(d.c));
+ el.innerHTML=`<span class="ev-tag">${d.tag}</span><h3>${bi(d.t)}</h3><p>${bi(d.b)}</p>`;
+ drawMapSvg();
+}
+
+/* ═════════ BAR CHART (VERIFIED OPERATIONAL PIXEL RESOLUTIONS IN METERS) ═════════ */
+const BARS=[
+ {t:{en:"Landsat-8 OLI (NDVI B5/B4)",te:"లాండ్‌శాట్-8 OLI (NDVI బ్యాండ్లు)"},v:30.0,max:30,u:" m",c:"--c-1",r:"Global decadal multispectral archive"},
+ {t:{en:"ISRO Resourcesat LISS-III",te:"ఇస్రో రిసోర్స్‌శాట్ LISS-III"},v:23.5,max:30,u:" m",c:"--c-2",r:"National 1:50k crop & LULC baseline"},
+ {t:{en:"Sentinel-2 & ISRO CartoDEM",te:"సెంటినెల్-2 & ఇస్రో CartoDEM"},v:10.0,max:30,u:" m",c:"--c-3",r:"10m B8/B4 NDVI + 1 arc-sec CartoDEM"},
+ {t:{en:"ISRO Resourcesat LISS-IV",te:"ఇస్రో రిసోర్స్‌శాట్ LISS-IV"},v:5.8,max:30,u:" m",c:"--c-6",r:"High-detail urban & cadastral mapping"},
+ {t:{en:"ISRO Cartosat-1 PAN Stereo",te:"ఇస్రో కార్టోశాట్-1 PAN స్టీరియో"},v:2.5,max:30,u:" m",c:"--c-4",r:"Stereo pairs generating 10m CartoDEM"}
+];
+function renderLocChart(){
+ $("#locChart").innerHTML=BARS.map((b,i)=>{const w=(b.v/b.max*100).toFixed(1),inside=b.v>=18;return`<div class="cbar"><div class="cl">${bi(b.t)}</div><div class="ctrack"><div class="cfill" data-w="${w}%" style="--cc:var(${b.c});--cd:${(i*.08).toFixed(2)}s">${inside?`<span>${b.r}</span>`:""}</div>${inside?"":`<span class="crole-out">${b.r}</span>`}</div><div class="cn" style="--cc:var(${b.c})">${b.v}${b.u}</div></div>`}).join("");
+}
+function playCharts(){$$(".cfill").forEach(f=>f.style.width=f.dataset.w)}
+
+/* ═════════ TOPIC CARDS + EXPLORER RAIL + TABLES + FLOW + CONTRASTS ═════════ */
+function renderTopics(){
+ const card=t=>`<article class="tc rv" id="${t.id}" data-cat="${esc(t.cat)}" style="--acc:var(${t.c})">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div><div class="tacts"><button class="tstar" data-m="${t.id}" aria-pressed="${marks.has(t.id)}" aria-label="Bookmark">★</button><button class="tchk" data-d="${t.id}" aria-pressed="${done.has(t.id)}" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${t.f.map(x=>`<li>${bi(x)}</li>`).join("")}</ul>
+  <div class="tip"><b>🎯 Exam Bullseye · పరీక్షా లక్ష్యం</b>${bi(t.tip)}</div>
+  <div class="mn"><b>💡 Shortcut · జ్ఞాపక సూత్రం</b><span class="code">${t.mn.code}</span> — ${bi(t.mn)}</div></article>`;
+ ["pillars","sector","conflicts"].forEach(s=>{
+  const el=$(s==="pillars"?"#gridPillars":s==="sector"?"#gridSector":"#gridConflicts");
+  el.innerHTML=TOPICS.filter(t=>t.sec===s).map(card).join("");
+ });
+ $("#gridConflicts").insertAdjacentHTML("beforeend",`<div class="empty" id="emptyMsg">No cards match your filter/search. <button class="lbtn" id="clearEmpty">Reset filter</button></div>`);
+ $$("[data-m]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.m;marks.has(id)?marks.delete(id):marks.add(id);store.set("marks",[...marks]);syncCards();applyFilter();dash();toast(marks.has(id)?"★ Bookmarked · బుక్‌మార్క్":"☆ Removed")}));
+ $$("[data-d]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.d;done.has(id)?done.delete(id):done.add(id);store.set("done",[...done]);syncCards();applyFilter();dash();if(done.has(id)){toast("✓ Revised! · పునశ్చరణ!");chime()}}));
+ $("#clearEmpty").addEventListener("click",()=>{filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()});
+ syncCards();
+}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.id;c.classList.toggle("done",done.has(id));c.querySelector("[data-m]").setAttribute("aria-pressed",marks.has(id));c.querySelector("[data-d]").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let vis=0;
+ $$(".tc").forEach(c=>{const id=c.id,okF=filter==="all"?true:filter==="marked"?marks.has(id):filter==="done"?done.has(id):!done.has(id);
+  const okS=!term||c.textContent.toLowerCase().includes(term);const show=okF&&okS;c.style.display=show?"":"none";if(show)vis++});
+ $("#emptyMsg").classList.toggle("show",vis===0);
+ $("#tCount").textContent=`Showing ${vis} / ${TOPICS.length} · (${done.size} revised)`;
+ ["Main","Mob"].forEach(w=>{const sb=$("#sb"+w),nm=$("#n"+w);if(sb){sb.classList.toggle("has",!!term);if(nm)nm.textContent=term?`${vis} hit${vis===1?"":"s"}`:""}});
+}
+
+const RAIL=[
+ {i:"🗺️",c:"--c-1",t:{en:"1–2. OSM & Projections",te:"1–2. SoI OSM & ప్రొజెక్షన్లు"},sub:"WGS84 · UTM 42N–47N",
+  k1:{en:"SoI Open Series Maps",te:"సర్వే ఆఫ్ ఇండియా OSM"},v1:{en:"2005 policy replaced Everest Polyconic with civilian WGS84 datum + UTM metric grids (Zones 42N–47N; 1:50k = 15'x15').",te:"2005 విధానంతో పౌర మ్యాపులకు WGS84 డేటమ్ & UTM (42N–47N జోన్లు) వాడుతున్నారు."},
+  k2:{en:"Conformal vs Equal-Area",te:"కన్ఫార్మల్ vs ఈక్వల్-ఏరియా"},v2:{en:"Mercator & LCC preserve angles/shapes (rhumb lines); Mollweide & Albers Conic preserve true proportional area.",te:"మెర్కేటర్/LCC ఆకారాన్ని; మాల్వీడ్/ఆల్బర్స్ వైశాల్యాన్ని నిలుపుతాయి."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Mercator stretches Greenland ~14× relative to Africa; never use Mercator for choropleth density!",te:"గణాంక సాంద్రత మ్యాపులకు మెర్కేటర్ కాకుండా మాల్వీడ్/ఆల్బర్స్ వాడాలి."}},
+ {i:"📊",c:"--c-6",t:{en:"3–5. Thematic, Stats & DB",te:"3–5. థీమాటిక్, గణాంకాలు & DB"},sub:"CV · Lorenz · Topology",
+  k1:{en:"Thematic Rules",te:"థీమాటిక్ నియమాలు"},v1:{en:"Choropleth requires normalized rates/densities; Isopleth interpolates smooth gradients; Dasymetric masks uninhabited land.",te:"కోరోప్లెత్‌కు నిష్పత్తులు; ఐసోప్లెత్‌కు సమాన విలువ రేఖలు; డాట్‌కు సంఖ్యలు వాడతారు."},
+  k2:{en:"Geo-Statistics",te:"భౌగోళిక గణాంకాలు"},v2:{en:"CV = (σ/x̄)×100 tracks rainfall variability; Lorenz/Gini measures inequality vs 45°; Chi-Square tests categories.",te:"వర్షపాత వైవిధ్యానికి CV, అసమానతకు లోరెంజ్–జిని & కై-స్క్వేర్ ఉపయోగిస్తారు."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Vector encodes Topology (adjacency/connectivity) in PostGIS, whereas Raster models continuous pixels.",te:"వెక్టర్ టోపాలజీని & రాస్టర్ నిరంతర గ్రిడ్ ఉపరితలాలను భద్రపరుస్తాయి."}},
+ {i:"🛰️",c:"--c-4",t:{en:"6–7. Remote Sensing & NDVI",te:"6–7. రిమోట్ సెన్సింగ్ & NDVI"},sub:"NIR↑ · L8 30m · S2 10m",
+  k1:{en:"EMR & Spectral Curves",te:"వర్ణపట సంతకం"},v1:{en:"Chlorophyll absorbs Red while spongy leaf mesophyll reflects NIR; water absorbs NIR; SAR radar penetrates clouds.",te:"పచ్చని మొక్కలు NIR ను ప్రతిఫలిస్తాయి; నీరు గ్రహిస్తుంది; SAR మేఘాల్లోనూ పనిచేస్తుంది."},
+  k2:{en:"NDVI Calculation",te:"NDVI సూత్రం"},v2:{en:"NDVI = (NIR - Red) / (NIR + Red): Landsat-8 OLI (B5 & B4 at 30m), Sentinel-2 MSI (B8 & B4 at 10m).",te:"లాండ్‌శాట్-8 (B5/B4, 30m) & సెంటినెల్-2 (B8/B4, 10m) లలో (NIR-Red)/(NIR+Red)."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"FCC assigns NIR to Red, so dense forests glow bright crimson; K-means unsupervised vs Random Forest supervised.",te:"FCC చిత్రంలో అడవులు ఎరుపు రంగులో కనిపిస్తాయి."}},
+ {i:"🧭",c:"--c-3",t:{en:"8–9. GIS Overlay & NavIC",te:"8–9. GIS & భారత NavIC"},sub:"Buffer · 4 Sats · 1,500 km",
+  k1:{en:"GIS Spatial Logic",te:"GIS విశ్లేషణ"},v1:{en:"Buffer builds proximity corridors; Intersect preserves AND overlap; Union merges OR extents; MCDA weights suitabilities.",te:"బఫర్ (దూరం), ఇంటర్‌సెక్ట్ (AND), యూనియన్ (OR) & MCDA ద్వారా స్థల ఎంపిక."},
+  k2:{en:"4-Satellite Trilateration",te:"4 ఉపగ్రహాల ట్రైలాటరేషన్"},v2:{en:"Solves Latitude, Longitude, Altitude AND receiver clock offset simultaneously via c × Δt range intersections.",te:"అక్షాంశం, రేఖాంశం, ఎత్తు + గడియార సమయాన్ని సరిచేయడానికి 4 ఉపగ్రహాలు కావాలి."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"ISRO NavIC (IRNSS) deploys 7 active satellites (3 GEO + 4 GSO) covering India + 1,500 km buffer.",te:"7 ఉపగ్రహాల NavIC భారత్ + 1,500 కి.మీ పరిధిలో స్వదేశీ నావిగేషన్ ఇస్తుంది."}},
+ {i:"⛰️",c:"--c-7",t:{en:"10. DEM, DSM & CartoDEM",te:"10. డిజిటల్ ఎలివేషన్ మోడల్స్"},sub:"CartoDEM 10m · SRTM",
+  k1:{en:"DSM vs DTM vs TIN",te:"DSM vs DTM vs TIN"},v1:{en:"DSM captures trees & buildings; DTM represents bare earth for D8 drainage; TIN adapts triangles along ridges.",te:"DSM చెట్లు/భవనాలతో, DTM కేవలం భూమితో, TIN త్రిభుజాలతో గట్లను చూపుతాయి."},
+  k2:{en:"Terrain Derivatives",te:"భూ-ఉత్పన్నాలు"},v2:{en:"Slope, solar Aspect, profile Curvature, Viewshed & Watershed Flow Accumulation derive directly from DEM grids.",te:"వాలు, దిశ, దృశ్య క్షేత్రం & నదీ పరీవాహక సరిహద్దులు DEM నుండి లభిస్తాయి."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"ISRO Bhuvan distributes CartoDEM (~10m / 1 arc-sec) processed from Cartosat-1 2.5m stereo imagery.",te:"కార్టోశాట్-1 (2.5m) నుండి తయారైన 10m CartoDEM భువన్ పోర్టల్‌లో లభిస్తుంది."}},
+ {i:"🌳",c:"--c-5",t:{en:"11. LULC & Kappa Matrix",te:"11. LULC & కప్పా ఖచ్చితత్వం"},sub:"LISS-III/IV · κ > 0.8",
+  k1:{en:"Anderson & LISS Series",te:"అండర్సన్ & LISS ఉపగ్రహాలు"},v1:{en:"NRSC maps national LULC using Resourcesat LISS-III (23.5m) & urban parcel change via LISS-IV (5.8m).",te:"LISS-III (23.5m) & LISS-IV (5.8m) ద్వారా జాతీయ LULC మార్పులను మ్యాప్ చేస్తారు."},
+  k2:{en:"Error Matrix & Kappa",te:"కప్పా (κ) ఖచ్చితత్వం"},v2:{en:"Compares mapped labels against field samples yielding Overall, User, Producer accuracy & chance-adjusted Kappa (κ).",te:"క్షేత్ర తనిఖీతో సరిపోల్చి కప్పా (κ) ద్వారా వర్గీకరణ ఖచ్చితత్వాన్ని లెక్కిస్తారు."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Multi-temporal transition matrices quantify conversion from forest/cropland into peri-urban concrete.",te:"అటవీ/వ్యవసాయ భూమి పట్టణాలుగా మారే రేటును ట్రాన్సిషన్ మాత్రిక చూపుతుంది."}},
+ {i:"📍",c:"--c-2",t:{en:"12–13. Rₙ Stats & Surveys",te:"12–13. క్లార్క్–ఎవాన్స్ Rₙ & సర్వేలు"},sub:"0–1–2.15 · PRA · TS",
+  k1:{en:"Clark–Evans Rₙ (1954)",te:"క్లార్క్–ఎవాన్స్ సూచిక"},v1:{en:"Rₙ = 2r̄O√(n/A): 0 = complete cluster, 1 = random Poisson, 2.15 = maximally dispersed hexagonal spacing.",te:"0 సంపుటి, 1 యాదృచ్ఛికం, 2.15 సమాన షడ్భుజి ఆవాస పంపిణీ."},
+  k2:{en:"Field & PRA Toolkit",te:"క్షేత్ర సర్వే & PRA"},v2:{en:"Prismatic Compass, Plane Table (Radiation/Intersection/Resection), Total Station + community PRA mapping.",te:"కంపాస్, ప్లేన్ టేబుల్, టోటల్ స్టేషన్ & గ్రామస్థులతో PRA వనరుల మ్యాపింగ్."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Kriging interpolates spatial surfaces using semivariograms rather than deterministic IDW weights.",te:"IDW కంటే క్రిగింగ్ భూగణాంక సెమీవారియోగ్రామ్ ఆధారంగా మెరుగైన అంచనా ఇస్తుంది."}},
+ {i:"🚨",c:"--c-8",t:{en:"14–15. Research & Disasters",te:"14–15. పరిశోధన & విపత్తు GIS"},sub:"Triangulate · SAR · Gati",
+  k1:{en:"Mixed-Methods Design",te:"మిశ్రమ పరిశోధన"},v1:{en:"Combines Quantitative probability sampling (Stratified/Cluster) with Qualitative FGDs & ethnography (Triangulation).",te:"స్తరీకృత సంభావ్యత నమూనాను గుణాత్మక FGDలతో కలిపి త్రిభుజీకరణ చేస్తారు."},
+  k2:{en:"Disaster Cycle Tech",te:"విపత్తు నిర్వహణ GIS"},v2:{en:"Pre-disaster CartoDEM hazard zones → Flood response via cloud-piercing Sentinel-1/NISAR SAR → Bhuvan recovery.",te:"విపత్తు ముందు CartoDEM → వరదల్లో మేఘాలను చీల్చే SAR రాడార్ → భువన్."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"SVAMITVA drone property cards & PM Gati Shakti NMP exemplify India's applied geospatial governance.",te:"స్వామిత్వ డ్రోన్ కార్డులు & PM గతి శక్తి భారతీయ GIS వినియోగానికి నిదర్శనం."}}
+];
+function renderExplorers(){
+ $("#rRail").innerHTML=RAIL.map((r,i)=>`<button class="rbtn${i===0?" active":""}" data-ri="${i}" role="tab" aria-selected="${i===0}" style="--rc:var(${r.c})"><span class="ri">${r.i}</span><b>${bi(r.t)}</b><small>${r.sub}</small></button>`).join("");
+ const showR=i=>{const r=RAIL[i];$$(".rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+  $("#rDetail").style.setProperty("--rc",cssv(r.c));
+  $("#rDetail").innerHTML=`<span class="rd-d">${r.sub}</span><h3>${r.i} ${bi(r.t)}</h3><div class="rd-cols"><div class="ec"><h4>${bi(r.k1)}</h4><p>${bi(r.v1)}</p></div><div class="ec"><h4>${bi(r.k2)}</h4><p>${bi(r.v2)}</p></div><div class="ec"><h4>${bi(r.k3)}</h4><p>${bi(r.v3)}</p></div></div>`;};
+ $$(".rbtn").forEach(b=>b.addEventListener("click",()=>showR(+b.dataset.ri)));showR(0);
+
+ const PHYS_ROWS=[
+  [{en:"Mercator Projection",te:"మెర్కేటర్ ప్రొజెక్షన్"},{en:"Conformal (Preserves angles & local shape)",te:"కన్ఫార్మల్ (కోణాలు & ఆకారం)"},{en:"Cylindrical",te:"స్థూపాకార"},{en:"Marine rhumb-line navigation; extreme polar area distortion",te:"సముద్ర నావిగేషన్; ధ్రువ ప్రాంతాల్లో భారీ విస్తీర్ణ వికృతి"}],
+  [{en:"Lambert Conformal Conic",te:"లాంబెర్ట్ కన్ఫార్మల్ కోనిక్"},{en:"Conformal (True angles along standard parallels)",te:"కన్ఫార్మల్ (కోణాలు)"},{en:"Conic",te:"శంఖాకార"},{en:"Mid-latitude E–W regions, aviation & SoI Defence maps",te:"మధ్య అక్షాంశాలు, విమానయానం & రక్షణ మ్యాపులు"}],
+  [{en:"Mollweide Projection",te:"మాల్వీడ్ ప్రొజెక్షన్"},{en:"Equal-Area (True proportional size)",te:"ఈక్వల్-ఏరియా (సరియైన వైశాల్యం)"},{en:"Pseudocylindrical 2:1 Ellipse",te:"సూడోసిలిండ్రికల్ 2:1"},{en:"Global population, forest & biome thematic comparisons",te:"ప్రపంచ జనాభా, అటవీ సాంద్రత తులనాత్మక మ్యాపులు"}],
+  [{en:"Albers Equal-Area Conic",te:"ఆల్బర్స్ ఈక్వల్-ఏరియా"},{en:"Equal-Area (2 standard parallels)",te:"ఈక్వల్-ఏరియా"},{en:"Conic",te:"శంఖాకార"},{en:"Country-level statistical & agricultural density mapping",te:"దేశవ్యాప్త వ్యవసాయ & గణాంక ప్రాంతీయ మ్యాపింగ్"}],
+  [{en:"UTM (WGS84 Datum)",te:"UTM (WGS84 డేటమ్)"},{en:"Conformal metric Easting/Northing (60 zones)",te:"మీటర్లలో కన్ఫార్మల్ గ్రిడ్"},{en:"Transverse Cylindrical (6° zones)",te:"ట్రాన్స్‌వర్స్ సిలిండ్రికల్"},{en:"SoI Open Series Maps (India Zones 42N–47N) & GIS",te:"సర్వే ఆఫ్ ఇండియా OSM (42N–47N) & GIS ఇంజనీరింగ్"}]
+ ];
+ $("#physTable tbody").innerHTML=PHYS_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const INFRA_ROWS=[
+  [{en:"Landsat-8 / 9 (OLI/TIRS)",te:"లాండ్‌శాట్-8 / 9"},{en:"30 m Optical · 15 m PAN · 100 m TIR",te:"30 మీ ఆప్టికల్ · 15 మీ PAN"},{en:"B4 Red (0.64–0.67 μm), B5 NIR (0.85–0.88 μm), 16-day",te:"B4 ఎరుపు, B5 NIR, 16 రోజుల పునరావృతం"},{en:"Long-term multi-decadal forest & thermal island change",te:"దీర్ఘకాలిక అటవీ & నగర ఉష్ణ ద్వీపాల అధ్యయనం"}],
+  [{en:"Sentinel-2 (MSI)",te:"సెంటినెల్-2 (ESA)"},{en:"10 m Visible+NIR · 20 m Red-Edge/SWIR",te:"10 మీ దృశ్య + NIR"},{en:"B4 Red, B8 NIR (10 m); dual-sat ~5-day revisit",te:"B4 ఎరుపు, B8 NIR (10 మీ); 5 రోజులు"},{en:"Precision crop NDVI, drought stress & urban growth",te:"ఖచ్చితమైన పంట NDVI & కరువు పర్యవేక్షణ"}],
+  [{en:"ISRO Resourcesat LISS-III / IV",te:"ఇస్రో LISS-III / IV"},{en:"23.5 m (LISS-III) · 5.8 m (LISS-IV)",te:"23.5 మీ (LISS-III) · 5.8 మీ (IV)"},{en:"Green, Red, NIR (+SWIR on LISS-III)",te:"ఆకుపచ్చ, ఎరుపు, NIR బ్యాండ్లు"},{en:"NRSC national 1:50k LULC cycles & watershed planning",te:"భారత 1:50k LULC మ్యాపింగ్ & పరీవాహక ప్రణాళిక"}],
+  [{en:"Sentinel-1 / NISAR (SAR)",te:"సెంటినెల్-1 / NISAR రాడార్"},{en:"5–20 m Radar Interferometry",te:"5–20 మీ రాడార్"},{en:"Active microwave (C/L/S bands); cloud & night immune",te:"మేఘాలను చీల్చే మైక్రోవేవ్ రాడార్"},{en:"Monsoon flood inundation, crop moisture & fault slip",te:"వర్షాకాల వరద మ్యాపింగ్ & భూకంప కదలికలు"}],
+  [{en:"ISRO CartoDEM / SRTM",te:"ఇస్రో CartoDEM / SRTM"},{en:"CartoDEM ~10 m · SRTM 30 m",te:"CartoDEM ~10 మీ · SRTM 30 మీ"},{en:"Cartosat-1 (2.5 m stereo) vs Radar Interferometry",te:"కార్టోశాట్ స్టీరియో vs రాడార్"},{en:"Slope, watershed D8 hydrology & landslide zonation",te:"వాలు, జల విభజన & కొండచరియల ప్రమాద మండలాలు"}]
+ ];
+ $("#infraTable tbody").innerHTML=INFRA_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const LAW_ROWS=[
+  [{en:"NDVI (Vegetation Index)",te:"NDVI వృక్ష సూచిక"},{en:"(NIR &minus; Red) / (NIR + Red)",te:"(NIR - Red) / (NIR + Red)"},{en:"-1 to +1 (&lt;0 water, 0–0.2 soil, 0.6–0.9 forest)",te:"-1 నుండి +1 (&lt;0 నీరు, &gt;0.6 దట్టమైన అడవి)"},{en:"Crop vigour, deforestation & agricultural drought watch",te:"పంట ఆరోగ్యం, అటవీ నష్టం & కరువు పర్యవేక్షణ"}],
+  [{en:"Clark–Evans Nearest Neighbor",te:"క్లార్క్–ఎవాన్స్ Rₙ (1954)"},{en:"R<sub>n</sub> = 2r̄<sub>O</sub>&radic;(n/A) [r̄<sub>O</sub> / r̄<sub>E</sub>]",te:"Rₙ = 2r̄√(n/A)"},{en:"0 Clustered · 1 Random · 2.1491 Regular Hexagonal",te:"0 సంపుటి · 1 యాదృచ్ఛికం · 2.15 సమాన షడ్భుజి"},{en:"Settlement dispersion, disease clusters & facility spacing",te:"ఆవాసాల పంపిణీ & సేవా కేంద్రాల దూర విశ్లేషణ"}],
+  [{en:"Kappa Accuracy (&kappa;)",te:"కప్పా ఖచ్చితత్వం (&kappa;)"},{en:"(Observed Acc &minus; Chance) / (1 &minus; Chance)",te:"(పరిశీలించిన - యాదృచ్ఛిక) / (1 - యాదృచ్ఛిక)"},{en:"-1 to +1 (&gt;0.80 almost perfect LULC match)",te:"&gt;0.80 అద్భుతమైన LULC ఖచ్చితత్వం"},{en:"Validates supervised LULC error matrices cleanly",te:"ఉపగ్రహ LULC మ్యాపుల నాణ్యత నిర్ధారణ"}],
+  [{en:"NavIC (IRNSS) Trilateration",te:"NavIC (IRNSS) ట్రైలాటరేషన్"},{en:"4 Sats minimum (c &times; &Delta;t); 7 active (3 GEO+4 GSO)",te:"కనీసం 4 ఉపగ్రహాలు; 7 ఉపగ్రహాల శ్రేణి"},{en:"India + 1,500 km primary area; SPS &amp; RS bands",te:"భారత్ + 1,500 కి.మీ పరిధి; L5/S/L1"},{en:"Indigenous timing, fishing alerts, SVAMITVA & defense",te:"మత్స్యకార హెచ్చరికలు, స్వామిత్వ & రక్షణ సేవలు"}]
+ ];
+ $("#borderTable tbody").innerHTML=LAW_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const STEPS=[
+  {c:"--c-1",t:{en:"1. Fix Datum & Projection",te:"1. డేటమ్ & ప్రొజెక్షన్"},p:{en:"Anchor geospatial workflow in SoI <b>OSM (WGS84 / UTM 42N–47N)</b> or conformal/equal-area choice.",te:"SoI OSM (WGS84/UTM) లేదా కన్ఫార్మల్/ఈక్వల్-ఏరియా ప్రొజెక్షన్‌తో ప్రారంభించండి."},k:"Step 1"},
+  {c:"--c-2",t:{en:"2. Acquire Optical / SAR / DEM",te:"2. ఉపగ్రహ & DEM డేటా"},p:{en:"Combine Sentinel-2/LISS-IV optical <b>NDVI</b>, cloud-free <b>SAR</b>, &amp; <b>CartoDEM (10 m)</b> terrain grids.",te:"సెంటినెల్ NDVI, మేఘాతీత SAR &amp; 10m CartoDEM పొరలను సేకరించండి."},k:"Step 2"},
+  {c:"--c-3",t:{en:"3. Execute GIS & Raster Math",te:"3. GIS & రాస్టర్ విశ్లేషణ"},p:{en:"Run Vector Buffer/Intersect/Union, Map Algebra MCDA, &amp; Kriging surface interpolation.",te:"బఫర్, ఇంటర్‌సెక్ట్, MCDA &amp; క్రిగింగ్ ద్వారా ప్రాదేశిక మోడలింగ్ చేయండి."},k:"Step 3"},
+  {c:"--c-6",t:{en:"4. Quantify & Field Validate",te:"4. గణాంకాలు & క్షేత్ర పరీక్ష"},p:{en:"Test patterns with <b>R<sub>n</sub>, CV, &chi;<sup>2</sup>, Kappa (&kappa;)</b> plus GPS waypoints &amp; PRA surveys.",te:"R<sub>n</sub>, CV, కప్పా (&kappa;) గణాంకాలతో పాటు PRA &amp; GPS ద్వారా నిర్ధారించండి."},k:"Step 4"},
+  {c:"--c-4",t:{en:"5. Deploy Planning & DRR",te:"5. ప్రణాళిక & విపత్తు GIS"},p:{en:"Deliver actionable hazard maps &amp; corridors via <b>Bhuvan, SVAMITVA &amp; PM Gati Shakti NMP</b>.",te:"భువన్, స్వామిత్వ &amp; PM గతి శక్తి ద్వారా ప్రణాళిక/విపత్తు నిర్ణయాలు తీసుకోండి."},k:"Step 5"}
+ ];
+ $("#planFlow").innerHTML=STEPS.map((s,i)=>`<div class="fstep" style="--fc:var(${s.c})"><b>${bi(s.t)}</b><p>${bi(s.p)}</p><span class="fk">${s.k}</span></div>${i<STEPS.length-1?'<span class="farrow" aria-hidden="true">→</span>':""}`).join("");
+
+ const PROPS=[
+  {c:"--c-1",t:{en:"Conformal vs Equal-Area",te:"కన్ఫార్మల్ vs ఈక్వల్-ఏరియా"},p:{en:"<b>Conformal</b> (Mercator, LCC) preserves angles &amp; shape while distorting polar size; <b>Equal-Area</b> (Mollweide, Albers) preserves size while skewing shapes.",te:"కన్ఫార్మల్ ఆకారం/కోణాలను, ఈక్వల్-ఏరియా వైశాల్యాన్ని సరిగ్గా నిలుపుతాయి."}},
+  {c:"--c-2",t:{en:"Vector vs Raster Data",te:"వెక్టర్ vs రాస్టర్ డేటా"},p:{en:"<b>Vector</b> models discrete points/lines/polygons with topology for roads/parcels; <b>Raster</b> grids pixels continuously for elevation, temperature &amp; NDVI.",te:"వెక్టర్ సరిహద్దులు–టోపాలజీకి; రాస్టర్ ఎత్తు, వర్షం &amp; ఉపగ్రహ చిత్రాలకు ఉత్తమం."}},
+  {c:"--c-3",t:{en:"Passive Optical vs Active SAR",te:"ఆప్టికల్ vs క్రియాశీల SAR"},p:{en:"<b>Optical</b> (Landsat/Sentinel-2) relies on sunlight and stalls under clouds; <b>Active SAR</b> (Sentinel-1/NISAR) emits microwaves penetrating monsoon clouds 24/7.",te:"ఆప్టికల్ మేఘాల్లో పనిచేయదు; SAR రాడార్ 24 గంటలూ మేఘాలను చీల్చుకుని చూస్తుంది."}},
+  {c:"--c-4",t:{en:"DSM vs DTM Elevation",te:"DSM vs DTM ఎలివేషన్"},p:{en:"<b>DSM</b> captures tops of buildings &amp; tree canopies; <b>DTM</b> filters them off to pure bare earth essential for hydrological flow modeling.",te:"DSM చెట్లు/భవనాలతో, DTM కేవలం భూమి ఉపరితలాన్ని మాత్రమే చూపుతుంది."}},
+  {c:"--c-5",t:{en:"IDW vs Kriging Interpolation",te:"IDW vs క్రిగింగ్"},p:{en:"<b>IDW</b> weights samples mechanically by inverse distance alone; <b>Kriging</b> models spatial autocorrelation via semivariograms + estimates uncertainty.",te:"IDW దూరం ఆధారంగా మాత్రమే లెక్కిస్తే, క్రిగింగ్ సెమీవారియోగ్రామ్ ద్వారా గణాంక అంచనా ఇస్తుంది."}},
+  {c:"--c-6",t:{en:"Quantitative vs Qualitative Surveys",te:"పరిమాణాత్మక vs గుణాత్మక"},p:{en:"<b>Quantitative</b> uses probability sampling &amp; hypothesis testing for broad rules; <b>Qualitative</b> uses PRA, FGDs &amp; ethnography for deep lived context.",te:"పరిమాణాత్మక పద్ధతి గణాంక సాధారణీకరణను, గుణాత్మక పద్ధతి స్థానిక అనుభవాన్ని ఇస్తాయి."}}
+ ];
+ $("#propGrid").innerHTML=PROPS.map(p=>`<div class="term" style="--tc:var(${p.c})"><b>${bi(p.t)}</b><p>${bi(p.p)}</p></div>`).join("");
+}
+
+/* ═════════ INTERACTIVE GEOTECHNIQUES & RESEARCH STUDIO ═════════ */
+let cv=null,ctx=null,CW=0,CH=0;
+function resizeCanvas(){
+ if(!cv)return;
+ const r=cv.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,Math.round(r.width));CH=Math.max(200,Math.round(CW*10/16));
+ cv.width=CW*dpr;cv.height=CH*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ drawStudio();
+}
+function computeGeo(){
+ const u=S.stage/100,f=S.force;
+ if(S.preset==="ndvi_spectral"){
+  // Higher vegetation -> lower Red (chlorophyll absorption), higher NIR reflectance
+  const red=Math.max(0.03,0.28-0.23*u);
+  const nir=Math.min(0.85,(0.16+0.52*u)*Math.min(1.25,0.75+0.25*f));
+  const ndvi=((nir-red)/(nir+red)).toFixed(2);
+  const clsLabel=+ndvi<0?"Water / Shadow":(+ndvi<0.2?"Barren / Built-up":(+ndvi<0.5?"Sparse / Crops":"Dense Canopy"));
+  const noteEn=`🌿 <b>NDVI Spectral Lab (Canopy ${S.stage}% · Gain ${f.toFixed(1)}×):</b> Red reflectance = <b>${(red*100).toFixed(0)}%</b>, NIR reflectance = <b>${(nir*100).toFixed(0)}%</b> → <b>NDVI = ${ndvi}</b> (<b>${clsLabel}</b> via Sentinel-2 B8/B4 10 m).`;
+  const noteTe=`🌿 <b>NDVI వర్ణపట ప్రయోగం (పచ్చదనం ${S.stage}%):</b> ఎరుపు ప్రతిఫలనం = <b>${(red*100).toFixed(0)}%</b>, NIR = <b>${(nir*100).toFixed(0)}%</b> → <b>NDVI = ${ndvi}</b> (<b>${clsLabel}</b>).`;
+  return{mode:"NDVI Spectral",param:`${S.stage}% Canopy`,metric:`NDVI = ${ndvi}`,key:clsLabel,noteEn,noteTe,cls:+ndvi>=0.3?"good":"warn",red,nir,ndvi:+ndvi};
+ }
+ if(S.preset==="clark_evans"){
+  const rn=+(0.15+u*2.0).toFixed(2);
+  const pat=rn<0.75?"Clustered (Rₙ < 1)":(rn<1.25?"Random CSR (Rₙ ≈ 1)":"Regular / Hexagonal (Rₙ > 1)");
+  const noteEn=`📍 <b>Clark–Evans Pattern (R<sub>n</sub> = ${rn}):</b> ${rn<0.75?"<b>Clustered (R<sub>n</sub> &lt; 1):</b> Points aggregate tightly near river/market nodes, deviating below random Poisson spacing.":(rn<1.25?"<b>Random CSR (R<sub>n</sub> ≈ 1):</b> Settlements approximate independent Complete Spatial Randomness.":"<b>Regular Uniform (R<sub>n</sub> → 2.15):</b> Competitive spacing approaches Christaller's hexagonal lattice!")}`;
+  const noteTe=`📍 <b>క్లార్క్–ఎవాన్స్ R<sub>n</sub> = ${rn}:</b> ${rn<0.75?"<b>సమూహ పంపిణీ (&lt;1)</b> — వనరుల చుట్టూ ఆవాసాలు గుమిగూడాయి.":(rn<1.25?"<b>యాదృచ్ఛిక పంపిణీ (≈1)</b>.":"<b>సమాన షడ్భుజి పంపిణీ (→2.15)</b>.")}`;
+  return{mode:"Clark–Evans",param:`Rₙ = ${rn}`,metric:pat.split(" ")[0],key:"0–1–2.15 Scale",noteEn,noteTe,cls:"good",rn,pat};
+ }
+ if(S.preset==="dem_terrain"){
+  const floodM=Math.round(5+u*45);
+  const relief=(24*f).toFixed(0);
+  const noteEn=`⛰️ <b>CartoDEM Cross-Section (Flood Level ${floodM} m · Relief ${relief} m):</b> Shows bare-earth <b>DTM</b> valley vs tree/roof <b>DSM</b> spikes; river stage at <b>${floodM} m</b> inundates low floodplain cells detectable 24/7 via <b>Sentinel-1 / NISAR SAR</b>!`;
+  const noteTe=`⛰️ <b>CartoDEM ఎత్తు–వరద ప్రొఫైల్ (వరద మట్టం ${floodM} మీ):</b> భూమి (DTM) vs పైకప్పులు (DSM) చూపుతుంది; <b>${floodM} మీ</b> నీటి మట్టాన్ని SAR రాడార్ మేఘాల కిందా కొలుస్తుంది.`;
+  return{mode:"CartoDEM Flood",param:`Flood ${floodM} m`,metric:`DSM/DTM +${relief}m`,key:"10m CartoDEM",noteEn,noteTe,cls:floodM>30?"warn":"good",floodM,relief:+relief};
+ }
+ const satCount=Math.max(3,Math.min(7,Math.round(3+u*4)));
+ const pdop=(6.5-0.85*satCount+(f-1)*0.4).toFixed(1);
+ const solved=satCount>=4;
+ const noteEn=`🛰️ <b>NavIC Trilateration (${satCount} Satellites Visible · PDOP ${pdop}):</b> ${solved?"<b>3D Position + Clock Solved!</b> Four or more simultaneous ranges fix Lat, Lon, Altitude &amp; receiver clock offset within NavIC's +1,500 km footprint.":"<b>Incomplete Lock (&lt; 4 Satellites)!</b> Three satellites intersect 3D position only if receiver clocks have zero bias — a 4th satellite is mandatory!"}`;
+ const noteTe=`🛰️ <b>NavIC ట్రైలాటరేషన్ (${satCount} ఉపగ్రహాలు · PDOP ${pdop}):</b> ${solved?"4+ ఉపగ్రహాలతో 3D స్థానం &amp; గడియార సమయం ఖచ్చితంగా నిర్ధారించబడింది!":"కనీసం 4 ఉపగ్రహాలు లేనిదే గడియార లోపాన్ని సరిచేయలేరు!"}`;
+ return{mode:"NavIC GNSS",param:`${satCount} Sats`,metric:solved?`Lock PDOP ${pdop}`:"Need >=4 Sats",key:"7 Sats · 1500km",noteEn,noteTe,cls:solved?"good":"warn",satCount,pdop,solved};
+}
+function drawStudio(){
+ if(!ctx)return;
+ const c=computeGeo(),sc=CH/500;
+ ctx.fillStyle="#091322";ctx.fillRect(0,0,CW,CH);
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,255,255,.07)";ctx.lineWidth=1;
+  for(let i=1;i<8;i++){const x=CW*i/8;ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,CH);ctx.stroke()}
+  for(let j=1;j<6;j++){const y=CH*j/6;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(CW,y);ctx.stroke()}
+ }
+ if(S.preset==="ndvi_spectral"){
+  const gx=CW*.12,gy=CH*.82,gw=CW*.76,gh=CH*.56;
+  ctx.strokeStyle="#7eb2ff";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(gx,gy-gh);ctx.lineTo(gx,gy);ctx.lineTo(gx+gw,gy);ctx.stroke();
+  const pts=[{x:.15,y:0.12-0.07*(S.stage/100),l:"Blue"},{x:.35,y:0.10+0.08*(S.stage/100),l:"Green"},{x:.55,y:c.red,l:"Red (Abs)"},{x:.82,y:c.nir,l:"NIR (Refl)"}];
+  ctx.strokeStyle="#4de2c7";ctx.lineWidth=3.5;ctx.beginPath();
+  pts.forEach((p,idx)=>{const px=gx+p.x*gw,py=gy-Math.min(.95,p.y)*gh;if(idx===0)ctx.moveTo(px,py);else ctx.lineTo(px,py)});
+  ctx.stroke();
+  pts.forEach(p=>{const px=gx+p.x*gw,py=gy-Math.min(.95,p.y)*gh;ctx.beginPath();ctx.arc(px,py,6*sc,0,Math.PI*2);ctx.fillStyle=p.l.startsWith("NIR")?"#a2cc5e":(p.l.startsWith("Red")?"#ff826c":"#ffc44d");ctx.fill();
+   if(S.labs){ctx.fillStyle="#fff";ctx.font=`800 ${Math.max(9.5,11*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(p.l,px,py-12*sc);ctx.fillText(`${Math.round(p.y*100)}%`,px,gy+18*sc)}});
+  if(S.labs){ctx.fillStyle="#4de2c7";ctx.font=`900 ${Math.max(10.5,12*sc)}px Manrope,sans-serif`;ctx.textAlign="right";ctx.fillText(`NDVI = (NIR - Red)/(NIR + Red) = ${c.ndvi}`,gx+gw,gy-gh-8*sc)}
+ }else if(S.preset==="clark_evans"){
+  const x0=CW*.14,y0=CH*.18,bw=CW*.72,bh=CH*.64;
+  ctx.strokeStyle="rgba(126,178,255,.45)";ctx.strokeRect(x0,y0,bw,bh);
+  const tDisp=Math.min(1,Math.max(0,(c.rn-0.15)/2.0));
+  let idx=0;
+  for(let r=0;r<4;r++){for(let col=0;col<4;col++){
+   const hexOff=(r%2)*0.5;
+   const gx=x0+(col+0.5+hexOff*0.6)*(bw/4.3);
+   const gy=y0+(r+0.5)*(bh/4);
+   // Clustered centers near two hubs when tDisp low; deterministic jitter near tDisp=0.45
+   const hubX=idx<8?x0+bw*.28:x0+bw*.74,hubY=idx<8?y0+bh*.35:y0+bh*.68;
+   const randX=gx+Math.sin(idx*7.1)*bw*.09,randY=gy+Math.cos(idx*5.3)*bh*.09;
+   let px,py;
+   if(tDisp<0.45){const k=tDisp/0.45;px=hubX+(randX-hubX)*k;py=hubY+(randY-hubY)*k}
+   else{const k=(tDisp-0.45)/0.55;px=randX+(gx-randX)*k;py=randY+(gy-randY)*k}
+   ctx.beginPath();ctx.arc(px,py,6.5*sc,0,Math.PI*2);ctx.fillStyle="#ffc44d";ctx.fill();idx++;
+  }}
+  if(S.labs){ctx.fillStyle="#4de2c7";ctx.font=`800 ${Math.max(10,12*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(`Clark–Evans Rₙ = ${c.rn} (${c.pat}) · n = 16`,CW*.5,y0+bh+22*sc)}
+ }else if(S.preset==="dem_terrain"){
+  const x0=CW*.08,x1=CW*.92,baseY=CH*.82,maxH=CH*.56;
+  const scaleH=c.relief/48;
+  // Bare earth DTM valley curve
+  const prof=[];for(let i=0;i<=40;i++){const t=i/40,px=x0+t*(x1-x0);const hVal=0.82-0.68*Math.exp(-Math.pow((t-0.5)*3.4,2));const py=baseY-hVal*maxH*scaleH;prof.push({px,py,m:hVal*50*scaleH})}
+  const floodY=baseY-(c.floodM/50)*maxH;
+  ctx.fillStyle="rgba(126,178,255,.35)";ctx.fillRect(x0,floodY,x1-x0,Math.max(0,baseY-floodY));
+  ctx.strokeStyle="#7eb2ff";ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(x0,floodY);ctx.lineTo(x1,floodY);ctx.stroke();ctx.setLineDash([]);
+  // DTM ground fill
+  ctx.beginPath();ctx.moveTo(x0,baseY);prof.forEach(p=>ctx.lineTo(p.px,p.py));ctx.lineTo(x1,baseY);ctx.closePath();
+  ctx.fillStyle="#7a4e26cc";ctx.fill();ctx.strokeStyle="#ffc44d";ctx.lineWidth=3;ctx.stroke();
+  // DSM canopy/building spikes
+  ctx.strokeStyle="#4de2c7";ctx.lineWidth=2;ctx.beginPath();
+  prof.forEach((p,i)=>{const spike=(i%4===0&&Math.abs(i-20)>3)?16*sc:0;if(i===0)ctx.moveTo(p.px,p.py);else ctx.lineTo(p.px,p.py-spike)});ctx.stroke();
+  if(S.labs){ctx.fillStyle="#ffc44d";ctx.font=`800 ${Math.max(9.5,11*sc)}px Manrope,sans-serif`;ctx.textAlign="left";ctx.fillText("Bare-Earth DTM (Yellow)",x0,baseY-maxH*scaleH-8*sc);ctx.fillStyle="#4de2c7";ctx.textAlign="right";ctx.fillText(`DSM Canopy + Flood (${c.floodM} m)`,x1,floodY-7*sc)}
+ }else{
+  const rx=CW*.50,ry=CH*.70;
+  ctx.beginPath();ctx.arc(rx,ry,8*sc,0,Math.PI*2);ctx.fillStyle=c.solved?"#4de2c7":"#ff826c";ctx.fill();
+  const sats=[{x:.18,y:.22},{x:.40,y:.15},{x:.62,y:.16},{x:.84,y:.24},{x:.28,y:.35},{x:.72,y:.35},{x:.50,y:.28}];
+  for(let i=0;i<c.satCount;i++){
+   const sx=CW*sats[i].x,sy=CH*sats[i].y;
+   ctx.strokeStyle="rgba(255,196,77,.42)";ctx.lineWidth=1.8;ctx.beginPath();ctx.moveTo(sx,sy);ctx.lineTo(rx,ry);ctx.stroke();
+   ctx.beginPath();ctx.arc(sx,sy,6*sc,0,Math.PI*2);ctx.fillStyle="#ffc44d";ctx.fill();
+   if(S.labs){ctx.fillStyle="#fff";ctx.font=`800 ${Math.max(8.5,10*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(`IRNSS-${i+1}`,sx,sy-10*sc)}
+  }
+  if(S.labs){ctx.fillStyle=c.solved?"#4de2c7":"#ff826c";ctx.font=`900 ${Math.max(10,12*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(`${c.satCount} Satellites · ${c.solved?"4+ Lock (Lat, Lon, Alt + Clock)":"<4 Satellites — Clock Unsolved!"}`,rx,ry+26*sc)}
+ }
+ ctx.fillStyle="rgba(255,255,255,.94)";ctx.font=`900 ${Math.max(12,14*sc)}px Fraunces,sans-serif`;ctx.textAlign="left";
+ ctx.fillText(tbi(`UNIT 31 LAB · ${c.mode.toUpperCase()}`,"యూనిట్ 31 ల్యాబ్ · జియోటెక్నిక్స్ సిమ్యులేటర్"),CW*.04,CH*.07);
+}
+function updateStudioUI(){
+ const c=computeGeo();
+ const lblS=S.preset==="ndvi_spectral"?"Vegetation Canopy Density (%)":(S.preset==="clark_evans"?"Nearest Neighbor Index (Rₙ: 0.15 → 2.15)":(S.preset==="dem_terrain"?"Flood Stage Elevation (m)":"Visible NavIC Satellites (3 → 7)"));
+ $("#lblStage").textContent=lblS;
+ $("#lblForce").textContent=S.preset==="ndvi_spectral"?"NIR Leaf Structure Gain":(S.preset==="dem_terrain"?"Valley Slope Relief Scale":"Signal / Dispersion Multiplier");
+ $("#vStage").textContent=c.param;$("#vForce").textContent=S.force.toFixed(1)+"×";
+ $("#roMode").textContent=c.mode;$("#roParam").textContent=c.param;
+ $("#roMetric").textContent=c.metric;$("#roKey").textContent=c.key;
+ const note=$("#studioNote");note.className="verdict "+c.cls;note.innerHTML=lang==="te"?c.noteTe:c.noteEn;
+ $("#studioLegend").innerHTML=`<span class="lg">🛰️ ${c.mode}</span><span class="lg">📊 ${c.metric}</span><span class="lg">📘 ${c.key}</span>`;
+}
+function studioSync(){$("#uPreset").value=S.preset;$("#uStage").value=S.stage;$("#uForce").value=S.force;$("#tgGrid").setAttribute("aria-pressed",S.grid);$("#tgLabs").setAttribute("aria-pressed",S.labs);updateStudioUI();drawStudio()}
+function initStudio(){cv=$("#geoCanvas");ctx=cv.getContext("2d");resizeCanvas();window.addEventListener("resize",resizeCanvas);studioSync()}
+
+/* ═════════ MIND MAPS (NODE TITLE <= 21 EN CHARS) ═════════ */
+const MAPS={
+master:{center:{en:"CARTO & STATS (1–5)",te:"కార్టోగ్రఫీ & గణాంకాలు (1–5)"},sub:"OSM WGS84 · Projections · Thematic · Vector",c1:"--indigo",c2:"--gold",nodes:[
+ {t:{en:"Cartography & SoI OSM",te:"కార్టోగ్రఫీ & SoI OSM"},s:{en:"Bertin 6 · WGS84 · UTM 42N–47N",te:"2005 విధానం · 1:50k (15'x15')"},tgt:"t1",c:"--c-1"},
+ {t:{en:"Scale & Projections",te:"స్కేల్ & ప్రొజెక్షన్లు"},s:{en:"Mercator/LCC vs Mollweide/Albers",te:"కన్ఫార్మల్ vs ఈక్వల్-ఏరియా"},tgt:"t2",c:"--c-2"},
+ {t:{en:"Thematic Mapping",te:"థీమాటిక్ మ్యాపులు"},s:{en:"Choropleth · Isopleth · Dasymetric",te:"నిష్పత్తి vs సమాన విలువ రేఖలు"},tgt:"t3",c:"--c-3"},
+ {t:{en:"Geo-Statistics & Gini",te:"గణాంక పద్ధతులు & జిని"},s:{en:"CV = σ/x̄ · Lorenz · χ² · PCA",te:"వర్ష వైవిధ్యం & లోరెంజ్ వక్రం"},tgt:"t4",c:"--c-6"},
+ {t:{en:"Raster & Vector DBs",te:"రాస్టర్ & వెక్టర్ DBలు"},s:{en:"Topology vs Pixels · PostGIS",te:"సరిహద్దులు vs గ్రిడ్ · SQL"},tgt:"t5",c:"--c-5"},
+ {t:{en:"4-Tier GeoPipeline",te:"4-స్థాయి జియోవ్యవస్థ"},s:{en:"Inspect OSM → SAR → GIS → DRR",te:"క్లిక్ చేసి వ్యవస్థ చూడండి"},tgt:"mapSvg",c:"--c-4"},
+ {t:{en:"Sensor Grid Chart (m)",te:"సెన్సార్ రిజల్యూషన్ చార్ట్"},s:{en:"Landsat 30m → Sentinel 10m → 2.5m",te:"క్లిక్ చేసి పోలిక చార్ట్ చూడండి"},tgt:"locChart",c:"--c-7"},
+ {t:{en:"Projection Matrix",te:"ప్రొజెక్షన్ పట్టిక"},s:{en:"Compare Mercator, LCC & Albers",te:"మెర్కేటర్, మాల్వీడ్ & UTM"},tgt:"physTable",c:"--c-8"}]},
+south:{center:{en:"RS, GIS & DRR (6–15)",te:"రిమోట్ సెన్సింగ్ & DRR (6–15)"},sub:"NDVI · NavIC · CartoDEM · Clark–Evans · SAR",c1:"--teal",c2:"--brick",nodes:[
+ {t:{en:"Remote Sensing & SAR",te:"రిమోట్ సెన్సింగ్ & SAR"},s:{en:"Veg NIR↑ · Active Radar · 4 Res.",te:"మేఘాలను చీల్చే SAR రాడార్"},tgt:"t6",c:"--c-4"},
+ {t:{en:"FCC & NDVI Indices",te:"FCC & NDVI సూచిక"},s:{en:"L8 B5/B4 (30m) · S2 B8/B4 (10m)",te:"(NIR - Red) / (NIR + Red)"},tgt:"t7",c:"--c-2"},
+ {t:{en:"GIS Overlay & MCDA",te:"GIS ఓవర్‌లే & MCDA"},s:{en:"Buffer · Intersect · Union · MapAlg",te:"భువన్ & QGIS విశ్లేషణ"},tgt:"t8",c:"--c-3"},
+ {t:{en:"NavIC & 4-Sat GNSS",te:"NavIC & 4-ఉపగ్రహ GNSS"},s:{en:"7 Sats (+1500 km) · Trilateration",te:"3 GEO + 4 GSO · DGPS/RTK"},tgt:"t9",c:"--c-1"},
+ {t:{en:"CartoDEM & DSM/DTM",te:"CartoDEM & DSM/DTM"},s:{en:"10m Bhuvan · Slope · Watershed",te:"కార్టోశాట్ స్టీరియో vs SRTM 30m"},tgt:"t10",c:"--c-7"},
+ {t:{en:"LULC & Kappa Matrix",te:"LULC & కప్పా ఖచ్చితత్వం"},s:{en:"LISS-III (23.5m) · LISS-IV (5.8m)",te:"కప్పా (κ) & మార్పుల మాత్రిక"},tgt:"t11",c:"--c-5"},
+ {t:{en:"Clark–Evans Rₙ Test",te:"క్లార్క్–ఎవాన్స్ Rₙ విశ్లేషణ"},s:{en:"2r̄√(n/A) · 0–1–2.15 · Kriging",te:"సంపుటి vs యాదృచ్ఛిక vs షడ్భుజి"},tgt:"t12",c:"--c-6"},
+ {t:{en:"Surveys, Mixed & DRR",te:"సర్వేలు, పరిశోధన & విపత్తులు"},s:{en:"PRA · Stratified · SAR Floods",te:"స్వామిత్వ, భువన్ & PM గతి శక్తి"},tgt:"t15",c:"--c-8"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=380,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=228,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="14" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="14.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="10.8" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="16" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="13" font-weight="700" fill="#ffe6c4">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="16" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe6c4">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="150" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ QUIZ (18 QUESTIONS · BALANCED A=5, B=5, C=4, D=4) ═════════ */
+const QUIZ=[
+ {q:{en:"1. Under Survey of India's Open Series Map (OSM) policy (2005), which geodetic datum and map projection govern modern civilian topographic sheets?",te:"1. సర్వే ఆఫ్ ఇండియా OSM (2005) విధానం ప్రకారం, ఆధునిక పౌర టోపోషీట్‌లలో ఏ డేటమ్ & ప్రొజెక్షన్ ఉపయోగిస్తారు?"},
+  o:[{en:"Everest Datum + Polyconic Projection",te:"ఎవరెస్ట్ డేటమ్ + పాలీకోనిక్"},{en:"Clarke 1866 + Cassini Grid",te:"క్లార్క్ 1866 + కాసిని"},{en:"WGS84 Datum + Universal Transverse Mercator (UTM Zones 42N–47N)",te:"WGS84 డేటమ్ + UTM ప్రొజెక్షన్ (భారత జోన్లు 42N–47N)"},{en:"Mollweide + Azimuthal Polar",te:"మాల్వీడ్ + ధ్రువ ప్రొజెక్షన్"}],a:2,
+  e:{en:"Post-2005 civilian Open Series Maps standardized on WGS84 + UTM (India spans UTM Zones 42N–47N), replacing legacy Everest Polyconic sheets.",te:"2005 తర్వాత పౌర OSM షీట్లు GPS/GIS కు అనుకూలమైన WGS84 & UTM (42N–47N) కు మారాయి."}},
+ {q:{en:"2. Which pair correctly matches a Conformal projection and an Equal-Area projection?",te:"2. కన్ఫార్మల్ ప్రొజెక్షన్ మరియు ఈక్వల్-ఏరియా ప్రొజెక్షన్‌ల సరైన జత ఏది?"},
+  o:[{en:"Conformal = Mercator / Lambert Conformal Conic; Equal-Area = Mollweide / Albers Conic",te:"కన్ఫార్మల్ = మెర్కేటర్/LCC; ఈక్వల్-ఏరియా = మాల్వీడ్/ఆల్బర్స్"},{en:"Conformal = Mollweide; Equal-Area = Mercator",te:"కన్ఫార్మల్ = మాల్వీడ్; ఈక్వల్-ఏరియా = మెర్కేటర్"},{en:"Both preserve both shape and area identically everywhere",te:"రెండూ ఒకేసారి ఆకారం & వైశాల్యాన్ని నిలుపుతాయి"},{en:"Neither distorts polar landmasses",te:"ఏవీ ధ్రువ ప్రాంతాలను వక్రీకరించవు"}],a:0,
+  e:{en:"Mercator and LCC preserve local angles and shapes (conformal); Mollweide and Albers preserve true proportional areas (equal-area).",te:"మెర్కేటర్, LCC ఆకారాన్ని నిలబెడితే; మాల్వీడ్, ఆల్బర్స్ వైశాల్యాన్ని నిలబెడతాయి."}},
+ {q:{en:"3. Why is plotting raw population counts (unstandardized totals) on a Choropleth map cartographically invalid?",te:"3. కోరోప్లెత్ మ్యాప్‌లో నిష్పత్తి చేయని ముడి జనాభా సంఖ్యలను నేరుగా రంగులతో చూపడం ఎందుకు తప్పు?"},
+  o:[{en:"Because Choropleth maps cannot show colors",te:"కోరోప్లెత్ రంగులను చూపదు"},{en:"Because isobars replace boundaries",te:"ఐసోబార్లు సరిహద్దులను మార్చేస్తాయి"},{en:"Because Jenks classification deletes small towns",te:"జెంక్స్ వర్గీకరణ పట్టణాలను తొలగిస్తుంది"},{en:"Because huge sparse districts visually overpower small dense ones — Choropleth demands area-normalized densities or % rates",te:"పెద్ద తక్కువ-జనాభా జిల్లాలు మ్యాప్‌లో ఆధిపత్యం చెలాయిస్తాయి; కోరోప్లెత్‌కు జనసాంద్రత లేదా శాతం మాత్రమే వాడాలి"}],a:3,
+  e:{en:"Choropleth shading relies on polygon area; always standardize by area (density) or denominator (%) rather than raw counts (use Dot maps for counts).",te:"పెద్ద వైశాల్యమున్న జిల్లాలు తప్పుదారి పట్టించకుండా ఉండటానికి జనసాంద్రత/శాతాలను మాత్రమే వాడాలి."}},
+ {q:{en:"4. Which statistical metric allows fair comparison of monsoon rainfall variability between dry Jaisalmer and wet Mawsynram?",te:"4. పొడి జైసల్మేర్ మరియు తడి మాసిన్రామ్‌ల మధ్య వర్షపాత వైవిధ్యాన్ని సరిగ్గా పోల్చడానికి ఏ గణాంక సూచిక ఉపయోగపడుతుంది?"},
+  o:[{en:"Lorenz Curve 45° intercept",te:"లోరెంజ్ వక్రం 45° రేఖ"},{en:"Coefficient of Variation (CV = σ / x̄ × 100%)",te:"వైవిధ్య గుణకం (CV = σ / x̄ × 100%)"},{en:"Standard Error of Nearest Neighbor",te:"సమీప పొరుగు దోషం"},{en:"Mode of polygon vertices",te:"బహుభుజి బాహుళకం"}],a:1,
+  e:{en:"CV is dimensionless (standard deviation relative to mean), proving low-mean deserts suffer vastly higher relative rainfall risk than wet stations.",te:"యూనిట్లు లేని CV సూచిక ద్వారా తక్కువ వర్షపాత ఎడారుల్లో అధిక వైవిధ్యాన్ని స్పష్టంగా పోల్చవచ్చు."}},
+ {q:{en:"5. When is the Vector data model preferred over Raster in a geographic database?",te:"5. భౌగోళిక డేటాబేస్‌లో రాస్టర్ కంటే వెక్టర్ డేటా నమూనాను ఎప్పుడు ఎంచుకుంటారు?"},
+  o:[{en:"For discrete parcel boundaries, utility pipelines, and road network routing needing explicit Topology",te:"టోపాలజీ అవసరమయ్యే ఆస్తి సరిహద్దులు, పైప్‌లైన్లు & రహదారి రూటింగ్ కోసం"},{en:"For continuous satellite thermal reflectance",te:"ఉపగ్రహ ఉష్ణ ప్రతిఫలనానికి"},{en:"For continuous digital elevation slope surfaces",te:"నిరంతర భూమి వాలుకు"},{en:"For storing raw unprojected pixel spectra",te:"పిక్సెల్ వర్ణపటానికి"}],a:0,
+  e:{en:"Vector represents exact geometric coordinates + adjacency/connectivity topology, making it essential for cadastral maps and network shortest paths.",te:"ఖచ్చితమైన సరిహద్దులు & నెట్‌వర్క్ కనెక్టివిటీకి వెక్టర్ నమూనా శ్రేష్ఠమైనది."}},
+ {q:{en:"6. Why do healthy green plants appear bright crimson in a standard satellite False Color Composite (FCC)?",te:"6. సాధారణ ఉపగ్రహ ఫాల్స్ కలర్ కాంపోజిట్ (FCC) లో పచ్చని చెట్లు ప్రకాశవంతమైన ఎరుపు రంగులో ఎందుకు కనిపిస్తాయి?"},
+  o:[{en:"Leaves absorb all Near-Infrared radiation",te:"ఆకులు NIR ను పూర్తిగా గ్రహిస్తాయి"},{en:"Healthy leaf mesophyll strongly reflects NIR light, which FCC displays through the Red color gun",te:"ఆరోగ్యకరమైన ఆకులు NIR ను బలంగా ప్రతిఫలిస్తాయి; FCC లో NIR ను ఎరుపు ఛానల్‌లో చూపుతారు"},{en:"Chlorophyll emits visible red lasers at noon",te:"క్లోరోఫిల్ ఎరుపు కిరణాలను విడుదల చేస్తుంది"},{en:"Water surfaces reflect NIR identically",te:"నీరు కూడా NIR ను అలాగే ప్రతిఫలిస్తుంది"}],a:1,
+  e:{en:"Standard FCC maps NIR → Red, Red → Green, and Green → Blue; high NIR leaf reflectance turns healthy vegetation vivid red.",te:"FCC లో NIR బ్యాండ్‌ను ఎరుపు రంగుకు ఇవ్వడం వల్ల అధిక NIR ప్రతిఫలించే చెట్లు ఎరుపులో మెరుస్తాయి."}},
+ {q:{en:"7. Identify the exact operational Sentinel-2 MSI band pair used to calculate 10-meter NDVI:",te:"7. 10-మీటర్ల రిజల్యూషన్ తో NDVI గణించడానికి సెంటినెల్-2 (Sentinel-2) లో ఉపయోగించే బ్యాండ్‌లు ఏవి?"},
+  o:[{en:"Band 2 and Band 3 (Blue & Green)",te:"బ్యాండ్ 2 &amp; బ్యాండ్ 3"},{en:"Band 10 and Band 11 (Thermal)",te:"బ్యాండ్ 10 &amp; బ్యాండ్ 11"},{en:"Band 5 and Band 4 (30m Landsat-8 OLI)",te:"బ్యాండ్ 5 &amp; బ్యాండ్ 4 (లాండ్‌శాట్)"},{en:"(Band 8 NIR - Band 4 Red) / (Band 8 NIR + Band 4 Red)",te:"(బ్యాండ్ 8 NIR - బ్యాండ్ 4 ఎరుపు) / (బ్యాండ్ 8 + బ్యాండ్ 4)"}],a:3,
+  e:{en:"Sentinel-2 calculates 10 m NDVI via (B8 - B4)/(B8 + B4); Landsat-8 calculates 30 m NDVI via (B5 - B4)/(B5 + B4).",te:"సెంటినెల్-2 లో 10 మీటర్ల B8 (NIR) &amp; B4 (Red) తో; లాండ్‌శాట్-8 లో 30 మీటర్ల B5 &amp; B4 తో NDVI లెక్కిస్తారు."}},
+ {q:{en:"8. In GIS vector overlay, how does 'Intersect' differ from 'Union'?",te:"8. GIS వెక్టర్ ఓవర్‌లే లో 'ఇంటర్‌సెక్ట్' (Intersect) మరియు 'యూనియన్' (Union) మధ్య ప్రధాన తేడా ఏమిటి?"},
+  o:[{en:"Intersect retains ONLY features where both input layers spatially overlap (AND), whereas Union preserves full combined extent (OR)",te:"ఇంటర్‌సెక్ట్ రెండు పొరలు కలిసే ఉమ్మడి ప్రాంతాన్ని (AND) మాత్రమే ఉంచుతుంది; యూనియన్ మొత్తం విస్తీర్ణాన్ని (OR) ఉంచుతుంది"},{en:"Union deletes both attribute tables",te:"యూనియన్ ఆట్రిబ్యూట్ పట్టికలను తొలగిస్తుంది"},{en:"Intersect works strictly on 3D TIN triangles",te:"ఇంటర్‌సెక్ట్ TIN పై మాత్రమే పనిచేస్తుంది"},{en:"Buffer is identical to Union",te:"బఫర్ &amp; యూనియన్ ఒకటే"}],a:0,
+  e:{en:"Intersect acts as spatial logical AND (only shared areas remain); Union acts as logical OR (retaining all features from both inputs).",te:"ఇంటర్‌సెక్ట్ ఉమ్మడి ప్రాంతాన్ని మాత్రమే ఇస్తే, యూనియన్ రెండు పొరల పూర్తి ప్రాంతాన్ని ఉంచుతుంది."}},
+ {q:{en:"9. Why must a GPS/NavIC receiver lock onto at least FOUR satellites simultaneously for an accurate 3D fix?",te:"9. GPS లేదా NavIC రిసీవర్ ఖచ్చితమైన 3D స్థానాన్ని గుర్తించడానికి కనీసం నాలుగు (4) ఉపగ్రహాల సిగ్నల్స్ ఎందుకు అవసరం?"},
+  o:[{en:"One satellite is reserved for weather photography",te:"ఒక ఉపగ్రహం వాతావరణ ఫోటోల కోసం"},{en:"Three satellites measure soil moisture",te:"మూడు నేల తేమను కొలుస్తాయి"},{en:"Three range spheres locate (X, Y, Z) while the 4th equation solves receiver clock offset error against satellite atomic clocks",te:"మూడు ఉపగ్రహాలు X, Y, Z స్థానాలను ఇస్తే, 4వ ఉపగ్రహం రిసీవర్ గడియార సమయ లోపాన్ని (Clock offset) సరిచేస్తుంది"},{en:"Because equatorial satellites vanish at noon",te:"మధ్యాహ్నం ఉపగ్రహాలు కనిపించవు"}],a:2,
+  e:{en:"Because Distance = c × Δt, even a microsecond clock error creates ~300 m range error; solving X, Y, Z + Δt requires 4 simultaneous satellites.",te:"4వ ఉపగ్రహం లేకపోతే రిసీవర్ గడియార లోపం వల్ల వందల మీటర్ల తప్పు వస్తుంది."}},
+ {q:{en:"10. What are the key space-segment and coverage specifications of India's indigenous NavIC (IRNSS)?",te:"10. భారత స్వదేశీ NavIC (IRNSS) ఉపగ్రహ వ్యవస్థ నిర్మాణం మరియు కవరేజ్ పరిధి ఎంత?"},
+  o:[{en:"24 MEO satellites restricted only to the Arctic",te:"ఆర్కిటిక్‌కు పరిమితమైన 24 MEO ఉపగ్రహాలు"},{en:"7 satellites (3 GEO + 4 inclined GSO) providing PNT over India plus a 1,500 km border footprint",te:"3 GEO + 4 GSO = 7 ఉపగ్రహాలు; భారత్ &amp; సరిహద్దు నుండి 1,500 కి.మీ పరిధి"},{en:"2 geostationary balloons at 20 km",te:"20 కి.మీ ఎత్తులో 2 బెలూన్లు"},{en:"Submarine sonar beacons only",te:"సముద్ర సోనార్ బీకాన్లు మాత్రమే"}],a:1,
+  e:{en:"NavIC operates a 7-satellite constellation (3 GEO + 4 GSO) delivering Standard (SPS) and encrypted Restricted (RS) services across India + 1,500 km.",te:"NavIC లోని 7 ఉపగ్రహాలు భారత్‌తో పాటు సరిహద్దు వెలుపల 1,500 కి.మీ వరకు నావిగేషన్ సేవలను అందిస్తాయి."}},
+ {q:{en:"11. Contrast Digital Surface Model (DSM) vs Digital Terrain Model (DTM) in flood and urban mapping:",te:"11. వరద మరియు నగర మ్యాపింగ్‌లో DSM మరియు DTM ల మధ్య ప్రధాన వ్యత్యాసం ఏమిటి?"},
+  o:[{en:"DTM includes forest treetops; DSM is ocean depth",te:"DTM చెట్ల ఎత్తును, DSM సముద్ర లోతును చూపుతాయి"},{en:"Both terms mean identical 1:50k paper sheets",te:"రెండూ ఒకే కాగితపు మ్యాపులు"},{en:"TIN removes all river valleys from DTM",te:"TIN లోయలను తొలగిస్తుంది"},{en:"DSM includes building roofs and vegetation canopy heights, whereas DTM represents the bare ground surface needed for drainage flow",te:"DSM లో భవనాలు &amp; చెట్ల ఎత్తులు ఉంటాయి; DTM లో కేవలం శుద్ధమైన భూమి ఉపరితలం (జల ప్రవాహానికి కీలకం) మాత్రమే ఉంటుంది"}],a:3,
+  e:{en:"Water flows along the bare earth DTM beneath canopies, whereas DSM obstacles block line-of-sight and represent urban building volumes.",te:"వరద నీటి ప్రవాహ మార్గాలకు భూమి ఎత్తు (DTM) అవసరం, భవనాలు/చెట్ల విశ్లేషణకు DSM వాడతారు."}},
+ {q:{en:"12. Which ISRO elevation dataset distributed via Bhuvan provides ~10 m (1 arc-sec) coverage generated from Cartosat-1 stereo imagery?",te:"12. కార్టోశాట్-1 (Cartosat-1) స్టీరియో చిత్రాల నుండి తయారై ఇస్రో భువన్ పోర్టల్‌లో ~10 మీటర్ల రిజల్యూషన్‌తో లభించే ఎలివేషన్ డేటా ఏది?"},
+  o:[{en:"CartoDEM",te:"CartoDEM (~10 మీ)"},{en:"Mercator Bathymetry",te:"మెర్కేటర్ బాతిమెట్రీ"},{en:"Landsat-4 MSS",te:"లాండ్‌శాట్ MSS"},{en:"Lorenz Relief Grid",te:"లోరెంజ్ గ్రిడ్"}],a:0,
+  e:{en:"CartoDEM is ISRO/NRSC's national digital elevation model (~10 m / 1 arc-sec posting) derived from Cartosat-1's 2.5 m fore/aft stereo cameras.",te:"ఇస్రో Cartosat-1 (2.5m) స్టీరియో చిత్రాల నుండి సుమారు 10 మీటర్ల CartoDEM ను రూపొందించింది."}},
+ {q:{en:"13. What does a Clark–Evans Nearest Neighbor Index of Rₙ ≈ 2.15 signify for a distribution of rural market towns?",te:"13. గ్రామీణ మార్కెట్ పట్టణాల పంపిణీలో క్లార్క్–ఎవాన్స్ సూచిక Rₙ ≈ 2.15 వచ్చిందంటే దాని అర్థం ఏమిటి?"},
+  o:[{en:"All towns are bunched at a single river bend",te:"అన్నీ ఒకే నదీ మలుపులో గుమిగూడాయి"},{en:"The settlements exhibit maximal uniform / regular hexagonal dispersion (like an idealized Christaller lattice)",te:"ఆవాసాలు అత్యంత క్రమబద్ధమైన సమాన షడ్భుజి పంపిణీలో (క్రిస్టాలర్ నమూనాలా) ఉన్నాయి"},{en:"Purely random Poisson scatter",te:"పూర్తిగా యాదృచ్ఛిక పంపిణీ"},{en:"Negative pixel reflection",te:"రుణాత్మక పిక్సెల్ ప్రతిఫలనం"}],a:1,
+  e:{en:"Clark–Evans Rₙ ranges from 0 (fully clustered) through 1 (random CSR) up to ~2.1491 (maximally dispersed regular hexagonal grid).",te:"Rₙ = 0 సంపుటి, 1 యాదృచ్ఛికం, 2.15 గరిష్ట సమాన షడ్భుజి పంపిణీని సూచిస్తుంది."}},
+ {q:{en:"14. Which metric in an LULC Confusion Matrix adjusts classification accuracy for random chance agreement?",te:"14. LULC గందరగోళ మాత్రికలో యాదృచ్ఛికంగా కలిగే సారూప్యతను తీసివేసి అసలు వర్గీకరణ ఖచ్చితత్వాన్ని కొలిచే సూచిక ఏది?"},
+  o:[{en:"Coefficient of Variation",te:"వైవిధ్య గుణకం CV"},{en:"Representative Fraction",te:"RF నిష్పత్తి"},{en:"Kappa Coefficient (κ)",te:"కప్పా గుణకం (κ)"},{en:"Plane Table Resection",te:"ప్లేన్ టేబుల్ రిసెక్షన్"}],a:2,
+  e:{en:"Cohen's Kappa (κ) compares observed agreement against expected random agreement in error matrices; values > 0.80 confirm strong accuracy.",te:"యాదృచ్ఛిక ఒప్పందాన్ని తొలగించి వర్గీకరణ నాణ్యతను కప్పా (κ) కొలుస్తుంది; >0.80 ఉత్తమమైనది."}},
+ {q:{en:"15. Why are Sentinel-1 and NISAR (Microwave SAR) indispensable over optical satellites during monsoon flood disaster response?",te:"15. వర్షాకాల వరద విపత్తు నిర్వహణలో ఆప్టికల్ ఉపగ్రహాల కంటే సెంటినెల్-1 మరియు NISAR (SAR రాడార్) ఎందుకు ఎంతో అవసరం?"},
+  o:[{en:"Active SAR emits microwaves that penetrate dense monsoon clouds and operate both day and night",te:"క్రియాశీల SAR మైక్రోవేవ్‌లు దట్టమైన మేఘాలను చీల్చుకుని పగలు–రాత్రి పనిచేస్తాయి"},{en:"Optical satellites detect underwater earthquakes directly",te:"ఆప్టికల్ భూకంపాలను గుర్తిస్తుంది"},{en:"SAR requires bright noon sunshine to bounce",te:"SAR కు పగటి ఎండ అవసరం"},{en:"Optical pixels have 500 km footprint",te:"ఆప్టికల్ పిక్సెల్ 500 కి.మీ ఉంటుంది"}],a:0,
+  e:{en:"Optical sensors are blinded by cloud cover during cyclones and floods, whereas active microwave SAR sees through clouds 24/7 and clearly separates smooth floodwater.",te:"తుఫాను–వరద మేఘాలను చీల్చుకుని నీటి ముంపును గుర్తించగల సామర్థ్యం SAR రాడార్‌కే ఉంది."}},
+ {q:{en:"16. In geographical research over an ecologically diverse Indian state, which sampling method best ensures proportional coverage across hills, deltas, and cities?",te:"16. కొండలు, డెల్టాలు & నగరాలతో కూడిన వైవిధ్యభరిత భారత రాష్ట్రంలో పరిశోధనకు అన్ని ప్రాంతాల నుండి సరైన ప్రాతినిధ్యం కోసం ఏ నమూనా పద్ధతి ఉత్తమం?"},
+  o:[{en:"Convenience street-corner interviews only",te:"సౌలభ్యకరమైన వీధి ఇంటర్వ్యూలు మాత్రమే"},{en:"Purely unstratified snowballing",te:"స్నోబాల్ నమూనా మాత్రమే"},{en:"Using zero ground-truth samples",te:"క్షేత్ర నమూనాలు లేకపోవడం"},{en:"Stratified Random Sampling across physiographic/socio-economic strata",te:"భూస్వరూప–సామాజిక వర్గాల ఆధారంగా స్తరీకృత యాదృచ్ఛిక నమూనా (Stratified Random Sampling)"}],a:3,
+  e:{en:"Stratified Random Sampling partitions heterogeneous populations into homogeneous strata (e.g., hills vs plains) before random sampling within each.",te:"భిన్న భౌగోళిక మండలాలను స్తరాలుగా విభజించి నమూనాలు సేకరించడం వల్ల పక్షపాతం లేని ఫలితాలు వస్తాయి."}},
+ {q:{en:"17. What are the spatial grid resolutions of ISRO's Resourcesat LISS-III and LISS-IV multispectral sensors?",te:"17. ఇస్రో రిసోర్స్‌శాట్ LISS-III మరియు LISS-IV సెన్సార్ల స్పేషియల్ రిజల్యూషన్ ఎంత?"},
+  o:[{en:"1000 m and 250 m",te:"1000 మీ &amp; 250 మీ"},{en:"23.5 meters (LISS-III) and 5.8 meters (LISS-IV)",te:"23.5 మీటర్లు (LISS-III) &amp; 5.8 మీటర్లు (LISS-IV)"},{en:"30 cm and 5 cm",te:"30 సెం.మీ &amp; 5 సెం.మీ"},{en:"500 m and 100 m",te:"500 మీ &amp; 100 మీ"}],a:1,
+  e:{en:"Resourcesat LISS-III offers 23.5 m multispectral bands for regional 1:50k LULC, while LISS-IV offers sharp 5.8 m detail.",te:"LISS-III (23.5 మీ) జాతీయ LULC మ్యాపింగ్‌కు, LISS-IV (5.8 మీ) సూక్ష్మ నగర/పంట మ్యాపింగ్‌కు ఉపయోగిస్తారు."}},
+ {q:{en:"18. Which geostatistical interpolation method models spatial autocorrelation via semivariograms AND maps prediction uncertainty unlike IDW?",te:"18. IDW లా కాకుండా సెమీవారియోగ్రామ్ ద్వారా ప్రాదేశిక స్వయం-సహసంబంధాన్ని గణిస్తూ అంచనా దోషాన్ని కూడా చూపించే పద్ధతి ఏది?"},
+  o:[{en:"Simple Arithmetic Mean",te:"సాధారణ అంకగణిత సగటు"},{en:"Dot Density Shading",te:"డాట్ డెన్సిటీ షేడింగ్"},{en:"Kriging",te:"క్రిగింగ్ (Kriging)"},{en:"Plane Table Radiation",te:"ప్లేన్ టేబుల్ రేడియేషన్"}],a:2,
+  e:{en:"Kriging (named after Danie Krige) uses empirical semivariograms to provide Best Linear Unbiased Estimates (BLUE) plus variance error maps.",te:"క్రిగింగ్ పద్ధతి సెమీవారియోగ్రామ్ ఆధారంగా అత్యుత్తమ ప్రాదేశిక అంచనా &amp; లోపం మ్యాపులను ఇస్తుంది."}}
+];
+
+/* ═════════ 18 FLASHCARDS ═════════ */
+const FC=[
+ {f:{en:"Bertin's 6 visual variables + SoI Open Series Map (OSM) standard?",te:"బెర్టిన్ 6 దృశ్య అంశాలు & SoI OSM ప్రమాణం?"},b:{en:"Size, Value, Hue, Shape, Orientation, Texture. 2005 SoI OSM uses WGS84 + UTM (India Zones 42N–47N); core 1:50,000 sheet = 15' × 15'.",te:"పరిమాణం, విలువ, రంగు, ఆకారం, దిశ, ఆకృతి. SoI OSM (WGS84 / UTM 42N–47N); 1:50k = 15'x15'."}},
+ {f:{en:"Conformal vs Equal-Area Map Projections (examples & trade-offs)?",te:"కన్ఫార్మల్ vs ఈక్వల్-ఏరియా ప్రొజెక్షన్లు?"},b:{en:"Conformal (Mercator, LCC): preserves angles & local shapes, inflates poles. Equal-Area (Mollweide, Albers): preserves proportional areas, skews shape.",te:"కన్ఫార్మల్ (మెర్కేటర్/LCC) = ఆకారం; ఈక్వల్-ఏరియా (మాల్వీడ్/ఆల్బర్స్) = వైశాల్యం."}},
+ {f:{en:"Choropleth vs Isopleth vs Dot vs Dasymetric mapping?",te:"కోరోప్లెత్, ఐసోప్లెత్, డాట్ & డాసిమెట్రిక్ మ్యాపులు?"},b:{en:"Choropleth = normalized ratios inside polygons (Jenks breaks); Isopleth = smooth interpolated lines; Dot = raw counts; Dasymetric = masks out uninhabited land.",te:"కోరోప్లెత్ = నిష్పత్తులు; ఐసోప్లెత్ = సమరేఖలు; డాట్ = సంఖ్యలు; డాసిమెట్రిక్ = అవాసిత మినహాయింపు."}},
+ {f:{en:"Coefficient of Variation (CV), Lorenz Curve & Chi-Square (χ²)?",te:"CV, లోరెంజ్ వక్రం & కై-స్క్వేర్ (χ²)?"},b:{en:"CV = (σ/x̄)×100 compares relative variability (monsoon drought). Lorenz plots cumulative shares vs 45° (Gini). χ² tests categorical independence.",te:"CV వర్షపాత వైవిధ్యాన్ని, లోరెంజ్/జిని అసమానతను, కై-స్క్వేర్ వర్గీకరణ సంబంధాన్ని పరీక్షిస్తాయి."}},
+ {f:{en:"Vector vs Raster data models + Spatial Geodatabases?",te:"వెక్టర్ vs రాస్టర్ డేటా & జియోడేటాబేసులు?"},b:{en:"Vector: discrete points/lines/polygons with Topology (adjacency/connectivity). Raster: uniform pixel grids (DEMs/imagery). PostGIS links shapes + SQL tables.",te:"వెక్టర్ = సరిహద్దులు + టోపాలజీ; రాస్టర్ = పిక్సెల్ గ్రిడ్; PostGIS డేటాను అనుసంధానిస్తుంది."}},
+ {f:{en:"Healthy Vegetation vs Clear Water Spectral Signatures + SAR advantage?",te:"ఆరోగ్యకరమైన మొక్కలు vs నీరు వర్ణపట సంతకం & SAR?"},b:{en:"Vegetation absorbs Red (chlorophyll) & strongly reflects NIR (mesophyll); Water absorbs NIR cleanly. Active SAR (Sentinel-1/NISAR) penetrates clouds 24/7.",te:"మొక్కలు NIR ప్రతిఫలిస్తాయి; నీరు గ్రహిస్తుంది; SAR రాడార్ మేఘాల్లోనూ పనిచేస్తుంది."}},
+ {f:{en:"4 Remote Sensing Resolutions + False Color Composite (FCC)?",te:"4 రిమోట్ సెన్సింగ్ రిజల్యూషన్లు & FCC?"},b:{en:"Spatial (pixel size), Spectral (band count/width), Radiometric (bit sensitivity), Temporal (revisit). FCC maps NIR→Red making forests look bright red.",te:"స్పేషియల్, స్పెక్ట్రల్, రేడియోమెట్రిక్, టెంపోరల్; FCC లో అడవులు ఎరుపులో కనిపిస్తాయి."}},
+ {f:{en:"NDVI formula & operational bands in Landsat-8 vs Sentinel-2?",te:"NDVI సూత్రం & లాండ్‌శాట్-8 vs సెంటినెల్-2 బ్యాండ్లు?"},b:{en:"NDVI = (NIR - Red)/(NIR + Red) [-1 to +1]. Landsat-8: (B5 - B4)/(B5 + B4) at 30 m; Sentinel-2: (B8 - B4)/(B8 + B4) at 10 m.",te:"NDVI = (NIR-Red)/(NIR+Red). లాండ్‌శాట్-8 (30m B5/B4); సెంటినెల్-2 (10m B8/B4)."}},
+ {f:{en:"GIS 5 Components + Vector Buffer, Clip, Intersect vs Union?",te:"GIS 5 భాగాలు & బఫర్/క్లిప్/ఇంటర్‌సెక్ట్ vs యూనియన్?"},b:{en:"Hardware, Software, Data, People, Methods. Buffer (proximity), Clip (mask), Intersect (logical AND shared overlap), Union (logical OR full layers).",te:"ఇంటర్‌సెక్ట్ = ఉమ్మడి ప్రాంతం (AND); యూనియన్ = మొత్తం ప్రాంతం (OR); బఫర్ = దూర వలయం."}},
+ {f:{en:"Why GPS/NavIC needs 4 satellites + India's NavIC specs?",te:"GPS/NavIC లో 4 ఉపగ్రహాలు ఎందుకు & భారత NavIC వివరాలు?"},b:{en:"4 simultaneous ranges solve X, Y, Z + receiver clock offset via c×Δt. ISRO NavIC = 7 satellites (3 GEO + 4 inclined GSO) covering India + 1,500 km.",te:"3D స్థానం + గడియార లోపం సరిచేయడానికి 4 ఉపగ్రహాలు కావాలి; NavIC = 7 ఉపగ్రహాలు (+1,500 కి.మీ)."}},
+ {f:{en:"DSM vs DTM vs TIN + ISRO CartoDEM specs?",te:"DSM vs DTM vs TIN & ఇస్రో CartoDEM?"},b:{en:"DSM includes canopy & roofs; DTM = bare ground for D8 drainage; TIN = Delaunay triangles. ISRO CartoDEM (~10 m / 1 arc-sec) derives from Cartosat-1 (2.5 m).",te:"DSM=పైకప్పులతో, DTM=భూమి మాత్రమే; ఇస్రో CartoDEM (~10m) కార్టోశాట్-1 (2.5m) నుండి తయారైంది."}},
+ {f:{en:"LULC Mapping: LISS-III/IV resolution + Error Matrix Kappa (κ)?",te:"LULC మ్యాపింగ్: LISS-III/IV & కప్పా ఖచ్చితత్వం?"},b:{en:"Resourcesat LISS-III = 23.5 m, LISS-IV = 5.8 m; Confusion Matrix evaluates Producer, User & chance-adjusted Kappa accuracy (κ > 0.80 strong).",te:"LISS-III (23.5m), LISS-IV (5.8m); కప్పా (>0.80) వర్గీకరణ నాణ్యతను పరీక్షిస్తుంది."}},
+ {f:{en:"Tobler's First Law + Moran's I spatial autocorrelation?",te:"టోబ్లర్ మొదటి నియమం & మోరాన్ I?"},b:{en:"'Everything is related, near things more than distant.' Moran's I quantifies autocorrelation from +1 (clustered) through 0 (random) to -1 (dispersed).",te:"దగ్గరి వస్తువులకు ఎక్కువ సంబంధం; మోరాన్ I (+1 సంపుటి నుండి -1 విక్షేపం వరకు) కొలుస్తుంది."}},
+ {f:{en:"Clark–Evans (1954) Nearest Neighbor Rₙ formula & thresholds?",te:"క్లార్క్–ఎవాన్స్ Rₙ సూత్రం & విలువలు?"},b:{en:"<i>R</i><sub>n</sub> = 2<i>r̄</i><sub>O</sub>&radic;(<i>n</i>/<i>A</i>) = <i>r̄</i><sub>O</sub> / <i>r̄</i><sub>E</sub>: R=0 maximally clustered, R=1 random Poisson, R=2.1491 maximally regular hexagonal dispersion.",te:"<i>R</i><sub>n</sub> = 2<i>r̄</i>&radic;(<i>n</i>/<i>A</i>): 0 సంపుటి, 1 యాదృచ్ఛికం, 2.15 సమాన షడ్భుజి పంపిణీ."}},
+ {f:{en:"Kriging vs Inverse Distance Weighting (IDW) interpolation?",te:"క్రిగింగ్ vs IDW ఇంటర్‌పోలేషన్ తేడా?"},b:{en:"IDW applies mechanical distance-decay weights deterministically. Kriging models spatial structure via semivariograms providing optimal BLUE estimates + variance error.",te:"IDW దూరం ఆధారంగా లెక్కిస్తే, క్రిగింగ్ సెమీవారియోగ్రామ్‌తో అంచనా దోషాన్ని కూడా చూపుతుంది."}},
+ {f:{en:"Classical Field Instruments + Participatory Rural Appraisal (PRA)?",te:"క్షేత్ర సర్వే పరికరాలు & PRA పద్ధతి?"},b:{en:"Prismatic Compass (bearings), Plane Table (Radiation/Intersection/Resection), Total Station; PRA uses community transect walks & resource maps.",te:"ప్రిస్మాటిక్ కంపాస్, ప్లేన్ టేబుల్, టోటల్ స్టేషన్ & గ్రామస్థులతో PRA సర్వే."}},
+ {f:{en:"Quantitative (Stratified) vs Qualitative (FGD) + Triangulation?",te:"పరిమాణాత్మక vs గుణాత్మక పరిశోధన & త్రిభుజీకరణ?"},b:{en:"Quantitative uses deductive H₀ tests & Stratified Random Sampling across zones; Qualitative adds FGDs/ethnography; Mixed Triangulation validates both.",te:"స్తరీకృత యాదృచ్ఛిక నమూనాను గుణాత్మక FGDలతో కలిపి త్రిభుజీకరణ చేస్తారు."}},
+ {f:{en:"Geospatial Disaster Management: Sentinel-1 SAR, CartoDEM & Gati Shakti?",te:"విపత్తు నిర్వహణలో SAR, CartoDEM & PM గతి శక్తి?"},b:{en:"CartoDEM models landslides/drainage pre-disaster; active SAR penetrates flood clouds 24/7; Bhuvan, SVAMITVA & PM Gati Shakti integrate planning layers.",te:"కొండచరియలకు CartoDEM, వరద మేఘాల కోసం SAR రాడార్ & జాతీయ ప్రణాళికకు భువన్/గతి శక్తి."}}
+];
+
+/* ═════════ 15 MNEMONICS ═════════ */
+const MN=[
+ {code:"OSM-05 · WGS84 · 42N–47N",t:{en:"1. SoI Open Series Maps",te:"1. SoI OSM ప్రమాణాలు"},p:{en:"2005 National Map Policy = WGS84 + UTM across India Zones 42N–47N; core sheet 1:50k (15'x15').",te:"2005 OSM = WGS84 & UTM (42N–47N); 1:50k = 15'x15'."}},
+ {code:"Mer/LCC=Shape · Mol/Alb=Area",t:{en:"2. Projection Trade-Off",te:"2. ప్రొజెక్షన్ల పోలిక"},p:{en:"Mercator & Lambert Conformal Conic preserve shape/angles; Mollweide & Albers preserve area.",te:"మెర్కేటర్/LCC = ఆకారం; మాల్వీడ్/ఆల్బర్స్ = వైశాల్యం."}},
+ {code:"Choro-Rate · Iso-Cont · Dot",t:{en:"3. Thematic Map Rule",te:"3. థీమాటిక్ మ్యాపింగ్"},p:{en:"Choropleth = normalized ratios (never raw totals); Isopleth = interpolated lines; Dot = raw counts.",te:"కోరోప్లెత్ = నిష్పత్తులు; ఐసోప్లెత్ = సమరేఖలు; డాట్ = సంఖ్య."}},
+ {code:"CV=σ/x̄ · Lor-45° · χ²",t:{en:"4. Geographical Statistics",te:"4. భౌగోళిక గణాంకాలు"},p:{en:"CV tracks monsoon drought variability; Lorenz/Gini measures inequality vs 45°; χ² tests categories.",te:"CV వర్ష వైవిధ్యాన్ని, లోరెంజ్ అసమానతను కొలుస్తాయి."}},
+ {code:"Vec-Topo · Ras-Pixels",t:{en:"5. Vector vs Raster Data",te:"5. వెక్టర్ vs రాస్టర్"},p:{en:"Vector stores discrete boundaries & topology in PostGIS; Raster stores continuous pixels & DEMs.",te:"వెక్టర్ = టోపాలజీ & సరిహద్దులు; రాస్టర్ = గ్రిడ్ పిక్సెల్స్."}},
+ {code:"Veg=NIR↑ Red↓ · 4Res",t:{en:"6. Spectral Signature & 4 Res",te:"6. వర్ణపట సంతకం"},p:{en:"Plants reflect NIR / absorb Red; Active SAR beats clouds; Spatial–Spectral–Radiometric–Temporal.",te:"మొక్కలు NIR ప్రతిఫలిస్తాయి; SAR మేఘాతీతం; 4 రిజల్యూషన్లు."}},
+ {code:"L8=B5/B4(30) · S2=B8/B4(10)",t:{en:"7. Operational NDVI Bands",te:"7. NDVI బ్యాండ్‌లు"},p:{en:"NDVI = (NIR - Red)/(NIR + Red): Landsat-8 B5/B4 (30 m); Sentinel-2 B8/B4 (10 m).",te:"లాండ్‌శాట్ 30m (B5/B4); సెంటినెల్ 10m (B8/B4)."}},
+ {code:"Buf·Clip·Int(AND)·Uni(OR)",t:{en:"8. GIS Overlay Logic",te:"8. GIS ఓవర్‌లే సూత్రం"},p:{en:"Buffer builds proximity rings; Intersect keeps strict AND overlap; Union merges OR extents.",te:"ఇంటర్‌సెక్ట్ = AND; యూనియన్ = OR; బఫర్ = దూరం."}},
+ {code:"4 Sats (X,Y,Z+t) · NavIC=7",t:{en:"9. Trilateration & NavIC",te:"9. ట్రైలాటరేషన్ & NavIC"},p:{en:"4 satellites solve X, Y, Z + clock offset; NavIC = 7 sats (3 GEO+4 GSO) over India + 1,500 km.",te:"4 ఉపగ్రహాలు తప్పనిసరి; NavIC = 7 ఉపగ్రహాలు (+1,500 కి.మీ)."}},
+ {code:"DSM=Top · DTM=Bare · Carto=10",t:{en:"10. DEM vs DSM vs DTM",te:"10. CartoDEM & DSM/DTM"},p:{en:"DSM captures trees/roofs; DTM = bare ground for drainage; ISRO CartoDEM (~10 m) from Cartosat-1.",te:"DSM = పైభాగం, DTM = భూమి; ఇస్రో CartoDEM = ~10 మీ."}},
+ {code:"LISS3=23.5 · LISS4=5.8 · κ",t:{en:"11. Indian LULC & Kappa",te:"11. LISS & కప్పా (κ)"},p:{en:"Resourcesat LISS-III (23.5 m) & LISS-IV (5.8 m); Confusion Matrix Kappa (κ > 0.80) validates LULC.",te:"LISS-III 23.5m, LISS-IV 5.8m; కప్పా (κ) ఖచ్చితత్వం."}},
+ {code:"Rn=2r̄√(n/A) · 0–1–2.15",t:{en:"12. Clark–Evans Point Scale",te:"12. క్లార్క్–ఎవాన్స్ Rₙ"},p:{en:"R=0 Clustered, R=1 Random, R=2.15 Regular Hexagon; Kriging models semivariograms + error.",te:"0 సంపుటి, 1 యాదృచ్ఛికం, 2.15 సమాన షడ్భుజి."}},
+ {code:"Comp·PT(Rad/Int/Res)·PRA",t:{en:"13. Field Survey Toolkit",te:"13. క్షేత్ర సర్వే పరికరాలు"},p:{en:"Prismatic Compass bearings, Plane Table (Radiation/Intersection/Resection), Total Station & PRA.",te:"కంపాస్, ప్లేన్ టేబుల్, టోటల్ స్టేషన్ & PRA."}},
+ {code:"Quant-Strat · Qual-FGD",t:{en:"14. Mixed Research Design",te:"14. మిశ్రమ పరిశోధన"},p:{en:"Stratified Random Sampling covers hills/plains quantitatively; FGD/PRA captures why; Triangulate.",te:"స్తరీకృత నమూనా + FGD త్రిభుజీకరణం."}},
+ {code:"SAR-Flood · DEM-Slide · Gati",t:{en:"15. Disaster & Planning GIS",te:"15. విపత్తు నిర్వహణ GIS"},p:{en:"Sentinel-1/NISAR SAR maps floods through clouds; CartoDEM models slides; Bhuvan & Gati Shakti lead India.",te:"వరదలకు SAR రాడార్; కొండచరియలకు CartoDEM; భువన్ & PM గతి శక్తి."}}
+];
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--indigo)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("south");if(mapsPlayed)playLinks();
+ drawMapSvg();selTier(curTier);renderLocChart();if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.15});
+ co.observe($("#locChart"));
+ const ids=["maps","pillars","sector","conflicts","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"unit31-carto-stats":"unit31-rs-gis-drr")+".svg")));
+ // studio controls
+ $("#uPreset").addEventListener("change",e=>{S.preset=e.target.value;studioSync()});
+ $("#uStage").addEventListener("input",e=>{S.stage=+e.target.value;studioSync()});
+ $("#uForce").addEventListener("input",e=>{S.force=+e.target.value;studioSync()});
+ $("#tgGrid").addEventListener("click",()=>{S.grid=!S.grid;studioSync()});
+ $("#tgLabs").addEventListener("click",()=>{S.labs=!S.labs;studioSync()});
+ $("#btnForest").addEventListener("click",()=>{S.preset="ndvi_spectral";S.stage=90;studioSync();toast("🌿 Dense Canopy NDVI > 0.65 (Sentinel-2 B8/B4)!")});
+ $("#btnHex").addEventListener("click",()=>{S.preset="clark_evans";S.stage=98;studioSync();toast("📍 Uniform Hexagonal Pattern (Rₙ ≈ 2.11)!")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`unit31-${S.preset}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>

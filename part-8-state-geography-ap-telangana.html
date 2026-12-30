@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Telugu Rāṣṭrālu — Part 8: State Geography (Telangana &amp; Andhra Pradesh + 22-Point PSC Atlas) | తెలంగాణ &amp; ఆంధ్రప్రదేశ్ భూగోళశాస్త్రం</title>
+<meta name="description" content="Bilingual English-Telugu study atlas for Indian Geography Part 8: Complete 22-Point State PSC Framework with Special Focus on Telangana (33 districts, 112,077 sq km, Godavari/KLIP, Singareni, Kawal/Amrabad, Ramappa) and Andhra Pradesh (26 districts, 162,975 sq km, ~974 km coast, Jindhagada, Polavaram, Kolleru/Pulicat, Tummalapalle, VCIC, Coringa, Seshachalam).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — Godavari teal, Deccan basalt indigo, Coastal gold, Laterite terracotta, Forest olive ═════════ */
+:root{
+  --bg:#f5f6f9; --bg2:#e4e8f0; --surface:#ffffff; --surface2:#eef1f6; --overlay:rgba(255,255,255,.93);
+  --ink:#141b29; --ink-soft:#414d63; --ink-faint:#6f7c94; --line:rgba(20,27,41,.15);
+  --gold:#c47a0e; --brick:#b83c2a; --indigo:#1b4b8a; --teal:#0d7a69; --olive:#4f6d24; --slate:#4a5a6e;
+  --success:#0d7a69; --warn:#c47a0e; --danger:#b83c2a; --info:#1b4b8a;
+  --c-1:#1b4b8a; --c-2:#c47a0e; --c-3:#0d7a69; --c-4:#b83c2a;
+  --c-5:#4f6d24; --c-6:#5c3c8a; --c-7:#7a4e26; --c-8:#4a5a6e;
+  --shadow:0 10px 28px rgba(20,27,41,.10); --shadow-lg:0 26px 62px rgba(20,27,41,.17);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#081326 0%,#1b4b8a 30%,#0d7a69 58%,#c47a0e 82%,#b83c2a 100%);
+  --grad-fire:linear-gradient(120deg,#1b4b8a,#0d7a69);
+  --grad-cool:linear-gradient(120deg,#c47a0e,#b83c2a);
+  --grad-dawn:linear-gradient(120deg,#5c3c8a,#1b4b8a 54%,#0d7a69);
+  --grain:.05;
+}
+[data-theme="night"]{
+  --bg:#090d14; --bg2:#04060a; --surface:#121924; --surface2:#0d131c; --overlay:rgba(18,25,36,.94);
+  --ink:#edf1f8; --ink-soft:#b0bdd1; --ink-faint:#707e96; --line:rgba(237,241,248,.16);
+  --gold:#ffc44d; --brick:#ff826c; --indigo:#7ab2ff; --teal:#4de2c7; --olive:#a2cc5e; --slate:#9db1c7;
+  --success:#4de2c7; --warn:#ffc44d; --danger:#ff826c; --info:#7ab2ff;
+  --c-1:#7ab2ff; --c-2:#ffc44d; --c-3:#4de2c7; --c-4:#ff826c;
+  --c-5:#a2cc5e; --c-6:#cc99f4; --c-7:#dfa972; --c-8:#9db1c7;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#050c19 0%,#123768 30%,#08584a 58%,#794908 82%,#782419 100%);
+  --grain:.08;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--indigo)}
+a{color:var(--indigo)}
+::selection{background:var(--gold);color:#141b29}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--indigo),var(--teal),var(--gold));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--indigo) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.26;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--indigo),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--teal),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--gold),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--brick),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold),var(--brick),var(--olive));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-fire)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--indigo);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--indigo);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-fire);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--indigo);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-cool);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border:1px solid color-mix(in srgb,var(--indigo) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--indigo),var(--teal) 36%,var(--gold) 68%,var(--brick));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--indigo);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--indigo) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--gold) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--indigo);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--indigo) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--gold) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--indigo);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--teal);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--brick);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--gold);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-fire)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.cool i{background:var(--grad-cool)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--indigo);color:var(--indigo)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--gold);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-fire))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--gold),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-fire));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--gold);color:var(--gold)}
+.tstar[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"◆";position:absolute;left:2px;top:8px;font-size:.64rem;color:var(--indigo)}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--gold) 15%,transparent);border:1px dashed color-mix(in srgb,var(--gold) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--indigo)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--indigo);color:var(--ink)}
+.chip.active{background:var(--grad-fire);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--indigo));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--indigo));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--gold);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--indigo));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--indigo));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (AP & TELANGANA BASIN / RESOURCE MAP LAB) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--indigo);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--indigo);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--indigo)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.01rem;line-height:1.25;color:var(--indigo)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#081322;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.verdict.warn{border-left-color:var(--warn)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:206px 1fr 84px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0;overflow:hidden}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.85rem;color:var(--cc);text-align:right;white-space:nowrap}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--indigo);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--gold)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-fire)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--indigo)}
+.fcd.cur{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-fire);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--gold) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--gold) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--indigo);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-fire);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--indigo)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:120px 1fr 74px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+
+html{overflow-x:clip}@media(max-width:600px){.ftag.f1,.ftag.f4{left:4px}.ftag.f2,.ftag.f3{right:4px}.nav-in{gap:6px}.tools{flex-shrink:1;min-width:0;overflow:hidden}}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Telugu Rastralu — home">
+      <span class="bmark">🏛️</span>
+      <span><b>Telugu Rāṣṭrālu</b><small>Part 8 · TS &amp; AP + 22-Pt PSC</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#pillars" data-spy="pillars">Physiography &amp; Rivers</a>
+      <a href="#sector" data-spy="sector">Minerals &amp; Schemes</a>
+      <a href="#conflicts" data-spy="conflicts">People &amp; 22-Pt PSC</a>
+      <a href="#studio" data-spy="studio">AP–TS Plotter</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain"><span class="si">🔍</span><input type="search" id="sMain" placeholder="Search Polavaram, KLIP, 33…" aria-label="Search syllabus"><button class="sc" id="cMain" aria-label="Clear search">✕</button><span class="scount" id="nMain"></span></div>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <div class="lseg" role="group" aria-label="Language mode">
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false">తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-label="Toggle sound" aria-pressed="true">🔔</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle daylight or night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+
+<div class="srow" id="sRow"><div class="sbox" id="sbMob"><span class="si">🔍</span><input type="search" id="sMob" placeholder="Search Singareni, Jindhagada, Kolleru…"><button class="sc" id="cMob" aria-label="Clear">✕</button><span class="scount" id="nMob"></span></div></div>
+<div class="mpanel" id="mPanel"><nav aria-label="Mobile menu"><a href="#maps">Mind Maps · మ్యాప్‌లు</a><a href="#pillars">Physiography &amp; Rivers · నదులు–సరస్సులు</a><a href="#sector">Minerals &amp; Schemes · ఖనిజ–ప్రాజెక్టులు</a><a href="#conflicts">People &amp; 22-Pt PSC · జనాభా–22 అంశాలు</a><a href="#studio">AP–TS Plotter · మ్యాప్ ల్యాబ్</a><a href="#practice">Quiz · క్విజ్ (18)</a><a href="#cards">Flashcards · ఫ్లాష్‌కార్డ్‌లు</a><a href="#revision">Revision · పునశ్చరణ</a></nav></div>
+
+<!-- ═════════ HERO ═════════ -->
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 8 · State-Specific Geography · Telangana &amp; Andhra Pradesh + 22-Point State PSC Atlas</span>
+        <h1 class="rv" style="--d:.07s">Telangana, AP <span class="gr">&amp; 22-Point PSC</span></h1>
+        <p class="tl te-font rv" style="--d:.13s">గోదావరి–కృష్ణా పరీవాహకం, 33 &amp; 26 జిల్లాలు, కాళేశ్వరం–పోలవరం, సింగరేణి–తుమ్మలపల్లె, రామప్ప &amp; 22 రాష్ట్ర పరీక్షా అంశాలు</p>
+        <p class="lede rv" style="--d:.19s">
+          <span class="en">Master the complete <b>22-Point State PSC Framework</b> anchored in a deep comparative module on <b>Telangana (33 districts · 112,077 sq km · Hyderabad)</b> and <b>Andhra Pradesh (26 districts · 162,975 sq km · ~974 km coast · Amaravati)</b>: physiography (Deccan peneplain vs <b>Jindhagada 1,690 m</b>), <b>Godavari (KLIP/SRSP vs Polavaram)</b> &amp; <b>Krishna (Bachawat GWDT &amp; KWDT-I/II)</b>, lakes (<b>Kolleru, Pulicat</b>), waterfalls (<b>Kuntala, Talakona</b>), forests (<b>Coringa, Seshachalam, NSTR, Kawal, Amrabad</b>), minerals (<b>Singareni, Tummalapalle U, Mangampeta barytes, KG-D6</b>), <b>Census 2011</b>, Fifth-Schedule ITDAs, <b>Ramappa (UNESCO)</b> &amp; cyclones/droughts.</span>
+          <span class="te"><b>తెలంగాణ (33 జిల్లాలు · 1,12,077 చ.కి.మీ)</b> మరియు <b>ఆంధ్రప్రదేశ్ (26 జిల్లాలు · 1,62,975 చ.కి.మీ · ~974 కి.మీ తీరం)</b> ప్రత్యేక విభాగంతో పాటు <b>22-అంశాల రాష్ట్ర PSC భూగోళశాస్త్రం</b> పూర్తిగా నేర్చుకోండి: పీఠభూమి–తూర్పు కనుమలు (జిందగడ 1,690 మీ), గోదావరి (కాళేశ్వరం, పోలవరం)–కృష్ణా (బచావత్ 811 TMC &amp; ట్రిబ్యునళ్లు), కొల్లేరు–పులికాట్–కుంతల–తలకోన, సింగరేణి–తుమ్మలపల్లె–మంగంపేట, కోరింగా–శేషాచలం–అమ్రాబాద్, 2011 జనాభా, గిరిజన ITDAలు &amp; రామప్ప యునెస్కో స్థలం.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">🧭 AP–TS Coordinate Studio <span class="te">ఏపీ–తెలంగాణ మ్యాప్ ల్యాబ్</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>33 + 26</b>TS &amp; AP Districts</span>
+          <span class="chip-s"><b>~974 km</b>AP Coast (2nd)</span>
+          <span class="chip-s"><b>22 Points</b>State PSC Framework</span>
+          <span class="chip-s"><b>GWDT / KWDT</b>80 &amp; 811 TMC</span>
+          <span class="chip-s"><b>UNESCO '21</b>Ramappa Temple</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Telangana and Andhra Pradesh 5-pillar wheel linking Physiography, Rivers & Tribunals, Minerals & Corridors, Forests & Demography, and the 22-Point PSC Framework">
+            <text x="150" y="22" text-anchor="middle" font-size="10.2" font-weight="900" fill="var(--indigo)" letter-spacing=".8">TELANGANA &amp; AP ATLAS · తెలుగు రాష్ట్రాలు</text>
+            <circle cx="150" cy="152" r="95" fill="none" stroke="var(--indigo)" stroke-width="2" stroke-dasharray="5 4"/>
+            <circle cx="150" cy="60" r="25" fill="#1b4b8a"/><text x="150" y="59" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">RELIEF</text><text x="150" y="70" text-anchor="middle" font-size="6.2" fill="#ffe6c4">33 TS · 26 AP</text>
+            <circle cx="240" cy="122" r="25" fill="#0d7a69"/><text x="240" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">RIVERS</text><text x="240" y="132" text-anchor="middle" font-size="6.2" fill="#ffe6c4">Godavari·Krishna</text>
+            <circle cx="206" cy="226" r="25" fill="#c47a0e"/><text x="206" y="225" text-anchor="middle" font-size="6.6" font-weight="900" fill="#fff">MINERALS</text><text x="206" y="236" text-anchor="middle" font-size="6.2" fill="#ffe6c4">SCCL · U · KG</text>
+            <circle cx="94" cy="226" r="25" fill="#4f6d24"/><text x="94" y="225" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">FORESTS</text><text x="94" y="236" text-anchor="middle" font-size="6.2" fill="#ffe6c4">NSTR · Coringa</text>
+            <circle cx="60" cy="122" r="25" fill="#b83c2a"/><text x="60" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">PEOPLE</text><text x="60" y="132" text-anchor="middle" font-size="6.2" fill="#ffe6c4">Tribes · Census</text>
+            <circle cx="150" cy="152" r="36" fill="#5c3c8a" stroke="#fff" stroke-width="2"/>
+            <text x="150" y="149" text-anchor="middle" font-size="7" font-weight="900" fill="#fff">22-POINT</text>
+            <text x="150" y="162" text-anchor="middle" font-size="6.4" font-weight="700" fill="#ffe6c4">STATE PSC</text>
+            <text x="150" y="286" text-anchor="middle" font-size="7.8" font-weight="800" fill="var(--ink-soft)">POLAVARAM · KLIP · KOLLERU · JINDHAGADA · RAMAPPA</text>
+          </svg>
+        </div>
+        <span class="ftag f1">33 TS · 26 AP Dist</span>
+        <span class="ftag f2">KLIP · Polavaram</span>
+        <span class="ftag f3">SCCL · Tummalapalle</span>
+        <span class="ftag f4">Kolleru · NSTR</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b4b8a"/><stop offset="1" stop-color="#0d7a69"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 16</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--gold),var(--brick))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Physiographic &amp; Ecological Core of Telangana &amp; Andhra Pradesh (Items 1–10 + 16–19) — Districts, Plateaus, Jindhagada Peak, Godavari/Krishna Basins, Kolleru &amp; Pulicat, Forests &amp; Tiger Reserves, Singareni &amp; Tummalapalle, and Tribal Regions. Right: 22-Point State PSC Governance, Economy &amp; Hazard Map (Items 11–15 + 20–22) — Irrigation Tribunals, Crop Belts, VCIC &amp; Zaheerabad NIMZ, Connectivity, Key Census Shares, Conservation, Disasters &amp; Mega-Projects.</span>
+      <span class="te">ఎడమ: తెలంగాణ–ఆంధ్రప్రదేశ్ భౌతిక, జల &amp; పర్యావరణ మైండ్ మ్యాప్ (1–10 &amp; 16–19 అంశాలు). కుడి: 22-అంశాల రాష్ట్ర PSC ఖనిజాలు, పంటలు, ప్రాజెక్టులు, రవాణా, పర్యావరణ సమస్యలు &amp; విపత్తుల మైండ్ మ్యాప్.</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>TS &amp; AP: Relief, Rivers, Forests &amp; People (1–10, 16–19) <span class="te">తెలంగాణ &amp; ఏపీ: భౌతికం, నదులు, అడవులు &amp; ప్రజలు</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Telangana and Andhra Pradesh relief rivers forests minerals census and tribal geography mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card / explorer · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>22-Point PSC Framework: Economy, Tribunals &amp; Hazards <span class="te">22-అంశాల PSC ఫ్రేమ్‌వర్క్: ఆర్థిక, ప్రాజెక్టులు &amp; విపత్తులు</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="22-point State PSC framework irrigation tribunals crops VCIC corridors heritage disasters mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → checklist / chart · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ PHYSIOGRAPHY, RIVERS, SOILS & FORESTS (ITEMS 1–10) ═════════ -->
+<section id="pillars">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 34%,transparent)">Items 1–10 · స్థానం, జిల్లాల సరిహద్దులు, నదులు, సరస్సులు, నేలలు &amp; అడవులు</span>
+      <h2>Physiography, River Basins, Lakes, Soils &amp; Ecology <span class="te">భూస్వరూపం, గోదావరి–కృష్ణా వ్యవస్థలు, సరస్సులు &amp; జీవవైవిధ్యం</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any pillar of the 4-Module State Architecture (<b>TELANGANA</b> Deccan Peneplain → <b>ANDHRA</b> Coastal–Rayalaseema Arc → <b>BASIN_AWARDS</b> Godavari &amp; Krishna Tribunals → <b>PSC_22_MATRIX</b> Universal State Exam Template) to inspect exact numbers.</span>
+      <span class="te">క్రింది 4 మాడ్యూళ్లపై (<b>TELANGANA, ANDHRA, BASIN_AWARDS, PSC_22_MATRIX</b>) క్లిక్ చేసి రాష్ట్రాల పూర్తి వివరాలను పరిశీలించండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="mapSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive 4-module comparison of Telangana, Andhra Pradesh, Shared Godavari-Krishna Basins & Awards, and the 22-Point State PSC Framework"></svg></div>
+      <div class="expinfo rv" id="mapInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">📊 Verified State Shares &amp; Census Indicators (%) <span class="te">ధృవీకరించబడిన జనాభా &amp; నదీ పరీవాహక శాతాలు (%)</span></h2></div>
+    <div class="chart rv" id="locChart"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 16 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridPillars"></div>
+  </div>
+</section>
+
+<!-- ═════════ MINERALS, CROPS, IRRIGATION, INDUSTRY & TRANSPORT (ITEMS 11–15) ═════════ -->
+<section id="sector">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent);border-color:color-mix(in srgb,var(--gold) 40%,transparent)">Items 11–15 · ఖనిజాలు, వ్యవసాయం, సాగునీరు, పారిశ్రామిక కారిడార్లు &amp; రవాణా</span>
+      <h2>Minerals, Agriculture, Mega-Projects, Industry &amp; Ports <span class="te">ఖనిజ సంపద, పంటలు, సాగునీటి ప్రాజెక్టులు, కారిడార్లు &amp; రవాణా</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="rRail" role="tablist" aria-label="8 thematic deep-dives across AP, Telangana and the 22-Point PSC Framework"></div>
+    <div class="rdetail rv" id="rDetail" style="--d:.06s"></div>
+
+    <div class="tgrid" id="gridSector" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">⚖️ Telangana vs Andhra Pradesh: Head-to-Head Exam Atlas <span class="te">తెలంగాణ వర్సెస్ ఆంధ్రప్రదేశ్: పరీక్షా పోలిక పట్టిక</span></h2></div>
+    <div class="tw rv"><table id="physTable"><thead><tr><th>Dimension · అంశం</th><th>Telangana · తెలంగాణ</th><th>Andhra Pradesh · ఆంధ్రప్రదేశ్</th><th>Exam Distinction · పరీక్షా వ్యత్యాసం</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">💧 Godavari, Krishna &amp; Penna Dams, Lakes, Waterfalls &amp; Reserves <span class="te">నదీ ప్రాజెక్టులు, ట్రిబ్యునళ్లు, సరస్సులు, జలపాతాలు &amp; రిజర్వ్‌లు</span></h2></div>
+    <div class="tw rv"><table id="infraTable"><thead><tr><th>System / Feature · వ్యవస్థ</th><th>Key Landmarks · ముఖ్య కేంద్రాలు</th><th>State &amp; District · రాష్ట్రం &amp; జిల్లా</th><th>Hydrology / Note · ప్రత్యేకత</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ PEOPLE, TRIBES, HERITAGE, HAZARDS & 22-POINT FRAMEWORK (ITEMS 16–22) ═════════ -->
+<section id="conflicts">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,transparent);border-color:color-mix(in srgb,var(--teal) 34%,transparent)">Items 16–22 · జనాభా, గిరిజన ITDAలు, పర్యాటకం, పర్యావరణం, విపత్తులు &amp; 22-అంశాల చట్రం</span>
+      <h2>Demography, Tribal Belts, Heritage, Disasters &amp; 22-Point PSC <span class="te">జనాభా గణాంకాలు, గిరిజన ప్రాంతాలు, యునెస్కో స్థలాలు &amp; విపత్తుల పటం</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="flow rv" id="planFlow"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🔑 High-Yield AP &amp; Telangana Geography Contrast Pairs <span class="te">కీలక ఏపీ–తెలంగాణ వ్యత్యాసాలు &amp; ట్రాప్‌లు</span></h2></div>
+    <div class="termgrid rv" id="propGrid"></div>
+
+    <div class="tgrid" id="gridConflicts" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">📋 Complete 22-Point State PSC Framework (Mapped to TS &amp; AP) <span class="te">సంపూర్ణ 22-అంశాల రాష్ట్ర PSC పరీక్షా సూచిక</span></h2></div>
+    <div class="tw rv"><table id="borderTable"><thead><tr><th># · సంఖ్య</th><th>22-Point State PSC Pillar · పాఠ్య అంశం</th><th>Telangana Anchor · తెలంగాణ ఉదాహరణ</th><th>Andhra Pradesh Anchor · ఆంధ్రప్రదేశ్ ఉదాహరణ</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ INTERACTIVE AP & TELANGANA SPATIAL MAP LAB ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Interactive State Spatial Studio · తెలంగాణ &amp; ఏపీ మ్యాప్ ల్యాబ్</span>
+      <h2>AP–TS Geo-Spatial Pinpointer (12.5°–20°N, 77°–85°E) <span class="te">తెలంగాణ–ఆంధ్రప్రదేశ్ అక్షాంశ–రేఖాంశ స్థాన ల్యాబ్</span></h2>
+      <p><span class="en">Explore exact spatial relationships across Telangana and Andhra Pradesh: switch between <b>Godavari–Krishna Basins &amp; Dams</b>, <b>Districts, Peaks &amp; Lakes</b>, <b>Minerals &amp; Industrial Corridors</b>, or <b>Tiger Reserves, Biospheres &amp; Heritage</b>, move the <b>Latitude (12.5°–20.0°N)</b> and <b>Longitude (77.0°–85.0°E)</b> crosshair, and toggle the schematic <b>AP–TS Border &amp; Coast</b> overlay.</span>
+      <span class="te">తెలంగాణ–ఏపీ నదులు–డ్యాములు, శిఖరాలు–సరస్సులు, ఖనిజాలు–పరిశ్రమలు మరియు వన్యప్రాణి–పర్యాటక పొరలను ఎంచుకొని అక్షాంశ–రేఖాంశ క్రాస్‌హెయిర్ కదుపుతూ స్థానాలను అభ్యసించండి.</span></p>
+    </div>
+
+    <div class="lab rv">
+      <div class="lab-ctrl">
+        <h3>🎛️ State Layer &amp; Coordinate Controls <span class="te">రాష్ట్ర లేయర్ &amp; కోఆర్డినేట్ నియంత్రణలు</span></h3>
+        <p>Select a theme layer and drag the Lat/Lon sliders to locate districts, dams, minerals, and reserves.</p>
+        <div class="ctrl">
+          <label for="uPreset">Theme Layer · అంశ పొర</label>
+          <select id="uPreset">
+            <option value="basins_dams">Godavari, Krishna &amp; Penna Dams + Projects</option>
+            <option value="districts_relief">Capitals, Peaks (Jindhagada), Lakes &amp; Falls</option>
+            <option value="minerals_infra">Singareni, Tummalapalle, Ports &amp; Corridors</option>
+            <option value="ecology_tourism">Tiger Reserves, Coringa, Seshachalam &amp; Ramappa</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="uLat">Crosshair Latitude (South→North) <span class="val" id="vLat">17.4°N</span></label><input type="range" id="uLat" min="12.5" max="20.0" step="0.1" value="17.4"></div>
+        <div class="ctrl"><label for="uLon">Crosshair Longitude (West→East) <span class="val" id="vLon">78.5°E</span></label><input type="range" id="uLon" min="77.0" max="85.0" step="0.1" value="78.5"></div>
+        <div class="toggles">
+          <button class="tg" id="tgGrid" aria-pressed="true"><span>Show Lat/Lon Grid &amp; River Basins · అక్షాంశ గ్రిడ్ &amp; నదులు</span><span class="sw"></span></button>
+          <button class="tg" id="tgLabs" aria-pressed="true"><span>Show Landmark Labels &amp; Corridors · పేర్లు &amp; సరిహద్దు రేఖ</span><span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b1" id="btnHyd">🏛️ Hyderabad (17.4°N, 78.5°E)</button>
+          <button class="btn b3" id="btnPol">🌊 Polavaram (17.3°N, 81.6°E)</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+
+      <div class="lab-view">
+        <div class="readouts">
+          <div class="ro"><b id="roLat">17.4°N</b><span>Crosshair Lat · అక్షాంశం</span></div>
+          <div class="ro"><b id="roLon">78.5°E</b><span>Crosshair Lon · రేఖాంశం</span></div>
+          <div class="ro"><b id="roNear">—</b><span>Nearest Landmark · సమీప స్థానం</span></div>
+          <div class="ro"><b id="roDist">—</b><span>Layer Spots · పొర స్థానాలు</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="mapCanvas" aria-label="Interactive Telangana and Andhra Pradesh coordinate studio showing Godavari Krishna rivers, dams, minerals, corridors, lakes and reserves"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Exam Practice · పరీక్షా సాధన (18 Questions)</span>
+      <h2>18 Bilingual TSPSC / APPSC &amp; State PSC MCQs <span class="te">18 ద్విభాషా తెలంగాణ–ఏపీ పరీక్షా ప్రశ్నలు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="qshell rv">
+      <div class="qmain">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts"><button class="btn b1" id="qNext" style="display:none">Next →</button><button class="btn b3" id="qRestart">↺ Restart</button></div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT"></h3><p class="te" id="qrTt"></p><p id="qrS"></p>
+          <div class="qrbar"><i id="qrBar"></i></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">Try again · మళ్లీ</button><button class="btn b2" id="qShuf">🔀 Shuffle</button></div>
+          <div class="qrev" id="qrRev"></div>
+        </div>
+      </div>
+      <aside class="qside">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18</small></div>
+        <div class="qinfo">🏅 <b>Best score:</b> <span id="qBest">—</span><p style="margin-top:8px">Drills AP (26 districts, ~974 km coast, Jindhagada 1,690 m) vs TS (33 districts, 112,077 sq km, Census 3.50 Cr / 988 / 312 / 9.08% ST), Godavari &amp; Krishna tributaries/tribunals (GWDT 1969/80, KWDT 811 TMC, Sec 89), Kolleru vs Pulicat, Kuntala vs Talakona, Singareni vs Tummalapalle/Mangampeta, Coringa, NSTR, Amrabad/Kawal, Ramappa UNESCO &amp; 22-Point PSC order.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Active Recall · ఫ్లాష్‌కార్డ్‌లు</span>
+      <h2>18 TS, AP &amp; State PSC Flashcards <span class="te">18 రివిజన్ ఫ్లాష్‌కార్డ్‌లు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="fcshell rv">
+      <div class="fcstage">
+        <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click or press Space to flip">
+          <span class="fcknown">KNOWN ✓</span>
+          <div class="fcf fcfront"><span class="fcl">Front · ప్రశ్న (click / Space to flip)</span><div class="fct" id="fcF"></div></div>
+          <div class="fcf fcback"><span class="fcl">Back · సమాధానం</span><div class="fct" id="fcB"></div></div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">↻ Flip</button><button class="btn b3" id="fcNext">Next →</button>
+          <button class="btn b2" id="fcKnow">✓ I know this</button><button class="btn b3" id="fcShuf">🔀 Shuffle</button>
+          <span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <aside class="fcside">
+        <h3>Card Navigator · కార్డులు</h3>
+        <div class="fcdots" id="fcDots"></div>
+        <p class="fchint">Shortcuts: <kbd>←</kbd> <kbd>→</kbd> navigate, <kbd>Space</kbd> flip.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION + MNEMONICS ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Final 15-Minute Sheet · తుది పునశ్చరణ</span>
+      <h2>Rapid Master Table &amp; 15 Memory Mnemonics <span class="te">మాస్టర్ పట్టిక &amp; 15 మెమరీ ట్రిక్స్</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Part 8 Theme · అంశం</th><th>Exam Bullseye · పరీక్షా సారాంశం</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv">
+      <h3>🏆 Topper's State PSC (AP / TS) 6-Step Formula <span class="te">రాష్ట్ర పరీక్షల్లో పూర్తి మార్కుల వ్యూహం</span></h3>
+      <ol>
+        <li><b>Always Pair Tributary + Project:</b> Kadem→Kuntala, Manjira→Nizam Sagar &amp; Singur, Godavari→SRSP/Kaleshwaram(KLIP)/Polavaram, Krishna→Srisailam/Nagarjuna Sagar/Prakasam, Penna→Somasila. <span class="te">ఉపనది–ప్రాజెక్టు జతలను (మంజీర–నిజాంసాగర్, పెన్న–సోమశిల) స్పష్టంగా గుర్తుంచుకోండి.</span></li>
+        <li><b>Separate Tribunal Facts Cleanly:</b> GWDT (1969, Bachawat 1980: cleared bilateral agreements + 80 TMC Polavaram diversion to Krishna) vs KWDT-I (1969/1976, 811 TMC to undivided AP) &amp; KWDT-II (Brijesh Kumar + Sec 89 AP Reorg Act 2014). <span class="te">గోదావరి &amp; కృష్ణా ట్రిబ్యునల్ తేదీలు, కేటాయింపులను కలపకుండా వేరుగా చూడండి.</span></li>
+        <li><b>Lock Lake &amp; Forest Identities:</b> Kolleru = Freshwater Ramsar wetland between Krishna–Godavari deltas; Pulicat = 2nd largest brackish lagoon (Sriharikota); Coringa = 2nd largest Indian mangrove; NSTR = India's largest Tiger Reserve; Kawal &amp; Amrabad = Telangana Tiger Reserves. <span class="te">కొల్లేరు (మంచినీరు) vs పులికాట్ (ఉప్పునీరు), కోరింగా మడ అడవి, NSTR, అమ్రాబాద్–కవాల్ తేడాలు గమనించండి.</span></li>
+        <li><b>Memorize Flagship Minerals by District:</b> Singareni coal = Godavari Valley (Bhadradri Kothagudem–Mancherial–Peddapalli–Khammam); Uranium = Tummalapalle (YSR Kadapa); Barytes = Mangampeta (Kadapa/Annamayya); Offshore Gas = KG-D6. <span class="te">సింగరేణి బొగ్గు, తుమ్మలపల్లె యురేనియం, మంగంపేట బెరైటీస్, KG-D6 వాయువు జిల్లాలతో గుర్తించండి.</span></li>
+        <li><b>Quote Exact 2011 Census Pairs:</b> Telangana = 3.50 Cr (35,003,674), Density 312, Sex Ratio 988, Literacy 66.54%, ST 9.08% (33 dist); Residual AP = 4.958 Cr (49,577,103), Density 308, Sex Ratio 997, Literacy 67.35% (26 dist, ~974 km coast). <span class="te">తెలంగాణ–ఆంధ్రప్రదేశ్ 2011 జనాభా, జనసాంద్రత, లింగ నిష్పత్తి, అక్షరాస్యత గణాంకాలను ఖచ్చితంగా గుర్తుపెట్టుకోండి.</span></li>
+        <li><b>Apply the 22-Point PSC Template to Any State:</b> Follow the 4-block sequence (1–6 Physio/Water, 7–10 Climate/Forest, 11–15 Economy/Infra, 16–22 People/Hazards) so no Mains or Prelims sub-topic is ever skipped. <span class="te">22-అంశాల చట్రాన్ని 4 భాగాలుగా అమర్చి ఏ రాష్ట్ర ప్రశ్నకైనా సంపూర్ణ సమాధానం రాయండి.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><span class="fbrand">Telugu Rāṣṭrālu · Indian Geography Syllabus Atlas (Part 8)</span><p>Telangana &amp; Andhra Pradesh Special + 22-Point State PSC Study Guide · Self-contained, offline-ready, print-friendly.</p></div>
+    <p><kbd>←</kbd> <kbd>→</kbd> flip deck · <kbd>Esc</kbd> clear search · <a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+<button class="fab" id="fab" aria-label="Scroll to top">↑</button>
+<div class="twrap" id="twrap" aria-live="polite"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const PFX="geoP8_";
+const store={get:(k,d)=>{try{const v=localStorage.getItem(PFX+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(PFX+k,JSON.stringify(v))}catch(e){}},arr:(k)=>{const v=store.get(k,[]);return Array.isArray(v)?v.filter(x=>typeof x==="string"||typeof x==="number"):[]},en:(k,a,d)=>{const v=store.get(k,d);return a.includes(v)?v:d},num:(k,d)=>{const v=store.get(k,d);return typeof v==="number"&&Number.isFinite(v)?v:d},bool:(k,d)=>{const v=store.get(k,d);return typeof v==="boolean"?v:d}};
+function cssv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function bi(x){if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`}
+function tbi(e,t){return lang==="te"?t:e}
+function toast(msg){const el=document.createElement("div");el.className="toast";el.textContent=msg;$("#twrap").appendChild(el);setTimeout(()=>{el.classList.add("out");setTimeout(()=>el.remove(),320)},2600)}
+function dlSvg(svg,name){try{const b=new Blob([new XMLSerializer().serializeToString(svg)],{type:"image/svg+xml"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);toast("⬇ SVG downloaded")}catch(e){toast("Export failed")}}
+
+let lang=store.en("lang",["both","en","te"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=store.bool("sound",true);
+let filter="all",term="",marks=new Set(store.arr("marks")),done=new Set(store.arr("done")),known=new Set(store.arr("known")),best=store.num("best",null);
+let mapsPlayed=false,chartPlayed=false,cardsInView=false,curTier="TELANGANA";
+const S={preset:"basins_dams",lat:17.4,lon:78.5,grid:true,labs:true};
+
+/* ═════════ TOPIC DATA (16 CARDS · FULL PART 8: TS + AP + 22-POINT FRAMEWORK) ═════════ */
+const TOPICS=[
+{id:"t1",sec:"pillars",n:"01",c:"--c-1",cat:"Dist & Extent",
+ t:{en:"Location, Extent & District Architecture (TS 33 · AP 26)",te:"స్థానం, విస్తీర్ణం & జిల్లాల నిర్మాణం (TS 33 · AP 26)"},
+ f:[{en:"<b>Telangana (Landlocked):</b> Area <b>112,077 sq km</b>; reorganized into <b>33 districts</b> (from 10); capital <b>Hyderabad</b>; borders Maharashtra (N/NW), Chhattisgarh (NE), Karnataka (W), AP (S/SE).",te:"<b>తెలంగాణ:</b> విస్తీర్ణం <b>1,12,077 చ.కి.మీ</b>; <b>33 జిల్లాలు</b> (10 నుండి); రాజధాని హైదరాబాద్; మహారాష్ట్ర, ఛత్తీస్‌గఢ్, కర్ణాటక, ఏపీ సరిహద్దులు."},
+    {en:"<b>Andhra Pradesh (Coastal):</b> Area <b>162,975 sq km</b>; reorganized on <b>4 April 2022</b> from 13 into <b>26 districts</b>; coastline <b>~974 km</b> (2nd longest mainland coast in India after Gujarat); greenfield capital <b>Amaravati (CRDA)</b>.",te:"<b>ఆంధ్రప్రదేశ్:</b> విస్తీర్ణం <b>1,62,975 చ.కి.మీ</b>; <b>2022 ఏప్రిల్ 4న</b> 13 నుండి <b>26 జిల్లాలుగా</b> పునర్వ్యవస్థీకరణ; తీరరేఖ ~974 కి.మీ (దేశంలో 2వది); రాజధాని అమరావతి."},
+    {en:"<b>AP Land Boundaries & Regions:</b> Borders Odisha (NE), Chhattisgarh (N), Telangana (NW), Karnataka (W), Tamil Nadu (S), Bay of Bengal (E); divided into <b>Coastal Andhra + Rayalaseema (4 undivided / 8 new dists)</b>.",te:"<b>ఏపీ సరిహద్దులు:</b> ఒడిశా, ఛత్తీస్‌గఢ్, తెలంగాణ, కర్ణాటక, తమిళనాడు & బంగాళాఖాతం; కోస్తా ఆంధ్ర & రాయలసీమ ప్రధాన ప్రాంతాలు."}],
+ tip:{en:"AP = 26 districts (Apr 4, 2022), ~974 km coast; Telangana = 33 districts (landlocked Deccan plateau).",te:"ఏపీ = 26 జిల్లాలు, ~974 కి.మీ తీరం; తెలంగాణ = 33 జిల్లాలు (భూపరివేష్టిత)."},
+ mn:{code:"33 TS · 26 AP · 974 km",te:"33 తెలంగాణ, 26 ఏపీ, 974 కి.మీ తీరం",en:"Pair 112k sq km (TS, 33) vs 163k sq km (AP, 26, ~974 km coast)."}},
+
+{id:"t2",sec:"pillars",n:"02",c:"--c-2",cat:"Physiography",
+ t:{en:"Physiography, Hills, Plateaus & Highest Peaks",te:"భూస్వరూపం, కొండలు, పీఠభూములు & ఎత్తైన శిఖరాలు"},
+ f:[{en:"<b>Telangana Peneplain:</b> Precambrian <b>Dharwar & Archaean granite-gneiss</b> terrain sloping SE toward Godavari–Krishna valleys; features <b>Deccan Trap</b> basalt edges in NW & <b>Sahyadri Parvatam (Nirmal), Ananthagiri (Vikarabad), Rakhi & Devarakonda</b> hills.",te:"<b>తెలంగాణ పీఠభూమి:</b> ఆర్కియన్ గ్రానైట్–నీస్ శిలలతో ఆగ్నేయానికి వాలి ఉంటుంది; సహ్యాద్రి (నిర్మల్), అనంతగిరి (వికారాబాద్), రాఖీ కొండలు."},
+    {en:"<b>Andhra Pradesh 3 Relief Zones:</b> (1) <b>Eastern Coastal Plains</b> (Srikakulam–Nellore, widest at Krishna–Godavari delta), (2) <b>Eastern Ghats</b> broken ranges (Papi Hills, Nallamala, Erramala, Velikonda, Palakonda, Seshachalam), (3) <b>Rayalaseema Uplands</b>.",te:"<b>ఏపీ 3 భూభాగాలు:</b> (1) తూర్పు కోస్తా మైదానం, (2) తూర్పు కనుమలు (పాపి కొండలు, నల్లమల, వెలికొండ, పాలకొండ, శేషాచలం), (3) రాయలసీమ పీఠభూమి."},
+    {en:"<b>Peak Traps:</b> <b>Jindhagada Peak (1,690 m)</b> in Araku Valley (Alluri Sitharama Raju dist, AP) is the highest peak of the Eastern Ghats/AP; <b>Arma Konda (1,680 m)</b> is nearby.",te:"<b>శిఖరాలు:</b> తూర్పు కనుమలు & ఏపీలో అత్యంత ఎత్తైన శిఖరం <b>జిందగడ (1,690 మీ)</b> — అరకు లోయ (ASR జిల్లా); అర్మాకొండ (1,680 మీ) సమీపంలో ఉంది."}],
+ tip:{en:"Ananthagiri Hills (Vikarabad) originate the Musi River (Hyderabad's river) & feature Telangana's plateau edge.",te:"వికారాబాద్ అనంతగిరి కొండల్లో హైదరాబాద్ మీదుగా ప్రవహించే మూసీ నది పుడుతుంది."},
+ mn:{code:"N–E–V–P–S (AP Hills)",te:"నల్ల–ఎర్ర–వెలి–పాల–శేషాచలం",en:"Nallamala · Erramala · Velikonda · Palakonda · Seshachalam (AP hill belt)."}},
+
+{id:"t3",sec:"pillars",n:"03",c:"--c-3",cat:"River Systems",
+ t:{en:"Godavari, Krishna & Minor River Basins",te:"గోదావరి, కృష్ణా & ఇతర నదీ పరీవాహక వ్యవస్థలు"},
+ f:[{en:"<b>Godavari Basin (312,812 sq km):</b> Flows ~<b>560 km</b> inside Telangana (~<b>19.87%</b> catchment), enters at Basara (Nirmal); tributaries: <b>Manjira, Pranahita (Wardha+Wainganga), Indravati, Sabari, Kadem, Manair</b>; ~<b>3.53%</b> basin in AP (Papikonda gorge to Dowleswaram).",te:"<b>గోదావరి:</b> తెలంగాణలో ~560 కి.మీ (~19.87% పరీవాహకం), బాసర వద్ద ప్రవేశం; ఉపనదులు: మంజీర, ప్రాణహిత, ఇంద్రావతి, శబరి, కడెం, మానేరు; ఏపీలో ~3.53%."},
+    {en:"<b>Krishna Basin (~257,000 sq km):</b> Enters Telangana near Makthal (Narayanpet); undivided AP+TS held <b>29.4%</b> (Karnataka 43.8%, Maharashtra 26.8%); key tributaries: <b>Bhima, Tungabhadra, Dindi, Musi, Paleru, Muneru</b>.",te:"<b>కృష్ణా నది:</b> ఉమ్మడి ఏపీ–తెలంగాణ వాటా <b>29.4%</b> (కర్ణాటక 43.8%, మహారాష్ట్ర 26.8%); ఉపనదులు: భీమా, తుంగభద్ర, డిండి, మూసీ, పాలేరు, మున్నేరు."},
+    {en:"<b>AP Exclusive Basins:</b> <b>Penna (Pennar)</b> (originates Nandi Hills Karnataka → Nellore Bay), <b>Vamsadhara &amp; Nagavali</b> (Odisha → Srikakulam/Vizianagaram), <b>Sarada &amp; Gundlakamma</b>.",te:"<b>ఏపీ ప్రత్యేక నదులు:</b> పెన్న (నంది కొండలు → నెల్లూరు), వంశధార &amp; నాగావళి (శ్రీకాకుళం/విజయనగరం), గుండ్లకమ్మ."}],
+ tip:{en:"Manjira (south-bank tributary) + Pranahita (north-bank, largest tributary by discharge) define Telangana's Godavari hydrology.",te:"గోదావరికి దక్షిణాన మంజీర, ఉత్తరాన ప్రాణహిత (అత్యధిక ప్రవాహ ఉపనది) ప్రధానమైనవి."},
+ mn:{code:"Ma–Pra–In–Sa",te:"మంజీర–ప్రాణహిత–ఇంద్రావతి–శబరి",en:"West→East Godavari confluence order in TS–AP: Manjira → Pranahita → Indravati → Sabari."}},
+
+{id:"t4",sec:"pillars",n:"04",c:"--c-4",cat:"Lakes & Falls",
+ t:{en:"Lakes, Wetlands, Lagoons & Waterfalls (Items 6)",te:"సరస్సులు, చిత్తడి నేలలు, లాగూన్లు & జలపాతాలు"},
+ f:[{en:"<b>Kolleru Lake (Eluru/West Godavari, AP):</b> India's largest <b>freshwater marshy Ramsar lake</b> sitting right between the <b>Krishna &amp; Godavari deltas</b>; Wildlife Sanctuary famous for pelicans &amp; migratory birds.",te:"<b>కొల్లేరు సరస్సు (ఏలూరు):</b> కృష్ణా–గోదావరి డెల్టాల మధ్య ఉన్న అతిపెద్ద <b>మంచినీటి రామ్‌సర్ చిత్తడి నేల</b>; వలస పక్షులకు ప్రసిద్ధి."},
+    {en:"<b>Pulicat Lake (Tirupati AP – TN):</b> 2nd largest <b>brackish lagoon</b> in India (after Chilika), shielded by <b>Sriharikota barrier island</b> (ISRO Satish Dhawan Space Centre).",te:"<b>పులికాట్ సరస్సు (తిరుపతి–తమిళనాడు):</b> చిలికా తర్వాత దేశంలో 2వ అతిపెద్ద ఉప్పునీటి లాగూన్; శ్రీహరికోట (ఇస్రో SDSC) దీనిని అడ్డుకుంటుంది."},
+    {en:"<b>Telangana Lakes & Waterfalls:</b> <b>Hussain Sagar</b> (1563, Musi), Osman &amp; Himayat Sagar, <b>Pakhal &amp; Ramappa &amp; Laknavaram</b> (Kakatiya tanks); <b>Kuntala (45 m, Adilabad, Kadem river)</b> = TS's highest waterfall; <b>Bogatha</b> (Mulugu). AP's highest = <b>Talakona (~270 ft / 82 m, Seshachalam, Tirupati)</b>; <b>Ethipothala</b> (Chandravanka stream, Palnadu).",te:"<b>సరస్సులు &amp; జలపాతాలు:</b> హుస్సేన్ సాగర్, పాకాల, లక్నవరం; తెలంగాణలో ఎత్తైన జలపాతం <b>కుంతల (45 మీ, కడెం నది)</b>, బోగత; ఏపీలో ఎత్తైనది <b>తలకోన (~270 అడుగులు, తిరుపతి)</b>, ఎత్తిపోతల."}],
+ tip:{en:"Classic APPSC/TSPSC trap: Kolleru = FRESHWATER (between KG deltas); Pulicat = BRACKISH lagoon (AP–TN).",te:"కొల్లేరు మంచినీటి సరస్సు (KG డెల్టాల మధ్య); పులికాట్ ఉప్పునీటి సరస్సు (శ్రీహరికోట వద్ద)."},
+ mn:{code:"Ko-Fresh · Pu-Salt",te:"కొల్లేరు-మంచి · పులికాట్-ఉప్పు",en:"Kolleru sits inland between KG deltas (Freshwater); Pulicat faces Bay via Sriharikota (Brackish)."}},
+
+{id:"t5",sec:"pillars",n:"05",c:"--c-5",cat:"Climate & Rain",
+ t:{en:"Climate, Monsoonal Bimodality & Drought Pockets",te:"శీతోష్ణస్థితి, వర్షపాత విధానం & కరువు ప్రాంతాలు"},
+ f:[{en:"<b>Telangana (Tropical Semi-Arid / Aw–BSh):</b> <b>~80% of annual rainfall (~700–1,100 mm)</b> arrives from the <b>SW Monsoon (Jun–Sep)</b>; NE districts (Adilabad, Kumuram Bheem, Mulugu) receive &gt;1,050 mm while SW (Jogulamba Gadwal, Narayanpet, Mahabubnagar, Nalgonda) fall in rain-shadow.",te:"<b>తెలంగాణ శీతోష్ణస్థితి:</b> వార్షిక వర్షపాతంలో ~80% నైరుతి రుతుపవనాల (జూన్–సెప్టెం) ద్వారా వస్తుంది; ఆదిలాబాద్–ములుగులో ఎక్కువ, మహబూబ్‌నగర్–నల్గొండలో తక్కువ."},
+    {en:"<b>Coastal Andhra vs Rayalaseema:</b> Coastal AP gets <b>SW monsoon + strong NE/Retreating monsoon &amp; Bay cyclones (Oct–Dec)</b>, especially Nellore–Tirupati; <b>Rayalaseema</b> (Anantapur, Sri Sathya Sai, Kurnool, Kadapa) lies in the Western Ghats rain-shadow (~550–700 mm, India's driest southern plateau belt outside Thar).",te:"<b>ఏపీ వర్షపాత వ్యత్యాసం:</b> కోస్తా ఆంధ్రాకు నైరుతి + ఈశాన్య (అక్టో–డిసె) తుఫాను వర్షాలు వస్తాయి; రాయలసీమ (అనంతపురం) వర్షచ్ఛాయా కరువు ప్రాంతం."},
+    {en:"<b>Summer Heat:</b> Ramagundam, Khammam, Adilabad &amp; Vijayawada/Rentachintala routinely record >45°C May heatwaves.",te:"<b>వేసవి ఉష్ణోగ్రతలు:</b> రామగుండం, ఖమ్మం, రెంటచింతల &amp; విజయవాడలలో మే నెలలో తీవ్ర వడగాల్పులు (>45°C)."}],
+ tip:{en:"Anantapur (Rayalaseema) is among India's lowest-rainfall districts outside Rajasthan/Ladakh; Nellore peaks in Oct–Dec NE monsoon.",te:"అనంతపురం అల్ప వర్షపాత కరువు జిల్లా; నెల్లూరుకు అక్టోబర్–డిసెంబర్ ఈశాన్య రుతుపవన వర్షం అధికం."},
+ mn:{code:"SW = TS · Bimodal = Coast",te:"తెలంగాణ-నైరుతి · కోస్తా-ద్వంద్వం",en:"TS depends ~80% on SW monsoon; South Coastal AP relies heavily on Oct–Dec NE cyclones too."}},
+
+{id:"t6",sec:"pillars",n:"06",c:"--c-6",cat:"Soils & Ecology",
+ t:{en:"Soils, Vegetation, Red Sanders & Protected Areas",te:"నేలలు, వృక్షసంపద, ఎర్రచందనం & జాతీయ ఉద్యానవనాలు"},
+ f:[{en:"<b>Soils Across TS & AP:</b> <b>Red sandy/loam (Chalka)</b> covers ~55–65% of Telangana &amp; Rayalaseema upland; <b>Deep Black Cotton (Regur)</b> in Adilabad, Karimnagar, Nizamabad, Guntur, Kurnool; <b>Fertile Deltaic Alluvium</b> across Godavari–Krishna–Penna deltas; lateritic patches in East Coast.",te:"<b>ప్రధాన నేలలు:</b> తెలంగాణ &amp; రాయలసీమలో ఎర్రచల్కా నేలలు ప్రధానం; ఆదిలాబాద్–గుంటూరు–కర్నూలులో నల్లరేగడి; KG డెల్టాలలో ఒండ్రు నేలలు."},
+    {en:"<b>Andhra Pradesh Parks & Forests:</b> <b>Papikonda NP</b> (Godavari gorges), <b>Sri Venkateswara NP &amp; Seshachalam Biosphere Reserve</b> (endemic <b>Red Sanders</b> <i>Pterocarpus santalinus</i> &amp; slender loris), <b>Coringa WLS (Kakinada)</b> = <b>2nd largest mangrove in India</b> after Sundarbans, <b>Nagarjunsagar–Srisailam Tiger Reserve (NSTR)</b> = India's largest Tiger Reserve.",te:"<b>ఏపీ అడవులు &amp; పార్కులు:</b> పాపికొండ నేషనల్ పార్క్, శేషాచలం బయోస్ఫియర్ (ఎర్రచందనం), <b>కోరింగా మడ అడవి</b> (దేశంలో 2వది), <b>నాగార్జునసాగర్–శ్రీశైలం టైగర్ రిజర్వ్</b> (దేశంలో అతిపెద్దది)."},
+    {en:"<b>Telangana Protected Network:</b> 2 Tiger Reserves — <b>Kawal TR</b> (Mancherial/Adilabad/Nirmal/Asifabad) &amp; <b>Amrabad TR</b> (Nagarkurnool/Nalgonda Nallamala); 3 National Parks — <b>Kasu Brahmananda Reddy (KBR), Mahavir Harina Vanasthali &amp; Mrugavani</b> (Hyderabad).",te:"<b>తెలంగాణ అభయారణ్యాలు:</b> 2 టైగర్ రిజర్వ్‌లు (<b>కవాల్, అమ్రాబాద్</b>) &amp; 3 హైదరాబాద్ జాతీయ ఉద్యానాలు (KBR, మహావీర్ హరిణ, మృగవని)."}],
+ tip:{en:"Seshachalam Hills (AP) hold India's endemic Red Sanders (Pterocarpus santalinus) & Tirupati's 1st AP Biosphere Reserve.",te:"శేషాచలం కొండలు ఎర్రచందనం వృక్షాలకు ఏకైక సహజ నివాసం & ఏపీ తొలి బయోస్ఫియర్ రిజర్వ్."},
+ mn:{code:"NSTR Largest · Coringa #2",te:"NSTR పెద్దది · కోరింగా #2",en:"NSTR = largest Indian TR; Coringa = #2 mangrove; Kawal + Amrabad = 2 TS Tiger Reserves."}},
+
+{id:"t7",sec:"sector",n:"07",c:"--c-7",cat:"Minerals & Energy",
+ t:{en:"Mineral Belts: Singareni Coal, Tummalapalle U & KG-D6 Gas",te:"ఖనిజ బెల్టులు: సింగరేణి బొగ్గు, తుమ్మలపల్లె యురేనియం & KG బేసిన్"},
+ f:[{en:"<b>Singareni Collieries (SCCL, HQ Kothagudem):</b> Bituminous non-coking coal mines along the <b>Pranhita–Godavari Valley coalfield</b> (Bhadradri Kothagudem, Khammam, Mancherial, Peddapalli/Ramagundam, Jayashankar Bhupalapally) powering NTPC Ramagundam &amp; Kothagudem thermal plants.",te:"<b>సింగరేణి బొగ్గు గనులు (SCCL, కొత్తగూడెం):</b> ప్రాణహిత–గోదావరి లోయలో విస్తరించి ఉన్న బిటుమినస్ బొగ్గు బెల్ట్ (భద్రాద్రి, మంచిర్యాల, పెద్దపల్లి)."},
+    {en:"<b>Andhra Pradesh Strategic Minerals:</b> <b>Tummalapalle (YSR Kadapa)</b> = India's largest strata-bound <b>Uranium</b> reserve (UCIL); <b>Mangampeta (Kadapa/Annamayya)</b> = world-scale single deposit of <b>Barytes</b>; <b>KG-D6 (Krishna–Godavari Offshore Basin)</b> = deep-water natural gas &amp; crude.",te:"<b>ఏపీ కీలక ఖనిజాలు:</b> <b>తుమ్మలపల్లె (కడప)</b> = అతిపెద్ద యురేనియం నిక్షేపాలు; <b>మంగంపేట</b> = ప్రపంచ స్థాయి బెరైటీస్ గని; <b>KG-D6 బేసిన్</b> = సముద్రగర్భ సహజ వాయువు &amp; చమురు."},
+    {en:"<b>Limestone, Bauxite & Beach Sands:</b> Limestone cements in <b>Nalgonda/Suryapet (Huzurnagar–Kodad)</b> &amp; <b>Kurnool/Palnadu/Kadapa</b>; Visakhapatnam–Srikakulam coastal monazite/ilmenite beach sands; <b>Bayyaram</b> (Mahabubabad TS) low-grade iron ore.",te:"<b>సున్నపురాయి &amp; ఇసుక ఖనిజాలు:</b> నల్గొండ–సూర్యాపేట–పల్నాడు–కర్నూలు సిమెంట్ బెల్ట్; విశాఖ–శ్రీకాకుళం బీచ్ మోనాజైట్/ఇల్మెనైట్; బయ్యారం ఇనుము."}],
+ tip:{en:"Tummalapalle (Uranium) vs Mangampeta (Barytes) — both in Kadapa region (AP) — are evergreen PSC match-the-following questions.",te:"తుమ్మలపల్లె (యురేనియం) & మంగంపేట (బెరైటీస్) కడప ప్రాంతంలో ఉన్న అత్యంత ముఖ్య ప్రశ్నలు."},
+ mn:{code:"Si-Coal · Tu-U · Ma-Bar",te:"సింగరేణి-బొగ్గు · తుమ్మల-U · మంగంపేట-బెరైటీస్",en:"Singareni = Coal (TS), Tummalapalle = Uranium (AP), Mangampeta = Barytes (AP)."}},
+
+{id:"t8",sec:"sector",n:"08",c:"--c-5",cat:"Agriculture",
+ t:{en:"Agriculture, Cropping Belts, Millets & GI Produce (Item 12)",te:"వ్యవసాయం, పంట ప్రాంతాలు, చిరుధాన్యాలు & GI ఉత్పత్తులు"},
+ f:[{en:"<b>Rice Bowls & Tank/Lift Belts:</b> East &amp; West Godavari–Krishna deltas ('Rice Bowl of South India') + Nizamabad–Karimnagar–Nalgonda canal/Kaleshwaram paddy belts surged Telangana's Kharif–Rabi rice procurement.",te:"<b>వరి ధాన్యాగారం:</b> ఉభయ గోదావరి–కృష్ణా డెల్టాలు (దక్షిణ భారత వరి గిన్నె) &amp; తెలంగాణలో నిజామాబాద్–కరీంనగర్–నల్గొండ బెల్ట్."},
+    {en:"<b>Commercial & Oilseed Specialties:</b> <b>Guntur Chilli (Sannam GI)</b> &amp; tobacco; <b>Warangal–Adilabad Black-Soil Cotton</b>; <b>Anantapur Groundnut</b> semi-arid rainfed belt; <b>Nizamabad Turmeric</b>; <b>Banganapalle Mango GI</b> &amp; <b>Araku Arabica Coffee</b>.",te:"<b>వాణిజ్య &amp; GI పంటలు:</b> గుంటూరు మిర్చి &amp; పొగాకు; వరంగల్–ఆదిలాబాద్ పత్తి; అనంతపురం వేరుశనగ; నిజామాబాద్ పసుపు; బంగినపల్లి మామిడి &amp; అరకు కాఫీ."},
+    {en:"<b>Horticulture & Aquaculture:</b> AP leads India in <b>brackish/freshwater aquaculture</b> (Krishna, West Godavari, Nellore coastal belt), bananas, &amp; chillies; TS focuses on oil palm expansion &amp; dryland millets.",te:"<b>మత్స్య &amp; ఉద్యాన రంగం:</b> కోస్తా ఏపీ దేశంలో రొయ్యలు/మత్స్య పెంపకంలో అగ్రస్థానం; తెలంగాణలో ఆయిల్ పామ్ &amp; చిరుధాన్యాలు."}],
+ tip:{en:"Warangal/Adilabad Cotton (regur) + Nizamabad Turmeric vs Guntur Chilli + Anantapur Groundnut + Coastal AP Aquaculture.",te:"తెలంగాణ పత్తి–పసుపు–వరి; ఏపీ మిర్చి–వేరుశనగ–ఆక్వాకల్చర్–అరకు కాఫీ."},
+ mn:{code:"Gun-Chi · Ana-Nut · Niz-Tur",te:"గుంటూరు-మిర్చి · అనంత-వేరుశనగ · నిజామా-పసుపు",en:"Guntur = Chilli, Anantapur = Groundnut, Nizamabad = Turmeric, Araku = Coffee."}},
+
+{id:"t9",sec:"sector",n:"09",c:"--c-1",cat:"Irrigation & Courts",
+ t:{en:"Irrigation Projects, Bachawat & Brijesh Kumar Tribunals",te:"సాగునీటి ప్రాజెక్టులు, బచావత్ & బ్రిజేశ్ కుమార్ ట్రిబ్యునళ్లు"},
+ f:[{en:"<b>Godavari Water Disputes Tribunal (GWDT):</b> Constituted <b>10 April 1969</b> under <b>Justice R.S. Bachawat</b>; <b>July 1980 Final Award</b> cleared interstate bilateral agreements including diversion of <b>80 TMC from Polavaram (Godavari) to Krishna</b> above Vijayawada.",te:"<b>గోదావరి ట్రిబ్యునల్ (GWDT):</b> 1969 ఏప్రిల్ 10న జస్టిస్ ఆర్.ఎస్. బచావత్ నేతృత్వంలో ఏర్పాటై 1980 జులైలో తుది తీర్పు ఇచ్చింది; పోలవరం నుండి కృష్ణాకు 80 TMC మళ్లింపు."},
+    {en:"<b>Krishna Tribunals (KWDT-I & KWDT-II):</b> KWDT-I (1969/1976 Bachawat) awarded <b>811 TMC</b> en bloc to undivided AP (out of 2,060 TMC assessed dependable yield). Post-2014 <b>AP Reorganisation Act Sec 89</b> extended KWDT-II (Brijesh Kumar) &amp; created <b>GRMB (Hyderabad) &amp; KRMB (Vijayawada)</b> management boards.",te:"<b>కృష్ణా ట్రిబ్యునళ్లు:</b> KWDT-I (బచావత్) ఉమ్మడి ఏపీకి 811 TMC ఇచ్చింది; 2014 చట్టం సెక్షన్ 89 కింద KWDT-II, GRMB &amp; KRMB బోర్డులు ఏర్పాటయ్యాయి."},
+    {en:"<b>Flagship Projects:</b> <b>Telangana:</b> <b>Sriram Sagar (SRSP/Pochampad)</b>, <b>Nizam Sagar (Manjira)</b>, <b>Kaleshwaram Lift Irrigation (KLIP, Jayashankar Bhupalapally)</b>, Devadula, Jurala. <b>AP:</b> <b>Polavaram (National Project)</b>, Dowleswaram, Pattiseema Lift, Srisailam, Nagarjuna Sagar (shared), <b>Prakasam Barrage</b>, <b>Somasila (Penna)</b>.",te:"<b>ప్రధాన ప్రాజెక్టులు:</b> TSలో SRSP, నిజాంసాగర్, <b>కాళేశ్వరం (KLIP)</b>, జూరాల; ఏపీలో <b>పోలవరం (జాతీయ ప్రాజెక్టు)</b>, పట్టిసీమ, ప్రకాశం బ్యారేజ్, సోమశిల (పెన్న)."}],
+ tip:{en:"Remember: Polavaram is a National Multi-Purpose Project under AP Reorg Act 2014 Sec 90; Pattiseema already links Godavari water to Krishna.",te:"పోలవరం జాతీయ ప్రాజెక్టు; పట్టిసీమ ఎత్తిపోతల ఇప్పటికే గోదావరి–కృష్ణా అనుసంధానం చేసింది."},
+ mn:{code:"80 TMC Go→Kr · 811 KWDT-I",te:"80 TMC గో→కృ · 811 KWDT-I",en:"GWDT allowed 80 TMC Polavaram→Krishna diversion; KWDT-I granted 811 TMC to undivided AP."}},
+
+{id:"t10",sec:"sector",n:"10",c:"--c-3",cat:"State Schemes",
+ t:{en:"State Flagship Water & Infrastructure Transformations (Item 22)",te:"ప్రత్యేక రాష్ట్ర అభివృద్ధి & జల సంరక్షణ పథకాలు"},
+ f:[{en:"<b>Mission Kakatiya (TS Tank Restoration):</b> Desilting &amp; restoring thousands of historic minor irrigation chain tanks ('golusu kattu cheruvulu') to recharge groundwater &amp; stabilize Ayacut.",te:"<b>మిషన్ కాకతీయ (తెలంగాణ):</b> చారిత్రక గొలుసుకట్టు చెరువుల పూడికతీత &amp; పునరుద్ధరణ ద్వారా భూగర్భ జలాల పెంపు."},
+    {en:"<b>Mission Bhagiratha (TS Piped Water Grid):</b> Surface-water-fed regional grid delivering treated drinking water from Godavari/Krishna reservoirs to every rural &amp; urban household.",te:"<b>మిషన్ భగీరథ (తెలంగాణ):</b> గోదావరి–కృష్ణా రిజర్వాయర్ల నుండి ప్రతి ఇంటికీ శుద్ధమైన నల్లా తాగునీరు అందించే గ్రిడ్."},
+    {en:"<b>AP Mega Growth Projects:</b> <b>Polavaram Multi-Purpose Dam</b>, <b>Rayalaseema Lift &amp; Handri-Neeva Sujala Sravanthi</b> (drought mitigation), <b>Bhogapuram International Airport</b> &amp; greenfield ports (Ramayapatnam, Machilipatnam, Mulapeta).",te:"<b>ఏపీ మెగా ప్రాజెక్టులు:</b> పోలవరం బహుళార్థసాధక ప్రాజెక్టు, హంద్రీ–నీవా, భోగాపురం ఎయిర్‌పోర్ట్ &amp; రామాయపట్నం–మచిలీపట్నం కొత్త ఓడరేవులు."}],
+ tip:{en:"Chain-of-tanks = Mission Kakatiya (Irrigation); Piped drinking grid = Mission Bhagiratha (Potable Water) — never swap the two in MCQs.",te:"చెరువుల పునరుద్ధరణ = మిషన్ కాకతీయ; తాగునీటి పైప్‌లైన్ గ్రిడ్ = మిషన్ భగీరథ."},
+ mn:{code:"Kakatiya = Tank · Bhagiratha = Tap",te:"కాకతీయ = చెరువు · భగీరథ = నల్లా",en:"Kakatiya dynasty dug tanks; Sage Bhagiratha brought surface river water home."}},
+
+{id:"t11",sec:"sector",n:"11",c:"--c-4",cat:"Industry & Corridors",
+ t:{en:"Industrial Clusters, IT, Pharma & Economic Corridors (Item 14)",te:"పారిశ్రామిక కేంద్రాలు, ఫార్మా–ఐటీ & ఆర్థిక కారిడార్లు"},
+ f:[{en:"<b>Hyderabad Mega Cluster (TS):</b> <b>HITEC City / Financial District</b> (IT/GCC), <b>Genome Valley (Shamirpet)</b> (vaccines &amp; biotech), Jeedimetla–Patancheru bulk-drug pharma, plus <b>Zaheerabad NIMZ</b> (Sangareddy, Hyderabad–Nagpur/Mumbai industrial link) &amp; Kakatiya Mega Textile Park (Warangal).",te:"<b>హైదరాబాద్–తెలంగాణ కేంద్రాలు:</b> హైటెక్ సిటీ (IT), జీనోమ్ వ్యాలీ (బయోటెక్/వ్యాక్సిన్లు), జహీరాబాద్ NIMZ, వరంగల్ కాకతీయ టెక్స్‌టైల్ పార్క్."},
+    {en:"<b>Andhra Pradesh 3 NICDC Corridors:</b> (1) <b>VCIC (Visakhapatnam–Chennai)</b> — Visakhapatnam Atchutapuram, Kakinada; (2) <b>CBIC (Chennai–Bengaluru)</b> — <b>Krishnapatnam</b> &amp; Sri City; (3) <b>HBIC / Orvakal (Kurnool) &amp; Kopparthy (Kadapa)</b> nodes.",te:"<b>ఏపీ 3 పారిశ్రామిక కారిడార్లు:</b> VCIC (విశాఖ–చెన్నై), CBIC (చెన్నై–బెంగళూరు: కృష్ణపట్నం/శ్రీ సిటీ), ఓర్వకల్లు (కర్నూలు) &amp; కొప్పర్తి (కడప)."},
+    {en:"<b>Heavy Steel & Refining:</b> <b>Visakhapatnam Steel Plant (RINL)</b> — India's 1st shore-based integrated steel plant + HPCL Vizag Refinery + Kothagudem/Manuguru Heavy Water &amp; thermal hubs.",te:"<b>భారీ పరిశ్రమలు:</b> <b>విశాఖపట్నం ఉక్కు (RINL)</b> — దేశంలో తొలి తీరప్రాంత ఉక్కు కర్మాగారం, HPCL విశాఖ &amp; మణుగూరు భారజల కేంద్రం."}],
+ tip:{en:"Vizag Steel (RINL) = 1st shore-based plant; Orvakal (Kurnool) & Kopparthy (Kadapa) = Rayalaseema NICDC industrial nodes.",te:"విశాఖ స్టీల్ (RINL) తీర ఉక్కు ప్లాంట్; ఓర్వకల్లు & కొప్పర్తి రాయలసీమ పారిశ్రామిక నోడ్లు."},
+ mn:{code:"Z-NIMZ · V-CBIC · Or-Kop",te:"జహీరాబాద్ NIMZ · VCIC–CBIC · ఓర్వకల్–కొప్పర్తి",en:"Zaheerabad NIMZ in TS; VCIC + CBIC + Orvakal–Kopparthy anchor AP's corridor map."}},
+
+{id:"t12",sec:"sector",n:"12",c:"--c-8",cat:"Transport & Ports",
+ t:{en:"Transport, Major/Non-Major Ports, Railways & Airports (Item 15)",te:"రవాణా, ఓడరేవులు, రైల్వే జోన్లు & విమానాశ్రయాలు"},
+ f:[{en:"<b>AP Port Chain:</b> 1 Major Port — <b>Visakhapatnam Port</b> (deepest/natural landlocked harbour behind Dolphin's Nose); Non-Major deepwater ports: <b>Gangavaram, Kakinada Deep Water, Krishnapatnam (Nellore)</b> + upcoming Machilipatnam &amp; Ramayapatnam.",te:"<b>ఏపీ ఓడరేవులు:</b> మేజర్ పోర్ట్ = <b>విశాఖపట్నం</b> (డాల్ఫిన్స్ నోస్ సహజ రేవు); గంగవరం, కాకినాడ, కృష్ణపట్నం ప్రముఖ నాన్-మేజర్ పోర్టులు."},
+    {en:"<b>Railways & Expressways:</b> <b>South Central Railway (SCR, HQ Secunderabad)</b> serves Telangana &amp; parts of AP; <b>South Coast Railway (SCoR, HQ Visakhapatnam)</b> sanctioned as India's 18th Railway Zone; <b>NH 44</b> runs N–S through Adilabad–Hyderabad–Kurnool–Anantapur; <b>NH 16</b> (Golden Quadrilateral East Coast) through Vizag–Vijayawada–Nellore; <b>NH 65</b> Pune–Hyderabad–Machilipatnam.",te:"<b>రైల్వే &amp; హైవేలు:</b> దక్షిణ మధ్య రైల్వే (సికింద్రాబాద్), దక్షిణ కోస్తా రైల్వే (విశాఖ 18వ జోన్); NH 44 (తెలంగాణ–రాయలసీమ), NH 16 (కోస్తా), NH 65 (పుణె–మచిలీపట్నం)."},
+    {en:"<b>Aviation & Metro Hubs:</b> <b>Rajiv Gandhi International Airport (RGIA, Shamshabad, Hyderabad)</b> + Hyderabad Metro Rail; AP international/domestic airports at <b>Visakhapatnam, Vijayawada (Gannavaram), Tirupati (Renigunta)</b>, Rajahmundry &amp; Kurnool.",te:"<b>విమానయానం:</b> రాజీవ్ గాంధీ అంతర్జాతీయ విమానాశ్రయం (శంషాబాద్), విశాఖ, విజయవాడ (గన్నవరం), తిరుపతి, రాజమండ్రి &amp; కర్నూలు."}],
+ tip:{en:"NH 65 connects West Coast/Pune across Hyderabad right to Machilipatnam on the Bay of Bengal; NH 16 tracks AP's entire coast.",te:"NH 65 హైదరాబాద్ మీదుగా మచిలీపట్నం తీరానికి; NH 16 ఏపీ మొత్తం తీరప్రాంతాన్ని కలుపుతుంది."},
+ mn:{code:"SCR-Sec · SCoR-Viz · NH44-16-65",te:"SCR-సికిం · SCoR-విశాఖ · NH 44–16–65",en:"SCR = Secunderabad; SCoR = Vizag (#18); NH 44 (N–S interior), NH 16 (Coast), NH 65 (Hyd→Bay)."}},
+
+{id:"t13",sec:"conflicts",n:"13",c:"--c-6",cat:"Demography & Urban",
+ t:{en:"2011 Census Demographics & Urban Hierarchy (Items 16–17)",te:"2011 జనాభా గణాంకాలు & పట్టణీకరణ"},
+ f:[{en:"<b>Telangana Census 2011 Profile:</b> Population <b>35,003,674 (~3.50 Cr, #12 in India)</b>; Density <b>312 / sq km</b>; Sex Ratio <b>988</b>; Effective Literacy <b>66.54%</b> (Male 75.04%, Female 57.99%); High urbanization (~38.9%) driven by <b>Hyderabad UA &amp; Warangal</b>.",te:"<b>తెలంగాణ 2011 జనాభా:</b> <b>3.50 కోట్లు (3,50,03,674)</b>; జనసాంద్రత <b>312</b>; లింగ నిష్పత్తి <b>988</b>; అక్షరాస్యత <b>66.54%</b>; పట్టణ జనాభా ~38.9%."},
+    {en:"<b>Andhra Pradesh Residual Census 2011:</b> Population <b>49,577,103 (~4.96 Cr, #10 in India)</b>; Density <b>308 / sq km</b>; Sex Ratio <b>997</b> (well above India's 943); Literacy ~<b>67.35%</b>; Distributed urban corridor along Visakhapatnam, Vijayawada–Guntur–Amaravati (CRDA), Tirupati &amp; Kurnool.",te:"<b>ఆంధ్రప్రదేశ్ 2011 జనాభా:</b> <b>4.958 కోట్లు (4,95,77,103)</b>; జనసాంద్రత <b>308</b>; లింగ నిష్పత్తి <b>997</b>; అక్షరాస్యత ~<b>67.35%</b>; విశాఖ–విజయవాడ–తిరుపతి పట్టణాలు."},
+    {en:"<b>Rural Settlement Contrast:</b> Nucleated deltaic villages in Krishna–Godavari vs tank-based &amp; dispersed tribal hamlets (thandas/gudems) in Nallamala, Adilabad &amp; Agency hills.",te:"<b>గ్రామీణ ఆవాసాలు:</b> కోస్తా డెల్టాల్లో సాంద్ర గ్రామాలు; తెలంగాణ–ఏజెన్సీ కొండల్లో తండాలు &amp; గూడేలు."}],
+ tip:{en:"Notice AP (997) & Telangana (988) both exceed the national 2011 sex ratio (943), while densities sit close (308 vs 312).",te:"ఏపీ లింగ నిష్పత్తి (997) & తెలంగాణ (988) రెండూ భారత సగటు (943) కంటే ఎక్కువే; జనసాంద్రత 308 vs 312."},
+ mn:{code:"TS: 3.50Cr · 312 · 988 · 66.5%",te:"TS: 3.50కో · 312 · 988 · 66.5%",en:"TS 3.50 Cr / 312 / 988 / 66.54%; AP 4.96 Cr / 308 / 997 / 67.35%."}},
+
+{id:"t14",sec:"conflicts",n:"14",c:"--c-2",cat:"Tribal & Heritage",
+ t:{en:"Tribal Regions (ITDAs), Ramappa UNESCO & Cultural Landscapes",te:"గిరిజన ప్రాంతాలు (ITDA), రామప్ప యునెస్కో & పర్యాటకం"},
+ f:[{en:"<b>Telangana Tribal Belt (9.08% ST / 31.78L):</b> Major groups: <b>Lambada (Banjara), Koya, Gond, Konda Reddy, Chenchu</b> (PVTG in Nallamala). <b>Fifth-Schedule ITDAs:</b> <b>Utnoor (Adilabad)</b>, <b>Eturnagaram (Mulugu)</b>, <b>Bhadrachalam (Bhadradri Kothagudem)</b>, Mannanur (Amrabad/Chenchu).",te:"<b>తెలంగాణ గిరిజనులు (9.08% ST):</b> లంబాడా, కోయ, గోండు, కొండారెడ్డి, చెంచు (PVTG); ITDAలు: ఉట్నూర్, ఏటూరునాగారం, భద్రాచలం."},
+    {en:"<b>Andhra Pradesh Tribal Agency:</b> Concentrated in <b>Alluri Sitharama Raju (Paderu–Araku) &amp; Parvathipuram Manyam</b> (Konda Dora, Bagata, Savara, Jatapu) + Nallamala Chenchus.",te:"<b>ఏపీ ఏజెన్సీ గిరిజన ప్రాంతం:</b> అల్లూరి సీతారామరాజు (పాడేరు–అరకు) &amp; పార్వతీపురం మన్యం (కొండదొర, సవర, చెంచు)."},
+    {en:"<b>Heritage & Tourism Icons (Item 19):</b> <b>Ramappa (Rudreswara) Temple (Mulugu, TS)</b> — Kakatiya UNESCO World Heritage Site (2021, floating bricks &amp; sandbox foundation); <b>Sammakka–Saralamma Jatara (Medaram, Mulugu)</b> = Asia's largest tribal festival; Golconda–Charminar; AP: Tirupati, Araku–Borra Caves (karst limestone), Lepakshi, Undavalli Caves, Gandikota Gorge ('Grand Canyon of India' on Penna).",te:"<b>పర్యాటక &amp; వారసత్వం:</b> <b>రామప్ప ఆలయం (ములుగు — 2021 యునెస్కో)</b>, మేడారం సమ్మక్క–సారలమ్మ జాతర; ఏపీ: తిరుపతి, అరకు–బొర్రా కార్స్ట్ గుహలు, గండికోట (పెన్న లోయ), లేపాక్షి."}],
+ tip:{en:"Borra Caves (Ananthagiri, AP) = limestone karst topography on Gosthani River; Gandikota (Kadapa) = Penna River gorge.",te:"బొర్రా గుహలు గోస్తనీ నదిపై ఉన్న సున్నపురాయి కార్స్ట్ గుహలు; గండికోట పెన్న నదిపై ఉంది."},
+ mn:{code:"Ut–Et–Bha · Ramappa '21",te:"ఉట్నూర్–ఏటూరు–భద్రాచలం · రామప్ప '21",en:"TS ITDAs = Utnoor, Eturnagaram, Bhadrachalam; Mulugu holds both Ramappa UNESCO & Medaram Jatara."}},
+
+{id:"t15",sec:"conflicts",n:"15",c:"--c-4",cat:"Env & Disasters",
+ t:{en:"Environmental Issues & Disaster-Prone Districts (Items 20–21)",te:"పర్యావరణ సమస్యలు & విపత్తు ప్రభావిత జిల్లాలు"},
+ f:[{en:"<b>Environmental Stressors (Item 20):</b> <b>Kolleru Lake</b> agricultural/aquaculture encroachment &amp; siltation; <b>Hussain Sagar &amp; Musi River</b> industrial/sewage eutrophication; <b>Singareni &amp; Kadapa mining</b> overburden dust &amp; groundwater contamination; Anantapur dryland desertification.",te:"<b>పర్యావరణ సమస్యలు:</b> కొల్లేరు ఆక్రమణలు, హుస్సేన్ సాగర్–మూసీ కాలుష్యం, సింగరేణి బొగ్గు మైనింగ్ ప్రభావాలు &amp; అనంతపురం ఎడారీకరణ."},
+    {en:"<b>AP Cyclones & Storm Surges (Item 21):</b> All coastal districts from <b>Srikakulam, Kakinada, Konaseema, Krishna to Nellore–Tirupati</b> face high May &amp; Oct–Nov Bay cyclones (Hudhud, Michaung) + delta flooding.",te:"<b>కోస్తా ఏపీ తుఫానులు:</b> శ్రీకాకుళం నుండి నెల్లూరు–తిరుపతి వరకు అన్ని తీర జిల్లాలు మే &amp; అక్టో–నవంబర్ తుఫానులు, వరదల బారిన పడతాయి."},
+    {en:"<b>Inland Floods & Drought Prone Areas:</b> <b>Godavari submergence/floods</b> in Bhadrachalam–Kunavaram–Polavaram; <b>Drought districts</b> in Anantapur, Kurnool, Kadapa (AP) &amp; Mahabubnagar, Nalgonda, Narayanpet (TS); <b>Hyderabad urban flash flooding</b> along Musi nalas.",te:"<b>వరదలు &amp; కరువు:</b> భద్రాచలం–కునవరం–పోలవరం గోదావరి వరదలు; అనంతపురం–మహబూబ్‌నగర్ కరువు బెల్ట్; హైదరాబాద్ పట్టణ వరదలు."}],
+ tip:{en:"Andhra Pradesh combines BOTH coastal cyclone hazard (East) AND severe Rayalaseema rain-shadow drought (West) in one state!",te:"ఆంధ్రప్రదేశ్‌లో తూర్పున తీవ్ర తుఫాను ప్రమాదం, పశ్చిమాన రాయలసీమ కరువు రెండూ ఒకే రాష్ట్రంలో ఉన్నాయి."},
+ mn:{code:"Coast = Cyclone · Rayala = Drought",te:"కోస్తా = తుఫాను · రాయలసీమ = కరువు",en:"Coastal AP districts = Bay cyclones; Rayalaseema + S. Telangana = DPAP drought zones; Bhadrachalam = river floods."}},
+
+{id:"t16",sec:"conflicts",n:"16",c:"--c-3",cat:"22-Pt PSC Model",
+ t:{en:"Universal 22-Point State PSC Study Architecture (Part 8)",te:"సంపూర్ణ 22-అంశాల రాష్ట్ర PSC పరీక్షా చట్రం"},
+ f:[{en:"<b>Block 1 — Space & Nature (Points 1–10):</b> (1) Location/Extent → (2) Districts/Boundaries → (3) Physiography → (4) Hills/Plateaus → (5) Rivers/Basins → (6) Lakes/Wetlands → (7) Climate → (8) Soils → (9) Forests → (10) Parks/Sanctuaries.",te:"<b>బ్లాక్ 1 (అంశాలు 1–10):</b> స్థానం–విస్తీర్ణం, జిల్లాలు–సరిహద్దులు, భూస్వరూపం, కొండలు, నదులు, సరస్సులు, శీతోష్ణస్థితి, నేలలు, అడవులు, పార్కులు."},
+    {en:"<b>Block 2 — Resources & Connectivity (Points 11–15):</b> (11) Minerals/Mining → (12) Agriculture/Crops → (13) Irrigation/Dams → (14) Industrial Centres/Corridors → (15) Transport &amp; Connectivity.",te:"<b>బ్లాక్ 2 (అంశాలు 11–15):</b> ఖనిజాలు–గనులు, వ్యవసాయం–పంటలు, సాగునీరు–డ్యాములు, పారిశ్రామిక కేంద్రాలు &amp; రవాణా."},
+    {en:"<b>Block 3 — People, Heritage & Resilience (Points 16–22):</b> (16) Population/Density → (17) Rural/Urban → (18) Tribal Regions/Culture → (19) Tourism/Key Places → (20) Env Issues → (21) Disaster Districts → (22) Major Development Projects.",te:"<b>బ్లాక్ 3 (అంశాలు 16–22):</b> జనాభా–సాంద్రత, గ్రామీణ–పట్టణ ఆవాసాలు, గిరిజన ప్రాంతాలు, పర్యాటకం, పర్యావరణం, విపత్తు జిల్లాలు &amp; అభివృద్ధి ప్రాజెక్టులు."}],
+ tip:{en:"Whether sitting TSPSC Group 1/2, APPSC Group 1/2, or any State PCS, running through Points 1→22 guarantees zero syllabus blind spots.",te:"TSPSC, APPSC లేదా ఏ రాష్ట్ర PSC పరీక్షకైనా 1→22 వరుసను అనుసరిస్తే ఒక్క అంశం కూడా వదలదు."},
+ mn:{code:"10 Nature · 5 Econ · 7 People",te:"10 ప్రకృతి · 5 ఆర్థికం · 7 ప్రజలు",en:"22-Point PSC Formula = 10 Natural Physical + 5 Economic/Infra + 7 Human/Hazard/Project pillars."}}
+];
+
+const KEYS={
+ t1:{en:"TS 33 dist / 112,077 km² vs AP 26 dist / 162,975 km² / ~974 km coast",te:"TS 33 జిల్లాలు vs AP 26 జిల్లాలు / ~974 కి.మీ తీరం"},
+ t2:{en:"TS Granite Peneplain & Ananthagiri vs AP Jindhagada (1,690m) & Coastal Plains",te:"TS గ్రానైట్ పీఠభూమి vs AP జిందగడ (1,690 మీ)"},
+ t3:{en:"Godavari (TS ~19.87%, AP ~3.53%); Krishna (undivided 29.4%); Penna, Vamsadhara",te:"గోదావరి, కృష్ణా, పెన్న, వంశధార & నాగావళి"},
+ t4:{en:"Kolleru (freshwater), Pulicat (brackish), Kuntala (45m TS) & Talakona (~82m AP)",te:"కొల్లేరు (మంచి), పులికాట్ (ఉప్పు), కుంతల & తలకోన"},
+ t5:{en:"TS ~80% SW monsoon vs Coastal AP bimodal cyclones & Rayalaseema rain-shadow",te:"TS నైరుతి రుతుపవనాలు vs కోస్తా తుఫానులు–రాయలసీమ కరువు"},
+ t6:{en:"Chalka/Regur/Alluvium; NSTR (largest TR), Coringa (#2 mangrove), Kawal & Amrabad",te:"చల్కా/నల్లరేగడి/ఒండ్రు; NSTR, కోరింగా, కవాల్ & అమ్రాబాద్"},
+ t7:{en:"Singareni coal (TS); Tummalapalle Uranium, Mangampeta Barytes & KG-D6 Gas (AP)",te:"సింగరేణి బొగ్గు; తుమ్మలపల్లె యురేనియం & మంగంపేట బెరైటీస్"},
+ t8:{en:"KG/Nizamabad Paddy, Guntur Chilli, Warangal Cotton, Anantapur Groundnut, Araku Coffee",te:"KG/నిజామాబాద్ వరి, గుంటూరు మిర్చి, వరంగల్ పత్తి, అనంత వేరుశనగ"},
+ t9:{en:"GWDT 1969/80 (80 TMC Polavaram→Krishna); KWDT-I 811 TMC; KLIP, SRSP & Polavaram",te:"GWDT 1969/80 (80 TMC), KWDT-I (811 TMC), కాళేశ్వరం & పోలవరం"},
+ t10:{en:"Mission Kakatiya (tanks), Mission Bhagiratha (water grid), Polavaram & Handri-Neeva",te:"మిషన్ కాకతీయ, మిషన్ భగీరథ, పోలవరం & హంద్రీ–నీవా"},
+ t11:{en:"HITEC/Genome Valley/Zaheerabad NIMZ vs Vizag Steel (RINL), VCIC, CBIC & Orvakal",te:"హైటెక్/జీనోమ్ వ్యాలీ/జహీరాబాద్ NIMZ vs విశాఖ స్టీల్, VCIC"},
+ t12:{en:"Vizag Major Port + Gangavaram/Krishnapatnam; SCR & SCoR (#18); NH 44, 16 & 65",te:"విశాఖ మేజర్ పోర్ట్, SCR & SCoR (18వ జోన్), NH 44/16/65"},
+ t13:{en:"TS 3.50 Cr / 312 / 988 / 66.54%; AP 4.96 Cr / 308 / 997 / 67.35% (Census 2011)",te:"TS 3.50కో (312/988/66.54%); AP 4.96కో (308/997/67.35%)"},
+ t14:{en:"TS ST 9.08% (ITDA Utnoor/Eturnagaram/Bhadrachalam); Ramappa UNESCO & Medaram",te:"TS ST 9.08%, రామప్ప యునెస్కో (2021) & మేడారం జాతర"},
+ t15:{en:"Kolleru/Musi pollution; Bay cyclones (AP Coast); Bhadrachalam floods & Rayalaseema drought",te:"కొల్లేరు–మూసీ కాలుష్యం; తుఫానులు, భద్రాచలం వరదలు & కరువు"},
+ t16:{en:"10 Physical–Eco + 5 Resource–Infra + 7 Demographic–Hazard–Project PSC Checklist",te:"10 భౌతిక–పర్యావరణ + 5 ఆర్థిక + 7 ప్రజలు–విపత్తుల PSC చట్రం"}
+};
+
+/* ═════════ 4-TIER ARCHITECTURE EXPLORER ═════════ */
+const TIER_DATA={
+ TELANGANA:{c:"--indigo",tag:"Module 1 · Landlocked Deccan Peneplain (33 Districts)",t:{en:"Telangana State Profile",te:"తెలంగాణ రాష్ట్ర విశేషాలు"},
+  b:{en:"<b>Area & Admin:</b> 112,077 sq km · 33 districts · Capital Hyderabad. <b>Physiography:</b> Granite-gneiss peneplain + Sahyadri/Nirmal/Ananthagiri hills. <b>Rivers:</b> Godavari (~19.87% basin, 560 km, KLIP, SRSP, Nizam Sagar on Manjira) &amp; Krishna (Nagarjuna Sagar, Jurala). <b>Resources &amp; People:</b> Singareni Coal, Kawal &amp; Amrabad TRs, Census 3.50 Cr (312/km², 988 ratio, 66.54% lit, 9.08% ST), Ramappa UNESCO '21.",
+     te:"<b>విస్తీర్ణం:</b> 1,12,077 చ.కి.మీ · 33 జిల్లాలు · హైదరాబాద్. <b>నదులు:</b> గోదావరి (~19.87%, కాళేశ్వరం, SRSP, నిజాంసాగర్) &amp; కృష్ణా (జూరాల, నాగార్జునసాగర్). <b>వనరులు:</b> సింగరేణి బొగ్గు, కవాల్ &amp; అమ్రాబాద్ పులుల అభయారణ్యాలు, జనాభా 3.50 కోట్లు (312 / 988 / 66.54%), రామప్ప యునెస్కో."}},
+ ANDHRA:{c:"--teal",tag:"Module 2 · Coastal–Eastern Ghats–Rayalaseema Arc (26 Districts)",t:{en:"Andhra Pradesh State Profile",te:"ఆంధ్రప్రదేశ్ రాష్ట్ర విశేషాలు"},
+  b:{en:"<b>Area & Coast:</b> 162,975 sq km · 26 districts (Apr 4, 2022) · ~974 km coast (#2 in India) · Capital Amaravati. <b>Relief:</b> Coastal Plains + Eastern Ghats (<b>Jindhagada 1,690 m</b>) + Rayalaseema rain-shadow. <b>Water &amp; Ecology:</b> Polavaram, Pattiseema, Prakasam Barrage, Somasila (Penna); Kolleru (Ramsar) &amp; Pulicat; Coringa (#2 mangrove), Seshachalam BR (Red Sanders), NSTR (largest TR). <b>Resources:</b> Tummalapalle U, Mangampeta barytes, KG-D6 gas, VCIC &amp; Vizag Steel.",
+     te:"<b>విస్తీర్ణం &amp; తీరం:</b> 1,62,975 చ.కి.మీ · 26 జిల్లాలు · ~974 కి.మీ తీరం (దేశంలో 2వది) · అమరావతి. <b>పర్వతాలు:</b> తూర్పు కనుమలు (జిందగడ 1,690 మీ), రాయలసీమ. <b>నీరు &amp; వన్యప్రాణి:</b> పోలవరం, ప్రకాశం, సోమశిల; కొల్లేరు &amp; పులికాట్; కోరింగా (#2 మడ), శేషాచలం, NSTR (అతిపెద్ద టైగర్ రిజర్వ్). <b>ఖనిజాలు:</b> తుమ్మలపల్లె U, మంగంపేట బెరైటీస్, KG-D6."}},
+ BASIN_AWARDS:{c:"--gold",tag:"Module 3 · Shared Hydrology & Water Tribunals",t:{en:"Godavari–Krishna Tribunals & Inter-State Ties",te:"గోదావరి–కృష్ణా నదీ ట్రిబ్యునళ్లు & విభజన"},
+  b:{en:"<b>GWDT (Bachawat, 1969/1980):</b> Ratified interstate sub-basin pacts &amp; approved <b>80 TMC Polavaram→Krishna</b> diversion. <b>KWDT-I (1969/1976):</b> Allocated <b>811 TMC</b> to undivided AP (29.4% of Krishna catchment). <b>AP Reorg Act 2014 (Sec 89):</b> Extended KWDT-II (Brijesh Kumar) &amp; established <b>GRMB (Hyderabad) &amp; KRMB (Vijayawada)</b> to regulate shared projects like Srisailam &amp; Nagarjuna Sagar.",
+     te:"<b>GWDT (1969/1980):</b> పోలవరం నుండి కృష్ణాకు 80 TMC మళ్లింపు సహా బచావత్ అవార్డు ఆమోదించింది. <b>KWDT-I:</b> ఉమ్మడి ఏపీకి 811 TMC కేటాయించింది. <b>2014 చట్టం సెక్షన్ 89:</b> KWDT-II పొడిగింపుతో పాటు ఉమ్మడి ప్రాజెక్టుల నిర్వహణకు <b>GRMB &amp; KRMB</b> బోర్డులు ఏర్పడ్డాయి."}},
+ PSC_22_MATRIX:{c:"--brick",tag:"Module 4 · Universal State PSC 22-Point Syllabus Model",t:{en:"22-Point State Geography Framework",te:"22-అంశాల రాష్ట్ర PSC పరీక్షా సూచిక"},
+  b:{en:"Standardized blueprint across all Indian State PCS exams: <b>1–6</b> Location, Districts, Physiography, Hills/Plateaus, Rivers &amp; Lakes; <b>7–10</b> Climate, Soils, Forests &amp; Protected Areas; <b>11–15</b> Minerals, Crops, Irrigation, Corridors &amp; Transport; <b>16–22</b> Census/Density, Rural–Urban, Tribes, Heritage/Tourism, Env Issues, Disaster Districts &amp; Flagship Projects.",
+     te:"ఏ రాష్ట్ర PSC పరీక్షకైనా ప్రామాణిక 22-అంశాల నిర్మాణం: <b>1–6</b> స్థానం–జిల్లాలు–నదులు–సరస్సులు; <b>7–10</b> శీతోష్ణస్థితి–నేలలు–అడవులు–పార్కులు; <b>11–15</b> ఖనిజాలు–పంటలు–సాగునీరు–రవాణా; <b>16–22</b> జనాభా–గిరిజనులు–పర్యాటకం–పర్యావరణం–విపత్తులు–మెగా ప్రాజెక్టులు."}}
+};
+
+function drawMapSvg(){
+ const svg=$("#mapSvg"),surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const layers=[
+  {k:"TELANGANA",y:38,h:78,c:cssv("--indigo"),t:"TELANGANA · తెలంగాణ (33 Dist · 112,077 km²)",d:"Deccan Peneplain · Godavari (KLIP/SRSP) · Singareni Coal · Kawal/Amrabad · 3.50Cr"},
+  {k:"ANDHRA",y:128,h:78,c:cssv("--teal"),t:"ANDHRA PRADESH · ఆంధ్రప్రదేశ్ (26 Dist · ~974 km)",d:"Jindhagada (1,690m) · Polavaram · Kolleru/Pulicat · Tummalapalle U · Coringa · 4.96Cr"},
+  {k:"BASIN_AWARDS",y:218,h:78,c:cssv("--gold"),t:"BASIN TRIBUNALS · గోదావరి & కృష్ణా ట్రిబ్యునళ్లు",d:"GWDT 1969/80 (80 TMC Pol→Kr) · KWDT-I 811 TMC · Sec 89 KWDT-II · GRMB & KRMB"},
+  {k:"PSC_22_MATRIX",y:308,h:78,c:cssv("--brick"),t:"22-POINT STATE PSC · 22-అంశాల రాష్ట్ర PSC ఫ్రేమ్‌వర్క్",d:"1–10 Physio/Eco · 11–15 Econ/Infra · 16–22 Census, Tribes & Hazards"}
+ ];
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style><rect width="680" height="420" rx="16" fill="${surf}"/><text x="340" y="25" text-anchor="middle" font-size="11.5" font-weight="900" fill="${soft}" letter-spacing="1.2">CLICK ANY MODULE LAYER · అంశాన్ని ఎంచుకోండి</text>`+
+  layers.map(l=>{const act=curTier===l.k;return`<g class="izone" data-tier="${l.k}" tabindex="0" role="button" aria-label="${l.t}">
+   <rect x="28" y="${l.y}" width="624" height="${l.h}" rx="14" fill="${act?l.c:surf}" fill-opacity="${act?".14":"1"}" stroke="${act?l.c:line}" stroke-width="${act?"3":"1.5"}"/>
+   <rect x="28" y="${l.y}" width="10" height="${l.h}" rx="5" fill="${l.c}"/>
+   <text x="52" y="${l.y+30}" font-size="14" font-weight="900" fill="${act?l.c:ink}">${l.t}</text>
+   <text x="52" y="${l.y+54}" font-size="11.2" font-weight="700" fill="${soft}">${l.d}</text></g>`}).join("")+
+  `<text x="340" y="407" text-anchor="middle" font-size="10.2" font-weight="800" fill="${ink}">TELANGANA + ANDHRA PRADESH INTEGRATED WITH UNIVERSAL 22-POINT PSC STRUCTURE</text>`;
+ svg.querySelectorAll(".izone").forEach(z=>{
+  const pick=()=>selTier(z.dataset.tier);
+  z.addEventListener("click",pick);z.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick()}});
+ });
+}
+function selTier(k){
+ curTier=k;const d=TIER_DATA[k],el=$("#mapInfo");el.style.setProperty("--ec",cssv(d.c));
+ el.innerHTML=`<span class="ev-tag">${d.tag}</span><h3>${bi(d.t)}</h3><p>${bi(d.b)}</p>`;
+ drawMapSvg();
+}
+
+/* ═════════ BAR CHART (VERIFIED % INDICATORS) ═════════ */
+const BARS=[
+ {t:{en:"Andhra Pradesh Literacy (2011)",te:"ఆంధ్రప్రదేశ్ అక్షరాస్యత (2011)"},v:67.35,max:100,u:"%",c:"--c-3",r:"4.96 Cr pop · Sex ratio 997"},
+ {t:{en:"Telangana Literacy (2011)",te:"తెలంగాణ అక్షరాస్యత (2011)"},v:66.54,max:100,u:"%",c:"--c-1",r:"3.50 Cr pop · Sex ratio 988"},
+ {t:{en:"Undivided AP+TS Krishna Share",te:"కృష్ణా బేసిన్‌లో ఉమ్మడి వాటా"},v:29.40,max:100,u:"%",c:"--c-2",r:"Of 257,000 km² (Kar 43.8%, MH 26.8%)"},
+ {t:{en:"Telangana Godavari Basin Share",te:"గోదావరి బేసిన్‌లో తెలంగాణ వాటా"},v:19.87,max:100,u:"%",c:"--c-6",r:"Of 312,812 km² (AP ~3.53%)"},
+ {t:{en:"Telangana ST Population Share",te:"తెలంగాణ ST జనాభా శాతం (2011)"},v:9.08,max:100,u:"%",c:"--c-4",r:"31.78 Lakhs · Lambada/Koya/Gond"}
+];
+function renderLocChart(){
+ $("#locChart").innerHTML=BARS.map((b,i)=>{const w=(b.v/b.max*100).toFixed(1),inside=b.v>=42;return`<div class="cbar"><div class="cl">${bi(b.t)}</div><div class="ctrack"><div class="cfill" data-w="${w}%" style="--cc:var(${b.c});--cd:${(i*.08).toFixed(2)}s">${inside?`<span>${b.r}</span>`:""}</div>${inside?"":`<span class="crole-out">${b.r}</span>`}</div><div class="cn" style="--cc:var(${b.c})">${b.v}${b.u}</div></div>`}).join("");
+}
+function playCharts(){$$(".cfill").forEach(f=>f.style.width=f.dataset.w)}
+
+/* ═════════ TOPIC CARDS + EXPLORER RAIL + TABLES + FLOW + CONTRASTS ═════════ */
+function renderTopics(){
+ const card=t=>`<article class="tc rv" id="${t.id}" data-cat="${esc(t.cat)}" style="--acc:var(${t.c})">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div><div class="tacts"><button class="tstar" data-m="${t.id}" aria-pressed="${marks.has(t.id)}" aria-label="Bookmark">★</button><button class="tchk" data-d="${t.id}" aria-pressed="${done.has(t.id)}" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${t.f.map(x=>`<li>${bi(x)}</li>`).join("")}</ul>
+  <div class="tip"><b>🎯 Exam Bullseye · పరీక్షా లక్ష్యం</b>${bi(t.tip)}</div>
+  <div class="mn"><b>💡 Shortcut · జ్ఞాపక సూత్రం</b><span class="code">${t.mn.code}</span> — ${bi(t.mn)}</div></article>`;
+ ["pillars","sector","conflicts"].forEach(s=>{
+  const el=$(s==="pillars"?"#gridPillars":s==="sector"?"#gridSector":"#gridConflicts");
+  el.innerHTML=TOPICS.filter(t=>t.sec===s).map(card).join("");
+ });
+ $("#gridConflicts").insertAdjacentHTML("beforeend",`<div class="empty" id="emptyMsg">No cards match your filter/search. <button class="lbtn" id="clearEmpty">Reset filter</button></div>`);
+ $$("[data-m]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.m;marks.has(id)?marks.delete(id):marks.add(id);store.set("marks",[...marks]);syncCards();applyFilter();dash();toast(marks.has(id)?"★ Bookmarked · బుక్‌మార్క్":"☆ Removed")}));
+ $$("[data-d]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.d;done.has(id)?done.delete(id):done.add(id);store.set("done",[...done]);syncCards();applyFilter();dash();if(done.has(id)){toast("✓ Revised! · పునశ్చరణ!");chime()}}));
+ $("#clearEmpty").addEventListener("click",()=>{filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()});
+ syncCards();
+}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.id;c.classList.toggle("done",done.has(id));c.querySelector("[data-m]").setAttribute("aria-pressed",marks.has(id));c.querySelector("[data-d]").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let vis=0;
+ $$(".tc").forEach(c=>{const id=c.id,okF=filter==="all"?true:filter==="marked"?marks.has(id):filter==="done"?done.has(id):!done.has(id);
+  const okS=!term||c.textContent.toLowerCase().includes(term);const show=okF&&okS;c.style.display=show?"":"none";if(show)vis++});
+ $("#emptyMsg").classList.toggle("show",vis===0);
+ $("#tCount").textContent=`Showing ${vis} / ${TOPICS.length} · (${done.size} revised)`;
+ ["Main","Mob"].forEach(w=>{const sb=$("#sb"+w),nm=$("#n"+w);if(sb){sb.classList.toggle("has",!!term);if(nm)nm.textContent=term?`${vis} hit${vis===1?"":"s"}`:""}});
+}
+
+const RAIL=[
+ {i:"🗺️",c:"--c-1",t:{en:"1–4. Extent & Relief",te:"1–4. విస్తీర్ణం & పర్వతాలు"},sub:"33 TS · 26 AP Dist",
+  k1:{en:"Telangana vs AP Footprints",te:"తెలంగాణ & ఏపీ విస్తీర్ణం"},v1:{en:"TS: 112,077 sq km, 33 districts, Hyderabad. AP: 162,975 sq km, 26 districts (Apr 4, 2022), ~974 km coast, Amaravati.",te:"TS: 1,12,077 చ.కి.మీ (33 జి.). ఏపీ: 1,62,975 చ.కి.మీ (26 జి., ~974 కి.మీ తీరం)."},
+  k2:{en:"Plateaus & Peaks",te:"పీఠభూమి & శిఖరాలు"},v2:{en:"TS granite peneplain, Sahyadri/Ananthagiri hills; AP Coastal Plains, Eastern Ghats (Jindhagada 1,690 m) & Rayalaseema.",te:"TS అనంతగిరి–సహ్యాద్రి; ఏపీ తూర్పు కనుమలు (జిందగడ 1,690 మీ) & కోస్తా–రాయలసీమ."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Arma Konda (1,680 m) sits near Jindhagada (1,690 m) in Araku Valley; Ananthagiri births the Musi.",te:"జిందగడ 1,690 మీ (అరకు) అత్యున్నత శిఖరం; అనంతగిరిలో మూసీ పుడుతుంది."}},
+ {i:"🌊",c:"--c-3",t:{en:"5–6. Rivers & Lakes",te:"5–6. నదులు & సరస్సులు"},sub:"Godavari · Krishna · Kolleru",
+  k1:{en:"Basin Geography",te:"నదీ పరీవాహకం"},v1:{en:"Godavari (TS ~19.87% / 560 km, AP ~3.53%); Krishna (undivided 29.4%); Penna, Vamsadhara & Nagavali in AP.",te:"గోదావరి (TS 19.87%, AP 3.53%); కృష్ణా (29.4%); పెన్న, వంశధార, నాగావళి."},
+  k2:{en:"Lakes & Waterfalls",te:"సరస్సులు & జలపాతాలు"},v2:{en:"Kolleru (freshwater Ramsar, KG deltas) vs Pulicat (brackish, Sriharikota); Kuntala (45m, TS) vs Talakona (~82m, AP).",te:"కొల్లేరు (మంచి) vs పులికాట్ (ఉప్పు); కుంతల (45 మీ) vs తలకోన (82 మీ)."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Manjira, Pranahita, Indravati, Sabari join Godavari W→E; Ethipothala falls on Chandravanka near Nagarjuna Sagar.",te:"మంజీర–ప్రాణహిత–ఇంద్రావతి–శబరి పడమర నుండి తూర్పు క్రమం."}},
+ {i:"🌦️",c:"--c-5",t:{en:"7–10. Climate & Parks",te:"7–10. శీతోష్ణస్థితి & అడవులు"},sub:"NSTR · Coringa · Kawal",
+  k1:{en:"Monsoon & Soils",te:"వర్షాలు & నేలలు"},v1:{en:"TS ~80% SW monsoon rain; Coastal AP oct–dec NE cyclones; Rayalaseema rain-shadow; Chalka, Black Regur & Delta Alluvium.",te:"TSలో 80% నైరుతి వర్షం; కోస్తాలో ఈశాన్య తుఫానులు; చల్కా–నల్లరేగడి–ఒండ్రు నేలలు."},
+  k2:{en:"Tiger & Mangroves",te:"పులులు & మడ అడవులు"},v2:{en:"NSTR (largest TR in India), Kawal & Amrabad (TS); Coringa (#2 mangrove); Seshachalam Biosphere (Red Sanders).",te:"NSTR (దేశంలో అతిపెద్దది), కవాల్–అమ్రాబాద్; కోరింగా (#2 మడ); శేషాచలం."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Hyderabad boasts 3 urban National Parks inside/near the metro: KBR, Mahavir Harina Vanasthali & Mrugavani.",te:"హైదరాబాద్‌లో 3 జాతీయ పార్కులు: KBR, మహావీర్ హరిణ & మృగవని."}},
+ {i:"⛏️",c:"--c-7",t:{en:"11–12. Minerals & Crops",te:"11–12. ఖనిజాలు & పంటలు"},sub:"SCCL · Uranium · GI",
+  k1:{en:"Strategic Mining",te:"ప్రధాన గనులు"},v1:{en:"Singareni Collieries (SCCL) Godavari Valley coal; Tummalapalle (YSR Kadapa Uranium); Mangampeta (Barytes); KG-D6 Offshore Gas.",te:"సింగరేణి బొగ్గు; తుమ్మలపల్లె యురేనియం; మంగంపేట బెరైటీస్; KG-D6 గ్యాస్."},
+  k2:{en:"Crop & GI Belts",te:"పంట & GI ప్రాంతాలు"},v2:{en:"KG delta & Nizamabad paddy; Guntur Chilli, Warangal Cotton, Anantapur Groundnut, Nizamabad Turmeric, Araku Coffee.",te:"KG డెల్టా వరి; గుంటూరు మిర్చి, వరంగల్ పత్తి, అనంత వేరుశనగ, నిజామాబాద్ పసుపు."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Nalgonda–Suryapet & Kurnool–Palnadu form South India's premier limestone–cement manufacturing belt.",te:"నల్గొండ–సూర్యాపేట & కర్నూలు–పల్నాడు సిమెంట్ సున్నపురాయి కేంద్రాలు."}},
+ {i:"🚧",c:"--c-2",t:{en:"13 & 22. Dams & Schemes",te:"13 & 22. డ్యాములు & పథకాలు"},sub:"GWDT · KWDT · KLIP",
+  k1:{en:"Tribunal Awards",te:"ట్రిబ్యునల్ తీర్పులు"},v1:{en:"GWDT 1969/1980 (Bachawat: 80 TMC Polavaram→Krishna); KWDT-I 811 TMC; Sec 89 AP Reorg Act 2014 + GRMB & KRMB.",te:"GWDT (80 TMC మళ్లింపు); KWDT-I (811 TMC); 2014 చట్టం సెక్షన్ 89, GRMB–KRMB."},
+  k2:{en:"Mega Engineering",te:"భారీ ప్రాజెక్టులు"},v2:{en:"Kaleshwaram Lift (KLIP), SRSP, Nizam Sagar, Polavaram National Project, Pattiseema Lift, Somasila (Penna).",te:"కాళేశ్వరం (KLIP), SRSP, నిజాంసాగర్, పోలవరం, పట్టిసీమ, సోమశిల."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Mission Kakatiya restored minor tank chains; Mission Bhagiratha built Telangana's state-wide piped drinking grid.",te:"చెరువులకు మిషన్ కాకతీయ; తాగునీటి గ్రిడ్‌కు మిషన్ భగీరథ."}},
+ {i:"🏭",c:"--c-4",t:{en:"14–15. Industry & Transit",te:"14–15. పరిశ్రమలు & రవాణా"},sub:"VCIC · Ports · Zones",
+  k1:{en:"Clusters & Corridors",te:"కారిడార్లు & క్లస్టర్లు"},v1:{en:"Hyderabad HITEC/Genome Valley & Zaheerabad NIMZ; AP VCIC (Vizag–Chennai), CBIC (Krishnapatnam/Sri City), Orvakal & Kopparthy.",te:"హైటెక్/జీనోమ్ వ్యాలీ, జహీరాబాద్ NIMZ; VCIC, CBIC, ఓర్వకల్లు & కొప్పర్తి."},
+  k2:{en:"Ports & Steel",te:"ఓడరేవులు & ఉక్కు"},v2:{en:"Visakhapatnam Major Port + RINL Shore Steel + Gangavaram, Kakinada, Krishnapatnam; South Coast Railway (SCoR Vizag #18).",te:"విశాఖ మేజర్ పోర్ట్ + RINL ఉక్కు, కాకినాడ, కృష్ణపట్నం; SCoR రైల్వే జోన్."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"NH 44 traverses TS–Rayalaseema N–S; NH 16 tracks Coastal AP; NH 65 links Pune–Hyderabad–Machilipatnam.",te:"NH 44 తెలంగాణ–రాయలసీమ; NH 16 కోస్తా తీరం; NH 65 హైదరాబాద్–మచిలీపట్నం."}},
+ {i:"👥",c:"--c-6",t:{en:"16–19. Census & Tribes",te:"16–19. జనాభా & గిరిజనులు"},sub:"3.50Cr vs 4.96Cr · UNESCO",
+  k1:{en:"2011 Census Pairs",te:"2011 జనాభా జతలు"},v1:{en:"TS: 3.50 Cr (density 312, sex ratio 988, lit 66.54%, ST 9.08%). AP: 4.958 Cr (density 308, sex ratio 997, lit ~67.35%).",te:"TS: 3.50 కోట్లు (312/988/66.54%). ఏపీ: 4.958 కోట్లు (308/997/67.35%)."},
+  k2:{en:"ITDA & Festivals",te:"గిరిజన ITDA & జాతర"},v2:{en:"TS ITDAs Utnoor, Eturnagaram, Bhadrachalam; AP Paderu/ASR & Manyam; Sammakka Saralamma Medaram Jatara.",te:"ఉట్నూర్–ఏటూరునాగారం–భద్రాచలం–పాడేరు ITDAలు; మేడారం జాతర."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Ramappa Temple (Mulugu, Kakatiya floating bricks) won UNESCO 2021 tag; Gandikota gorge sits on the Penna River.",te:"రామప్ప ఆలయం (2021 యునెస్కో); గండికోట పెన్న నదిపై ఉంది."}},
+ {i:"🌪️",c:"--c-8",t:{en:"20–21. Env & Disasters",te:"20–21. పర్యావరణం & విపత్తులు"},sub:"Cyclone · Flood · Drought",
+  k1:{en:"Pollution Hotspots",te:"కాలుష్య సమస్యలు"},v1:{en:"Kolleru agricultural/aquaculture encroachment; Hussain Sagar & Musi nutrient overload; coal mining dust in Godavari belt.",te:"కొల్లేరు ఆక్రమణలు, హుస్సేన్ సాగర్–మూసీ యూట్రోఫికేషన్ & మైనింగ్."},
+  k2:{en:"Disaster Profiles",te:"విపత్తు ప్రాంతాలు"},v2:{en:"Coastal AP cyclones (Srikakulam–Nellore); Bhadrachalam–Polavaram Godavari floods; Rayalaseema & S. Telangana droughts.",te:"కోస్తా తుఫానులు; భద్రాచలం–పోలవరం వరదలు; రాయలసీమ–దక్షిణ TS కరువు."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Hyderabad faces chronic urban flash flooding when Musi nalas & Hussain Sagar surplus overflow during cloudbursts.",te:"భారీ వర్షాల్లో హైదరాబాద్ మూసీ నాలాల వద్ద పట్టణ వరదలు వస్తాయి."}}
+];
+function renderExplorers(){
+ $("#rRail").innerHTML=RAIL.map((r,i)=>`<button class="rbtn${i===0?" active":""}" data-ri="${i}" role="tab" aria-selected="${i===0}" style="--rc:var(${r.c})"><span class="ri">${r.i}</span><b>${bi(r.t)}</b><small>${r.sub}</small></button>`).join("");
+ const showR=i=>{const r=RAIL[i];$$(".rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+  $("#rDetail").style.setProperty("--rc",cssv(r.c));
+  $("#rDetail").innerHTML=`<span class="rd-d">${r.sub}</span><h3>${r.i} ${bi(r.t)}</h3><div class="rd-cols"><div class="ec"><h4>${bi(r.k1)}</h4><p>${bi(r.v1)}</p></div><div class="ec"><h4>${bi(r.k2)}</h4><p>${bi(r.v2)}</p></div><div class="ec"><h4>${bi(r.k3)}</h4><p>${bi(r.v3)}</p></div></div>`;};
+ $$(".rbtn").forEach(b=>b.addEventListener("click",()=>showR(+b.dataset.ri)));showR(0);
+
+ const PHYS_ROWS=[
+  [{en:"Reorganization & Districts",te:"జిల్లాల పునర్వ్యవస్థీకరణ"},{en:"33 Districts (expanded from 10); Landlocked",te:"33 జిల్లాలు (10 నుండి); భూపరివేష్టిత రాష్ట్రం"},{en:"26 Districts (4 Apr 2022, from 13); ~974 km coast (#2)",te:"26 జిల్లాలు (2022 ఏప్రి 4న); ~974 కి.మీ తీరం (#2)"},{en:"33 TS vs 26 AP; AP coastline #2 in India",te:"33 TS vs 26 AP; ఏపీ తీరం దేశంలో 2వది"}],
+  [{en:"Area & Capital",te:"విస్తీర్ణం & రాజధాని"},{en:"112,077 sq km · Capital: Hyderabad (Musi River)",te:"1,12,077 చ.కి.మీ · హైదరాబాద్ (మూసీ)"},{en:"162,975 sq km · Capital: Amaravati (Krishna bank)",te:"1,62,975 చ.కి.మీ · అమరావతి (కృష్ణా తీరం)"},{en:"AP ~1.45× Telangana in area",te:"విస్తీర్ణంలో ఏపీ ~1.45 రెట్లు పెద్దది"}],
+  [{en:"Highest Peak / Hills",te:"ఎత్తైన శిఖరం & కొండలు"},{en:"Doli Gutta (Mulugu, ~965 m) · Sahyadri, Ananthagiri, Rakhi hills",te:"డోలి గుట్ట (ములుగు) · సహ్యాద్రి, అనంతగిరి, రాఖీ"},{en:"Jindhagada Peak (1,690 m, Araku) & Arma Konda (1,680 m)",te:"జిందగడ (1,690 మీ, అరకు) & అర్మాకొండ (1,680 మీ)"},{en:"Jindhagada is Eastern Ghats' highest peak",te:"తూర్పు కనుమల్లో ఎత్తైనది జిందగడ"}],
+  [{en:"Census 2011 Numbers",te:"2011 జనాభా గణాంకాలు"},{en:"3.50 Cr (35,003,674) · Density 312 · Sex Ratio 988 · Lit 66.54% · ST 9.08%",te:"3.50 కోట్లు · సాంద్రత 312 · 988 · అక్షరాస్యత 66.54%"},{en:"4.958 Cr (49,577,103) · Density 308 · Sex Ratio 997 · Lit ~67.35%",te:"4.958 కోట్లు · సాంద్రత 308 · 997 · అక్షరాస్యత ~67.35%"},{en:"AP Sex Ratio (997) > TS (988) > India (943)",te:"AP (997) > TS (988) > భారతదేశం (943)"}],
+  [{en:"Industrial & Port Hubs",te:"పారిశ్రామిక & ఓడరేవు కేంద్రాలు"},{en:"HITEC City, Genome Valley, Zaheerabad NIMZ, Singareni, Warangal Textile",te:"హైటెక్, జీనోమ్ వ్యాలీ, జహీరాబాద్ NIMZ, సింగరేణి"},{en:"Vizag Major Port + RINL Steel, VCIC, CBIC (Krishnapatnam), Orvakal–Kopparthy",te:"విశాఖ పోర్ట్–స్టీల్, VCIC, CBIC, ఓర్వకల్–కొప్పర్తి"},{en:"Vizag holds both Major Port & SCoR (#18 Rail HQ)",te:"విశాఖలో మేజర్ పోర్ట్ & SCoR (18వ జోన్) ఉన్నాయి"}]
+ ];
+ $("#physTable tbody").innerHTML=PHYS_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const INFRA_ROWS=[
+  [{en:"Godavari System (TS–AP)",te:"గోదావరి వ్యవస్థ"},{en:"SRSP/Pochampad, Kaleshwaram (KLIP), Polavaram National Project, Dowleswaram",te:"SRSP, కాళేశ్వరం (KLIP), పోలవరం, ధవళేశ్వరం"},{en:"Nizamabad, Jayashankar Bhupalapally (TS) · Eluru/East Godavari (AP)",te:"నిజామాబాద్, భూపాలపల్లి (TS) · ఏలూరు (AP)"},{en:"TS ~19.87% basin (560 km); GWDT 80 TMC diversion",te:"TS ~19.87%; GWDT 80 TMC కృష్ణా మళ్లింపు"}],
+  [{en:"Krishna & Penna Basins",te:"కృష్ణా & పెన్న వ్యవస్థలు"},{en:"Jurala, Srisailam, Nagarjuna Sagar, Prakasam Barrage, Somasila (Penna)",te:"జూరాల, శ్రీశైలం, నాగార్జునసాగర్, ప్రకాశం, సోమశిల"},{en:"Narayanpet, Nagarkurnool, Nalgonda (TS) · Kurnool, Palnadu, Vijayawada, Nellore (AP)",te:"నాగర్‌కర్నూల్, నల్గొండ · కర్నూలు, పల్నాడు, నెల్లూరు"},{en:"KWDT-I: 811 TMC undivided AP; Sec 89 KWDT-II & KRMB",te:"KWDT-I: 811 TMC; సెక్షన్ 89 & KRMB బోర్డు"}],
+  [{en:"Major Lakes & Lagoons",te:"సరస్సులు & లాగూన్లు"},{en:"Kolleru Lake (Freshwater Ramsar) · Pulicat Lake (Brackish Lagoon) · Pakhal & Hussain Sagar",te:"కొల్లేరు (మంచి) · పులికాట్ (ఉప్పు) · పాకాల & హుస్సేన్ సాగర్"},{en:"Eluru/W.Godavari & Tirupati/Sriharikota (AP) · Warangal & Hyderabad (TS)",te:"ఏలూరు, శ్రీహరికోట (AP) · వరంగల్, హైదరాబాద్ (TS)"},{en:"Kolleru lies between KG deltas; Sriharikota fronts Pulicat",te:"కొల్లేరు KG డెల్టాల మధ్య; శ్రీహరికోట పులికాట్ వద్ద"}],
+  [{en:"Highest Waterfalls",te:"ప్రధాన జలపాతాలు"},{en:"Kuntala (45m, Kadem) & Bogatha (TS) · Talakona (~82m/270ft) & Ethipothala (AP)",te:"కుంతల (45 మీ) & బోగత (TS) · తలకోన (82 మీ) & ఎత్తిపోతల (AP)"},{en:"Adilabad & Mulugu (TS) · Seshachalam/Tirupati & Palnadu (AP)",te:"ఆదిలాబాద్, ములుగు (TS) · తిరుపతి, పల్నాడు (AP)"},{en:"Kuntala = highest in TS; Talakona = highest in AP",te:"తెలంగాణలో కుంతల, ఏపీలో తలకోన అత్యధిక ఎత్తు"}],
+  [{en:"Protected Areas & UNESCO",te:"వన్యప్రాణి & యునెస్కో"},{en:"Kawal & Amrabad TRs (TS); NSTR (largest TR), Coringa (#2 Mangrove), Papikonda & Seshachalam (AP); Ramappa UNESCO",te:"కవాల్, అమ్రాబాద్; NSTR, కోరింగా, శేషాచలం; రామప్ప"},{en:"Adilabad, Nagarkurnool, Mulugu (TS) · Kakinada, Tirupati, ASR (AP)",te:"ఆదిలాబాద్, ములుగు · కాకినాడ, తిరుపతి, పాపికొండ"},{en:"Ramappa (1213 CE Kakatiya) inscribed UNESCO 2021",te:"రామప్ప ఆలయానికి 2021లో యునెస్కో గుర్తింపు"}]
+ ];
+ $("#infraTable tbody").innerHTML=INFRA_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const PSC22_ROWS=[
+  ["1–2",{en:"Location, Extent, Districts & Boundaries",te:"స్థానం, విస్తీర్ణం, జిల్లాలు & సరిహద్దులు"},{en:"112,077 km² · 33 Dist · Landlocked (MH, CG, KA, AP)",te:"1,12,077 చ.కి.మీ · 33 జిల్లాలు · భూపరివేష్టిత"},{en:"162,975 km² · 26 Dist · ~974 km Bay Coast",te:"1,62,975 చ.కి.మీ · 26 జిల్లాలు · ~974 కి.మీ తీరం"}],
+  ["3–4",{en:"Physiography, Mountains, Hills & Plateaus",te:"భూస్వరూపం, పర్వతాలు, కొండలు & పీఠభూములు"},{en:"Granite Peneplain · Sahyadri, Ananthagiri, Devarakonda",te:"దక్కన్ గ్రానైట్ పీఠభూమి · అనంతగిరి కొండలు"},{en:"Coastal Plains · Eastern Ghats (Jindhagada 1,690m) · Rayalaseema",te:"కోస్తా మైదానం · జిందగడ (1,690 మీ) · రాయలసీమ"}],
+  ["5–6",{en:"Rivers, Tributaries, Basins, Lakes & Wetlands",te:"నదులు, ఉపనదులు, సరస్సులు & చిత్తడి నేలలు"},{en:"Godavari (Manjira, Pranahita) & Krishna · Kuntala, Pakhal, Hussain Sagar",te:"గోదావరి, కృష్ణా · కుంతల, పాకాల, హుస్సేన్ సాగర్"},{en:"Godavari–Krishna deltas, Penna, Vamsadhara · Kolleru & Pulicat",te:"KG డెల్టాలు, పెన్న, వంశధార · కొల్లేరు, పులికాట్"}],
+  ["7–8",{en:"Climate, Rainfall & Major Soils",te:"శీతోష్ణస్థితి, వర్షపాతం & ప్రధాన నేలలు"},{en:"Semi-arid (~80% SW monsoon) · Red Chalka & Black Regur",te:"నైరుతి రుతుపవనాలు · ఎర్రచల్కా & నల్లరేగడి"},{en:"Coast bimodal NE cyclones vs Rayalaseema rain-shadow · Alluvium",te:"కోస్తా ఈశాన్య తుఫానులు vs సీమ కరువు · ఒండ్రు నేలలు"}],
+  ["9–10",{en:"Forests, National Parks & Wildlife Sanctuaries",te:"అడవులు, జాతీయ ఉద్యానవనాలు & అభయారణ్యాలు"},{en:"Teak deciduous · Kawal & Amrabad TRs · KBR/Mrugavani/Mahavir NPs",te:"కవాల్, అమ్రాబాద్ టైగర్ రిజర్వ్‌లు · హైదరాబాద్ 3 పార్కులు"},{en:"Coringa (#2 Mangrove), Seshachalam (Red Sanders), NSTR (largest TR), Papikonda",te:"కోరింగా మడ అడవి, శేషాచలం, NSTR & పాపికొండ"}],
+  ["11–12",{en:"Minerals, Mining & Agricultural Cropping",te:"ఖనిజాలు–గనులు & వ్యవసాయం–పంటలు"},{en:"Singareni Coal, Limestone · Cotton, Paddy, Nizamabad Turmeric",te:"సింగరేణి బొగ్గు · వరి, పత్తి, నిజామాబాద్ పసుపు"},{en:"Tummalapalle U, Mangampeta Barytes, KG-D6 Gas · Guntur Chilli, Groundnut, Aqua",te:"తుమ్మలపల్లె U, మంగంపేట బెరైటీస్ · మిర్చి, వేరుశనగ, ఆక్వా"}],
+  ["13–15",{en:"Irrigation, Industrial Corridors & Transport",te:"సాగునీరు, పారిశ్రామిక కారిడార్లు & రవాణా"},{en:"KLIP, SRSP, Nizam Sagar · HITEC/Zaheerabad NIMZ · SCR & RGIA, NH44/65",te:"కాళేశ్వరం, SRSP · హైటెక్/జహీరాబాద్ NIMZ · SCR, RGIA"},{en:"Polavaram, Pattiseema, Somasila · VCIC/CBIC/Vizag Steel · Vizag Port & SCoR",te:"పోలవరం, సోమశిల · VCIC/విశాఖ ఉక్కు · విశాఖ పోర్ట్, SCoR"}],
+  ["16–19",{en:"Census, Urban/Rural, Tribes & Tourism",te:"జనాభా, పట్టణాలు, గిరిజనులు & పర్యాటకం"},{en:"3.50 Cr (312/988/66.54%) · 9.08% ST ITDAs · Ramappa UNESCO & Medaram",te:"3.50 కోట్లు · 9.08% ST · రామప్ప యునెస్కో & మేడారం"},{en:"4.96 Cr (308/997/67.35%) · ASR/Manyam ITDAs · Tirupati, Araku–Borra, Gandikota",te:"4.96 కోట్లు · పాడేరు ఏజెన్సీ · తిరుపతి, అరకు, గండికోట"}],
+  ["20–22",{en:"Environment, Disaster Districts & Mega Projects",te:"పర్యావరణం, విపత్తు జిల్లాలు & మెగా ప్రాజెక్టులు"},{en:"Musi eutrophication, S. TS drought, Bhadrachalam floods · Kakatiya & Bhagiratha",te:"మూసీ కాలుష్యం, భద్రాచలం వరదలు · కాకతీయ & భగీరథ"},{en:"Kolleru silting, Coast Cyclones & Rayalaseema drought · Polavaram & Handri-Neeva",te:"కొల్లేరు, కోస్తా తుఫానులు, సీమ కరువు · పోలవరం & హంద్రీ–నీవా"}]
+ ];
+ $("#borderTable tbody").innerHTML=PSC22_ROWS.map(r=>`<tr><td style="font-weight:900;color:var(--indigo)">${r[0]}</td><td style="font-weight:800">${bi(r[1])}</td><td>${bi(r[2])}</td><td>${bi(r[3])}</td></tr>`).join("");
+
+ const STEPS=[
+  {c:"--c-1",t:{en:"1. Anchor Extent & Relief",te:"1. స్థానం & భూస్వరూపం"},p:{en:"State area, district count, neighboring states & signature plateau/ghat/coast relief.",te:"విస్తీర్ణం, జిల్లాలు, సరిహద్దులు & పీఠభూమి/తీర స్వరూపం."},k:"Pts 1–4"},
+  {c:"--c-3",t:{en:"2. Map Rivers & Rain",te:"2. నదులు & శీతోష్ణస్థితి"},p:{en:"Pair major basins, tributaries, lakes & monsoon timing with soils & forests.",te:"నదులు, ఉపనదులు, సరస్సులు, నేలలు & అడవులను జతచేయండి."},k:"Pts 5–10"},
+  {c:"--c-2",t:{en:"3. Tie Minerals & Infra",te:"3. ఖనిజాలు & మౌలికం"},p:{en:"Match mineral belts & crops to dams, industrial corridors, ports & rail zones.",te:"ఖనిజాలు, పంటలను డ్యాములు, కారిడార్లు & రవాణాతో కలపండి."},k:"Pts 11–15"},
+  {c:"--c-6",t:{en:"4. Census, Tribes & Sites",te:"4. జనాభా, గిరిజనులు & వారసత్వం"},p:{en:"Cite 2011 Census stats, ITDA regions, cultural festivals & UNESCO icons.",te:"2011 జనాభా, ITDA ప్రాంతాలు & యునెస్కో స్థలాలను చేర్చండి."},k:"Pts 16–19"},
+  {c:"--c-4",t:{en:"5. Hazard & Mega-Projects",te:"5. విపత్తులు & ప్రాజెక్టులు"},p:{en:"Finish with district-wise cyclones/droughts/floods & flagship schemes.",te:"విపత్తు జిల్లాలు & రాష్ట్ర ప్రధాన ప్రాజెక్టులతో ముగించండి."},k:"Pts 20–22"}
+ ];
+ $("#planFlow").innerHTML=STEPS.map((s,i)=>`<div class="fstep" style="--fc:var(${s.c})"><b>${bi(s.t)}</b><p>${bi(s.p)}</p><span class="fk">${s.k}</span></div>${i<STEPS.length-1?'<span class="farrow" aria-hidden="true">→</span>':""}`).join("");
+
+ const PROPS=[
+  {c:"--c-1",t:{en:"Kolleru vs Pulicat Lake",te:"కొల్లేరు vs పులికాట్ సరస్సు"},p:{en:"<b>Kolleru (Eluru, AP)</b> = India's largest <b>freshwater marshy Ramsar lake</b> between Krishna &amp; Godavari deltas. <b>Pulicat</b> = 2nd largest <b>brackish lagoon</b> behind Sriharikota.",te:"<b>కొల్లేరు</b> మంచినీటి సరస్సు (KG డెల్టాల మధ్య). <b>పులికాట్</b> ఉప్పునీటి లాగూన్ (శ్రీహరికోట వద్ద)."}},
+  {c:"--c-2",t:{en:"Kuntala (TS) vs Talakona (AP)",te:"కుంతల (TS) vs తలకోన (AP)"},p:{en:"<b>Kuntala (45 m, Adilabad)</b> on Kadem River is Telangana's highest waterfall. <b>Talakona (~270 ft / 82 m, Tirupati)</b> in Seshachalam Hills is AP's highest.",te:"తెలంగాణలో ఎత్తైనది <b>కుంతల (45 మీ, కడెం)</b>; ఏపీలో ఎత్తైనది <b>తలకోన (~82 మీ, శేషాచలం)</b>."}},
+  {c:"--c-3",t:{en:"Godavari (TS 19.87% vs AP 3.53%)",te:"గోదావరి (TS 19.87% vs AP 3.53%)"},p:{en:"Telangana holds ~560 km (~19.87%) of the Godavari basin (SRSP, KLIP); AP holds the terminal ~3.53% gorge &amp; fertile delta (Polavaram National Project).",te:"గోదావరి పరీవాహకంలో TS వాటా ~19.87% (కాళేశ్వరం/SRSP); ఏపీ వాటా ~3.53% (పోలవరం &amp; డెల్టా)."}},
+  {c:"--c-4",t:{en:"Tummalapalle U vs Mangampeta Bar",te:"తుమ్మలపల్లె U vs మంగంపేట బెరైటీస్"},p:{en:"Both lie in Kadapa region (AP): <b>Tummalapalle</b> = UCIL Uranium reserve; <b>Mangampeta</b> = world-scale Barytes deposit; <b>Singareni (TS)</b> = Coal.",te:"రెండూ కడప ప్రాంతంలో ఉన్నాయి: <b>తుమ్మలపల్లె</b> యురేనియం; <b>మంగంపేట</b> బెరైటీస్; <b>సింగరేణి</b> బొగ్గు."}},
+  {c:"--c-5",t:{en:"GWDT (80 TMC) vs KWDT-I (811 TMC)",te:"GWDT (80 TMC) vs KWDT-I (811 TMC)"},p:{en:"Bachawat headed BOTH 1969 tribunals: GWDT (1980 award) cleared <b>80 TMC</b> Polavaram→Krishna transfer; KWDT-I (1976) gave undivided AP <b>811 TMC</b>.",te:"బచావత్ అవార్డు: GWDT 80 TMC పోలవరం→కృష్ణా మళ్లింపు; KWDT-I ఉమ్మడి ఏపీకి 811 TMC ఇచ్చింది."}},
+  {c:"--c-6",t:{en:"Mission Kakatiya vs Bhagiratha",te:"మిషన్ కాకతీయ vs భగీరథ"},p:{en:"<b>Mission Kakatiya</b> restores minor chain tanks for irrigation/recharge; <b>Mission Bhagiratha</b> delivers piped treated surface water to homes.",te:"<b>మిషన్ కాకతీయ</b> చెరువుల పునరుద్ధరణ; <b>మిషన్ భగీరథ</b> ఇంటింటికీ శుద్ధ నల్లా నీటి సరఫరా."}}
+ ];
+ $("#propGrid").innerHTML=PROPS.map(p=>`<div class="term" style="--tc:var(${p.c})"><b>${bi(p.t)}</b><p>${bi(p.p)}</p></div>`).join("");
+}
+
+/* ═════════ INTERACTIVE AP & TELANGANA SPATIAL MAP LAB ═════════ */
+const PINS={
+ basins_dams:[
+  {name:"Kaleshwaram (KLIP)",lat:18.8,lon:79.9,c:"#4de2c7"},
+  {name:"Sriram Sagar (SRSP)",lat:18.97,lon:78.34,c:"#7ab2ff"},
+  {name:"Nizam Sagar (Manjira)",lat:18.18,lon:77.93,c:"#7ab2ff"},
+  {name:"Polavaram Dam (AP)",lat:17.28,lon:81.65,c:"#ffc44d"},
+  {name:"Nagarjuna Sagar",lat:16.57,lon:79.31,c:"#4de2c7"},
+  {name:"Srisailam Dam",lat:16.09,lon:78.90,c:"#ffc44d"},
+  {name:"Prakasam Barrage",lat:16.51,lon:80.60,c:"#7ab2ff"},
+  {name:"Somasila (Penna)",lat:14.48,lon:79.31,c:"#ff826c"}
+ ],
+ districts_relief:[
+  {name:"Hyderabad (TS Cap)",lat:17.38,lon:78.48,c:"#ffc44d"},
+  {name:"Amaravati (AP Cap)",lat:16.51,lon:80.52,c:"#4de2c7"},
+  {name:"Jindhagada (1,690m)",lat:18.23,lon:82.78,c:"#ff826c"},
+  {name:"Kuntala Falls (45m)",lat:19.28,lon:78.50,c:"#7ab2ff"},
+  {name:"Talakona Falls (82m)",lat:13.81,lon:79.21,c:"#4de2c7"},
+  {name:"Kolleru Lake (Ramsar)",lat:16.65,lon:81.20,c:"#7ab2ff"},
+  {name:"Pulicat / Sriharikota",lat:13.65,lon:80.18,c:"#ffc44d"},
+  {name:"Anantapur (Drought)",lat:14.68,lon:77.60,c:"#ff826c"}
+ ],
+ minerals_infra:[
+  {name:"Singareni (Kothagudem)",lat:17.55,lon:80.62,c:"#ff826c"},
+  {name:"Tummalapalle (Uranium)",lat:14.32,lon:78.26,c:"#ffc44d"},
+  {name:"Mangampeta (Barytes)",lat:14.01,lon:79.32,c:"#4de2c7"},
+  {name:"KG-D6 Offshore Gas",lat:16.45,lon:82.45,c:"#7ab2ff"},
+  {name:"Visakhapatnam Port/Steel",lat:17.69,lon:83.22,c:"#ffc44d"},
+  {name:"Krishnapatnam Port",lat:14.25,lon:80.12,c:"#4de2c7"},
+  {name:"Zaheerabad NIMZ",lat:17.68,lon:77.61,c:"#a2cc5e"},
+  {name:"Orvakal Industrial Hub",lat:15.69,lon:78.15,c:"#7ab2ff"}
+ ],
+ ecology_tourism:[
+  {name:"Kawal Tiger Reserve",lat:19.12,lon:79.05,c:"#a2cc5e"},
+  {name:"Amrabad Tiger Reserve",lat:16.32,lon:78.83,c:"#a2cc5e"},
+  {name:"NSTR (Largest TR)",lat:15.90,lon:78.92,c:"#4de2c7"},
+  {name:"Coringa Mangrove (#2)",lat:16.82,lon:82.34,c:"#4de2c7"},
+  {name:"Papikonda Natl Park",lat:17.46,lon:81.48,c:"#7ab2ff"},
+  {name:"Seshachalam BR",lat:13.78,lon:79.38,c:"#ffc44d"},
+  {name:"Ramappa (UNESCO '21)",lat:18.26,lon:79.94,c:"#ffc44d"},
+  {name:"Gandikota Gorge",lat:14.81,lon:78.29,c:"#ff826c"}
+ ]
+};
+const TS_POLY=[[19.8,78.5],[19.5,79.8],[18.8,80.3],[18.0,80.9],[17.1,80.7],[16.6,79.9],[16.0,78.5],[16.0,77.4],[17.2,77.4],[18.4,77.6],[19.1,77.8]];
+const AP_COAST=[[19.1,84.7],[18.3,83.9],[17.7,83.3],[16.9,82.3],[16.4,81.8],[15.8,80.9],[14.8,80.1],[13.5,80.3],[13.2,78.6],[14.1,77.1],[15.3,77.1],[16.0,77.4],[16.0,78.5],[16.6,79.9],[17.1,80.7],[17.6,81.4],[18.5,82.6],[19.0,83.8]];
+
+let cv=null,ctx=null,CW=0,CH=0;
+function resizeCanvas(){
+ if(!cv)return;
+ const r=cv.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,Math.round(r.width));CH=Math.max(200,Math.round(CW*10/16));
+ cv.width=CW*dpr;cv.height=CH*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ drawStudio();
+}
+function llToXY(lat,lon){
+ const padL=CW*0.14,padR=CW*0.08,padT=CH*0.14,padB=CH*0.11;
+ const w=CW-padL-padR,h=CH-padT-padB;
+ const x=padL+((lon-76.8)/(85.2-76.8))*w;
+ const y=padT+((20.2-lat)/(20.2-12.4))*h;
+ return[x,y];
+}
+function computeMap(){
+ const pins=PINS[S.preset]||PINS.basins_dams;
+ let nearest=pins[0],bestD=1e9;
+ pins.forEach(p=>{const d=Math.hypot(p.lat-S.lat,p.lon-S.lon);if(d<bestD){bestD=d;nearest=p}});
+ const degKm=Math.round(bestD*111);
+ const inHyd=Math.abs(S.lat-17.4)<=0.35&&Math.abs(S.lon-78.5)<=0.35;
+ const inPol=Math.abs(S.lat-17.3)<=0.35&&Math.abs(S.lon-81.6)<=0.35;
+ let noteEn,noteTe,cls="good";
+ if(inHyd){
+  noteEn=`🏛️ <b>Hyderabad Capital Anchor (17.4°N, 78.5°E):</b> Center of Telangana's 33-district peneplain on the Musi River (KBR/Mrugavani NPs, HITEC/Genome Valley, SCR HQ). Nearest spot: <b>${nearest.name}</b> (~${degKm} km).`;
+  noteTe=`🏛️ <b>హైదరాబాద్ కేంద్రం (17.4°N, 78.5°E):</b> మూసీ నది తీరంలో తెలంగాణ రాజధాని! సమీప స్థానం: <b>${nearest.name}</b> (~${degKm} కి.మీ).`;
+ }else if(inPol){
+  noteEn=`🌊 <b>Polavaram National Project Zone (17.3°N, 81.6°E):</b> Godavari river exits Papikonda gorges toward coastal AP; site of the 80 TMC GWDT diversion link to Krishna. Nearest spot: <b>${nearest.name}</b> (~${degKm} km).`;
+  noteTe=`🌊 <b>పోలవరం జాతీయ ప్రాజెక్టు (17.3°N, 81.6°E):</b> గోదావరి పాపికొండల లోయ నుండి కోస్తాలోకి వచ్చే స్థానం! సమీప పిన్: <b>${nearest.name}</b> (~${degKm} కి.మీ).`;
+ }else{
+  noteEn=`📍 <b>Nearest Landmark: ${nearest.name}</b> (${nearest.lat}°N, ${nearest.lon}°E — ~${degKm} km from crosshair). Toggle layers to compare Godavari/Krishna projects, minerals, corridors &amp; reserves.`;
+  noteTe=`📍 <b>సమీప స్థానం: ${nearest.name}</b> (${nearest.lat}°N, ${nearest.lon}°E — ~${degKm} కి.మీ దూరం). పైన పొరలను మార్చి ఇతర స్థానాలను పరిశీలించండి.`;
+ }
+ return{pins,nearest,degKm,noteEn,noteTe,cls};
+}
+function drawStudio(){
+ if(!ctx)return;
+ const m=computeMap(),sc=CH/500;
+ ctx.fillStyle="#081322";ctx.fillRect(0,0,CW,CH);
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,255,255,.07)";ctx.lineWidth=1;
+  [13,15,17,19].forEach(lt=>{const[,y]=llToXY(lt,77);ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(CW,y);ctx.stroke();ctx.fillStyle="rgba(176,189,209,.6)";ctx.font=`700 ${Math.max(9,10*sc)}px Manrope,sans-serif`;ctx.textAlign="left";ctx.fillText(lt+"°N",CW*.02,y-3)});
+  [78,80,82,84].forEach(ln=>{const[x,]=llToXY(13,ln);ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,CH);ctx.stroke();ctx.fillStyle="rgba(176,189,209,.6)";ctx.font=`700 ${Math.max(9,10*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(ln+"°E",x,CH-8)});
+  // Schematic Godavari & Krishna paths
+  const god=[[19.0,77.9],[18.9,79.9],[17.8,80.9],[17.3,81.6],[16.7,82.2]];
+  const kri=[[16.2,77.4],[16.1,78.9],[16.6,79.3],[16.5,80.6],[15.9,80.9]];
+  ctx.strokeStyle="rgba(77,226,199,.45)";ctx.lineWidth=2.5;
+  ctx.beginPath();god.forEach(([lt,ln],i)=>{const[x,y]=llToXY(lt,ln);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)});ctx.stroke();
+  ctx.strokeStyle="rgba(255,196,77,.45)";ctx.beginPath();kri.forEach(([lt,ln],i)=>{const[x,y]=llToXY(lt,ln);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)});ctx.stroke();
+ }
+ // Schematic Telangana & Andhra Pradesh outlines
+ ctx.beginPath();TS_POLY.forEach(([lt,ln],i)=>{const[x,y]=llToXY(lt,ln);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)});ctx.closePath();
+ ctx.fillStyle="rgba(27,75,138,.36)";ctx.fill();ctx.strokeStyle="#7ab2ff";ctx.lineWidth=2;ctx.stroke();
+ ctx.beginPath();AP_COAST.forEach(([lt,ln],i)=>{const[x,y]=llToXY(lt,ln);if(i===0)ctx.moveTo(x,y);else ctx.lineTo(x,y)});ctx.closePath();
+ ctx.fillStyle="rgba(13,122,105,.28)";ctx.fill();ctx.strokeStyle="#4de2c7";ctx.lineWidth=2;ctx.stroke();
+
+ if(S.labs){
+  const[tx,ty]=llToXY(18.0,79.1),[ax,ay]=llToXY(15.2,79.6);
+  ctx.fillStyle="rgba(122,178,255,.35)";ctx.font=`900 ${Math.max(12,14*sc)}px Fraunces,serif`;ctx.textAlign="center";
+  ctx.fillText("TELANGANA (33 Dist)",tx,ty);
+  ctx.fillStyle="rgba(77,226,199,.35)";ctx.fillText("ANDHRA PRADESH (26 Dist)",ax,ay);
+ }
+ m.pins.forEach(p=>{
+  const[px,py]=llToXY(p.lat,p.lon),isNear=p.name===m.nearest.name;
+  ctx.beginPath();ctx.arc(px,py,isNear?7*sc:4.6*sc,0,Math.PI*2);
+  ctx.fillStyle=p.c;ctx.fill();ctx.strokeStyle=isNear?"#ffffff":"#081322";ctx.lineWidth=isNear?2.2:1.2;ctx.stroke();
+  if(S.labs||isNear){
+   ctx.fillStyle=isNear?"#ffc44d":"rgba(237,241,248,.94)";
+   ctx.font=`${isNear?"900":"700"} ${Math.max(9.5,11*sc)}px Manrope,sans-serif`;ctx.textAlign="left";
+   ctx.fillText(p.name,px+8*sc,py+3.5*sc);
+  }
+ });
+ const[cx,cy]=llToXY(S.lat,S.lon);
+ ctx.strokeStyle="#ff826c";ctx.lineWidth=1.8;
+ ctx.beginPath();ctx.moveTo(cx-14,cy);ctx.lineTo(cx+14,cy);ctx.moveTo(cx,cy-14);ctx.lineTo(cx,cy+14);ctx.stroke();
+ ctx.beginPath();ctx.arc(cx,cy,9,0,Math.PI*2);ctx.stroke();
+ ctx.fillStyle="rgba(255,255,255,.94)";ctx.font=`900 ${Math.max(12,14*sc)}px Fraunces,sans-serif`;ctx.textAlign="left";
+ ctx.fillText(tbi("TELANGANA & ANDHRA PRADESH · SPATIAL PLOTTER","తెలంగాణ & ఆంధ్రప్రదేశ్ · మ్యాప్ ప్లాటర్"),CW*.04,CH*.07);
+}
+function updateStudioUI(){
+ const m=computeMap();
+ $("#vLat").textContent=S.lat.toFixed(1)+"°N";$("#vLon").textContent=S.lon.toFixed(1)+"°E";
+ $("#roLat").textContent=S.lat.toFixed(1)+"°N";$("#roLon").textContent=S.lon.toFixed(1)+"°E";
+ $("#roNear").textContent=m.nearest.name;$("#roDist").textContent=`${m.pins.length} pins (~${m.degKm} km)`;
+ const note=$("#studioNote");note.className="verdict "+m.cls;note.innerHTML=lang==="te"?m.noteTe:m.noteEn;
+ $("#studioLegend").innerHTML=`<span class="lg">🧭 ${S.lat.toFixed(1)}°N, ${S.lon.toFixed(1)}°E</span><span class="lg">📍 Nearest: ${m.nearest.name}</span><span class="lg">🌊 Teal: Godavari · Gold: Krishna</span>`;
+}
+function studioSync(){$("#uPreset").value=S.preset;$("#uLat").value=S.lat;$("#uLon").value=S.lon;$("#tgGrid").setAttribute("aria-pressed",S.grid);$("#tgLabs").setAttribute("aria-pressed",S.labs);updateStudioUI();drawStudio()}
+function initStudio(){cv=$("#mapCanvas");ctx=cv.getContext("2d");resizeCanvas();window.addEventListener("resize",resizeCanvas);studioSync()}
+
+/* ═════════ MIND MAPS ═════════ */
+const MAPS={
+master:{center:{en:"TELANGANA & ANDHRA",te:"తెలంగాణ & ఆంధ్రప్రదేశ్"},sub:"33 TS · 26 AP · Godavari · Krishna",c1:"--indigo",c2:"--teal",nodes:[
+ {t:{en:"33 TS & 26 AP Dists",te:"33 TS & 26 AP జిల్లాలు"},s:{en:"112k vs 163k km² · ~974 km Coast",te:"హైదరాబాద్ & అమరావతి రాజధానులు"},tgt:"t1",c:"--c-1"},
+ {t:{en:"Relief & Jindhagada",te:"కొండలు & జిందగడ"},s:{en:"1,690 m Araku · Ananthagiri Hills",te:"తూర్పు కనుమలు & రాయలసీమ"},tgt:"t2",c:"--c-2"},
+ {t:{en:"Godavari & Krishna",te:"గోదావరి & కృష్ణా నదులు"},s:{en:"TS ~19.87% Godavari · Penna/Vamsa",te:"మంజీర–ప్రాణహిత & తుంగభద్ర"},tgt:"t3",c:"--c-3"},
+ {t:{en:"Kolleru & Waterfalls",te:"కొల్లేరు & జలపాతాలు"},s:{en:"Kuntala 45m · Talakona ~82m AP",te:"మంచినీరు vs ఉప్పునీరు లాగూన్"},tgt:"t4",c:"--c-4"},
+ {t:{en:"4-Module State Matrix",te:"4-మాడ్యూల్ రాష్ట్ర నిర్మాణం"},s:{en:"Click TS / AP / Tribunals / 22-Pt",te:"క్లిక్ చేసి వివరాలు చూడండి"},tgt:"mapSvg",c:"--c-8"},
+ {t:{en:"Climate & 3 Soil Belts",te:"వర్షపాతం & 3 నేలలు"},s:{en:"SW Rain · NE Cyclones · Chalka/Regur",te:"ఎర్రచల్కా, నల్లరేగడి & ఒండ్రు నేలలు"},tgt:"t5",c:"--c-5"},
+ {t:{en:"NSTR, Coringa & Parks",te:"NSTR, కోరింగా & పార్కులు"},s:{en:"Kawal, Amrabad & Seshachalam BR",te:"కోరింగా (#2 మడ) & ఎర్రచందనం"},tgt:"t6",c:"--c-6"},
+ {t:{en:"Census 2011 & ITDAs",te:"2011 జనాభా & ITDAలు"},s:{en:"3.50Cr vs 4.96Cr · 9.08% ST TS",te:"ఉట్నూర్, భద్రాచలం & పాడేరు"},tgt:"t14",c:"--c-7"}]},
+south:{center:{en:"22-PT PSC & ECONOMY",te:"22-అంశాల PSC & ఆర్థికం"},sub:"Minerals · Tribunals · Corridors · Hazards",c1:"--gold",c2:"--brick",nodes:[
+ {t:{en:"Singareni, U & KG-D6",te:"సింగరేణి, U & KG-D6"},s:{en:"Tummalapalle U · Mangampeta Bar",te:"గోదావరి బొగ్గు & సముద్రగర్భ గ్యాస్"},tgt:"t7",c:"--c-7"},
+ {t:{en:"Crops, Chilli & Cotton",te:"పంటలు, మిర్చి & పత్తి"},s:{en:"KG Paddy · Warangal Cotton · GI",te:"నిజామాబాద్ పసుపు & అరకు కాఫీ"},tgt:"t8",c:"--c-5"},
+ {t:{en:"GWDT, KWDT & Mega Dams",te:"ట్రిబ్యునళ్లు & డ్యాములు"},s:{en:"80 & 811 TMC · KLIP & Polavaram",te:"బచావత్, బ్రిజేశ్ కుమార్ & బోర్డులు"},tgt:"t9",c:"--c-1"},
+ {t:{en:"Kakatiya & Bhagiratha",te:"కాకతీయ & భగీరథ"},s:{en:"Tank Chains · Piped Water · HNSS",te:"చెరువుల పునరుద్ధరణ & తాగునీటి గ్రిడ్"},tgt:"t10",c:"--c-3"},
+ {t:{en:"State Share % Chart",te:"రాష్ట్ర శాతాల చార్ట్"},s:{en:"Literacy, Basins & ST % Chart",te:"అక్షరాస్యత, నదులు & గిరిజన వాటా"},tgt:"locChart",c:"--c-8"},
+ {t:{en:"VCIC, NIMZ & Ports",te:"VCIC, NIMZ & పోర్టులు"},s:{en:"RINL Steel · SCoR (#18) · NH44/16",te:"హైటెక్/జీనోమ్ వ్యాలీ & ఓర్వకల్"},tgt:"t11",c:"--c-2"},
+ {t:{en:"Cyclones & Droughts",te:"తుఫానులు & కరువు"},s:{en:"Coast Storms · Rayalaseema · Musi",te:"భద్రాచలం వరదలు & కొల్లేరు కాలుష్యం"},tgt:"t15",c:"--c-4"},
+ {t:{en:"22-Point PSC Checklist",te:"22-అంశాల PSC పట్టిక"},s:{en:"Items 1–22 Complete Table View",te:"ఏ రాష్ట్ర పరీక్షకైనా సిద్ధ సూచిక"},tgt:"borderTable",c:"--c-6"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=380,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=228,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="14" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="14.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="10.8" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="16" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="13" font-weight="700" fill="#ffe6c4">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="16" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe6c4">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="150" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ QUIZ (18 QUESTIONS · BALANCED A=5, B=4, C=5, D=4) ═════════ */
+const QUIZ=[
+ {q:{en:"1. How many districts exist currently in Telangana and reorganized Andhra Pradesh (since April 4, 2022) respectively?",te:"1. ప్రస్తుతం తెలంగాణ మరియు పునర్వ్యవస్థీకరించబడిన ఆంధ్రప్రదేశ్‌లో (2022 ఏప్రిల్ 4 నుండి) వరుసగా ఎన్ని జిల్లాలు ఉన్నాయి?"},
+  o:[{en:"31 in Telangana & 25 in Andhra Pradesh",te:"తెలంగాణలో 31 & ఏపీలో 25"},{en:"33 in Telangana & 13 in Andhra Pradesh",te:"తెలంగాణలో 33 & ఏపీలో 13"},{en:"33 in Telangana & 26 in Andhra Pradesh",te:"తెలంగాణలో 33 & ఆంధ్రప్రదేశ్‌లో 26"},{en:"29 in Telangana & 26 in Andhra Pradesh",te:"తెలంగాణలో 29 & ఏపీలో 26"}],a:2,
+  e:{en:"Telangana was reorganized from 10 to 33 districts (area 112,077 sq km); AP expanded from 13 to 26 districts on 4 April 2022 (area 162,975 sq km).",te:"తెలంగాణలో 33 జిల్లాలు, ఆంధ్రప్రదేశ్‌లో 26 జిల్లాలు (13 నుండి 2022 ఏప్రిల్ 4న పెంపు) ఉన్నాయి."}},
+ {q:{en:"2. Which peak in Araku Valley (Alluri Sitharama Raju district, AP) is the highest peak of the Eastern Ghats at 1,690 m?",te:"2. అరకు లోయ (అల్లూరి సీతారామరాజు జిల్లా, ఏపీ) లోని ఏ శిఖరం 1,690 మీ ఎత్తుతో తూర్పు కనుమలలో అత్యున్నతమైనది?"},
+  o:[{en:"Deomali Peak (1,672 m)",te:"డియోమాలి శిఖరం"},{en:"Jindhagada Peak (1,690 m)",te:"జిందగడ శిఖరం (1,690 మీ)"},{en:"Doli Gutta (965 m)",te:"డోలి గుట్ట"},{en:"Doddabetta (2,637 m)",te:"దొడ్డబెట్ట"}],a:1,
+  e:{en:"Jindhagada Peak (1,690 m) in Araku Valley, AP is the highest point of both Andhra Pradesh and the Eastern Ghats.",te:"అరకు లోయలోని జిందగడ (1,690 మీ) ఏపీ & తూర్పు కనుమలలో ఎత్తైన శిఖరం."}},
+ {q:{en:"3. Approximately what percentage of the Godavari River's 312,812 sq km catchment falls within Telangana?",te:"3. 3,12,812 చ.కి.మీ గోదావరి నదీ పరీవాహక ప్రాంతంలో దాదాపు ఎంత శాతం తెలంగాణలో ఉంది?"},
+  o:[{en:"19.87%",te:"19.87%"},{en:"9.08%",te:"9.08%"},{en:"3.53%",te:"3.53%"},{en:"48.6%",te:"48.6%"}],a:0,
+  e:{en:"Telangana holds ~19.87% (~560 km course) of the Godavari basin, whereas Andhra Pradesh holds the downstream ~3.53%.",te:"గోదావరి పరీవాహకంలో తెలంగాణ వాటా ~19.87%, ఆంధ్రప్రదేశ్ వాటా ~3.53%."}},
+ {q:{en:"4. Which pair accurately contrasts Kolleru Lake and Pulicat Lake in Andhra Pradesh?",te:"4. ఆంధ్రప్రదేశ్‌లోని కొల్లేరు & పులికాట్ సరస్సుల సరైన వ్యత్యాసం ఏది?"},
+  o:[{en:"Both are artificial irrigation dams on the Penna",te:"రెండూ పెన్న నదిపై కృత్రిమ డ్యాములు"},{en:"Kolleru is brackish on Sriharikota; Pulicat is freshwater between deltas",te:"కొల్లేరు ఉప్పునీరు; పులికాట్ మంచినీరు"},{en:"Pulicat sits inside Telangana near Adilabad",te:"పులికాట్ తెలంగాణలో ఉంది"},{en:"Kolleru is a freshwater Ramsar lake between KG deltas; Pulicat is a brackish lagoon behind Sriharikota",te:"కొల్లేరు KG డెల్టాల మధ్య మంచినీటి రామ్‌సర్ సరస్సు; పులికాట్ శ్రీహరికోట వద్ద ఉప్పునీటి లాగూన్"}],a:3,
+  e:{en:"Kolleru (Eluru/W. Godavari) is India's largest freshwater marshy wetland between Krishna–Godavari deltas; Pulicat is the 2nd largest brackish lagoon behind Sriharikota.",te:"కొల్లేరు కృష్ణా–గోదావరి డెల్టాల మధ్య మంచినీటి సరస్సు; పులికాట్ శ్రీహరికోట వెనుక ఉప్పునీటి లాగూన్."}},
+ {q:{en:"5. Nizam Sagar Dam in Kamareddy district, Telangana is built across which major Godavari tributary?",te:"5. తెలంగాణలోని కామారెడ్డి జిల్లాలో ఉన్న నిజాంసాగర్ డ్యామ్ గోదావరికి చెందిన ఏ ప్రధాన ఉపనదిపై నిర్మించబడింది?"},
+  o:[{en:"Manjira River",te:"మంజీర నది"},{en:"Indravati River",te:"ఇంద్రావతి నది"},{en:"Tungabhadra River",te:"తుంగభద్ర నది"},{en:"Penna River",te:"పెన్న నది"}],a:0,
+  e:{en:"Nizam Sagar is built on the Manjira River (southern tributary of Godavari); Kuntala waterfall sits on Kadem River.",te:"నిజాంసాగర్ మంజీర నదిపై నిర్మించబడింది."}},
+ {q:{en:"6. Match the highest waterfalls of Telangana and Andhra Pradesh respectively:",te:"6. తెలంగాణ మరియు ఆంధ్రప్రదేశ్‌లలో అత్యంత ఎత్తైన జలపాతాల సరైన జత ఏది?"},
+  o:[{en:"Bogatha (TS) & Ethipothala (AP)",te:"బోగత (TS) & ఎత్తిపోతల (AP)"},{en:"Kuntala (45 m, Adilabad, TS) & Talakona (~270 ft, Tirupati, AP)",te:"కుంతల (45 మీ, ఆదిలాబాద్) & తలకోన (~270 అడుగులు, తిరుపతి)"},{en:"Dudhsagar (TS) & Jog (AP)",te:"దూద్‌సాగర్ & జోగ్"},{en:"Pochera (TS) & Kapila Teertham (AP)",te:"పోచెర & కపిలతీర్థం"}],a:1,
+  e:{en:"Kuntala (45 m on Kadem River, Adilabad) is Telangana's highest waterfall; Talakona (~270 ft in Seshachalam Hills, Tirupati) is AP's highest.",te:"కుంతల (45 మీ) తెలంగాణలో, తలకోన (~270 అడుగులు) ఆంధ్రప్రదేశ్‌లో ఎత్తైనవి."}},
+ {q:{en:"7. Which coastal AP wildlife sanctuary near Kakinada is India's second-largest mangrove forest after the Sundarbans?",te:"7. సుందర్బన్స్ తర్వాత భారతదేశంలో రెండవ అతిపెద్ద మడ అడవిగా పేరుగాంచిన కోస్తా ఏపీ అభయారణ్యం ఏది?"},
+  o:[{en:"Kawal Wildlife Sanctuary",te:"కవాల్ అభయారణ్యం"},{en:"Rollapadu Sanctuary",te:"రోళ్లపాడు అభయారణ్యం"},{en:"Coringa Wildlife Sanctuary",te:"కోరింగా వన్యప్రాణి అభయారణ్యం"},{en:"Kinnerasani Sanctuary",te:"కిన్నెరసాని అభయారణ్యం"}],a:2,
+  e:{en:"Coringa Wildlife Sanctuary in the Godavari estuary near Kakinada is India's #2 mangrove ecosystem.",te:"కాకినాడ సమీపంలోని కోరింగా మడ అడవి దేశంలో 2వ అతిపెద్దది."}},
+ {q:{en:"8. Which pair comprises Telangana's two designated Tiger Reserves?",te:"8. తెలంగాణలో ఉన్న రెండు టైగర్ రిజర్వ్‌ల జత ఏది?"},
+  o:[{en:"Papikonda & Gundla Brahmeswaram",te:"పాపికొండ & గుండ్ల బ్రహ్మేశ్వరం"},{en:"Pocharam & Pakhal",te:"పోచారం & పాకాల"},{en:"Mrugavani & Coringa",te:"మృగవని & కోరింగా"},{en:"Kawal & Amrabad",te:"కవాల్ & అమ్రాబాద్"}],a:3,
+  e:{en:"Kawal Tiger Reserve (northern Adilabad–Mancherial belt) and Amrabad Tiger Reserve (Nagarkurnool–Nalgonda Nallamala) are Telangana's two Tiger Reserves.",te:"కవాల్ & అమ్రాబాద్ తెలంగాణలోని రెండు టైగర్ రిజర్వ్‌లు."}},
+ {q:{en:"9. Tummalapalle and Mangampeta (Kadapa region, AP) are famous respectively for large reserves of:",te:"9. కడప ప్రాంతంలోని తుమ్మలపల్లె మరియు మంగంపేట వరుసగా ఏ ఖనిజ నిక్షేపాలకు ప్రసిద్ధి?"},
+  o:[{en:"Uranium (Tummalapalle) & Barytes (Mangampeta)",te:"యురేనియం (తుమ్మలపల్లె) & బెరైటీస్ (మంగంపేట)"},{en:"Coal & Monazite",te:"బొగ్గు & మోనాజైట్"},{en:"Bauxite & Gold",te:"బాక్సైట్ & బంగారం"},{en:"Chromite & Mica",te:"క్రోమైట్ & అభ్రకం"}],a:0,
+  e:{en:"Tummalapalle hosts India's largest strata-bound Uranium deposit (UCIL); nearby Mangampeta is a world-class Barytes deposit.",te:"తుమ్మలపల్లె యురేనియంకు, మంగంపేట ప్రపంచ స్థాయి బెరైటీస్ నిక్షేపాలకు ప్రసిద్ధి."}},
+ {q:{en:"10. Under the 1980 Godavari Water Disputes Tribunal (Bachawat Award), how much Godavari water was cleared for diversion from Polavaram to Krishna?",te:"10. 1980 గోదావరి జల వివాదాల ట్రిబ్యునల్ (బచావత్ అవార్డు) ప్రకారం పోలవరం నుండి కృష్ణాకు ఎన్ని TMCల నీటి మళ్లింపుకు అనుమతి లభించింది?"},
+  o:[{en:"45 TMC",te:"45 TMC"},{en:"80 TMC",te:"80 TMC"},{en:"210 TMC",te:"210 TMC"},{en:"811 TMC",te:"811 TMC"}],a:1,
+  e:{en:"The Bachawat GWDT (1969–1980) approved diversion of 80 TMC from Polavaram to the Krishna basin; KWDT-I allocated 811 TMC to undivided AP.",te:"GWDT పోలవరం నుండి కృష్ణాకు 80 TMC మళ్లింపును ఆమోదించింది; KWDT-I ఉమ్మడి ఏపీకి 811 TMC ఇచ్చింది."}},
+ {q:{en:"11. Which 2011 Census statistics belong accurately to Telangana?",te:"11. 2011 జనాభా లెక్కల ప్రకారం తెలంగాణకు సంబంధించిన సరైన గణాంకాల సమితి ఏది?"},
+  o:[{en:"Population ~4.96 Cr, Sex Ratio 997, Density 308",te:"4.96 కోట్లు, లింగ నిష్పత్తి 997, సాంద్రత 308"},{en:"Population ~6.10 Cr, Sex Ratio 930, Density 555",te:"6.10 కోట్లు, 930, 555"},{en:"Population ~3.50 Cr (35,003,674), Density 312, Sex Ratio 988, Literacy 66.54%",te:"~3.50 కోట్లు (3,50,03,674), సాంద్రత 312, లింగ నిష్పత్తి 988, అక్షరాస్యత 66.54%"},{en:"Population ~2.10 Cr, Sex Ratio 943, Literacy 74.04%",te:"2.10 కోట్లు, 943, 74.04%"}],a:2,
+  e:{en:"Telangana's 2011 Census profile: 35,003,674 (~3.50 Cr), density 312/km², sex ratio 988, literacy 66.54%, ST population 9.08% (31.78L).",te:"తెలంగాణ 2011 జనాభా: 3,50,03,674 (~3.50 కోట్లు), సాంద్రత 312, లింగ నిష్పత్తి 988, అక్షరాస్యత 66.54%."}},
+ {q:{en:"12. Which Kakatiya monument in Mulugu district, Telangana was inscribed as a UNESCO World Heritage Site in 2021?",te:"12. 2021లో యునెస్కో ప్రపంచ వారసత్వ గుర్తింపు పొందిన ములుగు జిల్లాలోని కాకతీయ కట్టడం ఏది?"},
+  o:[{en:"Thousand Pillar Temple",te:"వేయి స్తంభాల గుడి"},{en:"Golconda Fort",te:"గోల్కొండ కోట"},{en:"Alampur Jogulamba",te:"అలంపూర్ జోగులాంబ"},{en:"Ramappa (Rudreswara) Temple",te:"రామప్ప (రుద్రేశ్వర) ఆలయం"}],a:3,
+  e:{en:"Ramappa (Rudreswara) Temple at Palampet, Mulugu (built 1213 CE, famed for lightweight floating bricks & sandbox foundation) won UNESCO Heritage status in 2021.",te:"ములుగు జిల్లా పాలంపేటలోని రామప్ప ఆలయానికి 2021లో యునెస్కో గుర్తింపు లభించింది."}},
+ {q:{en:"13. India's first shore-based integrated steel plant and the HQ of the new 18th Railway Zone (South Coast Railway) are both located at:",te:"13. దేశంలో తొలి తీరప్రాంత ఉక్కు కర్మాగారం మరియు 18వ దక్షిణ కోస్తా రైల్వే జోన్ (SCoR) ప్రధాన కార్యాలయం రెండూ ఎక్కడ ఉన్నాయి?"},
+  o:[{en:"Vijayawada",te:"విజయవాడ"},{en:"Visakhapatnam",te:"విశాఖపట్నం"},{en:"Kakinada",te:"కాకినాడ"},{en:"Krishnapatnam",te:"కృష్ణపట్నం"}],a:1,
+  e:{en:"Visakhapatnam hosts RINL (Vizag Steel), the Major natural harbour behind Dolphin's Nose, HPCL refinery, and South Coast Railway (SCoR) HQ.",te:"విశాఖపట్నంలో RINL ఉక్కు కర్మాగారం, మేజర్ ఓడరేవు & దక్షిణ కోస్తా రైల్వే HQ ఉన్నాయి."}},
+ {q:{en:"14. Which Telangana programme focuses specifically on desilting and restoring historic minor chain irrigation tanks ('golusu kattu cheruvulu')?",te:"14. చారిత్రక గొలుసుకట్టు చెరువుల పూడికతీత & పునరుద్ధరణకు ఉద్దేశించిన తెలంగాణ పథకం ఏది?"},
+  o:[{en:"Mission Kakatiya",te:"మిషన్ కాకతీయ"},{en:"Mission Bhagiratha",te:"మిషన్ భగీరథ"},{en:"Pattiseema Lift",te:"పట్టిసీమ"},{en:"Handri–Neeva",te:"హంద్రీ–నీవా"}],a:0,
+  e:{en:"Mission Kakatiya rejuvenates minor irrigation tanks across Telangana; Mission Bhagiratha delivers piped drinking water to every household.",te:"చెరువుల పునరుద్ధరణ మిషన్ కాకతీయ; తాగునీటి గ్రిడ్ మిషన్ భగీరథ."}},
+ {q:{en:"15. Which river cuts the scenic sandstone canyon of Gandikota ('Grand Canyon of India') in YSR Kadapa district, AP?",te:"15. కడప జిల్లాలోని గండికోట లోయ ('భారత గ్రాండ్ కాన్యన్') ఏ నది ద్వారా ఏర్పడింది?"},
+  o:[{en:"Godavari",te:"గోదావరి"},{en:"Krishna",te:"కృష్ణా"},{en:"Penna (Pennar)",te:"పెన్న నది"},{en:"Vamsadhara",te:"వంశధార"}],a:2,
+  e:{en:"The Penna (Pennar) River carves the Gandikota gorge before reaching Somasila Dam in Nellore and draining into the Bay of Bengal.",te:"పెన్న నది కడప జిల్లాలో గండికోట లోయను కోసి సోమశిల మీదుగా నెల్లూరు తీరానికి చేరుతుంది."}},
+ {q:{en:"16. What is Andhra Pradesh's rank and approximate mainland coastline length among Indian states?",te:"16. భారత రాష్ట్రాలలో ఆంధ్రప్రదేశ్ తీరరేఖ పొడవు మరియు స్థానం ఎంత?"},
+  o:[{en:"1st longest, ~1,214 km",te:"1వ స్థానం, ~1,214 కి.మీ"},{en:"3rd longest, ~720 km",te:"3వ స్థానం, ~720 కి.మీ"},{en:"4th longest, ~590 km",te:"4వ స్థానం, ~590 కి.మీ"},{en:"2nd longest mainland coast, ~974 km",te:"దేశంలో 2వ స్థానం, ~974 కి.మీ"}],a:3,
+  e:{en:"Andhra Pradesh holds India's 2nd longest mainland coastline (~974 km) after Gujarat (~1,214 km).",te:"గుజరాత్ తర్వాత దేశంలో 2వ పొడవైన ప్రధాన భూభాగ తీరరేఖ (~974 కి.మీ) ఆంధ్రప్రదేశ్‌కు ఉంది."}},
+ {q:{en:"17. Singareni Collieries Company Limited (SCCL) operates along which geological belt, with its HQ at?",te:"17. సింగరేణి బొగ్గు గనులు (SCCL) ఏ నదీ లోయలో విస్తరించి ఉన్నాయి మరియు దాని ప్రధాన కార్యాలయం ఎక్కడ?"},
+  o:[{en:"Pranhita–Godavari Valley coalfield · HQ Kothagudem",te:"ప్రాణహిత–గోదావరి లోయ · HQ కొత్తగూడెం"},{en:"Krishna–Tungabhadra Valley · HQ Kurnool",te:"కృష్ణా–తుంగభద్ర లోయ · కర్నూలు"},{en:"Damodar Valley · HQ Dhanbad",te:"దామోదర్ లోయ · ధన్‌బాద్"},{en:"Cauvery Basin · HQ Neyveli",te:"కావేరి బేసిన్ · నెయ్వేలి"}],a:0,
+  e:{en:"SCCL mines Gondwana bituminous coal across the Pranhita–Godavari Valley belt (Bhadradri Kothagudem, Mancherial, Peddapalli) with HQ in Kothagudem.",te:"సింగరేణి బొగ్గు గనులు ప్రాణహిత–గోదావరి లోయలో (HQ కొత్తగూడెం) విస్తరించి ఉన్నాయి."}},
+ {q:{en:"18. In the 22-Point State Geography Framework for State PSC exams, Items 1–10 vs Items 11–22 break down cleanly as:",te:"18. రాష్ట్ర PSC పరీక్షల 22-అంశాల భూగోళశాస్త్ర చట్రంలో అంశాలు 1–10 వర్సెస్ 11–22 విభజన ఎలా ఉంటుంది?"},
+  o:[{en:"1–10 Urbanization; 11–22 Mountain passes",te:"1–10 పట్టణాలు; 11–22 కనుమలు"},{en:"1–10 Foreign borders; 11–22 Census only",te:"1–10 సరిహద్దులు; 11–22 జనాభా"},{en:"1–10 Natural Physical/Eco Geography; 11–22 Economic/Infra + Human/Hazard Geography",te:"1–10 భౌతిక–పర్యావరణ అంశాలు; 11–22 ఆర్థిక, రవాణా, జనాభా & విపత్తు అంశాలు"},{en:"1–10 Space technology; 11–22 Oceanography",te:"1–10 అంతరిక్షం; 11–22 సముద్ర శాస్త్రం"}],a:2,
+  e:{en:"Items 1–10 cover spatial extent, boundaries, relief, rivers, lakes, climate, soils, forests & sanctuaries; Items 11–22 cover minerals, crops, dams, corridors, transport, demography, tribes, heritage, environment, disasters & major projects.",te:"1–10 భౌతిక & జీవవైవిధ్య అంశాలు; 11–22 ఖనిజ–పంటలు–రవాణా–జనాభా–గిరిజన–విపత్తు & అభివృద్ధి అంశాలు."}}
+];
+
+/* ═════════ 18 FLASHCARDS ═════════ */
+const FC=[
+ {f:{en:"Telangana footprint: area, districts & capital?",te:"తెలంగాణ విస్తీర్ణం, జిల్లాలు & రాజధాని?"},b:{en:"112,077 sq km · 33 districts (from 10) · Landlocked Deccan plateau · Capital Hyderabad (on Musi River).",te:"1,12,077 చ.కి.మీ · 33 జిల్లాలు · భూపరివేష్టిత పీఠభూమి · రాజధాని హైదరాబాద్."}},
+ {f:{en:"Andhra Pradesh footprint: area, districts, reorganization date & coastline?",te:"ఆంధ్రప్రదేశ్ విస్తీర్ణం, జిల్లాలు, పునర్వ్యవస్థీకరణ తేదీ & తీరం?"},b:{en:"162,975 sq km · 26 districts (expanded from 13 on 4 April 2022) · ~974 km coast (2nd longest mainland in India) · Capital Amaravati.",te:"1,62,975 చ.కి.మీ · 26 జిల్లాలు (2022 ఏప్రిల్ 4) · ~974 కి.మీ తీరం · అమరావతి."}},
+ {f:{en:"Highest peak of Andhra Pradesh & the Eastern Ghats?",te:"ఆంధ్రప్రదేశ్ & తూర్పు కనుమల్లో అత్యున్నత శిఖరం?"},b:{en:"Jindhagada Peak (1,690 m) in Araku Valley (Alluri Sitharama Raju district); Arma Konda (1,680 m) lies nearby.",te:"జిందగడ శిఖరం (1,690 మీ, అరకు లోయ, ASR జిల్లా); సమీపంలో అర్మాకొండ (1,680 మీ)."}},
+ {f:{en:"Godavari basin shares in Telangana vs Andhra Pradesh?",te:"గోదావరి పరీవాహక ప్రాంతంలో తెలంగాణ vs ఏపీ వాటా?"},b:{en:"Total basin 312,812 sq km: Telangana holds ~19.87% (~560 km river course from Basara to Bhadrachalam); AP holds ~3.53% (Papikonda to delta).",te:"తెలంగాణ వాటా ~19.87% (~560 కి.మీ); ఏపీ వాటా ~3.53%."}},
+ {f:{en:"Krishna basin shares & GWDT/KWDT Tribunal numbers?",te:"కృష్ణా బేసిన్ వాటా & GWDT / KWDT ట్రిబ్యునల్ గణాంకాలు?"},b:{en:"Krishna undivided AP+TS share 29.4% (Kar 43.8%, MH 26.8%). GWDT (1969/80 Bachawat) cleared 80 TMC Polavaram→Krishna transfer; KWDT-I gave 811 TMC en bloc.",te:"కృష్ణాలో ఉమ్మడి వాటా 29.4%. GWDT 80 TMC గోదావరి→కృష్ణా మళ్లింపు; KWDT-I 811 TMC కేటాయింపు."}},
+ {f:{en:"Kolleru Lake vs Pulicat Lake (water type & location)?",te:"కొల్లేరు సరస్సు vs పులికాట్ సరస్సు (నీటి రకం & స్థానం)?"},b:{en:"Kolleru = India's largest freshwater marshy Ramsar lake between Krishna–Godavari deltas (Eluru/W. Godavari). Pulicat = 2nd largest brackish lagoon behind Sriharikota (Tirupati/TN).",te:"కొల్లేరు = KG డెల్టాల మధ్య మంచినీటి రామ్‌సర్ సరస్సు; పులికాట్ = శ్రీహరికోట వద్ద ఉప్పునీటి లాగూన్."}},
+ {f:{en:"Highest waterfalls of Telangana and Andhra Pradesh?",te:"తెలంగాణ మరియు ఆంధ్రప్రదేశ్‌లో ఎత్తైన జలపాతాలు?"},b:{en:"TS: Kuntala Waterfall (45 m, Kadem River, Adilabad) & Bogatha (Mulugu). AP: Talakona (~270 ft / 82 m, Seshachalam Hills, Tirupati) & Ethipothala.",te:"TS: కుంతల (45 మీ, ఆదిలాబాద్); AP: తలకోన (~82 మీ, శేషాచలం, తిరుపతి)."}},
+ {f:{en:"India's largest Tiger Reserve & India's #2 mangrove forest in AP?",te:"దేశంలో అతిపెద్ద టైగర్ రిజర్వ్ & 2వ అతిపెద్ద మడ అడవి (ఏపీ)?"},b:{en:"Nagarjunsagar–Srisailam Tiger Reserve (NSTR, shared with TS Amarabad landscape) = largest TR in India; Coringa WLS (Kakinada) = #2 mangrove.",te:"నాగార్జునసాగర్–శ్రీశైలం టైగర్ రిజర్వ్ (అతిపెద్దది); కోరింగా (కాకినాడ — 2వ అతిపెద్ద మడ అడవి)."}},
+ {f:{en:"Seshachalam Biosphere Reserve endemic tree & TS's 2 Tiger Reserves?",te:"శేషాచలం బయోస్ఫియర్ ప్రత్యేక వృక్షం & తెలంగాణలోని 2 టైగర్ రిజర్వ్‌లు?"},b:{en:"Seshachalam BR (AP) = Red Sanders (Pterocarpus santalinus) & slender loris; Telangana's 2 Tiger Reserves = Kawal & Amrabad.",te:"శేషాచలం = ఎర్రచందనం; తెలంగాణలో 2 టైగర్ రిజర్వ్‌లు = కవాల్ & అమ్రాబాద్."}},
+ {f:{en:"Three flagship mineral/energy zones of TS & AP?",te:"తెలంగాణ & ఏపీ లోని 3 కీలక ఖనిజ కేంద్రాలు?"},b:{en:"Singareni Collieries (TS Godavari Valley coal), Tummalapalle (YSR Kadapa Uranium), Mangampeta (Barytes) + KG-D6 (offshore natural gas).",te:"సింగరేణి (బొగ్గు), తుమ్మలపల్లె (యురేనియం), మంగంపేట (బెరైటీస్) & KG-D6 (సహజ వాయువు)."}},
+ {f:{en:"Flagship GI / agricultural belts of Guntur, Anantapur, Warangal, Nizamabad & Araku?",te:"గుంటూరు, అనంతపురం, వరంగల్, నిజామాబాద్ & అరకు ప్రత్యేక పంటలు?"},b:{en:"Guntur = Chilli/Tobacco; Anantapur = Groundnut; Warangal/Adilabad = Cotton; Nizamabad = Turmeric; Araku = Arabica Coffee.",te:"గుంటూరు = మిర్చి, అనంతపురం = వేరుశనగ, వరంగల్ = పత్తి, నిజామాబాద్ = పసుపు, అరకు = కాఫీ."}},
+ {f:{en:"Mission Kakatiya vs Mission Bhagiratha?",te:"మిషన్ కాకతీయ vs మిషన్ భగీరథ తేడా ఏమిటి?"},b:{en:"Mission Kakatiya = tank-chain ('golusu kattu cheruvulu') desilting & minor irrigation recharge. Mission Bhagiratha = piped treated surface drinking-water grid.",te:"మిషన్ కాకతీయ = చెరువుల పూడికతీత; మిషన్ భగీరథ = ఇంటింటికీ శుద్ధ నల్లా తాగునీరు."}},
+ {f:{en:"Major industrial corridors & zones in AP vs Telangana?",te:"ఏపీ & తెలంగాణలో ప్రధాన పారిశ్రామిక కారిడార్లు?"},b:{en:"TS: Zaheerabad NIMZ, HITEC/Genome Valley, Warangal Textile Park. AP: VCIC (Vizag–Chennai), CBIC (Krishnapatnam/Sri City), Orvakal–Kopparthy & Vizag RINL Steel.",te:"TS: జహీరాబాద్ NIMZ, జీనోమ్ వ్యాలీ; AP: VCIC, CBIC, ఓర్వకల్లు–కొప్పర్తి & విశాఖ స్టీల్."}},
+ {f:{en:"Ports & Railway Zone HQ at Visakhapatnam vs Hyderabad?",te:"విశాఖపట్నం & హైదరాబాద్ రైల్వే–ఓడరేవు కేంద్రాలు?"},b:{en:"Visakhapatnam = AP's only Major Port + HQ of 18th Railway Zone (South Coast Railway SCoR); Secunderabad = HQ of South Central Railway (SCR).",te:"విశాఖపట్నం = మేజర్ పోర్ట్ & SCoR (18వ జోన్) HQ; సికింద్రాబాద్ = SCR HQ."}},
+ {f:{en:"Census 2011 comparison: Telangana vs Residual AP?",te:"2011 జనాభా పోలిక: తెలంగాణ vs ఆంధ్రప్రదేశ్?"},b:{en:"TS: 3.50 Cr (35,003,674), Density 312, Sex Ratio 988, Literacy 66.54%, ST 9.08%. AP: 4.958 Cr (49,577,103), Density 308, Sex Ratio 997, Literacy ~67.35%.",te:"TS: 3.50కో (312/988/66.54%/9.08% ST); AP: 4.958కో (308/997/67.35%)."}},
+ {f:{en:"Telangana's Fifth-Schedule ITDAs & UNESCO heritage landmark?",te:"తెలంగాణ గిరిజన ITDAలు & యునెస్కో వారసత్వ స్థలం?"},b:{en:"ITDAs: Utnoor (Adilabad), Eturnagaram (Mulugu), Bhadrachalam (Kothagudem), Mannanur. Mulugu also hosts Ramappa Temple (UNESCO 2021) & Medaram Jatara.",te:"ఉట్నూర్, ఏటూరునాగారం, భద్రాచలం ITDAలు; ములుగులో రామప్ప ఆలయం (యునెస్కో 2021) & మేడారం జాతర."}},
+ {f:{en:"AP's twin climate hazards (Coast vs Rayalaseema)?",te:"ఆంధ్రప్రదేశ్ లోని ద్వంద్వ ప్రకృతి విపత్తులు (కోస్తా vs సీమ)?"},b:{en:"Coastal districts (Srikakulam–Nellore) face severe Bay of Bengal cyclones/storm surges (Oct–Dec); Rayalaseema (Anantapur, Kurnool, Kadapa) sits in chronic rain-shadow drought.",te:"కోస్తా జిల్లాలు తుఫానుల బారిన పడగా, పశ్చిమాన రాయలసీమ కరువు బారిన పడుతుంది."}},
+ {f:{en:"How do the 22 State PSC items organize any Indian state?",te:"రాష్ట్ర PSC పరీక్షల 22 అంశాలు ఏ రాష్ట్రాన్నైనా ఎలా విభజిస్తాయి?"},b:{en:"1–6 Physio/Basins/Lakes → 7–10 Climate/Soils/Forests/Parks → 11–15 Minerals/Crops/Dams/Industry/Transport → 16–22 Census/Settlements/Tribes/Tourism/Env/Disasters/Projects.",te:"1–6 భౌతిక/నదులు → 7–10 వర్షాలు/అడవులు → 11–15 ఆర్థికం/రవాణా → 16–22 జనాభా/విపత్తులు/ప్రాజెక్టులు."}}
+];
+
+/* ═════════ 15 MNEMONICS ═════════ */
+const MN=[
+ {code:"33 TS · 26 AP · 974",t:{en:"1. Districts & Coastline",te:"1. జిల్లాలు & తీరం"},p:{en:"Telangana = 33 districts (112,077 km², landlocked); AP = 26 districts (Apr 4, 2022, 162,975 km², ~974 km #2 mainland coast).",te:"తెలంగాణ 33 జిల్లాలు; ఏపీ 26 జిల్లాలు & ~974 కి.మీ తీరం."}},
+ {code:"Jin-1690 · Ananthagiri",t:{en:"2. Peaks & Hill Origin",te:"2. శిఖరాలు & కొండలు"},p:{en:"Jindhagada (1,690 m, Araku) is Eastern Ghats' highest peak; Ananthagiri (Vikarabad) births the Musi River.",te:"జిందగడ (1,690 మీ) ఎత్తైన శిఖరం; అనంతగిరి మూసీ నది జన్మస్థలం."}},
+ {code:"Ma–Pra–In–Sa",t:{en:"3. Godavari Tributaries W→E",te:"3. గోదావరి ఉపనదులు"},p:{en:"Manjira (S) → Pranahita (N) → Indravati (N) → Sabari (N) join Godavari in West-to-East sequence across TS–AP.",te:"మంజీర → ప్రాణహిత → ఇంద్రావతి → శబరి."}},
+ {code:"19.87% TS vs 3.53% AP",t:{en:"4. Godavari Basin Split",te:"4. గోదావరి వాటా"},p:{en:"Telangana holds ~19.87% (~560 km) of the 312,812 km² Godavari basin; AP holds the ~3.53% gorge & delta mouth.",te:"గోదావరిలో TS 19.87%, AP ~3.53%."}},
+ {code:"Ko-Fresh · Pu-Salt",t:{en:"5. AP Twin Lakes",te:"5. ఏపీ జంట సరస్సులు"},p:{en:"Kolleru = freshwater Ramsar marsh between KG deltas; Pulicat = brackish lagoon behind Sriharikota island.",te:"కొల్లేరు మంచినీరు; పులికాట్ ఉప్పునీరు."}},
+ {code:"Kun-45 · Tal-82",t:{en:"6. Highest Waterfalls",te:"6. ఎత్తైన జలపాతాలు"},p:{en:"Kuntala (45 m, Kadem River, Adilabad) = highest in TS; Talakona (~270 ft / 82 m, Tirupati) = highest in AP.",te:"తెలంగాణ కుంతల (45 మీ); ఏపీ తలకోన (82 మీ)."}},
+ {code:"GWDT-80 · KWDT-811",t:{en:"7. Bachawat Tribunal Awards",te:"7. బచావత్ ట్రిబ్యునళ్లు"},p:{en:"GWDT (1969/80) approved 80 TMC Polavaram→Krishna diversion; KWDT-I (1969/76) gave 811 TMC to undivided AP.",te:"GWDT 80 TMC మళ్లింపు; KWDT-I 811 TMC కేటాయింపు."}},
+ {code:"Ka-Tank · Bha-Tap",t:{en:"8. TS Twin Water Missions",te:"8. జంట జల పథకాలు"},p:{en:"Mission Kakatiya = tank desilting/irrigation; Mission Bhagiratha = piped surface drinking water to every home.",te:"కాకతీయ = చెరువులు; భగీరథ = నల్లా తాగునీరు."}},
+ {code:"NSTR #1 · Coringa #2",t:{en:"9. Record Ecology Spots",te:"9. రికార్డు వన్యప్రాణి"},p:{en:"Nagarjunsagar–Srisailam = India's #1 largest Tiger Reserve; Coringa (Kakinada) = #2 largest Indian mangrove forest.",te:"NSTR దేశంలో పెద్ద టైగర్ రిజర్వ్; కోరింగా #2 మడ అడవి."}},
+ {code:"Kawal + Amrabad (TS)",t:{en:"10. Telangana Protected Arc",te:"10. తెలంగాణ అభయారణ్యాలు"},p:{en:"2 TS Tiger Reserves (Kawal N, Amrabad S) + 3 Hyderabad urban NPs (KBR, Mahavir Harina, Mrugavani).",te:"కవాల్, అమ్రాబాద్ TRలు + హైదరాబాద్‌లో 3 నేషనల్ పార్కులు."}},
+ {code:"Si-Coal · Tu-U · Ma-Bar",t:{en:"11. Mineral District Triplet",te:"11. ఖనిజ త్రయం"},p:{en:"Singareni (Godavari Valley) = Coal; Tummalapalle (Kadapa) = Uranium; Mangampeta (Kadapa) = Barytes + KG-D6 Gas.",te:"సింగరేణి బొగ్గు, తుమ్మలపల్లె యురేనియం, మంగంపేట బెరైటీస్."}},
+ {code:"Gun-Chi · Ana-Nut · Niz-Tur",t:{en:"12. Agro & GI Belts",te:"12. పంట & GI కేంద్రాలు"},p:{en:"Guntur Chilli · Anantapur Groundnut · Warangal Cotton · Nizamabad Turmeric · Araku Coffee.",te:"గుంటూరు మిర్చి · అనంత వేరుశనగ · వరంగల్ పత్తి · నిజామాబాద్ పసుపు."}},
+ {code:"Z-NIMZ · VCIC · SCoR",t:{en:"13. Corridors & Rail HQ",te:"13. కారిడార్లు & రైల్వే"},p:{en:"Zaheerabad NIMZ + Genome Valley (TS); VCIC + CBIC + Orvakal–Kopparthy + Visakhapatnam Port & SCoR (#18 Rail Zone, AP).",te:"జహీరాబాద్ NIMZ, VCIC, CBIC, విశాఖ పోర్ట్ & SCoR."}},
+ {code:"3.50Cr/988 vs 4.96Cr/997",t:{en:"14. Census 2011 Pairs",te:"14. 2011 జనాభా జతలు"},p:{en:"TS: 3.50 Cr / 312 density / 988 ratio / 66.54% lit / 9.08% ST. AP: 4.96 Cr / 308 density / 997 ratio / ~67.35% lit.",te:"TS (3.50కో/312/988) vs AP (4.96కో/308/997)."}},
+ {code:"Ramappa '21 · Penna Gorge",t:{en:"15. Heritage & Hazard Rule",te:"15. వారసత్వం & విపత్తులు"},p:{en:"Mulugu holds Ramappa (UNESCO 2021) & Medaram Jatara; Penna cuts Gandikota gorge; Coast faces Cyclones vs Rayalaseema Drought.",te:"రామప్ప యునెస్కో (2021), గండికోట (పెన్న), కోస్తా తుఫానులు vs సీమ కరువు."}}
+];
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--indigo)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("south");if(mapsPlayed)playLinks();
+ drawMapSvg();selTier(curTier);renderLocChart();if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.15});
+ co.observe($("#locChart"));
+ const ids=["maps","pillars","sector","conflicts","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"part8-ts-ap-physiography-map":"part8-state-psc-22pt-framework")+".svg")));
+ // studio controls
+ $("#uPreset").addEventListener("change",e=>{S.preset=e.target.value;studioSync()});
+ $("#uLat").addEventListener("input",e=>{S.lat=+e.target.value;studioSync()});
+ $("#uLon").addEventListener("input",e=>{S.lon=+e.target.value;studioSync()});
+ $("#tgGrid").addEventListener("click",()=>{S.grid=!S.grid;studioSync()});
+ $("#tgLabs").addEventListener("click",()=>{S.labs=!S.labs;studioSync()});
+ $("#btnHyd").addEventListener("click",()=>{S.lat=17.4;S.lon=78.5;studioSync();toast("🏛️ Hyderabad Capital (17.4°N, 78.5°E)!")});
+ $("#btnPol").addEventListener("click",()=>{S.preset="basins_dams";S.lat=17.3;S.lon=81.6;studioSync();toast("🌊 Polavaram National Project (17.3°N, 81.6°E)!")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`ts-ap-map-${S.preset}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>

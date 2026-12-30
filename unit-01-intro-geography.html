@@ -1,0 +1,1788 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Bhūgōḷa &amp; Graticule — Unit 1: Introduction to Geography | భూగోళశాస్త్రం పరిచయం &amp; భౌగోళిక భావనలు</title>
+<meta name="description" content="Bilingual English–Telugu competitive exam atlas for Indian Geography Unit 1: Nature & branches of geography, Earth's shape & motions, latitudes, longitudes, IST, IDL, great circles, scales, map projections, conventional signs, and contour landforms.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — meridian gold, ocean teal, terra cotta, forest green, cosmos indigo, compass rose ═════════ */
+:root{
+  --bg:#f4efe4; --bg2:#e8e0cf; --surface:#fcfaf4; --surface2:#f2ecde; --overlay:rgba(252,250,244,.93);
+  --ink:#1b242c; --ink-soft:#56626c; --ink-faint:#838e97; --line:rgba(27,36,44,.16);
+  --terra:#b84522; --terra-lite:#df633b; --gold:#d49317; --forest:#2d7a53; --rose:#c23b5c;
+  --ocean:#146d8c; --cosmos:#2e3d6b; --sand:#a66c38; --sky:#2c82b5;
+  --success:#2c7a4b; --warn:#b57414; --danger:#c24022; --info:#146d8c;
+  --c-1:#2e3d6b; --c-2:#146d8c; --c-3:#2d7a53; --c-4:#b84522;
+  --c-5:#d49317; --c-6:#c23b5c; --c-7:#a66c38; --c-8:#5e6c78;
+  --shadow:0 10px 28px rgba(27,36,44,.11); --shadow-lg:0 26px 62px rgba(27,36,44,.18);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#182442 0%,#2e3d6b 24%,#146d8c 54%,#2d7a53 78%,#d49317 100%);
+  --grad-fire:linear-gradient(120deg,#b84522,#d49317);
+  --grad-cool:linear-gradient(120deg,#146d8c,#2d7a53);
+  --grad-dawn:linear-gradient(120deg,#2e3d6b,#c23b5c 60%,#d49317);
+  --grain:.05;
+}
+[data-theme="night"]{
+  --bg:#0e1420; --bg2:#080c14; --surface:#172133; --surface2:#121a29; --overlay:rgba(23,33,51,.94);
+  --ink:#eef3f8; --ink-soft:#a5b4c4; --ink-faint:#778798; --line:rgba(238,243,248,.17);
+  --terra:#ff7a4f; --terra-lite:#ff9a75; --gold:#ffca4d; --forest:#67d494; --rose:#ff7897;
+  --ocean:#5cc2e8; --cosmos:#8ca6f5; --sand:#dda064; --sky:#72beee;
+  --success:#67d494; --warn:#ffca4d; --danger:#ff7a4f; --info:#5cc2e8;
+  --c-1:#8ca6f5; --c-2:#5cc2e8; --c-3:#67d494; --c-4:#ff7a4f;
+  --c-5:#ffca4d; --c-6:#ff7897; --c-7:#dda064; --c-8:#9eb0c2;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.65);
+  --grad-hero:linear-gradient(135deg,#080c14 0%,#1a2749 28%,#0e4b64 56%,#1c563a 80%,#8f6110 100%);
+  --grain:.08;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--ocean)}
+a{color:var(--ocean)}
+::selection{background:var(--gold);color:#1b242c}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--cosmos),var(--ocean),var(--forest));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--ocean) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.28;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--ocean),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--cosmos),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--gold),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--forest),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--cosmos),var(--ocean),var(--forest),var(--gold),var(--terra));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-cool)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--ocean);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--ocean);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-cool);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--ocean);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-fire);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--ocean);background:color-mix(in srgb,var(--ocean) 12%,transparent);border:1px solid color-mix(in srgb,var(--ocean) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--cosmos),var(--ocean) 40%,var(--forest) 72%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--ocean);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--ocean) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--terra) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--ocean);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--ocean) 55%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--gold) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--ocean);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--forest);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--terra);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--cosmos);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-cool)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.fire i{background:var(--grad-fire)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--ocean);color:var(--ocean)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--gold);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tgrid.one{grid-template-columns:1fr}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-cool))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--gold),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-cool));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--gold);color:var(--gold)}
+.tstar[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"🧭";position:absolute;left:0;top:8px;font-size:.64rem}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--gold) 15%,transparent);border:1px dashed color-mix(in srgb,var(--gold) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--terra)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--ocean);color:var(--ink)}
+.chip.active{background:var(--grad-cool);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / PANELS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--ocean));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--ocean));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.rd-cols.two{grid-template-columns:1fr 1fr}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 170px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.9rem;display:block}
+.fstep .te{font-size:.75rem}
+.fstep p{font-size:.77rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:9px;font-size:.63rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 10px;border-radius:99px}
+.farrow{align-self:center;color:var(--gold);font-weight:900;font-size:1.3rem}
+
+/* ═════════ INTERACTIVE SVG EXPLORERS (GLOBE / CONTOURS) ═════════ */
+.expwrap{display:grid;grid-template-columns:1fr 360px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--ocean));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--ocean));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.gzone{cursor:pointer;transition:opacity .2s}
+.gzone:hover{opacity:.85}
+.cbtn-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}
+.cbtn{border:1px solid var(--line);background:var(--surface);border-radius:11px;padding:9px 10px;cursor:pointer;font:inherit;font-size:.78rem;font-weight:800;color:var(--ink);text-align:left;transition:.2s}
+.cbtn:hover{border-color:var(--ocean);transform:translateY(-2px)}
+.cbtn.active{background:var(--grad-cool);color:#fff;border-color:transparent}
+.cbtn .te{font-size:.69rem}
+.cbtn.active .te{color:#dcf5ff}
+
+/* ═════════ STUDIO (EARTH CANVAS) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--ocean);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--cosmos),var(--ocean),var(--forest),var(--gold));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--ocean);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+input[type=range]::-webkit-slider-thumb:hover{transform:scale(1.14);border-color:var(--gold)}
+select,input[type=number]{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+select:focus,input[type=number]:focus{border-color:var(--ocean);outline:none}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--forest)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.05rem;line-height:1.25;color:var(--ocean)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#080c14;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}.verdict.warn{border-left-color:var(--warn)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS & GRIDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:168px 1fr 86px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.88rem;color:var(--cc);text-align:right}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:1rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.79rem;margin-top:6px}
+.rf-box{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:18px 20px;box-shadow:var(--shadow);margin-top:18px}
+.rf-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:12px;align-items:end}
+
+/* ═════════ QUIZ & FLASHCARDS ═════════ */
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--cosmos),var(--ocean),var(--forest));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--ocean);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--gold)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--ocean),var(--gold),var(--success));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-cool)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#dceeff}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--ocean)}
+.fcd.cur{background:var(--ocean);color:#fff;border-color:var(--ocean)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-cool);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--gold) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--gold) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--terra);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#dceeff}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-cool);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--ocean)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid,.rf-grid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid,.rf-grid,.cbtn-grid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:112px 1fr 66px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Bhugola and Graticule — home">
+      <span class="bmark">🌍</span>
+      <span><b>Bhūgōḷa &amp; Graticule</b><small>Unit 1 · Geography Basics</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#nature" data-spy="nature">Nature</a>
+      <a href="#earth" data-spy="earth">Earth</a>
+      <a href="#graticule" data-spy="graticule">Graticule</a>
+      <a href="#timezones" data-spy="timezones">Time &amp; IST</a>
+      <a href="#studio" data-spy="studio">Earth Studio</a>
+      <a href="#cartography" data-spy="cartography">Maps</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain">
+        <span class="si">🔍</span>
+        <input id="sMain" type="search" placeholder="Search 18 topics…" aria-label="Search topics">
+        <button class="sc" id="cMain" aria-label="Clear search">✕</button>
+        <span class="scount" id="nMain"></span>
+      </div>
+      <div class="lseg" role="group" aria-label="Language">
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false" class="te-font">తె</button>
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-pressed="true" aria-label="Mute or unmute chime" title="Sound on/off">🔔</button>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle day / night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+<div class="srow" id="sRow">
+  <div class="sbox" id="sbMob">
+    <span class="si">🔍</span>
+    <input id="sMob" type="search" placeholder="Search 18 topics…" aria-label="Search topics">
+    <button class="sc" id="cMob" aria-label="Clear search">✕</button>
+    <span class="scount" id="nMob"></span>
+  </div>
+</div>
+<div class="mpanel" id="mPanel">
+  <nav aria-label="Mobile">
+    <a href="#maps">🧠 Mind Maps · మైండ్ మ్యాప్‌లు</a>
+    <a href="#nature">🧭 Nature &amp; Branches (1–3) · స్వభావం, శాఖలు</a>
+    <a href="#earth">🪐 Earth &amp; Motions (4–5, 9–10) · భూమి, చలనాలు</a>
+    <a href="#graticule">🌐 Parallels &amp; Circles (6–8, 14) · అక్షాంశ-రేఖాంశాలు</a>
+    <a href="#timezones">🕒 Time, IST &amp; IDL (11–13) · సమయం, IST, IDL</a>
+    <a href="#studio">🛰️ Live Earth &amp; Time Studio · భూమి శాల</a>
+    <a href="#cartography">🗺️ Maps, Scales &amp; Contours (15–18) · పటాలు, కాంటూరులు</a>
+    <a href="#practice">📝 Quiz · క్విజ్</a>
+    <a href="#cards">🃏 Flashcards · ఫ్లాష్‌కార్డ్‌లు</a>
+    <a href="#revision">⚡ Revision · పునశ్చరణ</a>
+  </nav>
+</div>
+
+<main id="top">
+<!-- ═════════ HERO ═════════ -->
+<div class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 1 · Fundamentals · Unit 01 · Indian Geography</span>
+        <h1 class="rv" style="--d:.08s"><span class="gr">Introduction to Geography</span> &amp; Earth Concepts</h1>
+        <div class="tl te rv" style="--d:.14s">యూనిట్ 1: భూగోళశాస్త్రం పరిచయం &amp; భౌగోళిక భావనలు · UPSC / PSC / SSC / RRB</div>
+        <p class="lede rv" style="--d:.2s">
+          <span class="en">All 18 foundational topics from the syllabus: branches &amp; philosophies, Earth's oblate geoid &amp; motions, latitudes, longitudes, IST (82°30′ E), International Date Line, great circles, map scales, projections, conventional symbols, and contour landforms — with two interactive mind maps, live Earth simulator, 18-question quiz, flashcards &amp; exam shortcuts.</span>
+          <span class="te">సిలబస్‌లోని మొత్తం 18 ప్రాథమిక అంశాలు: శాఖలు &amp; సిద్ధాంతాలు, భూమి ఆకారం &amp; చలనాలు, అక్షాంశాలు, రేఖాంశాలు, IST (82°30′ తూ), అంతర్జాతీయ దినరేఖ, బృహద్ వృత్తాలు, మాపకాలు, ప్రక్షేపణలు, సాంప్రదాయ చిహ్నాలు, కాంటూరు భూస్వరూపాలు — రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు, లైవ్ భూమి సిమ్యులేటర్, 18 ప్రశ్నల క్విజ్, ఫ్లాష్‌కార్డ్‌లు, పరీక్ష షార్ట్‌కట్‌లతో.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">🛰️ Open Earth Studio <span class="te">భూమి శాల</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>18</b>Syllabus Topics · అంశాలు</span>
+          <span class="chip-s"><b>2</b>Mind Maps · మ్యాప్‌లు</span>
+          <span class="chip-s"><b>23.5°</b>Axial Tilt · వంపు</span>
+          <span class="chip-s"><b>+5:30</b>IST 82°30′ E</span>
+          <span class="chip-s"><b>18</b>Quiz + 18 Cards</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Tilted Earth globe, parallels, meridians, and compass rose">
+            <defs>
+              <radialGradient id="eg" cx="38%" cy="35%" r="65%"><stop offset="0" stop-color="#5cc2e8"/><stop offset=".55" stop-color="#146d8c"/><stop offset="1" stop-color="#182442"/></radialGradient>
+              <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d49317"/><stop offset="1" stop-color="#b84522"/></linearGradient>
+            </defs>
+            <text x="150" y="25" text-anchor="middle" font-size="11.5" font-weight="800" fill="#146d8c" letter-spacing="1.8">GEOGRAPHIA · భూగోళశాస్త్రం</text>
+            <g transform="translate(150,152) rotate(-23.5)">
+              <line x1="0" y1="-108" x2="0" y2="108" stroke="#d49317" stroke-width="2.4" stroke-dasharray="5 4"/>
+              <circle r="84" fill="url(#eg)" stroke="#1b242c" stroke-width="2"/>
+              <path d="M-32,-48 q24,10 30,28 t-14,34 t-26,12 q-14,-20 -6,-48 z" fill="#2d7a53" opacity=".82"/>
+              <path d="M18,-36 q30,6 40,26 q-8,26 -24,36 q-16,-10 -12,-34 z" fill="#2d7a53" opacity=".85"/>
+              <ellipse cx="0" cy="0" rx="84" ry="20" fill="none" stroke="#ffca4d" stroke-width="2.2"/>
+              <ellipse cx="0" cy="-34" rx="76" ry="15" fill="none" stroke="#eef3f8" stroke-width="1.3" stroke-dasharray="4 3" opacity=".85"/>
+              <ellipse cx="0" cy="34" rx="76" ry="15" fill="none" stroke="#eef3f8" stroke-width="1.3" stroke-dasharray="4 3" opacity=".85"/>
+              <ellipse cx="0" cy="-65" rx="52" ry="9" fill="none" stroke="#eef3f8" stroke-width="1.1" opacity=".7"/>
+              <ellipse cx="0" cy="65" rx="52" ry="9" fill="none" stroke="#eef3f8" stroke-width="1.1" opacity=".7"/>
+              <ellipse cx="0" cy="0" rx="34" ry="84" fill="none" stroke="#eef3f8" stroke-width="1.2" opacity=".65"/>
+              <line x1="0" y1="-84" x2="0" y2="84" stroke="#ff7a4f" stroke-width="1.8" opacity=".9"/>
+              <circle cx="0" cy="-84" r="4" fill="#d49317"/>
+              <circle cx="0" cy="84" r="4" fill="#d49317"/>
+            </g>
+            <g transform="translate(248,66)">
+              <circle r="22" fill="none" stroke="url(#tg)" stroke-width="2"/>
+              <polygon points="0,-20 5,0 0,20 -5,0" fill="#b84522"/>
+              <polygon points="-20,0 0,-5 20,0 0,5" fill="#146d8c"/>
+              <text x="0" y="-25" text-anchor="middle" font-size="9" font-weight="900" fill="#b84522">N</text>
+            </g>
+            <text x="150" y="286" text-anchor="middle" font-size="9.6" font-weight="800" fill="#56626c">OBLATE SPHEROID · భూమధ్యరేఖ 0° · IST 82°30′E</text>
+          </svg>
+        </div>
+        <span class="ftag f1">6,378 km Eq. Radius</span>
+        <span class="ftag f2">23.5° Axial Tilt</span>
+        <span class="ftag f3">82°30′ E · IST</span>
+        <span class="ftag f4">1° = 4 min</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#146d8c"/><stop offset="1" stop-color="#2d7a53"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 18</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--cosmos),var(--ocean))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: the complete Unit 1 Geography Universe (all 18 topics in 8 clusters). Right: the Cartography, Time &amp; Graticule Exam Map. Click any node to jump straight to that topic; download either map as an SVG.</span>
+      <span class="te">ఎడమ: మొత్తం యూనిట్ 1 భూగోళ విశ్వం (18 అంశాలు 8 సమూహాల్లో). కుడి: కార్టోగ్రఫీ, సమయం &amp; గ్రిడ్ పరీక్షా మ్యాప్. ఏ నోడ్‌నైనా క్లిక్ చేసి ఆ అంశానికి వెళ్లండి; SVGగా డౌన్‌లోడ్ చేయండి.</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Unit 1 Geography Universe <span class="te">యూనిట్ 1 భూగోళ విశ్వం</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Unit 1 Geography mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Graticule, Time &amp; Maps <span class="te">గ్రిడ్, సమయం &amp; పటాలు</span></h3><button class="mdl" data-dl="carto">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapCarto" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Cartography and graticule mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → explorer / topic · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ NATURE & BRANCHES (1-3) ═════════ -->
+<section id="nature">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--cosmos);background:color-mix(in srgb,var(--cosmos) 12%,transparent);border-color:color-mix(in srgb,var(--cosmos) 34%,transparent)">Topics 1–3 · అంశాలు 1–3</span>
+      <h2>Nature, Branches &amp; Philosophical Approaches <span class="te">స్వభావం, శాఖలు &amp; భౌగోళిక దృక్పథాలు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Explore the five classical debates &amp; approaches (Systematic vs. Regional, Determinism vs. Possibilism vs. Neo-determinism) — UPSC &amp; PSC favourite analytical questions.</span>
+      <span class="te">ఐదు శాస్త్రీయ చర్చలు &amp; దృక్పథాలు (క్రమబద్ధ vs ప్రాంతీయ, నియతివాదం vs సంభావ్యతావాదం vs నవ-నియతివాదం) — UPSC &amp; PSCలకు అత్యంత ముఖ్యం.</span></p>
+    </div>
+
+    <div class="rail rv" id="thRail" role="tablist" aria-label="Geographical Approaches"></div>
+    <div class="rdetail rv" id="thDetail" style="--d:.06s"></div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">🔀 Flowchart: Branches &amp; Sister Disciplines <span class="te">ఫ్లోచార్ట్: శాఖలు &amp; అనుబంధ శాస్త్రాలు</span></h2></div>
+    <div class="flow rv" id="branchFlow"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 18 topics</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridNature"></div>
+  </div>
+</section>
+
+<!-- ═════════ EARTH & MOTIONS (4,5,9,10) ═════════ -->
+<section id="earth">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--terra);background:color-mix(in srgb,var(--terra) 12%,transparent);border-color:color-mix(in srgb,var(--terra) 34%,transparent)">Topics 4, 5, 9, 10 · అంశాలు 4, 5, 9, 10</span>
+      <h2>Earth as a Planet: Shape, Size, Rotation &amp; Revolution <span class="te">గ్రహంగా భూమి: ఆకారం, పరిమాణం, భ్రమణం &amp; పరిభ్రమణం</span></h2>
+      <div class="rule fire" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="tgrid" id="gridEarth"></div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.28rem">📏 Earth Dimensions &amp; Orbital Benchmarks <span class="te">భూమి కొలతలు &amp; కక్ష్య ప్రామాణికాలు</span></h2></div>
+    <div class="chart rv" id="earthChart"></div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">☀️ Annual Cycle Flowchart: Equinoxes &amp; Solstices <span class="te">వార్షిక చక్రం: విషువత్తులు &amp; ఆయనంతాలు</span></h2></div>
+    <div class="flow rv" id="seasonFlow"></div>
+  </div>
+</section>
+
+<!-- ═════════ GRATICULE & CIRCLES (6,7,8,14) ═════════ -->
+<section id="graticule">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--ocean);background:color-mix(in srgb,var(--ocean) 12%,transparent);border-color:color-mix(in srgb,var(--ocean) 34%,transparent)">Topics 6, 7, 8, 14 · అంశాలు 6, 7, 8, 14</span>
+      <h2>Latitudes, Longitudes, Major Parallels &amp; Great Circles <span class="te">అక్షాంశాలు, రేఖాంశాలు, ముఖ్య వృత్తాలు &amp; బృహద్ వృత్తాలు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any parallel, meridian, or heat zone on the globe to inspect its degree, solar significance, and exam traps.</span>
+      <span class="te">భూగోళంపై ఏ అక్షాంశం, రేఖాంశం లేదా తాప మండలాన్ని అయినా క్లిక్ చేసి డిగ్రీ, సౌర ప్రాముఖ్యత, పరీక్ష ఉచ్చులను చూడండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="globeSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 460" role="img" aria-label="Interactive globe with parallels and heat zones"></svg></div>
+      <div class="expinfo rv" id="globeInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="tgrid" id="gridGraticule" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">Parallels vs. Meridians · అక్షాంశాలు vs రేఖాంశాలు</h2></div>
+    <div class="tw rv"><table id="latLonTable"><thead><tr><th>Feature · అంశం</th><th>Latitudes (Parallels) · అక్షాంశాలు</th><th>Longitudes (Meridians) · రేఖాంశాలు</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ TIME ZONES, IST & IDL (11,12,13) ═════════ -->
+<section id="timezones">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--forest);background:color-mix(in srgb,var(--forest) 12%,transparent);border-color:color-mix(in srgb,var(--forest) 34%,transparent)">Topics 11, 12, 13 · అంశాలు 11, 12, 13</span>
+      <h2>Time Zones, Indian Standard Time (IST) &amp; IDL <span class="te">సమయ మండలాలు, భారత ప్రామాణిక సమయం &amp; అంతర్జాతీయ దినరేఖ</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="tgrid" id="gridTime"></div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">🇮🇳 Flowchart: 82°30′ E (IST) Passes Through 5 States (North → South) <span class="te">82°30′ తూర్పు రేఖాంశం వెళ్ళే 5 రాష్ట్రాలు</span></h2></div>
+    <div class="flow rv" id="istFlow"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">📅 International Date Line (180°) Crossing Rule <span class="te">అంతర్జాతీయ దినరేఖ (180°) దాటే నియమం</span></h2></div>
+    <div class="rdetail rv" id="idlPanel" style="--rc:var(--rose)"></div>
+  </div>
+</section>
+
+<!-- ═════════ LIVE EARTH & TIME STUDIO ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Interactive Lab · ప్రత్యక్ష ప్రయోగశాల</span>
+      <h2>🛰️ Earth Motions, Seasons &amp; Time Zone Studio <span class="te">భూమి చలనాలు, రుతువులు &amp; సమయ మండల శాల</span></h2>
+      <p><span class="en">Adjust axial tilt, date/season, latitude, and longitude live. Watch the Circle of Illumination shift, inspect polar midnight sun / 24h night, jump straight to IST (82.5° E) or IDL (180°), and verify how 15° = 1 hour works.</span>
+      <span class="te">అక్షపు వంపు, తేదీ/రుతువు, అక్షాంశం, రేఖాంశాన్ని ప్రత్యక్షంగా మార్చండి. ప్రకాశ వృత్తం కదలికను చూడండి, ధ్రువ మధ్యరాత్రి సూర్యుడు/24గం రాత్రిని గమనించండి, నేరుగా IST (82.5° తూ) లేదా IDL (180°) కు వెళ్లండి.</span></p>
+    </div>
+    <div class="lab">
+      <div class="lab-ctrl rv">
+        <h3>Simulator controls · నియంత్రణలు</h3>
+        <p><span class="en">Real-time spherical geometry</span><span class="te">తక్షణ గోళీయ జ్యామితి</span></p>
+        <div class="ctrl"><label for="sPreset">Orbital date · కక్ష్య తేదీ</label>
+          <select id="sPreset">
+            <option value="jun21">June 21 · Summer Solstice (+23.5° N)</option>
+            <option value="sep23">Sept 23 · Autumnal Equinox (0°)</option>
+            <option value="dec22">Dec 22 · Winter Solstice (−23.5° S)</option>
+            <option value="mar21" selected>March 21 · Vernal Equinox (0°)</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="sTilt">Axial tilt · అక్షపు వంపు <span class="val" id="vTilt">23.5°</span></label><input type="range" id="sTilt" min="0" max="45" step="0.5" value="23.5"></div>
+        <div class="ctrl"><label for="sLon">Observer longitude · రేఖాంశం <span class="val" id="vLon">82.5° E</span></label><input type="range" id="sLon" min="-180" max="180" step="2.5" value="82.5"></div>
+        <div class="ctrl"><label for="sLat">Observer latitude · అక్షాంశం <span class="val" id="vLat">23.5° N</span></label><input type="range" id="sLat" min="-85" max="85" step="0.5" value="23.5"></div>
+        <div class="ctrl"><label for="sUtc">UTC / GMT Hour · గ్రీన్విచ్ సమయం <span class="val" id="vUtc">06:30</span></label><input type="range" id="sUtc" min="0" max="23.5" step="0.5" value="6.5"></div>
+        <div class="ctrl"><label for="sSpeed">Auto-spin speed · భ్రమణ వేగం <span class="val" id="vSpeed">0.5×</span></label><input type="range" id="sSpeed" min="0" max="3" step="0.25" value="0.5"></div>
+        <div class="toggles">
+          <button class="tg" id="tgRays" aria-pressed="true">Sun rays &amp; terminator · సూర్య కిరణాలు <span class="sw"></span></button>
+          <button class="tg" id="tgGrid" aria-pressed="true">Parallels &amp; meridians · గ్రిడ్ <span class="sw"></span></button>
+          <button class="tg" id="tgIst" aria-pressed="true">Highlight IST 82.5°E &amp; GMT 0° <span class="sw"></span></button>
+          <button class="tg" id="tgPause" aria-pressed="false">Pause spin · ఆపు <span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b1" id="btnIst">🇮🇳 Jump to IST</button>
+          <button class="btn b2" id="btnIdl">📅 Jump to IDL</button>
+          <button class="btn b3" id="studioReset">↺ Reset</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+      <div class="lab-view rv" style="--d:.08s">
+        <div class="readouts">
+          <div class="ro"><b id="roLocal">12:00</b><span>Local Solar Time</span></div>
+          <div class="ro"><b id="roOffset">+05:30</b><span>GMT Offset · వ్యత్యాసం</span></div>
+          <div class="ro"><b id="roSubsolar">0.0°</b><span>Direct Sun Ray · నేరుగా ఎండ</span></div>
+          <div class="ro"><b id="roDayState">Day · పగలు</b><span>Observer · పరిశీలకుడు</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="earthCanvas" aria-label="Interactive Earth rotation, tilt, sun rays and time zone simulation" role="img"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ CARTOGRAPHY, MAPS & CONTOURS (15-18) ═════════ -->
+<section id="cartography">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--sand);background:color-mix(in srgb,var(--sand) 13%,transparent);border-color:color-mix(in srgb,var(--sand) 36%,transparent)">Topics 15–18 · అంశాలు 15–18</span>
+      <h2>Map Reading, Scale, Projections, Symbols &amp; Contours <span class="te">పట పఠనం, మాపకం, ప్రక్షేపణలు, చిహ్నాలు &amp; కాంటూరులు</span></h2>
+      <div class="rule fire" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="tgrid" id="gridCarto"></div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.28rem">⛰️ Interactive Contour Landform Explorer <span class="te">కాంటూరు భూస్వరూప అన్వేషణి</span></h2>
+      <p><span class="en">Select a landform to inspect its top-view contour ring pattern vs. cross-section profile — contour matching is a staple question in UPSC, PSC &amp; SSC.</span>
+      <span class="te">భూస్వరూపాన్ని ఎంచుకుని దాని పై-చూపు కాంటూరు వలయాల ఆకారం మరియు అడ్డుకోత ఆకారాన్ని చూడండి.</span></p>
+    </div>
+    <div class="cbtn-grid rv" id="contourBtns"></div>
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="contourSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" role="img" aria-label="Contour pattern and cross-section"></svg></div>
+      <div class="expinfo rv" id="contourInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="rf-box rv">
+      <h3 style="font-size:1.05rem">📐 Live Scale Converter (Statement Scale ⇄ Representative Fraction R.F.) <span class="te">లైవ్ మాపకం మార్పిడి</span></h3>
+      <p style="font-size:.78rem;color:var(--ink-soft);margin-top:4px"><span class="en">Formula: 1 km = 100,000 cm. Smaller R.F. denominator = Larger Scale (more detail).</span><span class="te">సూత్రం: 1 కి.మీ = 1,00,000 సెం.మీ. హారం చిన్నదైతే పెద్ద మాపకం (ఎక్కువ వివరాలు).</span></p>
+      <div class="rf-grid">
+        <div><label style="font-size:.72rem;font-weight:800;display:block;margin-bottom:5px">1 cm on map equals (km) · 1 సెం.మీ = (కి.మీ)</label><input type="number" id="rfKm" value="0.5" min="0.001" step="0.1"></div>
+        <div><label style="font-size:.72rem;font-weight:800;display:block;margin-bottom:5px">Representative Fraction · R.F.</label><div id="rfOut" style="padding:10px 12px;border-radius:11px;background:var(--surface2);border:1px solid var(--line);font-family:'Fraunces',serif;font-weight:900;color:var(--ocean)">1 : 50,000</div></div>
+        <div><label style="font-size:.72rem;font-weight:800;display:block;margin-bottom:5px">Scale Category · మాపకం వర్గం</label><div id="rfCat" style="padding:10px 12px;border-radius:11px;background:var(--surface2);border:1px solid var(--line);font-weight:800;font-size:.82rem;color:var(--forest)">Topographical (Medium-Large)</div></div>
+      </div>
+    </div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">🗺️ Map Projections &amp; Survey of India Colour Codes <span class="te">పట ప్రక్షేపణలు &amp; సర్వే ఆఫ్ ఇండియా రంగులు</span></h2></div>
+    <div class="tw rv"><table id="projTable"><thead><tr><th>Projection · ప్రక్షేపణం</th><th>Developable Surface · ఉపరితలం</th><th>Key Property · ముఖ్య లక్షణం</th><th>Best Used For · ఉత్తమ వినియోగం</th></tr></thead><tbody></tbody></table></div>
+    <div class="termgrid rv" id="soiGrid" style="margin-top:18px"></div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,transparent);border-color:color-mix(in srgb,var(--danger) 34%,transparent)">Self Test · స్వీయ పరీక్ష</span>
+      <h2>Unit 1 Practice Quiz <span class="te">యూనిట్ 1 అభ్యాస క్విజ్</span></h2>
+      <p><span class="en">18 competitive-exam MCQs covering all 18 subtopics, instant bilingual explanations, and a miss-review at the end.</span>
+      <span class="te">మొత్తం 18 ఉప-అంశాలపై 18 పోటీ పరీక్ష ప్రశ్నలు, ద్విభాషా వివరణలు, చివరలో తప్పుల సమీక్ష.</span></p>
+    </div>
+    <div class="qshell">
+      <div class="qmain rv">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts">
+            <button class="btn b1" id="qNext" style="display:none">Next → <span class="te">తదుపరి</span></button>
+            <button class="btn b3" id="qRestart">↺ Restart</button>
+          </div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT">Quiz complete!</h3><div class="te" id="qrTt">క్విజ్ పూర్తయింది!</div>
+          <div class="qrbar"><i id="qrBar"></i></div><p id="qrS" style="font-weight:800"></p>
+          <div class="qrev" id="qrRev"></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">↺ Retry</button><button class="btn b2" id="qShuf">🔀 Shuffle &amp; Retry</button></div>
+        </div>
+      </div>
+      <div class="qside rv" style="--d:.1s">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18 correct</small></div>
+        <div class="qinfo">🏅 Best on this device: <b id="qBest">—</b><br><span class="te">ఈ పరికరంలో ఉత్తమ స్కోరు</span></div>
+        <div class="qinfo">💡 <span class="en">Loop: answer → read explanation → mark that topic ✓ above → re-attempt. Target 16+/18.</span><span class="te">చక్రం: జవాబు → వివరణ → పైన అంశాన్ని ✓ → మళ్లీ ప్రయత్నం. లక్ష్యం 16+/18.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--gold);background:color-mix(in srgb,var(--gold) 15%,transparent);border-color:color-mix(in srgb,var(--gold) 42%,transparent)">Active Recall · చురుకైన జ్ఞాపకం</span>
+      <h2>Flashcard Deck <span class="te">ఫ్లాష్‌కార్డ్ డెక్</span></h2>
+      <p><span class="en">Click to flip. Mark what you know; shuffle to break order-memory. Keyboard: <kbd>←</kbd> <kbd>→</kbd> <kbd>Space</kbd>.</span>
+      <span class="te">తిప్పడానికి క్లిక్ చేయండి. తెలిసినవి గుర్తించండి; క్రమ-జ్ఞాపకం పోగొట్టేందుకు షఫుల్. కీబోర్డ్: <kbd>←</kbd> <kbd>→</kbd> <kbd>Space</kbd>.</span></p>
+    </div>
+    <div class="fcshell">
+      <div class="rv">
+        <div class="fcstage">
+          <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click to flip">
+            <div class="fcf fcfront"><span class="fcknown">✓ KNOWN</span><div class="fcl">Question · ప్రశ్న</div><div class="fct" id="fcF"></div></div>
+            <div class="fcf fcback"><div class="fcl">Answer · జవాబు</div><div class="fct" id="fcB"></div></div>
+          </div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">🔄 Flip</button>
+          <button class="btn b3" id="fcNext">Next →</button><button class="btn b2" id="fcKnow">✓ I know this</button>
+          <button class="btn b3" id="fcShuf">🔀 Shuffle</button><span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <div class="fcside rv" style="--d:.1s">
+        <h3>Deck map · డెక్ పటం</h3><div class="fcdots" id="fcDots"></div>
+        <p class="fchint"><span class="en">Green = known. Click a number to jump. Known cards persist on this device.</span><span class="te">ఆకుపచ్చ = తెలిసినవి. సంఖ్య నొక్కి వెళ్లండి. తెలిసిన కార్డ్‌లు ఈ పరికరంలో నిలుస్తాయి.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv"><span class="kick">Final Sweep · తుది పునశ్చరణ</span>
+      <h2>Master Revision &amp; Mnemonic Bank <span class="te">మాస్టర్ పునశ్చరణ &amp; మెమొరిక్ బ్యాంక్</span></h2></div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Topic · అంశం</th><th>One-line exam key · ఒక్క ముక్క పరీక్ష కీ</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv">
+      <h3>🎯 5-Step Exam Loop · 5-దశల పరీక్షా చక్రం</h3>
+      <ol>
+        <li><span class="en"><b>Map it (3 min):</b> open both mind maps and trace all 18 concepts aloud from Earth's shape to contour landforms.</span><span class="te"><b>మ్యాప్ (3 నిమి.):</b> రెండు మైండ్ మ్యాప్‌లు తెరిచి భూమి ఆకారం నుండి కాంటూరుల వరకు 18 భావనలు బిగ్గరగా చెప్పండి.</span></li>
+        <li><span class="en"><b>Numbers &amp; Dates (3 min):</b> 6,378 vs 6,357 km · 23.5° tilt / 66.5° orbital angle · Jan 3 Perihelion · Jul 4 Aphelion · Mar 21 &amp; Sep 23 Equinoxes · Jun 21 &amp; Dec 22 Solstices.</span><span class="te"><b>సంఖ్యలు &amp; తేదీలు (3 నిమి.):</b> 6,378 vs 6,357 కి.మీ · 23.5° వంపు · జన 3 పెరిహిలియన్ · జులై 4 అఫిలియన్ · మార్చి 21 &amp; సెప్టెం 23 విషువత్తులు · జూన్ 21 &amp; డిసెెం 22 అయనాంతాలు.</span></li>
+        <li><span class="en"><b>Time &amp; IST Math (4 min):</b> 360° = 24h → 15° = 1h → 1° = 4 min. IST = 82°30′ E (UTC +5:30) through UMACO (5 states, NOT Telangana). IDL: East→West gain 1 day, West→East lose 1 day.</span><span class="te"><b>సమయం &amp; IST గణన (4 నిమి.):</b> 360° = 24గం → 15° = 1గం → 1° = 4 నిమి. IST = 82°30′ తూ (UMACO 5 రాష్ట్రాలు). IDL నియమం.</span></li>
+        <li><span class="en"><b>Map Traps (2 min):</b> 1:50,000 is LARGER scale than 1:1,000,000 · Equator is the ONLY latitude that is a Great Circle · V pointing uphill = Valley; V pointing downhill = Spur.</span><span class="te"><b>పట ఉచ్చులు (2 నిమి.):</b> 1:50,000 పెద్ద మాపకం · భూమధ్యరేఖ మాత్రమే బృహద్ వృత్తం · V పైకి = లోయ; V కిందకు = స్పర్.</span></li>
+        <li><span class="en"><b>Test &amp; Seal (10 min):</b> score 16+/18 on quiz, flip all 18 flashcards, mark all topics ✓, print for pre-exam revision.</span><span class="te"><b>పరీక్ష &amp; ముద్ర (10 నిమి.):</b> క్విజ్‌లో 16+/18, 18 కార్డ్‌లు తిప్పండి, అంశాలు ✓, ప్రింట్.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><div class="fbrand">Bhūgōḷa &amp; Graticule · భూగోళం &amp; గ్రిడ్</div>
+      <p><span class="en">Bilingual exam atlas · Indian Geography · Unit 1: Introduction to Geography &amp; Geographical Concepts · Compiled from NCERT (Class 6, 11 Fundamentals &amp; Practical Work), Survey of India conventions &amp; UPSC/PSC standard sources.</span>
+      <span class="te">ద్విభాషా పరీక్షా అట్లాస్ · భారత భూగోళశాస్త్రం · యూనిట్ 1: భూగోళశాస్త్రం పరిచయం &amp; భౌగోళిక భావనలు · NCERT, సర్వే ఆఫ్ ఇండియా ప్రమాణాల సంకలనం.</span></p></div>
+    <p>🌍 1° Longitude = 4 Minutes · 82°30′ E = +5:30 IST</p>
+  </div>
+</footer>
+
+<button class="fab" id="fab" aria-label="Back to top">↑</button>
+<div class="twrap" id="toasts" aria-live="polite"></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k,f){try{const v=localStorage.getItem("geo1_"+k);return v==null?f:JSON.parse(v)}catch(e){return f}},set(k,v){try{localStorage.setItem("geo1_"+k,JSON.stringify(v))}catch(e){}},
+ arr(k){const v=this.get(k,[]);return Array.isArray(v)?v.filter(x=>typeof x==="string"||typeof x==="number"):[]},
+ en(k,opts,f){const v=this.get(k,f);return opts.includes(v)?v:f}};
+const bi=x=>{if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`};
+const tbi=(en,te)=>lang==="en"?en:(lang==="te"?te:`${en} · ${te}`);
+function toast(m){const t=document.createElement("div");t.className="toast";t.textContent=m;$("#toasts").appendChild(t);setTimeout(()=>{t.classList.add("out");setTimeout(()=>t.remove(),320)},2500)}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function dlSvg(el,name){const c=el.cloneNode(true);c.setAttribute("xmlns","http://www.w3.org/2000/svg");
+ const b=new Blob([new XMLSerializer().serializeToString(c)],{type:"image/svg+xml"});const u=URL.createObjectURL(b),a=document.createElement("a");
+ a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);toast("⬇ SVG exported · ఎగుమతి అయింది")}
+
+/* ═════════ 18 TOPICS (1-to-1 WITH SYLLABUS) ═════════ */
+const TOPICS=[
+{id:"t1",n:1,g:"nature",acc:"linear-gradient(120deg,var(--cosmos),var(--ocean))",t:{en:"1. Meaning, Nature & Scope of Geography",te:"1. భూగోళశాస్త్రం అర్థం, స్వభావం & పరిధి"},f:[
+ {en:"<b>Etymology:</b> Coined by Greek scholar <b>Eratosthenes</b> (also called Father of Geography; calculated Earth's circumference) from <i>geo</i> (Earth) + <i>graphos</i> (description).",te:"<b>వ్యుత్పత్తి:</b> గ్రీకు పండితుడు <b>ఎరటోస్తనీస్</b> (భూగోళశాస్త్ర పితామహుడు; భూమి చుట్టుకొలతను లెక్కించారు) <i>జియో</i> (భూమి) + <i>గ్రాఫోస్</i> (వర్ణన) నుండి ఈ పదాన్ని రూపొందించారు."},
+ {en:"<b>Core essence:</b> Geography is the study of <b>areal differentiation</b> (Richard Hartshorne) and spatial synthesis — asking <i>What, Where, and Why there?</i>",te:"<b>సారం:</b> భూగోళశాస్త్రం <b>ప్రాంతీయ వైవిధ్యం</b> (రిచర్డ్ హార్ట్‌షోర్న్) మరియు ప్రాదేశిక సంశ్లేషణ అధ్యయనం — <i>ఏమిటి, ఎక్కడ, అక్కడ ఎందుకు?</i> అని ప్రశ్నిస్తుంది."},
+ {en:"<b>Dualisms:</b> Physical vs. Human geography; Systematic approach (Alexander von Humboldt) vs. Regional approach (Karl Ritter); Determinism vs. Possibilism vs. Neo-determinism.",te:"<b>ద్వంద్వాలు:</b> భౌతిక vs మానవ భూగోళం; క్రమబద్ధ విధానం (అలెగ్జాండర్ వాన్ హంబోల్ట్) vs ప్రాంతీయ విధానం (కార్ల్ రిట్టర్); నియతివాదం vs సంభావ్యతావాదం vs నవ-నియతివాదం."}],
+ tip:{en:"Remember: History synthesizes across TIME (temporal); Geography synthesizes across SPACE (spatial).",te:"గుర్తుంచుకోండి: చరిత్ర కాలం (temporal) ఆధారంగా విశ్లేషిస్తే, భూగోళశాస్త్రం స్థలం/ప్రాంతం (spatial) ఆధారంగా విశ్లేషిస్తుంది."},
+ m:{code:"E-H-R",en:"Eratosthenes (coined) · Humboldt (Systematic) · Ritter (Regional)",te:"ఎరటోస్తనీస్ · హంబోల్ట్ (క్రమబద్ధ) · రిట్టర్ (ప్రాంతీయ)"}},
+
+{id:"t2",n:2,g:"nature",acc:"linear-gradient(120deg,var(--ocean),var(--forest))",t:{en:"2. Branches of Geography",te:"2. భూగోళశాస్త్ర శాఖలు"},f:[
+ {en:"<b>Physical Geography:</b> Geomorphology (landforms), Climatology (weather/climate), Hydrology/Oceanography (water), Biogeography & Pedology (soils).",te:"<b>భౌతిక భూగోళశాస్త్రం:</b> భూస్వరూప శాస్త్రం, వాతావరణ శాస్త్రం, జల/సముద్ర శాస్త్రం, జీవ భూగోళం & మృత్తికా శాస్త్రం."},
+ {en:"<b>Human Geography:</b> Social/Cultural, Population & Settlement, Historical and Political geography (boundaries, geopolitics).",te:"<b>మానవ భూగోళశాస్త్రం:</b> సామాజిక/సాంస్కృతిక, జనాభా & నివాస, చారిత్రక మరియు రాజకీయ భూగోళశాస్త్రం."},
+ {en:"<b>Economic, Environmental & Regional:</b> Agriculture, minerals, industries, transport & trade (Economic); human–nature balance & hazards (Environmental); macro/meso/micro region planning (Regional).",te:"<b>ఆర్థిక, పర్యావరణ & ప్రాంతీయ:</b> వ్యవసాయం, ఖనిజాలు, పరిశ్రమలు, రవాణా (ఆర్థిక); మానవ–ప్రకృతి సమతుల్యత (పర్యావరణ); ప్రాంతీయ ప్రణాళిక (ప్రాంతీయ)."}],
+ m:{code:"P-H-E-E-R",en:"Physical · Human · Economic · Environmental · Regional",te:"భౌతిక · మానవ · ఆర్థిక · పర్యావరణ · ప్రాంతీయ"}},
+
+{id:"t3",n:3,g:"nature",acc:"linear-gradient(120deg,var(--forest),var(--gold))",t:{en:"3. Relationship with Other Disciplines",te:"3. ఇతర శాస్త్రాలతో భూగోళశాస్త్ర సంబంధం"},f:[
+ {en:"<b>Natural Science interfaces:</b> Geomorphology ↔ Geology; Climatology ↔ Meteorology; Oceanography ↔ Marine Hydrology; Soil Geography ↔ Pedology; Phytogeography ↔ Botany.",te:"<b>ప్రకృతి శాస్త్రాల అనుసంధానం:</b> భూస్వరూప శాస్త్రం ↔ భూగర్భశాస్త్రం; వాతావరణం ↔ వాతావరణవిజ్ఞానం; సముద్ర శాస్త్రం ↔ జలవిజ్ఞానం; మృత్తికా భూగోళం ↔ పెడాలజీ."},
+ {en:"<b>Social Science interfaces:</b> Economic Geography ↔ Economics; Population Geography ↔ Demography; Political Geography ↔ Political Science; Cultural Geography ↔ Anthropology/Sociology.",te:"<b>సామాజిక శాస్త్రాల అనుసంధానం:</b> ఆర్థిక భూగోళం ↔ అర్థశాస్త్రం; జనాభా భూగోళం ↔ జనగణన శాస్త్రం; రాజకీయ భూగోళం ↔ రాజనీతిశాస్త్రం."},
+ {en:"<b>Technical interfaces:</b> Cartography ↔ Mathematics/Geometry; Remote Sensing & GIS ↔ Physics, Statistics & Computer Science.",te:"<b>సాంకేతిక అనుసంధానం:</b> కార్టోగ్రఫీ ↔ గణితం/జ్యామితి; రిమోట్ సెన్సింగ్ & GIS ↔ భౌతికశాస్త్రం, గణాంకాలు, కంప్యూటర్ సైన్స్."}],
+ tip:{en:"NCERT Class 11 calls Geography an 'integrating discipline' — it borrows data from sister sciences and puts them into a spatial framework.",te:"NCERT క్లాస్ 11 భూగోళశాస్త్రాన్ని 'సమైక్య శాస్త్రం' (integrating discipline) అంటుంది."}},
+
+{id:"t4",n:4,g:"earth",acc:"linear-gradient(120deg,var(--terra),var(--gold))",t:{en:"4. Earth as a Planet",te:"4. గ్రహంగా భూమి"},f:[
+ {en:"<b>Position & type:</b> 3rd planet from the Sun; 5th largest planet overall; largest of the <b>4 rocky/terrestrial inner planets</b> (Mercury, Venus, Earth, Mars).",te:"<b>స్థానం & రకం:</b> సూర్యుని నుండి 3వ గ్రహం; మొత్తంగా 5వ పెద్ద గ్రహం; <b>4 రాతి అంతర గ్రహాల్లో</b> (బుధ, శుక్ర, భూమి, అంగారక) అతిపెద్దది."},
+ {en:"<b>Goldilocks Zone & Blue Planet:</b> ~149.6 million km (1 AU) from Sun — liquid water covers ~71% of surface; nitrogen (78%) + oxygen (21%) atmosphere + protective magnetosphere.",te:"<b>గోల్డిలాక్స్ జోన్ & నీలి గ్రహం:</b> సూర్యుని నుండి ~149.6 మిలియన్ కి.మీ (1 AU) — 71% నీరు; నైట్రోజన్ (78%) + ఆక్సిజన్ (21%) వాతావరణం + అయస్కాంత కవచం."},
+ {en:"<b>Highest density:</b> <b>5.51 g/cm³</b> — highest mean density among all 8 planets in the Solar System (Saturn is lowest at 0.69 g/cm³).",te:"<b>అత్యధిక సాంద్రత:</b> సౌర కుటుంబంలోని 8 గ్రహాల్లో భూమిదే అత్యధిక సగటు సాంద్రత (<b>5.51 g/cm³</b>; శని గ్రహం అత్యల్పం 0.69)."}],
+ m:{code:"3-5-1",en:"3rd from Sun · 5th largest · 1st in density (5.51 g/cm³)",te:"సూర్యుని నుండి 3వ · పరిమాణంలో 5వ · సాంద్రతలో 1వ"}},
+
+{id:"t5",n:5,g:"earth",acc:"linear-gradient(120deg,var(--gold),var(--terra))",t:{en:"5. Shape and Size of the Earth",te:"5. భూమి ఆకారం మరియు పరిమాణం"},f:[
+ {en:"<b>Geoid / Oblate Spheroid:</b> Not a true sphere — flattened at the poles and bulging at the equator due to centrifugal force from rotation.",te:"<b>జియోయిడ్ / ఆబ్లేట్ స్ఫీరాయిడ్:</b> పరిపూర్ణ గోళం కాదు — భ్రమణ అపకేంద్ర బలం వల్ల ధ్రువాల వద్ద చదునుగా, భూమధ్యరేఖ వద్ద ఉబ్బెత్తుగా ఉంటుంది."},
+ {en:"<b>Radii & Diameters:</b> Equatorial radius = <b>6,378 km</b> (diameter 12,756 km); Polar radius = <b>6,357 km</b> (diameter 12,714 km). Difference = <b>~21 km</b> in radius (~42–43 km in diameter); flattening ~1/298.25.",te:"<b>వ్యాసార్థం & వ్యాసం:</b> భూమధ్యరేఖ వ్యాసార్థం = <b>6,378 కి.మీ</b> (వ్యాసం 12,756); ధ్రువ వ్యాసార్థం = <b>6,357 కి.మీ</b> (వ్యాసం 12,714). వ్యత్యాసం = ~21 కి.మీ వ్యాసార్థం."},
+ {en:"<b>Circumference & Surface Area:</b> Equatorial = <b>40,075 km</b>; Meridional (Polar) = <b>40,008 km</b>. Total surface area ≈ <b>510 million sq. km</b>.",te:"<b>చుట్టుకొలత & వైశాల్యం:</b> భూమధ్యరేఖ చుట్టుకొలత = <b>40,075 కి.మీ</b>; ధ్రువ చుట్టుకొలత = <b>40,008 కి.మీ</b>. మొత్తం వైశాల్యం ≈ 510 మిలియన్ చ.కి.మీ."}],
+ tip:{en:"Because poles are 21 km closer to Earth's center than the equator + zero centrifugal force at poles, gravity (g) is slightly higher at the poles than at the equator!",te:"ధ్రువాలు భూకేంద్రానికి 21 కి.మీ దగ్గరగా ఉండటం వల్ల గురుత్వాకర్షణ (g) భూమధ్యరేఖ కంటే ధ్రువాల వద్ద కొంచెం ఎక్కువ!"}},
+
+{id:"t6",n:6,g:"graticule",acc:"linear-gradient(120deg,var(--ocean),var(--cosmos))",t:{en:"6. Latitudes and Longitudes",te:"6. అక్షాంశాలు మరియు రేఖాంశాలు"},f:[
+ {en:"<b>Latitudes (Parallels):</b> Angular distance North or South of the Equator (0° to 90° N/S). Parallel circles that shrink toward the poles. Total = <b>181</b> parallels (if 0° + 90 N + 90 S counted; 179 circles excluding poles as points).",te:"<b>అక్షాంశాలు:</b> భూమధ్యరేఖకు ఉత్తర/దక్షిణ కోణీయ దూరం (0°–90° ఉ/ద). ధ్రువాల వైపు తగ్గే సమాంతర వృత్తాలు. మొత్తం = <b>181</b> (ధ్రువ బిందువులు తొలగిస్తే 179 వృత్తాలు)."},
+ {en:"<b>Latitude spacing:</b> Distance between two consecutive 1° latitudes is nearly constant: <b>~111 km</b> (110.6 km at equator, 111.7 km at poles due to flattening).",te:"<b>అక్షాంశాల మధ్య దూరం:</b> ప్రతి 1° అక్షాంశాల మధ్య దూరం దాదాపు స్థిరం: <b>~111 కి.మీ</b>."},
+ {en:"<b>Longitudes (Meridians):</b> Angular distance East or West of the Prime Meridian (0° to 180° E/W). All are equal <b>semi-circles</b> meeting at poles. Total = <b>360</b> meridians. Spacing is <b>111.32 km at Equator</b> and <b>0 km at poles</b>.",te:"<b>రేఖాంశాలు:</b> ప్రధాన రేఖాంశానికి తూర్పు/పడమర కోణీయ దూరం (0°–180° తూ/ప). ధ్రువాల వద్ద కలిసే సమాన <b>అర్ధవృత్తాలు</b>. మొత్తం = <b>360</b>. భూమధ్యరేఖ వద్ద <b>111.32 కి.మీ</b>, ధ్రువాల వద్ద <b>0 కి.మీ</b>."}],
+ m:{code:"LAT-FLAT · LON-TIME",en:"Latitudes determine Climate/Heat zones · Longitudes determine Time",te:"అక్షాంశాలు వాతావరణ/తాప మండలాలు · రేఖాంశాలు సమయం నిర్ణయిస్తాయి"}},
+
+{id:"t7",n:7,g:"graticule",acc:"linear-gradient(120deg,var(--cosmos),var(--rose))",t:{en:"7. Important Parallels & Meridians",te:"7. ముఖ్య అక్షాంశాలు & రేఖాంశాలు"},f:[
+ {en:"<b>Major Parallels:</b> Equator (0°), Tropic of Cancer (23°30′ N), Tropic of Capricorn (23°30′ S), Arctic Circle (66°30′ N), Antarctic Circle (66°30′ S), Poles (90° N & S).",te:"<b>ముఖ్య అక్షాంశాలు:</b> భూమధ్యరేఖ (0°), కర్కట రేఖ (23°30′ ఉ), మకర రేఖ (23°30′ ద), ఆర్కిటిక్ వృత్తం (66°30′ ఉ), అంటార్కిటిక్ వృత్తం (66°30′ ద)."},
+ {en:"<b>Prime Meridian (0°):</b> Passes through <b>Greenwich (London)</b>; agreed internationally in 1884. Divides Earth into Eastern & Western Hemispheres. Crosses UK, France, Spain, Algeria, Mali, Burkina Faso, Togo, Ghana, Antarctica.",te:"<b>ప్రధాన రేఖాంశం (0°):</b> లండన్‌లోని <b>గ్రీన్విచ్</b> గుండా వెళుతుంది (1884లో ఆమోదం). తూర్పు-పశ్చిమ అర్ధగోళాలుగా విభజిస్తుంది."},
+ {en:"<b>Horse Latitudes (~30°–35° N/S) & ITCZ (0°):</b> Subtropical high-pressure calm belts; Equator & 0° Meridian intersect in the <b>Gulf of Guinea</b> (Atlantic Ocean).",te:"<b>అశ్వ అక్షాంశాలు (~30°–35° ఉ/ద):</b> ఉపఉష్ణమండల అధిక పీడన బెల్ట్‌లు; 0° అక్షాంశం & 0° రేఖాంశం అట్లాంటిక్‌లోని <b>గినియా గల్ఫ్</b>లో కలుస్తాయి."}],
+ tip:{en:"Exam favourite: Where do 0° Latitude and 0° Longitude meet? In the Gulf of Guinea (South Atlantic, off West Africa) — 'Null Island'.",te:"పరీక్ష ప్రశ్న: 0° అక్షాంశం & 0° రేఖాంశం ఎక్కడ కలుస్తాయి? గినియా గల్ఫ్ (దక్షిణ అట్లాంటిక్ మహాసముద్రం)."}},
+
+{id:"t8",n:8,g:"graticule",acc:"linear-gradient(120deg,var(--rose),var(--gold))",t:{en:"8. Equator, Tropics & Polar Circles",te:"8. భూమధ్యరేఖ, కర్కట-మకర, ధ్రువ వృత్తాలు"},f:[
+ {en:"<b>Torrid Zone (23.5° N to 23.5° S):</b> Bounded by Tropic of Cancer & Tropic of Capricorn. Every place here receives vertical overhead Sun rays at least once a year; maximum insolation.",te:"<b>ఉష్ణ మండలం (23.5° ఉ – 23.5° ద):</b> కర్కట, మకర రేఖల మధ్య. ఏడాదికి కనీసం ఒక్కసారైనా సూర్యుడు నిట్టనిలువుగా (90°) ప్రకాశిస్తాడు."},
+ {en:"<b>Temperate Zones (23.5° to 66.5° N/S):</b> Sun is never directly overhead; distinct seasonal contrast; moderate temperatures.",te:"<b>సమశీతోష్ణ మండలాలు (23.5°–66.5° ఉ/ద):</b> సూర్యకిరణాలు ఎప్పుడూ 90° కోణంలో పడవు; స్పష్టమైన రుతువులు ఉంటాయి."},
+ {en:"<b>Frigid Zones (66.5° to 90° N/S):</b> Beyond Arctic & Antarctic Circles. Experience <b>24-hour daylight (Midnight Sun)</b> or 24-hour darkness around solstices.",te:"<b>శీతల మండలాలు (66.5°–90° ఉ/ద):</b> ఆర్కిటిక్, అంటార్కిటిక్ వృత్తాల ఆవల. అయనాంతాల వద్ద <b>24 గంటల పగలు (మధ్యరాత్రి సూర్యుడు)</b> లేదా 24 గంటల రాత్రి ఉంటాయి."}],
+ m:{code:"0 · 23.5 · 66.5",en:"Derived directly from Earth's 23.5° tilt (90° − 23.5° = 66.5°)",te:"భూమి 23.5° వంపు నుండే 66.5° వస్తుంది (90° − 23.5° = 66.5°)"}},
+
+{id:"t9",n:9,g:"earth",acc:"linear-gradient(120deg,var(--cosmos),var(--terra))",t:{en:"9. Rotation & Revolution of the Earth",te:"9. భూమి భ్రమణం & పరిభ్రమణం"},f:[
+ {en:"<b>Rotation:</b> Spins <b>West to East</b> (counter-clockwise looking down at North Pole). <b>Sidereal day = 23h 56m 4s</b> (relative to fixed stars); <b>Solar day = 24h</b> (relative to Sun). Speed at Equator ≈ 1,670 km/h.",te:"<b>భ్రమణం:</b> <b>పడమర నుండి తూర్పుకు</b> తిరుగుతుంది. <b>నక్షత్ర దినం = 23గం 56ని 4సె</b>; <b>సౌర దినం = 24గం</b>. భూమధ్యరేఖ వద్ద వేగం ≈ 1,670 కి.మీ/గం."},
+ {en:"<b>Effects of Rotation:</b> Day & night, apparent sunrise in East, <b>Coriolis force</b> (deflects winds/currents right in N. Hemisphere, left in S. Hemisphere), tides, equatorial bulge.",te:"<b>భ్రమణ ఫలితాలు:</b> పగలు-రాత్రి, తూర్పున సూర్యోదయం, <b>కొరియోలిస్ బలం</b> (ఉత్తరార్ధగోళంలో కుడికి, దక్షిణంలో ఎడమకు వంపు), ఆటుపోట్లు."},
+ {en:"<b>Revolution:</b> Elliptical orbit around Sun in <b>365 days 5h 48m 46s</b> (~365¼ days; leap year adds Feb 29). <b>Perihelion (closest, 147M km) on Jan 3</b>; <b>Aphelion (farthest, 152M km) on July 4</b>.",te:"<b>పరిభ్రమణం:</b> సూర్యుని చుట్టూ దీర్ఘవృత్తాకార కక్ష్యలో <b>365¼ రోజులు</b>. <b>పెరిహిలియన్ (దగ్గర, 147M కి.మీ) జనవరి 3</b>; <b>అఫిలియన్ (దూరం, 152M కి.మీ) జులై 4</b>."}],
+ m:{code:"P=Jan 3 · A=Jul 4",en:"Perihelion (Paas/Close) Jan 3 · Aphelion (Away) Jul 4",te:"పెరిహిలియన్ (దగ్గర) జన 3 · అఫిలియన్ (దూరం) జులై 4"}},
+
+{id:"t10",n:10,g:"earth",acc:"linear-gradient(120deg,var(--forest),var(--ocean))",t:{en:"10. Day & Night, Seasons & Significance",te:"10. పగలు-రాత్రి, రుతువులు & భౌగోళిక ప్రాముఖ్యత"},f:[
+ {en:"<b>Circle of Illumination:</b> Great circle dividing lit day half from dark night half; does NOT coincide with the tilted axis except on Equinoxes.",te:"<b>ప్రకాశ వృత్తం (Circle of Illumination):</b> వెలుగు (పగలు) మరియు చీకటి (రాత్రి) భాగాలను వేరు చేసే బృహద్ వృత్తం; విషువత్తుల నాడు మాత్రమే అక్షంతో కలుస్తుంది."},
+ {en:"<b>Axial Tilt (Obliquity):</b> Axis is tilted <b>23½° from vertical</b>, making an angle of <b>66½° with the orbital plane</b>. Always points toward Polaris (parallelism of axis).",te:"<b>అక్షపు వంపు:</b> నిలువు నుండి <b>23½°</b> వంపు, కక్ష్యా తలంతో <b>66½°</b> కోణం. ఎల్లప్పుడూ ధ్రువ నక్షత్రం వైపు చూపుతుంది."},
+ {en:"<b>Four key dates:</b> <b>Jun 21</b> (Summer Solstice, rays on 23.5°N, longest N. day); <b>Dec 22</b> (Winter Solstice, rays on 23.5°S, longest N. night); <b>Mar 21 & Sep 23</b> (Equinoxes, rays on 0°, equal 12h day/night everywhere).",te:"<b>నాలుగు ముఖ్య తేదీలు:</b> <b>జూన్ 21</b> (కర్కట సంక్రాంతి, ఉ. పొడవైన పగలు); <b>డిసెం 22</b> (మకర సంక్రాంతి, ఉ. పొడవైన రాత్రి); <b>మార్చి 21 & సెప్టెం 23</b> (విషువత్తులు, అంతటా 12గం పగలు-రాత్రి సమానం)."}],
+ tip:{en:"Why is Jan 3 (Perihelion) winter in India despite being closest to the Sun? Because axial tilt + angle of incidence dominate over orbital distance!",te:"జనవరి 3న సూర్యునికి దగ్గరగా ఉన్నా భారత్‌లో చలికాలం ఎందుకు? దూరం కంటే అక్షపు వంపు, కిరణాల కోణం ప్రధానం కనుక!"}},
+
+{id:"t11",n:11,g:"timezones",acc:"linear-gradient(120deg,var(--ocean),var(--forest))",t:{en:"11. Time Zones & Standard Time",te:"11. సమయ మండలాలు & ప్రామాణిక సమయం"},f:[
+ {en:"<b>Angular rate of rotation:</b> 360° in 24 hours → <b>15° = 1 hour</b> → <b>1° = 4 minutes</b>. Moving East = <b>Add time (EGA: East Gain Add)</b>; moving West = Subtract time (WLS).",te:"<b>భ్రమణ రేటు:</b> 24 గంటల్లో 360° → <b>15° = 1 గంట</b> → <b>1° = 4 నిమిషాలు</b>. తూర్పుకు వెళితే <b>సమయం కూడాలి</b>; పడమరకు వెళితే తీసివేయాలి."},
+ {en:"<b>Global Time Zones:</b> Earth is divided into <b>24 standard time zones</b> of 15° each (some countries adopt half-hour/quarter-hour offsets like India +5:30, Nepal +5:45).",te:"<b>ప్రపంచ సమయ మండలాలు:</b> భూమిని 15° చొప్పున <b>24 ప్రామాణిక సమయ మండలాలుగా</b> విభజించారు (భారత్ +5:30, నేపాల్ +5:45)."},
+ {en:"<b>Standard Meridian rule:</b> Selected as a multiple of <b>7°30′ (7.5° = 30 min)</b> or 15° so regions share one civil clock instead of local solar times.",te:"<b>ప్రామాణిక రేఖాంశ నియమం:</b> సాధారణంగా <b>7°30′ (30 నిమిషాలు)</b> లేదా 15° గుణిజంగా ఎంచుకుంటారు."}],
+ m:{code:"15°=1h · 1°=4m",en:"EGA (East Gain Add) · WLS (West Lose Subtract)",te:"తూర్పుకు = +సమయం · పడమరకు = −సమయం"}},
+
+{id:"t12",n:12,g:"timezones",acc:"linear-gradient(120deg,var(--forest),var(--gold))",t:{en:"12. Indian Standard Time (IST)",te:"12. భారత ప్రామాణిక సమయం (IST)"},f:[
+ {en:"<b>Standard Meridian:</b> <b>82°30′ E (82.5° E)</b> longitude, yielding 82.5 × 4 = 330 min = <b>UTC/GMT +5 hours 30 minutes</b>.",te:"<b>ప్రామాణిక రేఖాంశం:</b> <b>82°30′ తూర్పు</b> రేఖాంశం, 82.5 × 4 = 330 నిమిషాలు = <b>UTC/GMT +5 గం 30 ని</b>."},
+ {en:"<b>Reference town & 5 States:</b> Passes near <b>Mirzapur</b> (Prayagraj/Allahabad region, UP). Crosses <b>5 states (N→S): Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, Andhra Pradesh</b>.",te:"<b>ప్రదేశం & 5 రాష్ట్రాలు:</b> <b>మీర్జాపూర్</b> (ప్రయాగ్‌రాజ్ వద్ద, UP) సమీపంలో వెళుతుంది. <b>5 రాష్ట్రాలు (ఉ→ద): ఉత్తరప్రదేశ్, మధ్యప్రదేశ్, ఛత్తీస్‌గఢ్, ఒడిశా, ఆంధ్రప్రదేశ్</b>."},
+ {en:"<b>2-hour sun gap:</b> India spans ~30° longitude (68°7′ E Gujarat to 97°25′ E Arunachal Pradesh) → ~2 hours earlier sunrise in Arunachal ('Chaibagaan time' debate in Assam).",te:"<b>2 గంటల సూర్యోదయ వ్యత్యాసం:</b> భారత్ సుమారు 30° రేఖాంశ విస్తీర్ణం (గుజరాత్ 68°7′ తూ – అరుణాచల్ 97°25′ తూ) → అరుణాచల్‌లో 2 గంటలు ముందే సూర్యోదయం."}],
+ tip:{en:"Trap alert: 82°30′ E does NOT pass through Telangana, Bihar, or Jharkhand! And it intersects Tropic of Cancer in Chhattisgarh (Koriya/Surajpur region).",te:"ఉచ్చు: 82°30′ తూ తెలంగాణ, బీహార్ లేదా జార్ఖండ్ గుండా వెళ్ళదు! కర్కట రేఖతో ఛత్తీస్‌గఢ్‌లో కలుస్తుంది."}},
+
+{id:"t13",n:13,g:"timezones",acc:"linear-gradient(120deg,var(--rose),var(--cosmos))",t:{en:"13. International Date Line (IDL)",te:"13. అంతర్జాతీయ దినరేఖ (IDL)"},f:[
+ {en:"<b>Location & Zigzag:</b> Runs broadly along the <b>180° meridian</b> in the Pacific Ocean; zigzags at Bering Strait (Chukotka–Alaska), Aleutians, Fiji, Tonga & Kiribati to avoid splitting countries into two calendar dates.",te:"<b>స్థానం & వంపులు:</b> పసిఫిక్ మహాసముద్రంలో సుమారు <b>180° రేఖాంశం</b> వెంట ఉంటుంది; దేశాలు రెండు తేదీలుగా చీలిపోకుండా బేరింగ్ జలసంధి, ఫిజీ, కిరిబాటి వద్ద వంపులు తిరుగుతుంది."},
+ {en:"<b>Crossing rule:</b> Going <b>West → East (Asia to Americas) = Subtract/Repeat a day (gain/repeat a day on calendar, −1 date)</b>; going <b>East → West (Americas to Asia) = Add/Skip a day (+1 date)</b>.",te:"<b>దాటే నియమం:</b> <b>పడమర → తూర్పు (ఆసియా నుండి అమెరికా) = ఒక రోజు వెనక్కి (−1 తేదీ, ఒక రోజు మళ్ళీ వస్తుంది)</b>; <b>తూర్పు → పడమర (అమెరికా నుండి ఆసియా) = ఒక రోజు ముందుకు (+1 తేదీ, ఒక రోజు కోల్పోతారు)</b>."},
+ {en:"<b>Why?</b> 180° E is +12h ahead of GMT and 180° W is −12h behind GMT — a full 24-hour jump across the line.",te:"<b>ఎందుకు?</b> 180° తూర్పు GMT కంటే +12గం ముందు, 180° పడమర −12గం వెనుక — మొత్తం 24 గంటల తేడా."}],
+ tip:{en:"Think of a map centered on GMT: crossing IDL into the Eastern Hemisphere (Asia, 180°E) puts you in tomorrow (+1 date); crossing into Western Hemisphere (Americas, 180°W) puts you in yesterday (−1 date).",te:"సులభ సూత్రం: ఆసియా (తూర్పు అర్ధగోళం) వైపు వెళితే తేదీ +1 పెరుగుతుంది; అమెరికా (పశ్చిమ అర్ధగోళం) వైపు వెళితే తేదీ −1 తగ్గుతుంది."}},
+
+{id:"t14",n:14,g:"graticule",acc:"linear-gradient(120deg,var(--gold),var(--forest))",t:{en:"14. Great Circles and Small Circles",te:"14. బృహద్ వృత్తాలు మరియు లఘు వృత్తాలు"},f:[
+ {en:"<b>Great Circle:</b> Largest possible circle on a sphere; its plane passes right through the <b>centre of the Earth</b> and cuts Earth into two equal hemispheres.",te:"<b>బృహద్ వృత్తం (Great Circle):</b> గోళంపై గీయగల అతిపెద్ద వృత్తం; దీని తలం <b>భూకేంద్రం</b> గుండా వెళ్ళి భూమిని రెండు సమాన అర్ధగోళాలుగా కోస్తుంది."},
+ {en:"<b>Which lines qualify?</b> Only <b>ONE latitude — the Equator (0°)</b> — is a great circle. Every <b>meridian + its anti-meridian</b> (e.g., 0° + 180°, or 82.5°E + 97.5°W) forms a great circle; Circle of Illumination is also one.",te:"<b>ఏ రేఖలు బృహద్ వృత్తాలు?</b> అక్షాంశాల్లో <b>భూమధ్యరేఖ (0°) ఒక్కటే</b> బృహద్ వృత్తం. ప్రతి <b>రేఖాంశం + దాని వ్యతిరేక రేఖాంశం</b> కలిసి బృహద్ వృత్తం అవుతాయి."},
+ {en:"<b>Small Circles & Aviation:</b> All other parallels (e.g. 23.5°N, 66.5°N) are small circles. Shortest distance between any two points on Earth follows a <b>Great Circle arc</b> — hence international flights curve north on flat maps.",te:"<b>లఘు వృత్తాలు & విమాన మార్గాలు:</b> మిగతా అన్ని అక్షాంశాలు లఘు వృత్తాలు. భూమిపై రెండు స్థానాల మధ్య అతి తక్కువ దూరం <b>బృహద్ వృత్త చాపం</b> వెంబడి ఉంటుంది."}],
+ m:{code:"EQ + Anti-Meridian",en:"Equator = only latitude Great Circle; Shortest flight route = Great Circle arc",te:"భూమధ్యరేఖ = ఏకైక అక్షాంశ బృహద్ వృత్తం"}},
+
+{id:"t15",n:15,g:"carto",acc:"linear-gradient(120deg,var(--sand),var(--terra))",t:{en:"15. Map Reading & Geographical Coordinates",te:"15. పట పఠనం & భౌగోళిక నిరూపకాలు"},f:[
+ {en:"<b>Graticule:</b> The intersecting grid of parallels (Lat) and meridians (Lon) giving any point a unique <b>(φ, λ) coordinate</b> in Degrees (°), Minutes (′), Seconds (″) where 1° = 60′ and 1′ = 60″.",te:"<b>గ్రాటిక్యూల్:</b> అక్షాంశ-రేఖాంశాల వల. ప్రతి స్థానానికి డిగ్రీలు (°), నిమిషాలు (′), సెకన్లు (″)లో ఖచ్చితమైన స్థానం ఇస్తుంది (1° = 60′, 1′ = 60″)."},
+ {en:"<b>Survey of India Grid References:</b> Toposheets use <b>Eastings</b> (vertical lines increasing Eastward) and <b>Northings</b> (horizontal lines increasing Northward) — read <b>Eastings first, Northings second</b> (4-figure / 6-figure).",te:"<b>సర్వే ఆఫ్ ఇండియా గ్రిడ్:</b> టోపోషీట్లలో <b>ఈస్టింగ్స్</b> (తూర్పుకు పెరిగే నిలువు గీతలు), <b>నార్తింగ్స్</b> (ఉత్తరానికి పెరిగే అడ్డు గీతలు) ఉంటాయి — ఎప్పుడూ <b>మొదట ఈస్టింగ్స్, తర్వాత నార్తింగ్స్</b> చదవాలి."},
+ {en:"<b>Essentials of a map:</b> Title, Scale, Direction (North arrow), Legend/Key, and Projection/Grid.",te:"<b>పటం 5 ముఖ్యాంశాలు:</b> శీర్షిక, మాపకం, దిశ, చిహ్న సూచిక (లెజెండ్), గ్రిడ్/ప్రక్షేపణం."}],
+ m:{code:"E before N",en:"Read Eastings before Northings ('Along the corridor, then up the stairs')",te:"నార్తింగ్స్ కంటే ముందు ఈస్టింగ్స్ చదవాలి"}},
+
+{id:"t16",n:16,g:"carto",acc:"linear-gradient(120deg,var(--terra),var(--rose))",t:{en:"16. Scale, Direction, Symbols & Conventional Signs",te:"16. మాపకం, దిశ, చిహ్నాలు & సాంప్రదాయ గుర్తులు"},f:[
+ {en:"<b>3 Scale Formats:</b> (1) <b>Statement</b> (1 cm = 10 km); (2) <b>Representative Fraction (R.F.)</b> (1:1,000,000 — unit-free ratio); (3) <b>Graphical/Linear Scale</b> (stays valid even when a map is enlarged/photocopied).",te:"<b>3 మాపక రూపాలు:</b> (1) <b>ప్రకటన</b> (1 సెం.మీ = 10 కి.మీ); (2) <b>ప్రతిరూప భిన్నం (R.F.)</b> (యూనిట్ రహిత నిష్పత్తి); (3) <b>రేఖాత్మక మాపకం</b> (పటం పెద్దది/చిన్నది చేసినా సరైనదిగానే ఉంటుంది)."},
+ {en:"<b>Large vs. Small Scale:</b> <b>Large scale</b> = small area, high detail, <i>smaller denominator</i> (e.g., Cadastral 1:500 to 1:4,000; Toposheet 1:50,000). <b>Small scale</b> = huge area, low detail, <i>larger denominator</i> (Wall/Atlas 1:1,000,000+).",te:"<b>పెద్ద vs చిన్న మాపకం:</b> <b>పెద్ద మాపకం</b> = చిన్న ప్రాంతం, ఎక్కువ వివరాలు, చిన్న హారం (ఉదా. 1:50,000). <b>చిన్న మాపకం</b> = పెద్ద ప్రాంతం, తక్కువ వివరాలు (1:1,000,000+)."},
+ {en:"<b>Direction & SOI Colours:</b> 4 Cardinal (N, E, S, W) + 4 Intermediate (NE, SE, SW, NW). <b>Blue</b> = water; <b>Brown</b> = contours/relief; <b>Green</b> = forest; <b>Yellow</b> = cultivated land; <b>Red</b> = roads/settlements/grid; <b>Black</b> = rail/boundaries/text.",te:"<b>దిశలు & SOI రంగులు:</b> <b>నీలం</b> = నీరు; <b>గోధుమ</b> = కాంటూరులు; <b>ఆకుపచ్చ</b> = అడవి; <b>పసుపు</b> = వ్యవసాయ భూమి; <b>ఎరుపు</b> = రోడ్లు/నివాసాలు; <b>నలుపు</b> = రైలు/సరిహద్దులు."}],
+ tip:{en:"Classic trick question: Which is a larger scale map — 1:25,000 or 1:250,000? Answer: 1:25,000 (because 1/25,000 > 1/250,000)!",te:"ట్రిక్ ప్రశ్న: 1:25,000 మరియు 1:250,000 లో ఏది పెద్ద మాపకం? 1:25,000 (ఎందుకంటే 1/25,000 భిన్నం పెద్దది)!"}},
+
+{id:"t17",n:17,g:"carto",acc:"linear-gradient(120deg,var(--ocean),var(--sky))",t:{en:"17. Types of Maps & Map Projections",te:"17. పటాల రకాలు & పట ప్రక్షేపణలు"},f:[
+ {en:"<b>By Purpose/Scale:</b> <b>Cadastral</b> (village plot/revenue boundaries, largest scale), <b>Topographical</b> (SOI relief + cultural sheets, 1:25k/50k/250k), <b>Wall/Atlas</b> (small scale), and <b>Thematic</b> (choropleth, isopleth, dot maps for rainfall/population/soil).",te:"<b>రకాలు:</b> <b>కడాస్ట్రల్</b> (భూమి ప్లాట్లు/రెవెన్యూ, అతిపెద్ద మాపకం), <b>టోపోగ్రాఫికల్</b> (భూస్వరూప-సాంస్కృతిక), <b>అట్లాస్</b> (చిన్న మాపకం), <b>థీమాటిక్</b> (వర్షపాతం, జనాభా మొ.)."},
+ {en:"<b>Projection surfaces:</b> <b>Cylindrical</b> (Mercator — true shape/orthomorphic & straight rhumb lines for navigation, but exaggerates polar areas like Greenland); <b>Conical</b> (mid-latitudes/temperate countries); <b>Zenithal/Azimuthal</b> (polar regions).",te:"<b>ప్రక్షేపణ తలాలు:</b> <b>స్థూపాకార/సిలిండ్రికల్</b> (మెర్కేటర్ — నావిగేషన్‌కు, ధ్రువ ప్రాంతాలను పెద్దగా చూపుతుంది); <b>శంఖు/కోనికల్</b> (మధ్య అక్షాంశాలకు); <b>జెనితల్/ప్లానార్</b> (ధ్రువ ప్రాంతాలకు)."},
+ {en:"<b>Global properties (never all 4 together!):</b> No flat map can preserve Area, Shape, Distance & Direction simultaneously. <b>Orthomorphic/Conformal</b> = true shape; <b>Homolographic/Equal-area</b> (e.g. Mollweide) = true area.",te:"<b>నాలుగు లక్షణాలు ఒకేసారి సాధ్యం కావు:</b> వైశాల్యం, ఆకారం, దూరం, దిశ అన్నీ ఒకే ఫ్లాట్ పటంలో సరిగ్గా రావు. <b>సమ-వైశాల్య (Mollweide)</b> లేదా <b>సమ-ఆకార (Mercator)</b> మాత్రమే సాధ్యం."}],
+ m:{code:"No 4-in-1",en:"Mercator = Shape & Navigation (distorts polar size) · Mollweide = Equal Area",te:"మెర్కేటర్ = ఆకారం/నావిగేషన్ · మోల్వీడ్ = సమాన వైశాల్యం"}},
+
+{id:"t18",n:18,g:"carto",acc:"linear-gradient(120deg,var(--forest),var(--cosmos))",t:{en:"18. Contours and Topographical Maps",te:"18. సమోన్నత రేఖలు (కాంటూరులు) & టోపోగ్రాఫికల్ పటాలు"},f:[
+ {en:"<b>Contour line (Isohypse):</b> Imaginary line joining points of <b>equal elevation above Mean Sea Level (MSL)</b>. <b>Vertical Interval (V.I.)</b> = height gap between adjacent contours (constant per map); <b>Horizontal Equivalent (H.E.)</b> = map distance between them.",te:"<b>కాంటూరు రేఖ:</b> సగటు సముద్ర మట్టం (MSL) నుండి <b>సమాన ఎత్తు</b> గల ప్రదేశాలను కలిపే రేఖ. <b>నిలువు అంతరం (V.I.)</b> = పటంలో స్థిరం; <b>క్షితిజ సమాంతర దూరం (H.E.)</b> = వాలుపై ఆధారపడుతుంది."},
+ {en:"<b>Slope rules:</b> <b>Closely spaced</b> = steep slope; <b>Widely spaced</b> = gentle slope; <b>Uniform spacing</b> = uniform slope; <b>Merging/touching contours</b> = vertical cliff / waterfall.",te:"<b>వాలు నియమాలు:</b> <b>దగ్గరగా ఉంటే</b> = నిటారు వాలు; <b>దూరంగా ఉంటే</b> = మంద వాలు; <b>ఒకే చోట కలిస్తే</b> = కొండ అంచు (క్లిఫ్) / జలపాతం."},
+ {en:"<b>Landform signatures:</b> <b>V-shape pointing uphill</b> = River Valley; <b>V-shape pointing downhill</b> = Spur; <b>Concentric rings (inner highest)</b> = Conical Hill; <b>Flat broad centre + steep edges</b> = Plateau; <b>Dip between 2 peaks</b> = Saddle/Col.",te:"<b>భూస్వరూప గుర్తులు:</b> <b>V పైకి</b> = నదీ లోయ; <b>V కిందకు</b> = స్పర్; <b>కేంద్రీయ వలయాలు (లోపల ఎక్కువ)</b> = శంకు కొండ; <b>మధ్యలో వెడల్పు</b> = పీఠభూమి; <b>రెండు శిఖరాల మధ్య లోతు</b> = శాడిల్/కాల్."}],
+ tip:{en:"Never forget: Contour lines NEVER cross each other except at an overhanging cliff; if values decrease inward (hachured inside), it's a depression/crater!",te:"ముఖ్యం: వేలాడే కొండ అంచు (overhanging cliff) తప్ప కాంటూరు రేఖలు ఎప్పుడూ ఒకదాన్నొకటి దాటవు!"}}
+];
+
+const KEYS={
+t1:{en:"Eratosthenes coined; Spatial synthesis; Systematic vs Regional",te:"ఎరటోస్తనీస్; ప్రాదేశిక సంశ్లేషణ; క్రమబద్ధ vs ప్రాంతీయ"},
+t2:{en:"Physical, Human, Economic, Environmental & Regional branches",te:"భౌతిక, మానవ, ఆర్థిక, పర్యావరణ, ప్రాంతీయ శాఖలు"},
+t3:{en:"Integrating science linking Geology, Meteorology, Economics, GIS",te:"భూగర్భ, వాతావరణ, అర్థశాస్త్ర, GIS అనుసంధానం"},
+t4:{en:"3rd from Sun · 5th largest · Highest density 5.51 g/cm³",te:"సూర్యుని నుండి 3వ · 5వ పెద్దది · సాంద్రత 5.51"},
+t5:{en:"Oblate spheroid/Geoid · Eq 6,378 km vs Polar 6,357 km (~21 km diff)",te:"ఆబ్లేట్ స్ఫీరాయిడ్ · వ్యాసార్థం 6,378 vs 6,357 కి.మీ"},
+t6:{en:"181 parallels (~111 km apart) · 360 meridians (0 km at poles)",te:"181 అక్షాంశాలు (~111 కి.మీ) · 360 రేఖాంశాలు"},
+t7:{en:"0° Equator & 0° Greenwich meet in Gulf of Guinea",te:"0° భూమధ్యరేఖ & 0° గ్రీన్విచ్ గినియా గల్ఫ్‌లో కలుస్తాయి"},
+t8:{en:"Torrid (0–23.5°), Temperate (23.5–66.5°), Frigid (66.5–90°)",te:"ఉష్ణ, సమశీతోష్ణ, శీతల మండలాలు"},
+t9:{en:"Sidereal 23h56m · Solar 24h · Perihelion Jan 3 · Aphelion Jul 4",te:"నక్షత్ర 23గం56ని · పెరిహిలియన్ జన 3 · అఫిలియన్ జులై 4"},
+t10:{en:"23.5° tilt causes seasons; Equator equal day/night; Solstices Jun 21/Dec 22",te:"23.5° వంపు వల్ల రుతువులు; జూన్ 21/డిసెం 22 అయనాంతాలు"},
+t11:{en:"360°=24h → 15°=1h → 1°=4 min · East Add, West Subtract",te:"15°=1గం · 1°=4 నిమి · తూర్పు + · పడమర −"},
+t12:{en:"IST = 82°30′ E (+5:30) · Mirzapur · 5 states (UMACO)",te:"IST = 82°30′ తూ (+5:30) · మీర్జాపూర్ · 5 రాష్ట్రాలు"},
+t13:{en:"IDL ~180° zigzags · East→West +1 date · West→East −1 date",te:"IDL ~180° వంపులు · తూ→ప +1 తేదీ · ప→తూ −1 తేదీ"},
+t14:{en:"Equator = only latitude Great Circle · Shortest flight = Great Circle",te:"భూమధ్యరేఖ మాత్రమే బృహద్ వృత్తం; చిన్న విమాన మార్గం"},
+t15:{en:"Graticule (φ,λ) · SOI Topo grid: Eastings first, Northings second",te:"గ్రాటిక్యూల్ · ముందు ఈస్టింగ్స్, తర్వాత నార్తింగ్స్"},
+t16:{en:"Smaller R.F. denom = Larger scale · SOI colours (Blue/Brown/Green/Red)",te:"చిన్న హారం = పెద్ద మాపకం · SOI రంగులు"},
+t17:{en:"Cadastral/Topo/Thematic · Mercator (shape) vs Mollweide (area)",te:"కడాస్ట్రల్/టోపో/థీమాటిక్ · మెర్కేటర్ vs మోల్వీడ్"},
+t18:{en:"Close=steep · Wide=gentle · V uphill=Valley · V downhill=Spur",te:"దగ్గర=నిటారు · V పైకి=లోయ · V కిందకు=స్పర్"}
+};
+
+/* ═════════ APPROACHES (TOPIC 1–3 RAIL) ═════════ */
+const THEORIES=[
+{id:"sys",ico:"🌐",c:"--c-2",t:{en:"Systematic Approach",te:"క్రమబద్ధ విధానం"},who:{en:"Alexander von Humboldt (1769–1859)",te:"అలెగ్జాండర్ వాన్ హంబోల్ట్"},
+ claim:{en:"A single geographical phenomenon (e.g., natural vegetation, climate, or iron ore) is studied across the whole globe first, and spatial patterns/typologies are identified.",te:"ఒకే భౌగోళిక అంశాన్ని (ఉదా. సహజ వృక్షసంపద లేదా వాతావరణం) ప్రపంచవ్యాప్తంగా ముందుగా అధ్యయనం చేసి, ప్రాదేశిక నమూనాలను గుర్తిస్తారు."},
+ ev:{en:"Creates universal laws and global classifications (e.g. Köppen's climate types, forest biomes).",te:"సార్వత్రిక నియమాలు, ప్రపంచ వర్గీకరణలను (ఉదా. కొప్పెన్ వాతావరణ వర్గీకరణ) రూపొందించడానికి తోడ్పడుతుంది."},
+ prob:{en:"Can miss how different factors (climate + soil + society) interact inside one specific place.",te:"ఒక నిర్దిష్ట ప్రాంతంలో వివిధ అంశాలు (వాతావరణం + నేల + సమాజం) ఎలా కలుస్తాయో పూర్తిగా పట్టుకోలేకపోవచ్చు."}},
+{id:"reg",ico:"🗺️",c:"--c-3",t:{en:"Regional Approach",te:"ప్రాంతీయ విధానం"},who:{en:"Karl Ritter (1779–1859)",te:"కార్ల్ రిట్టర్"},
+ claim:{en:"The world is divided into natural/planning regions at different hierarchies, and ALL phenomena (relief, climate, economy, people) inside one region are studied holistically.",te:"ప్రపంచాన్ని వివిధ స్థాయుల ప్రాంతాలుగా విభజించి, ఒక నిర్దిష్ట ప్రాంతంలోని అన్ని భౌగోళిక అంశాలను సమగ్రంగా అధ్యయనం చేస్తారు."},
+ ev:{en:"Directly guides regional planning (e.g., Telangana Plateau, Indo-Gangetic Plain, Agro-climatic zones).",te:"ప్రాంతీయ ప్రణాళికలకు (ఉదా. తెలంగాణ పీఠభూమి, గంగా మైదానం, వ్యవసాయ-వాతావరణ మండలాలు) నేరుగా ఉపయోగపడుతుంది."},
+ prob:{en:"Harder to derive broad universal theories without comparing across regions.",te:"ఇతర ప్రాంతాలతో పోల్చకుండా సార్వత్రిక సిద్ధాంతాలు రూపొందించడం కష్టం."}},
+{id:"det",ico:"⛰️",c:"--c-4",t:{en:"Environmental Determinism",te:"పర్యావరణ నియతివాదం"},who:{en:"Friedrich Ratzel · Ellen C. Semple",te:"ఫ్రెడరిక్ రాట్జెల్ · ఎల్లెన్ సి. సెంపుల్"},
+ claim:{en:"Physical environment (climate, terrain, soil) strictly dictates human physiology, culture, economy, and history — 'Naturalised Humans'.",te:"భౌతిక పర్యావరణమే (వాతావరణం, భూస్వరూపం) మానవ జీవనం, సంస్కృతి, చరిత్రను నిర్ణయిస్తుంది — 'ప్రకృతిీకరించబడిన మానవులు'."},
+ ev:{en:"True for early/isolated societies (Eskimos in tundra, nomadic herders in arid steppes).",te:"ప్రాచీన/తక్కువ సాంకేతిక సమాజాలకు (టండ్రాలో ఎస్కిమోలు, ఎడారుల్లో సంచారులు) వర్తిస్తుంది."},
+ prob:{en:"Over-deterministic; historically misused to justify colonialism and racial stereotypes.",te:"అతిగా నియంత్రణాత్మకం; గతంలో వలసవాదాన్ని సమర్థించడానికి తప్పుగా వాడారు."}},
+{id:"pos",ico:"🛠️",c:"--c-1",t:{en:"Possibilism",te:"సంభావ్యతావాదం"},who:{en:"Paul Vidal de la Blache · Lucien Febvre",te:"పాల్ విడాల్ డి లా బ్లాష్ · లూసియన్ ఫెబ్రే"},
+ claim:{en:"Nature offers possibilities, not rigid commands. Armed with technology and culture, humans modify nature — 'Humanised Nature' ('There are no necessities, but everywhere possibilities').",te:"ప్రకృతి అవకాశాలను మాత్రమే ఇస్తుంది, ఆజ్ఞలను కాదు. సాంకేతికతతో మానవులు ప్రకృతిని మలుచుకుంటారు — 'మానవీకరించబడిన ప్రకృతి'."},
+ ev:{en:"Greenhouses in the Arctic, Indira Gandhi Canal greening the Thar desert, skyscrapers, dams.",te:"ఆర్కిటిక్‌లో గ్రీన్‌హౌస్‌లు, ఇందిరా గాంధీ కాలువతో థార్ ఎడారిలో వ్యవసాయం, ఆనకట్టలు."},
+ prob:{en:"Unchecked possibilism triggers ecological crises: climate change, ozone depletion, groundwater collapse.",te:"అపరిమిత సంభావ్యతావాదం వాతావరణ మార్పు, భూగర్భజల క్షీణత వంటి పర్యావరణ సంక్షోభాలకు దారితీసింది."}},
+{id:"neo",ico:"🚦",c:"--c-5",t:{en:"Neo-Determinism (Stop & Go)",te:"నవ-నియతివాదం (స్టాప్ & గో)"},who:{en:"Griffith Taylor (Australian geographer)",te:"గ్రిఫిత్ టేలర్"},
+ claim:{en:"Middle path between Determinism and Possibilism: Nature acts like a <b>traffic controller</b> — humans can accelerate, slow, or stop development, but cannot safely change the direction set by nature.",te:"నియతివాదం మరియు సంభావ్యతావాదానికి మధ్యేమార్గం: ప్రకృతి ఒక <b>ట్రాఫిక్ కంట్రోలర్</b> లాంటిది — మానవులు వేగాన్ని మార్చగలరు కానీ ప్రకృతి దిశకు వ్యతిరేకంగా వెళ్ళలేరు."},
+ ev:{en:"Foundation of modern <b>Sustainable Development</b>, EIA, and climate-resilient planning.",te:"ఆధునిక <b>సుస్థిర అభివృద్ధి</b>, పర్యావరణ ప్రభావ అంచనా (EIA)లకు పునాది."},
+ prob:{en:"Balancing economic growth vs. ecological carrying capacity remains politically contested.",te:"ఆర్థిక వృద్ధి మరియు పర్యావరణ సామర్థ్యం మధ్య సమతుల్యత ఆచరణలో సవాలుగా ఉంది."}}
+];
+
+const BRANCH_FLOW=[
+{c:"var(--c-1)",t:{en:"Geography Core",te:"భూగోళశాస్త్ర కేంద్రం"},p:{en:"Spatial synthesis: Physical + Human interaction across regions.",te:"ప్రాదేశిక సంశ్లేషణ: భౌతిక + మానవ పరస్పర చర్య."},k:{en:"Eratosthenes",te:"ఎరటోస్తనీస్"}},
+{c:"var(--c-2)",t:{en:"Physical Geography",te:"భౌతిక భూగోళం"},p:{en:"Geomorphology, Climatology, Oceanography, Soil & Biogeography.",te:"భూస్వరూప, వాతావరణ, సముద్ర, మృత్తికా శాస్త్రాలు."},k:{en:"Natural Sciences",te:"ప్రకృతి శాస్త్రాలు"}},
+{c:"var(--c-3)",t:{en:"Human & Economic",te:"మానవ & ఆర్థిక"},p:{en:"Population, Settlement, Agriculture, Industries, Transport & Politics.",te:"జనాభా, నివాసాలు, వ్యవసాయం, పరిశ్రమలు, రవాణా."},k:{en:"Social Sciences",te:"సామాజిక శాస్త్రాలు"}},
+{c:"var(--c-5)",t:{en:"Geoinformatics",te:"జియోఇన్ఫర్మేటిక్స్"},p:{en:"Cartography, Surveying, Remote Sensing, GIS, GPS & DEMs.",te:"కార్టోగ్రఫీ, రిమోట్ సెన్సింగ్, GIS, GPS."},k:{en:"Spatial Tech",te:"ప్రాదేశిక సాంకేతికత"}}
+];
+
+const EARTH_CHART=[
+{n:{en:"Equatorial Radius",te:"భూమధ్యరేఖ వ్యాసార్థం"},v:6378,max:6500,u:"6,378 km",col:"--c-2",r:{en:"Bulges outward due to spin",te:"భ్రమణం వల్ల ఉబ్బెత్తు"}},
+{n:{en:"Polar Radius",te:"ధ్రువ వ్యాసార్థం"},v:6357,max:6500,u:"6,357 km",col:"--c-1",r:{en:"21 km shorter; higher gravity",te:"21 కి.మీ తక్కువ; ఎక్కువ g"}},
+{n:{en:"Equatorial Circum.",te:"భూమధ్యరేఖ చుట్టుకొలత"},v:40075,max:42000,u:"40,075 km",col:"--c-3",r:{en:"Longest Great Circle on Earth",te:"అతిపెద్ద బృహద్ వృత్తం"}},
+{n:{en:"Polar Circum.",te:"ధ్రువ చుట్టుకొలత"},v:40008,max:42000,u:"40,008 km",col:"--c-5",r:{en:"67 km shorter than Equator",te:"67 కి.మీ తక్కువ"}},
+{n:{en:"Perihelion (Jan 3)",te:"పెరిహిలియన్ (జన 3)"},v:147,max:160,u:"147M km",col:"--c-4",r:{en:"Closest to Sun (N. Winter)",te:"సూర్యునికి దగ్గర"}},
+{n:{en:"Aphelion (Jul 4)",te:"అఫిలియన్ (జులై 4)"},v:152,max:160,u:"152M km",col:"--c-6",r:{en:"Farthest from Sun (N. Summer)",te:"సూర్యునికి దూరం"}}
+];
+
+const SEASON_FLOW=[
+{c:"var(--c-3)",t:{en:"Mar 21 · Vernal Equinox",te:"మార్చి 21 · వసంత విషువత్తు"},p:{en:"Direct rays on Equator (0°). 12h day = 12h night everywhere. Spring in North.",te:"భూమధ్యరేఖపై నిలువు కిరణాలు. అంతటా 12గం పగలు=రాత్రి."},k:{en:"0° Sun",te:"0° సూర్యుడు"}},
+{c:"var(--c-4)",t:{en:"Jun 21 · Summer Solstice",te:"జూన్ 21 · కర్కట సంక్రాంతి"},p:{en:"Direct rays on Tropic of Cancer (23.5°N). Longest day in India/N. Hemisphere; 24h day inside Arctic Circle.",te:"కర్కట రేఖపై నిలువు కిరణాలు. భారత్‌లో పొడవైన పగలు; ఆర్కిటిక్‌లో 24గం పగలు."},k:{en:"23.5° N",te:"23.5° ఉ"}},
+{c:"var(--c-5)",t:{en:"Sep 23 · Autumn Equinox",te:"సెప్టెం 23 · శరద్ విషువత్తు"},p:{en:"Direct rays return to Equator (0°). 12h day = 12h night globally. Autumn in North.",te:"మళ్ళీ భూమధ్యరేఖపై నిలువు కిరణాలు. అంతటా పగలు-రాత్రి సమానం."},k:{en:"0° Sun",te:"0° సూర్యుడు"}},
+{c:"var(--c-1)",t:{en:"Dec 22 · Winter Solstice",te:"డిసెం 22 · మకర సంక్రాంతి"},p:{en:"Direct rays on Tropic of Capricorn (23.5°S). Shortest day / longest night in India; 24h day at South Pole.",te:"మకర రేఖపై నిలువు కిరణాలు. భారత్‌లో చిన్న పగలు / పొడవైన రాత్రి."},k:{en:"23.5° S",te:"23.5° ద"}}
+];
+
+const GLOBE_ZONES=[
+{id:"arctic",n:{en:"Arctic Circle (66°30′ N) & Frigid Zone",te:"ఆర్కిటిక్ వృత్తం (66°30′ ఉ) & శీతల మండలం"},deg:"66.5° N – 90° N",c:"--c-1",y:82,
+ d:{en:"Boundary of the North Frigid Zone. Experiences <b>24 hours of continuous daylight</b> on June 21 (Midnight Sun) and 24 hours of night on Dec 22.",te:"ఉత్తర శీతల మండల సరిహద్దు. జూన్ 21న <b>24 గంటల నిరంతర పగలు</b> (మధ్యరాత్రి సూర్యుడు), డిసెంబర్ 22న 24 గంటల రాత్రి ఉంటాయి."},
+ ex:{en:"Crosses Norway, Sweden, Finland, Russia, USA (Alaska), Canada, Greenland (Denmark), Iceland (island/waters).",te:"నార్వే, స్వీడన్, ఫిన్లాండ్, రష్యా, USA (అలాస్కా), కెనడా, గ్రీన్‌లాండ్ గుండా వెళుతుంది."}},
+{id:"cancer",n:{en:"Tropic of Cancer (23°30′ N)",te:"కర్కట రేఖ (23°30′ ఉ)"},deg:"23.5° N",c:"--c-4",y:156,
+ d:{en:"Northernmost latitude where the Sun can shine directly overhead (90°) — on <b>June 21</b>. Divides India almost into two equal halves (tropical south, subtropical north).",te:"సూర్యుడు నిట్టనిలువుగా ప్రకాశించే అత్యంత ఉత్తర అక్షాంశం — <b>జూన్ 21</b>. భారతదేశాన్ని దాదాపు రెండు సమాన భాగాలుగా విభజిస్తుంది."},
+ ex:{en:"Passes through <b>8 Indian states</b> (W→E): Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram. Mahi River crosses it TWICE!",te:"భారత్‌లో <b>8 రాష్ట్రాల</b> గుండా వెళుతుంది: గుజరాత్, రాజస్థాన్, MP, ఛత్తీస్‌గఢ్, జార్ఖండ్, పశ్చిమ బెంగాల్, త్రిపుర, మిజోరం. మహీ నది దీనిని రెండుసార్లు దాటుతుంది!"}},
+{id:"equator",n:{en:"Equator (0° Latitude) · Great Circle",te:"భూమధ్యరేఖ (0°) · బృహద్ వృత్తం"},deg:"0°",c:"--c-5",y:230,
+ d:{en:"The <b>only latitude that is a Great Circle</b> (~40,075 km). Divides Earth into Northern & Southern Hemispheres. Nearly 12h day and 12h night all year; low-pressure ITCZ / Doldrums belt.",te:"<b>అక్షాంశాల్లో ఏకైక బృహద్ వృత్తం</b> (~40,075 కి.మీ). ఏడాది పొడవునా దాదాపు 12గం పగలు-రాత్రి; ITCZ అల్పపీడన బెల్ట్."},
+ ex:{en:"Crosses 13 countries (South America, Africa, Asia/Indonesia-Maldives ocean). Closest point of India to Equator is <b>Indira Point (6°45′ N)</b>, ~876 km away.",te:"భారత్‌కు అతి దగ్గరి బిందువు <b>ఇందిరా పాయింట్ (6°45′ ఉ)</b> — ~876 కి.మీ దూరం."}},
+{id:"capricorn",n:{en:"Tropic of Capricorn (23°30′ S)",te:"మకర రేఖ (23°30′ ద)"},deg:"23.5° S",c:"--c-3",y:304,
+ d:{en:"Southernmost latitude receiving vertical Sun rays — on <b>December 22</b>. Marks the southern boundary of the Torrid Zone.",te:"దక్షిణార్ధగోళంలో సూర్యుడు నిట్టనిలువుగా ప్రకాశించే అత్యంత దక్షిణ అక్షాంశం — <b>డిసెంబర్ 22</b>."},
+ ex:{en:"Crosses South America, Southern Africa (Limpopo river crosses it twice!), and middle of Australia.",te:"దక్షిణ అమెరికా, దక్షిణ ఆఫ్రికా (లింపోపో నది రెండుసార్లు దాటుతుంది!), ఆస్ట్రేలియా మధ్య గుండా వెళుతుంది."}},
+{id:"antarctic",n:{en:"Antarctic Circle (66°30′ S) & South Frigid",te:"అంటార్కిటిక్ వృత్తం (66°30′ ద) & శీతల మండలం"},deg:"66.5° S – 90° S",c:"--c-2",y:378,
+ d:{en:"Boundary of the South Frigid Zone encircling Antarctica. Experiences 24h daylight on Dec 22 and 24h darkness on June 21.",te:"అంటార్కిటికా చుట్టూ ఉన్న దక్షిణ శీతల మండలం. డిసెం 22న 24గం పగలు, జూన్ 21న 24గం రాత్రి."},
+ ex:{en:"India's Antarctic research stations: Dakshin Gangotri (decommissioned), <b>Maitri</b>, and <b>Bharati</b>.",te:"భారత అంటార్కిటిక్ పరిశోధనా కేంద్రాలు: దక్షిణ గంగోత్రి, <b>మైత్రి</b>, <b>భారతి</b>."}}
+];
+
+const LAT_LON_ROWS=[
+[{en:"Direction & Geometry",te:"దిశ & ఆకారం"},{en:"East–West horizontal full parallel circles",te:"తూర్పు–పడమర సమాంతర పూర్తి వృత్తాలు"},{en:"North–South vertical semi-circles meeting at poles",te:"ఉత్తర–దక్షిణ ధ్రువాల వద్ద కలిసే అర్ధవృత్తాలు"}],
+[{en:"Total Count",te:"మొత్తం సంఖ్య"},{en:"181 lines (0° + 90 N + 90 S; 179 circles)",te:"181 (ధ్రువాలు కాక 179 వృత్తాలు)"},{en:"360 meridians (0°, 1°–179° E/W, 180°)",te:"360 రేఖాంశాలు"}],
+[{en:"Length",te:"పొడవు"},{en:"Decreases from Equator (40,075 km) to 0 at poles",te:"భూమధ్యరేఖ నుండి ధ్రువాలకు తగ్గుతుంది"},{en:"All meridians are equal (~20,004 km half-circle)",te:"అన్నీ సమాన పొడవు (~20,004 కి.మీ)"}],
+[{en:"Spacing per 1°",te:"1° మధ్య దూరం"},{en:"Nearly constant (~111 km everywhere)",te:"దాదాపు స్థిరం (~111 కి.మీ)"},{en:"111.32 km at Equator → 0 km at poles",te:"భూమధ్యరేఖ వద్ద 111.32 కి.మీ → ధ్రువాల వద్ద 0"}],
+[{en:"Primary Function",te:"ప్రధాన విధి"},{en:"Determines Heat/Climate zones & solar angle",te:"తాప మండలాలు, సౌర కిరణ కోణం"},{en:"Determines Local Time, Time Zones & IDL",te:"స్థానిక సమయం, సమయ మండలాలు, IDL"}],
+[{en:"Great Circle Status",te:"బృహద్ వృత్త స్థితి"},{en:"ONLY Equator (0°) is a Great Circle",te:"భూమధ్యరేఖ (0°) మాత్రమే బృహద్ వృత్తం"},{en:"EVERY meridian + opposite anti-meridian = Great Circle",te:"ప్రతి రేఖాంశం + వ్యతిరేక రేఖాంశం = బృహద్ వృత్తం"}]
+];
+
+const IST_STATES=[
+{c:"var(--c-1)",t:{en:"1. Uttar Pradesh",te:"1. ఉత్తరప్రదేశ్"},p:{en:"Passes near <b>Mirzapur</b> (near Prayagraj) — official IST reference town.",te:"<b>మీర్జాపూర్</b> (ప్రయాగ్‌రాజ్ వద్ద) సమీపంలో వెళుతుంది — IST సూచన నగరం."},k:{en:"Mirzapur",te:"మీర్జాపూర్"}},
+{c:"var(--c-2)",t:{en:"2. Madhya Pradesh",te:"2. మధ్యప్రదేశ్"},p:{en:"Touches eastern edge (Singrauli / Rewa region).",te:"తూర్పు అంచు (సింగ్రౌలి / రీవా ప్రాంతం) గుండా వెళుతుంది."},k:{en:"Eastern MP",te:"తూర్పు MP"}},
+{c:"var(--c-3)",t:{en:"3. Chhattisgarh",te:"3. ఛత్తీస్‌గఢ్"},p:{en:"<b>Intersects Tropic of Cancer (23.5°N)</b> in Koriya/Surajpur area!",te:"కొరియా/సూరజ్‌పూర్ ప్రాంతంలో <b>కర్కట రేఖతో కలుస్తుంది</b>!"},k:{en:"Crosses 23.5°N",te:"కర్కట రేఖ క్రాసింగ్"}},
+{c:"var(--c-5)",t:{en:"4. Odisha",te:"4. ఒడిశా"},p:{en:"Crosses western/southern Odisha plateau.",te:"పశ్చిమ/దక్షిణ ఒడిశా పీఠభూమి గుండా వెళుతుంది."},k:{en:"Western Odisha",te:"పశ్చిమ ఒడిశా"}},
+{c:"var(--c-4)",t:{en:"5. Andhra Pradesh",te:"5. ఆంధ్రప్రదేశ్"},p:{en:"Enters coastal AP near Kakinada/Yanam area into Bay of Bengal. <b>NOT Telangana!</b>",te:"కాకినాడ/యానాం వద్ద బంగాళాఖాతంలోకి ప్రవేశిస్తుంది. <b>తెలంగాణ కాదు!</b>"},k:{en:"Kakinada coast",te:"కాకినాడ తీరం"}}
+];
+
+const CONTOURS=[
+{id:"hill",n:{en:"Conical Hill",te:"శంకు ఆకార కొండ"},tag:{en:"Concentric · inner highest",te:"కేంద్రీయ వలయాలు · లోపల ఎత్తు"},
+ d:{en:"Closed concentric contours with values <b>increasing toward the centre</b>. Equal spacing = uniform slope.",te:"లోపలి వైపుకు విలువలు <b>పెరిగే</b> కేంద్రీయ వలయాలు. సమాన అంతరం = సమాన వాలు."},
+ rule:{en:"Exam check: Look at the numbers! Higher inside = Hill; Lower inside = Depression/Crater.",te:"పరీక్ష చిట్కా: సంఖ్యలు చూడండి! లోపల ఎక్కువ = కొండ; లోపల తక్కువ = లోతు/బిలం."}},
+{id:"valley",n:{en:"V-Shaped Valley",te:"V-ఆకార నదీ లోయ"},tag:{en:"V points UPHILL",te:"V కొస ఎత్తు వైపు (పైకి)"},
+ d:{en:"Contour lines bend into a sharp 'V' or 'U' whose apex points <b>towards higher elevation (uphill/upstream)</b>.",te:"కాంటూరు రేఖలు 'V' ఆకారంలో వంగి, దాని కోణం <b>ఎత్తైన భూమి వైపు (నది ఎగువకు)</b> చూపుతుంది."},
+ rule:{en:"Opposite of Spur! Often a blue stream line runs right along the tips of the Vs.",te:"స్పర్‌కు వ్యతిరేకం! V కోణాల వెంట నీలి నది రేఖ ఉంటుంది."}},
+{id:"spur",n:{en:"Spur (Ridge Tongue)",te:"స్పర్ (కొండ నాలుక)"},tag:{en:"V points DOWNHILL",te:"V కొస లోతు వైపు (కిందకు)"},
+ d:{en:"A tongue of highland projecting into lowland. Contours form a 'V'/'U' pointing <b>towards lower elevation (downhill)</b>.",te:"దిగువ భూమిలోకి పొడుచుకువచ్చిన ఎత్తైన భాగం. 'V' కోణం <b>తక్కువ ఎత్తు వైపు (కిందకు)</b> చూపుతుంది."},
+ rule:{en:"Trick: <b>V</b>alley = V points to higher <b>V</b>alues; S<b>p</b>ur = V points down the slo<b>p</b>e.",te:"ట్రిక్: లోయలో V అధిక విలువల వైపు; స్పర్‌లో V తక్కువ విలువల వైపు."}},
+{id:"cliff",n:{en:"Cliff / Waterfall",te:"కొండ అంచు / జలపాతం"},tag:{en:"Contours merge / touch",te:"కాంటూరులు కలుస్తాయి"},
+ d:{en:"Contours crowd tightly and <b>merge into a single line</b> along a sheer vertical drop. When a river crosses merged contours, it marks a <b>waterfall</b>.",te:"కాంటూరులు అత్యంత దగ్గరగా వచ్చి <b>ఒకే రేఖగా కలిసిపోతాయి</b>. నది అక్కడ దాటితే <b>జలపాతం</b>."},
+ rule:{en:"Contours never cross each other except in the rare case of an overhanging cliff.",te:"వేలాడే కొండ అంచు తప్ప కాంటూరులు ఒకదాన్నొకటి దాటవు."}},
+{id:"plateau",n:{en:"Plateau (Tableland)",te:"పీఠభూమి"},tag:{en:"Flat top · steep flanks",te:"సమతల శిఖరం · నిటారు అంచులు"},
+ d:{en:"Outer contours are closely spaced (steep escarpment edges), enclosing a <b>broad, wide, contour-free flat interior</b>.",te:"బయటి కాంటూరులు దగ్గరగా (నిటారు అంచులు), మధ్యలో <b>విశాలమైన చదునైన సమతల ప్రాంతం</b> ఉంటుంది."},
+ rule:{en:"Classic examples: Deccan & Chota Nagpur Plateaus on SOI toposheets.",te:"ఉదాహరణ: దక్కన్, చోటా నాగ్‌పూర్ పీఠభూములు."}},
+{id:"saddle",n:{en:"Saddle / Col (Pass)",te:"శాడిల్ / కాల్ (కనుమ)"},tag:{en:"Dip between two peaks",te:"రెండు శిఖరాల మధ్య లోతు"},
+ d:{en:"Two separate sets of closed hill contours separated by a lower hour-glass gap. Sharp, narrow gap = <b>Col</b>; broad dip = <b>Saddle</b>.",te:"రెండు వేర్వేరు శిఖర వలయాల మధ్య ఉండే తక్కువ ఎత్తు ఖాళీ. సన్ననిది = <b>కాల్</b>; వెడల్పు = <b>శాడిల్</b>."},
+ rule:{en:"Mountain passes (like Zoji La, Banihal, Palghat) sit in saddles/cols.",te:"పర్వత కనుమలు (జోజి లా, పాల్ఘాట్) ఇలాంటి శాడిల్/కాల్‌లలో ఉంటాయి."}}
+];
+
+const PROJ_ROWS=[
+[{en:"Cylindrical (Mercator, 1569)",te:"సిలిండ్రికల్ (మెర్కేటర్)"},{en:"Cylinder tangent at Equator",te:"భూమధ్యరేఖ వద్ద స్థూపం"},{en:"<b>Orthomorphic (Conformal)</b>: preserves shape & angles; straight rhumb lines",te:"<b>సమ-ఆకార (Conformal)</b>: ఆకారం-కోణాలు నిలుస్తాయి"},{en:"Marine & air navigation; exaggerates polar areas (Greenland looks like Africa!)",te:"నావిగేషన్; ధ్రువ ప్రాంతాలను అతిగా పెద్దగా చూపుతుంది"}],
+[{en:"Cylindrical Equal-Area",te:"సమ-వైశాల్య సిలిండ్రికల్"},{en:"Cylinder tangent at Equator",te:"భూమధ్యరేఖ వద్ద స్థూపం"},{en:"Preserves true area across globe; compresses polar shapes",te:"వైశాల్యం సరిగ్గా ఉంటుంది; ధ్రువ ఆకారాలు నొక్కుతాయి"},{en:"World tropical distribution & area comparisons",te:"ఉష్ణమండల వైశాల్య పోలికలకు"}],
+[{en:"Conical (One/Two Std. Parallels)",te:"శంఖు ప్రక్షేపణం"},{en:"Cone placed over mid-latitudes",te:"మధ్య అక్షాంశాలపై శంఖువు"},{en:"True scale along Standard Parallel(s); concentric arc parallels",te:"ప్రామాణిక అక్షాంశం వెంట ఖచ్చిత కొలత"},{en:"Countries with East–West extent in Temperate zone (USA, Europe, India belts)",te:"తూర్పు–పడమర విస్తీర్ణం గల దేశాలకు"}],
+[{en:"Zenithal / Azimuthal (Polar)",te:"జెనితల్ / ప్లానార్"},{en:"Flat plane touching a Pole",te:"ధ్రువాన్ని తాకే సమతలం"},{en:"True directions/bearings from center; concentric circular parallels",te:"కేంద్రం నుండి దిశలు ఖచ్చితం"},{en:"Polar regions (Arctic/Antarctic) & hemisphere maps",te:"ధ్రువ ప్రాంత పటాలకు"}],
+[{en:"Mollweide (Homolographic)",te:"మోల్వీడ్ (సమ-వైశాల్యం)"},{en:"Mathematical elliptical projection",te:"గణిత దీర్ఘవృత్తాకార"},{en:"<b>Equal-area</b> world map; meridians curve as ellipses",te:"<b>సమ-వైశాల్య</b> ప్రపంచ పటం"},{en:"Global thematic maps (population, forests, climate)",te:"ప్రపంచ థీమాటిక్ పటాలకు"}]
+];
+
+const SOI_COLORS=[
+{w:"Blue · నీలం",t:"Perennial water",c:"--ocean",m:{en:"Rivers, streams, lakes, tanks, lined wells, canals & coastlines.",te:"జీవ నదులు, చెరువులు, బావులు, కాలువలు, తీరరేఖ."}},
+{w:"Brown · గోధుమ",t:"Relief & Contours",c:"--sand",m:{en:"Contour lines, contour values, form lines, sand dunes & rocky cliffs.",te:"కాంటూరు రేఖలు, విలువలు, ఇసుక దిబ్బలు."}},
+{w:"Green · ఆకుపచ్చ",t:"Vegetation",c:"--forest",m:{en:"Reserved/protected forests, dense scrub, orchards & wooded areas.",te:"అడవులు, తోటలు, వృక్షసంపద."}},
+{w:"Yellow · పసుపు",t:"Cultivated land",c:"--gold",m:{en:"Agricultural fields & arable plains (white = barren/uncultivated).",te:"సాగు భూములు (తెలుపు = బంజరు భూమి)."}},
+{w:"Red · ఎరుపు",t:"Roads & Settlements",c:"--terra",m:{en:"Metalled roads, cart tracks, permanent huts/towns & grid lines.",te:"పక్కా రోడ్లు, నివాసాలు, గ్రిడ్ గీతలు."}},
+{w:"Black · నలుపు",t:"Railways & Text",c:"--cosmos",m:{en:"Railway lines, boundaries, spot heights, triangulation stations (Δ), dry streams & names.",te:"రైల్వే లైన్లు, సరిహద్దులు, స్పాట్ హైట్స్, ఎండిన వాగులు."}}
+];
+
+/* ═════════ QUIZ (18) ═════════ */
+const QUIZ=[
+{q:{en:"Who coined the term 'Geography' and first calculated Earth's circumference?",te:"'జియోగ్రఫీ' పదాన్ని రూపొందించి, భూమి చుట్టుకొలతను తొలిసారి లెక్కించినది?"},o:[{en:"Karl Ritter",te:"కార్ల్ రిట్టర్"},{en:"Eratosthenes",te:"ఎరటోస్తనీస్"},{en:"Alexander von Humboldt",te:"అలెగ్జాండర్ వాన్ హంబోల్ట్"},{en:"Griffith Taylor",te:"గ్రిఫిత్ టేలర్"}],a:1,e:{en:"Eratosthenes combined geo + graphos and estimated Earth's circumference remarkably accurately.",te:"ఎరటోస్తనీస్ జియో + గ్రాఫోస్ పదాలతో 'జియోగ్రఫీ' రూపొందించారు."}},
+{q:{en:"The Systematic approach to geography was pioneered by?",te:"భూగోళశాస్త్రంలో క్రమబద్ధ విధానానికి ఆద్యుడు ఎవరు?"},o:[{en:"Karl Ritter",te:"కార్ల్ రిట్టర్"},{en:"Alexander von Humboldt",te:"అలెగ్జాండర్ వాన్ హంబోల్ట్"},{en:"Vidal de la Blache",te:"విడాల్ డి లా బ్లాష్"},{en:"Ratzel",te:"రాట్జెల్"}],a:1,e:{en:"Humboldt pioneered Systematic Geography; Karl Ritter pioneered Regional Geography.",te:"హంబోల్ట్ క్రమబద్ధ విధానానికి, కార్ల్ రిట్టర్ ప్రాంతీయ విధానానికి ఆద్యులు."}},
+{q:{en:"'Stop-and-Go Determinism' (Neo-determinism) was proposed by?",te:"'స్టాప్ అండ్ గో' (నవ-నియతివాదం) ప్రతిపాదించినది?"},o:[{en:"Ellen Semple",te:"ఎల్లెన్ సెంపుల్"},{en:"Griffith Taylor",te:"గ్రిఫిత్ టేలర్"},{en:"Hartshorne",te:"హార్ట్‌షోర్న్"},{en:"Mercator",te:"మెర్కేటర్"}],a:1,e:{en:"Griffith Taylor compared nature to a traffic controller — a middle path between determinism & possibilism.",te:"గ్రిఫిత్ టేలర్ ప్రకృతిని ట్రాఫిక్ కంట్రోలర్‌తో పోల్చారు."}},
+{q:{en:"Which planet has the highest mean density in the Solar System (5.51 g/cm³)?",te:"సౌర కుటుంబంలో అత్యధిక సగటు సాంద్రత (5.51 g/cm³) గల గ్రహం?"},o:[{en:"Mercury",te:"బుధుడు"},{en:"Venus",te:"శుక్రుడు"},{en:"Earth",te:"భూమి"},{en:"Jupiter",te:"బృహస్పతి"}],a:2,e:{en:"Earth (5.51 g/cm³) is the densest planet, 3rd from Sun and 5th largest overall.",te:"భూమి (5.51 g/cm³) అత్యధిక సాంద్రత గల గ్రహం."}},
+{q:{en:"The approximate difference between Earth's equatorial and polar radius is?",te:"భూమధ్యరేఖ వ్యాసార్థం మరియు ధ్రువ వ్యాసార్థం మధ్య సుమారు వ్యత్యాసం?"},o:[{en:"5 km",te:"5 కి.మీ"},{en:"21 km",te:"21 కి.మీ"},{en:"67 km",te:"67 కి.మీ"},{en:"111 km",te:"111 కి.మీ"}],a:1,e:{en:"6,378 km − 6,357 km = 21 km (equatorial vs polar diameter differs by ~42 km).",te:"6,378 − 6,357 = 21 కి.మీ."}},
+{q:{en:"The distance between two consecutive 1° meridians of longitude at the Equator is?",te:"భూమధ్యరేఖ వద్ద రెండు 1° రేఖాంశాల మధ్య దూరం?"},o:[{en:"0 km",te:"0 కి.మీ"},{en:"55.5 km",te:"55.5 కి.మీ"},{en:"111.32 km",te:"111.32 కి.మీ"},{en:"222 km",te:"222 కి.మీ"}],a:2,e:{en:"111.32 km at Equator, tapering down to 0 km where all meridians converge at the poles.",te:"భూమధ్యరేఖ వద్ద 111.32 కి.మీ, ధ్రువాల వద్ద 0 కి.మీ."}},
+{q:{en:"0° Latitude (Equator) and 0° Longitude (Prime Meridian) intersect in the?",te:"0° అక్షాంశం & 0° రేఖాంశం ఎక్కడ కలుస్తాయి?"},o:[{en:"Indian Ocean",te:"హిందూ మహాసముద్రం"},{en:"Gulf of Guinea (Atlantic)",te:"గినియా గల్ఫ్ (అట్లాంటిక్)"},{en:"Mediterranean Sea",te:"మధ్యధరా సముద్రం"},{en:"Arabian Sea",te:"అరేబియా సముద్రం"}],a:1,e:{en:"They intersect in the Gulf of Guinea off West Africa in the South Atlantic Ocean.",te:"పశ్చిమ ఆఫ్రికా సమీపంలోని గినియా గల్ఫ్‌లో కలుస్తాయి."}},
+{q:{en:"Which Indian river crosses the Tropic of Cancer (23°30′ N) TWICE?",te:"కర్కట రేఖను (23°30′ ఉ) రెండుసార్లు దాటే భారత నది?"},o:[{en:"Narmada",te:"నర్మద"},{en:"Mahi",te:"మహీ"},{en:"Chambal",te:"చంబల్"},{en:"Tapi",te:"తపి"}],a:1,e:{en:"Mahi River rises in MP, flows north into Rajasthan, and turns back south into Gujarat — crossing 23.5°N twice.",te:"మహీ నది రాజస్థాన్‌లో ఉత్తరంగా వెళ్ళి మళ్ళీ గుజరాత్‌లోకి దక్షిణంగా తిరగడం వల్ల కర్కట రేఖను రెండుసార్లు దాటుతుంది."}},
+{q:{en:"Earth is at Perihelion (closest to the Sun) on approximately?",te:"భూమి సూర్యునికి అతి దగ్గరగా (పెరిహిలియన్) ఉండే తేదీ?"},o:[{en:"January 3",te:"జనవరి 3"},{en:"March 21",te:"మార్చి 21"},{en:"July 4",te:"జులై 4"},{en:"December 22",te:"డిసెంబర్ 22"}],a:0,e:{en:"Perihelion (~147M km) occurs around January 3; Aphelion (~152M km) around July 4.",te:"పెరిహిలియన్ జనవరి 3న, అఫిలియన్ జులై 4న సంభవిస్తాయి."}},
+{q:{en:"On which date does the Sun shine vertically overhead at the Tropic of Capricorn (23.5° S)?",te:"మకర రేఖపై (23.5° ద) సూర్యకిరణాలు నిట్టనిలువుగా పడే తేదీ?"},o:[{en:"March 21",te:"మార్చి 21"},{en:"June 21",te:"జూన్ 21"},{en:"September 23",te:"సెప్టెంబర్ 23"},{en:"December 22",te:"డిసెంబర్ 22"}],a:3,e:{en:"December 22 (Winter Solstice in N. Hemisphere); June 21 is vertical over Tropic of Cancer.",te:"డిసెంబర్ 22 (మకర సంక్రాంతి / ఉత్తర శీతకాల అయనాంతం)."}},
+{q:{en:"If it is 12:00 Noon at Greenwich (0°), what is the local solar time at 60° E?",te:"గ్రీన్విచ్ (0°) వద్ద మధ్యాహ్నం 12:00 అయితే, 60° తూర్పు వద్ద స్థానిక సమయం?"},o:[{en:"8:00 AM",te:"ఉదయం 8:00"},{en:"2:00 PM",te:"మధ్యాహ్నం 2:00"},{en:"4:00 PM",te:"సాయంత్రం 4:00"},{en:"6:00 PM",te:"సాయంత్రం 6:00"}],a:2,e:{en:"60° × 4 min = 240 min = 4 hours. Since it is East, add 4 hours → 12:00 + 4h = 4:00 PM.",te:"60° × 4 నిమి = 240 నిమి = 4 గంటలు. తూర్పు కనుక +4గం = సాయంత్రం 4:00."}},
+{q:{en:"Indian Standard Meridian (82°30′ E) does NOT pass through which state?",te:"భారత ప్రామాణిక రేఖాంశం (82°30′ తూ) ఏ రాష్ట్రం గుండా వెళ్ళదు?"},o:[{en:"Madhya Pradesh",te:"మధ్యప్రదేశ్"},{en:"Chhattisgarh",te:"ఛత్తీస్‌గఢ్"},{en:"Telangana",te:"తెలంగాణ"},{en:"Andhra Pradesh",te:"ఆంధ్రప్రదేశ్"}],a:2,e:{en:"IST passes through 5 states: UP, MP, Chhattisgarh, Odisha, and Andhra Pradesh — NOT Telangana.",te:"UP, MP, ఛత్తీస్‌గఢ్, ఒడిశా, ఆంధ్రప్రదేశ్ గుండా వెళుతుంది — తెలంగాణ గుండా కాదు."}},
+{q:{en:"When a ship crosses the International Date Line (180°) from East to West (Americas → Asia), it?",te:"ఒక నౌక అంతర్జాతీయ దినరేఖను తూర్పు నుండి పడమరకు (అమెరికా → ఆసియా) దాటితే?"},o:[{en:"Subtracts 1 calendar day",te:"ఒక తేదీ తగ్గించుకుంటుంది"},{en:"Adds 1 calendar day",te:"ఒక తేదీ పెంచుకుంటుంది"},{en:"Gains 12 hours only",te:"12 గంటలు మాత్రమే పెరుగుతుంది"},{en:"No change in date",te:"తేదీలో మార్పు లేదు"}],a:1,e:{en:"Crossing from Western Hemisphere (Americas) into Eastern Hemisphere (Asia) advances the date by +1 day.",te:"అమెరికా నుండి ఆసియా వైపు దాటితే క్యాలెండర్‌లో +1 తేదీ పెరుగుతుంది."}},
+{q:{en:"Which parallel of latitude is a Great Circle?",te:"కింది అక్షాంశాల్లో ఏది బృహద్ వృత్తం?"},o:[{en:"Tropic of Cancer",te:"కర్కట రేఖ"},{en:"Equator (0°)",te:"భూమధ్యరేఖ (0°)"},{en:"Arctic Circle",te:"ఆర్కిటిక్ వృత్తం"},{en:"All parallels",te:"అన్ని అక్షాంశాలు"}],a:1,e:{en:"The Equator is the ONLY parallel whose plane passes through the centre of the Earth.",te:"భూమధ్యరేఖ (0°) మాత్రమే భూకేంద్రం గుండా వెళ్ళే అక్షాంశ బృహద్ వృత్తం."}},
+{q:{en:"In reading 4-figure or 6-figure Survey of India grid references, which is read first?",te:"సర్వే ఆఫ్ ఇండియా గ్రిడ్ రిఫరెన్స్‌లో ముందుగా ఏది చదవాలి?"},o:[{en:"Northings before Eastings",te:"నార్తింగ్స్ తర్వాత ఈస్టింగ్స్"},{en:"Eastings before Northings",te:"ఈస్టింగ్స్ తర్వాత నార్తింగ్స్"},{en:"Contours before Spot heights",te:"కాంటూరుల తర్వాత స్పాట్ హైట్"},{en:"Latitude only",te:"అక్షాంశం మాత్రమే"}],a:1,e:{en:"Always read Eastings (vertical lines) first, then Northings (horizontal lines).",te:"ఎల్లప్పుడూ ముందు ఈస్టింగ్స్, తర్వాత నార్తింగ్స్ చదవాలి."}},
+{q:{en:"Which of these represents the LARGEST map scale?",te:"వీటిలో ఏది అత్యంత పెద్ద మాపకాన్ని సూచిస్తుంది?"},o:[{en:"1 : 1,000,000",te:"1 : 1,000,000"},{en:"1 : 250,000",te:"1 : 250,000"},{en:"1 : 50,000",te:"1 : 50,000"},{en:"1 : 5,000 (Cadastral)",te:"1 : 5,000 (కడాస్ట్రల్)"}],a:3,e:{en:"A fraction is larger when its denominator is smaller: 1/5,000 > 1/50,000 > 1/1,000,000.",te:"హారం చిన్నదైతే భిన్నం పెద్దది: 1:5,000 అత్యంత పెద్ద మాపకం."}},
+{q:{en:"Mercator's cylindrical projection is famous for marine navigation because?",te:"సముద్ర నావిగేషన్‌కు మెర్కేటర్ ప్రక్షేపణం ప్రసిద్ధి చెందడానికి కారణం?"},o:[{en:"Polar areas are exact size",te:"ధ్రువ ప్రాంతాల వైశాల్యం ఖచ్చితం"},{en:"It is equal-area",te:"ఇది సమ-వైశాల్య పటం"},{en:"Shapes/bearings are true & rhumb lines are straight",te:"ఆకారం/దిశలు ఖచ్చితం & రంబ్ లైన్లు నిటారుగా ఉంటాయి"},{en:"No distortion anywhere",te:"ఎక్కడా వికృతం ఉండదు"}],a:2,e:{en:"Mercator is orthomorphic (true shape/angles) with straight compass-bearing (rhumb) lines, though it inflates polar areas.",te:"మెర్కేటర్ సమ-ఆకార పటం; దిశలు, రంబ్ రేఖలు నిటారుగా ఉంటాయి."}},
+{q:{en:"V-shaped contour lines whose apex points towards HIGHER ground indicate a?",te:"V-ఆకారపు కాంటూరు రేఖల కోణం ఎత్తైన భూమి వైపు చూపితే అది?"},o:[{en:"Spur",te:"స్పర్"},{en:"River Valley",te:"నదీ లోయ"},{en:"Plateau",te:"పీఠభూమి"},{en:"Conical Hill",te:"శంకు కొండ"}],a:1,e:{en:"V pointing uphill = Valley; V pointing downhill = Spur.",te:"V పైకి (ఎత్తు వైపు) = నదీ లోయ; V కిందకు = స్పర్."}}
+];
+
+/* ═════════ FLASHCARDS (18) ═════════ */
+const FC=[
+{f:{en:"Who coined 'Geography' & what is areal differentiation?",te:"'జియోగ్రఫీ' పదాన్ని ఎవరు రూపొందించారు?"},b:{en:"Eratosthenes (geo + graphos). Areal differentiation (Hartshorne) = how & why places differ across space.",te:"ఎరటోస్తనీస్. ప్రాంతీయ వైవిధ్యం (హార్ట్‌షోర్న్) = ప్రదేశాల మధ్య భేదాల అధ్యయనం."}},
+{f:{en:"Systematic vs. Regional Geography — pioneers?",te:"క్రమబద్ధ vs ప్రాంతీయ భూగోళశాస్త్ర ఆద్యులు?"},b:{en:"Systematic = Alexander von Humboldt (1 phenomenon globally). Regional = Karl Ritter (all phenomena in 1 region).",te:"క్రమబద్ధ = హంబోల్ట్; ప్రాంతీయ = కార్ల్ రిట్టర్."}},
+{f:{en:"Determinism vs. Possibilism vs. Neo-determinism?",te:"నియతివాదం vs సంభావ్యతావాదం vs నవ-నియతివాదం?"},b:{en:"Determinism (Ratzel/Semple): Nature controls. Possibilism (Blache): Humans choose. Neo-determinism (Griffith Taylor): 'Stop & Go' traffic controller.",te:"నియతివాదం: ప్రకృతి నియంత్రణ; సంభావ్యతావాదం: మానవ ఎంపిక; నవ-నియతివాదం (టేలర్): ట్రాఫిక్ కంట్రోలర్."}},
+{f:{en:"Earth's planetary rank & mean density?",te:"సౌర కుటుంబంలో భూమి స్థానం & సాంద్రత?"},b:{en:"3rd from Sun, 5th largest overall, largest rocky planet, HIGHEST density (5.51 g/cm³).",te:"సూర్యుని నుండి 3వది, పరిమాణంలో 5వది, సాంద్రతలో 1వది (5.51 g/cm³)."}},
+{f:{en:"Earth's exact shape & Equatorial vs. Polar radius?",te:"భూమి ఆకారం & భూమధ్యరేఖ–ధ్రువ వ్యాసార్థాలు?"},b:{en:"Oblate spheroid / Geoid. Eq. radius = 6,378 km; Polar = 6,357 km (~21 km diff). Eq. circum. = 40,075 km.",te:"ఆబ్లేట్ స్ఫీరాయిడ్. భూమధ్యరేఖ = 6,378 కి.మీ; ధ్రువ = 6,357 కి.మీ."}},
+{f:{en:"1° Latitude vs 1° Longitude spacing?",te:"1° అక్షాంశం vs 1° రేఖాంశం మధ్య దూరం?"},b:{en:"1° Latitude ≈ 111 km everywhere (181 lines). 1° Longitude = 111.32 km at Equator → 0 km at poles (360 lines).",te:"1° అక్షాంశం ≈ 111 కి.మీ; 1° రేఖాంశం = 111.32 కి.మీ (భూమధ్యరేఖ) → 0 (ధ్రువాలు)."}},
+{f:{en:"Where do 0° Latitude and 0° Longitude meet?",te:"0° అక్షాంశం & 0° రేఖాంశం ఎక్కడ కలుస్తాయి?"},b:{en:"In the Gulf of Guinea (South Atlantic Ocean, off West Africa).",te:"గినియా గల్ఫ్ (దక్షిణ అట్లాంటిక్ మహాసముద్రం)."}},
+{f:{en:"8 Indian states on Tropic of Cancer (W→E)?",te:"కర్కట రేఖపై ఉన్న 8 భారత రాష్ట్రాలు (ప→తూ)?"},b:{en:"Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram. (Mahi River crosses it twice!)",te:"గుజరాత్, రాజస్థాన్, MP, ఛత్తీస్‌గఢ్, జార్ఖండ్, ప.బెంగాల్, త్రిపుర, మిజోరం."}},
+{f:{en:"Sidereal day vs Solar day & Perihelion vs Aphelion?",te:"నక్షత్ర vs సౌర దినం & పెరిహిలియన్ vs అఫిలియన్?"},b:{en:"Sidereal = 23h 56m 4s; Solar = 24h. Perihelion (closest, 147M km) = Jan 3; Aphelion (farthest, 152M km) = Jul 4.",te:"నక్షత్ర = 23గం 56ని; సౌర = 24గం. పెరిహిలియన్ = జన 3; అఫిలియన్ = జులై 4."}},
+{f:{en:"Axial tilt & the four seasonal dates?",te:"అక్షపు వంపు & నాలుగు రుతు తేదీలు?"},b:{en:"23.5° from vertical (66.5° to orbital plane). Equinoxes: Mar 21 & Sep 23 (0°). Solstices: Jun 21 (23.5°N) & Dec 22 (23.5°S).",te:"23.5° వంపు. విషువత్తులు: మార్చి 21, సెప్టెం 23. అయనాంతాలు: జూన్ 21, డిసెం 22."}},
+{f:{en:"Longitude to Time conversion & rule?",te:"రేఖాంశం నుండి సమయ గణన నియమం?"},b:{en:"360° = 24h → 15° = 1h → 1° = 4 min. East Gain Add (EGA), West Lose Subtract (WLS).",te:"15° = 1గం · 1° = 4 నిమి. తూర్పుకు కూడాలి (+), పడమరకు తీసివేయాలి (−)."}},
+{f:{en:"IST meridian, offset & 5 states?",te:"IST రేఖాంశం, వ్యత్యాసం & 5 రాష్ట్రాలు?"},b:{en:"82°30′ E (+5:30 UTC), near Mirzapur (UP). 5 states (UMACO): UP, MP, Chhattisgarh, Odisha, Andhra Pradesh (NOT Telangana).",te:"82°30′ తూ (+5:30), మీర్జాపూర్. 5 రాష్ట్రాలు: UP, MP, ఛత్తీస్‌గఢ్, ఒడిశా, ఆంధ్రప్రదేశ్."}},
+{f:{en:"International Date Line (180°) crossing rule?",te:"అంతర్జాతీయ దినరేఖ (180°) దాటే నియమం?"},b:{en:"Zigzags in Pacific. East→West (Americas→Asia): +1 day (skip). West→East (Asia→Americas): −1 day (repeat).",te:"తూర్పు→పడమర (అమెరికా→ఆసియా): +1 తేదీ. పడమర→తూర్పు: −1 తేదీ."}},
+{f:{en:"Which lines on the globe are Great Circles?",te:"భూగోళంపై ఏ రేఖలు బృహద్ వృత్తాలు?"},b:{en:"Only Equator (0°) among latitudes; ALL meridians paired with their anti-meridians. Used for shortest flight routes.",te:"భూమధ్యరేఖ (0°), మరియు ప్రతి రేఖాంశం + దాని వ్యతిరేక రేఖాంశం. విమాన మార్గాలు."}},
+{f:{en:"Survey of India Grid: Eastings vs Northings?",te:"సర్వే ఆఫ్ ఇండియా గ్రిడ్ చదివే క్రమం?"},b:{en:"Always read Eastings (vertical lines increasing East) BEFORE Northings (horizontal lines increasing North).",te:"ఎల్లప్పుడూ ముందు ఈస్టింగ్స్, తర్వాత నార్తింగ్స్ చదవాలి."}},
+{f:{en:"Which is larger scale: 1:25,000 or 1:1,000,000? & Linear scale benefit?",te:"పెద్ద మాపకం ఏది: 1:25,000 లేదా 1:1,000,000?"},b:{en:"1:25,000 (smaller denominator = larger fraction/detail). Linear scale stays accurate even if map is photocopied/enlarged.",te:"1:25,000 పెద్ద మాపకం. పటం జూమ్/కాపీ చేసినా రేఖాత్మక మాపకం సరిగ్గా ఉంటుంది."}},
+{f:{en:"Mercator vs Conical vs Mollweide projections?",te:"మెర్కేటర్ vs కోనికల్ vs మోల్వీడ్ ప్రక్షేపణలు?"},b:{en:"Mercator = true shape/navigation (inflates poles); Conical = mid-latitudes; Mollweide = Equal-area world thematic maps.",te:"మెర్కేటర్ = ఆకారం/నావిగేషన్; కోనికల్ = మధ్య అక్షాంశాలు; మోల్వీడ్ = సమాన వైశాల్యం."}},
+{f:{en:"Contour rules: Steep/Gentle, Valley/Spur, Cliff/Plateau?",te:"కాంటూరు గుర్తులు: వాలు, లోయ/స్పర్, కొండ అంచు?"},b:{en:"Close=steep, Wide=gentle, Merging=cliff/waterfall, V uphill=Valley, V downhill=Spur, Flat broad top=Plateau.",te:"దగ్గర=నిటారు, దూరం=మందం, కలవడం=కొండ అంచు, V పైకి=లోయ, V కిందకు=స్పర్."}}
+];
+
+/* ═════════ MNEMONICS (15) ═════════ */
+const MN=[
+{t:{en:"Unit 1 Pioneers",te:"ఆద్యులు"},code:"E-H-R-T",p:{en:"Eratosthenes (coined) · Humboldt (Systematic) · Ritter (Regional) · Taylor (Stop & Go).",te:"ఎరటోస్తనీస్ · హంబోల్ట్ · రిట్టర్ · టేలర్."}},
+{t:{en:"5 Geography Branches",te:"5 శాఖలు"},code:"P-H-E-E-R",p:{en:"Physical, Human, Economic, Environmental, Regional.",te:"భౌతిక, మానవ, ఆర్థిక, పర్యావరణ, ప్రాంతీయ."}},
+{t:{en:"Earth Size",te:"భూమి కొలతలు"},code:"6378 − 6357 = 21",p:{en:"Equatorial radius 6,378 km minus Polar 6,357 km = 21 km flattening.",te:"భూమధ్యరేఖ 6,378 − ధ్రువ 6,357 = 21 కి.మీ."}},
+{t:{en:"Orbit Distances",te:"కక్ష్య దూరాలు"},code:"P=Jan 3 · A=Jul 4",p:{en:"Perihelion (Paas/Close, 147M km) Jan 3; Aphelion (Away, 152M km) Jul 4.",te:"పెరిహిలియన్ (దగ్గర) జన 3; అఫిలియన్ (దూరం) జులై 4."}},
+{t:{en:"Solstice & Equinox",te:"అయనాంత-విషువత్తులు"},code:"M21 · J21 · S23 · D22",p:{en:"Equal day/night on Mar 21 & Sep 23 (0°). Cancer Jun 21, Capricorn Dec 22.",te:"మార్చి 21, సెప్టెం 23 సమానం. జూన్ 21 కర్కట, డిసెం 22 మకర."}},
+{t:{en:"Time Math",te:"సమయ గణన"},code:"360°=24h · 15°=1h · 1°=4m",p:{en:"EGA (East Gain Add) · WLS (West Lose Subtract).",te:"తూర్పుకు + కూడాలి · పడమరకు − తీసివేయాలి."}},
+{t:{en:"5 IST States (N→S)",te:"5 IST రాష్ట్రాలు"},code:"U-M-C-O-A",p:{en:"Uttar Pradesh, Madhya Pradesh, Chhattisgarh, Odisha, Andhra Pradesh (NOT Telangana!).",te:"UP, MP, ఛత్తీస్‌గఢ్, ఒడిశా, ఆంధ్రప్రదేశ్ (తెలంగాణ కాదు!)."}},
+{t:{en:"8 Cancer States (W→E)",te:"8 కర్కట రేఖ రాష్ట్రాలు"},code:"Gu-Ra-Ma-Chha-Jha-We-Tri-Mi",p:{en:"Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram.",te:"గుజరాత్, రాజస్థాన్, MP, ఛత్తీస్‌గఢ్, జార్ఖండ్, బెంగాల్, త్రిపుర, మిజోరం."}},
+{t:{en:"IDL Crossing",te:"దినరేఖ నియమం"},code:"Asia +1 · America −1",p:{en:"Cross 180° into Asia (Westward): +1 date. Cross into Americas (Eastward): −1 date.",te:"ఆసియా వైపు దాటితే +1 తేదీ; అమెరికా వైపు దాటితే −1 తేదీ."}},
+{t:{en:"Great Circles",te:"బృహద్ వృత్తాలు"},code:"0° Lat + All Anti-Meridians",p:{en:"Equator is the ONLY latitude that is a Great Circle. Shortest air route = Great Circle arc.",te:"భూమధ్యరేఖ ఒక్కటే అక్షాంశ బృహద్ వృత్తం."}},
+{t:{en:"Toposheet Grid",te:"గ్రిడ్ క్రమం"},code:"Eastings → Northings",p:{en:"'Along the corridor (Eastings), then up the stairs (Northings)'.",te:"ముందు నిలువు గీతలు (ఈస్టింగ్స్), తర్వాత అడ్డు గీతలు (నార్తింగ్స్)."}},
+{t:{en:"Scale Trap",te:"మాపకం ఉచ్చు"},code:"Small Denom = Large Scale",p:{en:"1:5,000 (Cadastral) > 1:50,000 (Topo) > 1:1,000,000 (Atlas).",te:"హారం చిన్నది = మాపకం పెద్దది."}},
+{t:{en:"SOI Map Colours",te:"SOI రంగులు"},code:"B-B-G-Y-R-B",p:{en:"Blue=Water, Brown=Contours, Green=Forest, Yellow=Crops, Red=Roads/Towns, Black=Rail/Text.",te:"నీలం=నీరు, గోధుమ=కాంటూరు, ఆకుపచ్చ=అడవి, పసుపు=పంటలు, ఎరుపు=రోడ్లు, నలుపు=రైలు."}},
+{t:{en:"Projection Match",te:"ప్రక్షేపణ జోడీ"},code:"Merc=Shape · Moll=Area",p:{en:"Mercator = Navigation/Shape (inflates poles); Conical = Mid-latitudes; Mollweide = Equal Area.",te:"మెర్కేటర్ = ఆకారం/నావిగేషన్; మోల్వీడ్ = సమాన వైశాల్యం."}},
+{t:{en:"Valley vs Spur",te:"లోయ vs స్పర్"},code:"V↑ Valley · V↓ Spur",p:{en:"Contour 'V' pointing uphill (higher values) = Valley; pointing downhill = Spur.",te:"V ఎత్తు వైపు = లోయ; V లోతు వైపు = స్పర్."}}
+];
+
+/* ═════════ STATE ═════════ */
+let lang=store.en("lang",["en","te","both"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=typeof store.get("sound",true)==="boolean"?store.get("sound",true):true;
+let done=new Set(store.arr("done")),marks=new Set(store.arr("marks")),known=new Set(store.arr("known"));
+let best=(()=>{const b=store.get("best",null);return typeof b==="number"&&Number.isFinite(b)&&b>=0&&b<=100?b:null})(),filter="all",term="",mapsPlayed=false,cardsInView=false,chartPlayed=false;
+let curGlobe="cancer",curContour="valley";
+
+/* ═════════ RENDER TOPICS ═════════ */
+function card(t){
+ const f=t.f.map(x=>`<li>${bi(x)}</li>`).join("");
+ const tip=t.tip?`<div class="tip"><b>📝 Exam tip · పరీక్ష చిట్కా</b>${bi(t.tip)}</div>`:"";
+ const mn=t.m?`<div class="mn"><b>💡 Shortcut · షార్ట్‌కట్</b><span class="code">${t.m.code}</span> — ${bi(t.m)}</div>`:"";
+ return `<article class="tc rv" id="${t.id}" data-tid="${t.id}" style="--acc:${t.acc}">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div>
+   <div class="tacts"><button class="tstar" data-star="${t.id}" aria-pressed="false" aria-label="Bookmark">★</button><button class="tchk" data-chk="${t.id}" aria-pressed="false" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${f}</ul>${tip}${mn}</article>`;
+}
+function renderTopics(){
+ const g={nature:[],earth:[],graticule:[],timezones:[],carto:[]};
+ TOPICS.forEach(t=>g[t.g].push(card(t)));
+ $("#gridNature").innerHTML=g.nature.join("")+`<div class="empty" id="emNature">🔍 No topics match · సరిపోలే అంశాలు లేవు</div>`;
+ $("#gridEarth").innerHTML=g.earth.join("")+`<div class="empty" id="emEarth">🔍 No topics match · సరిపోలే అంశాలు లేవు</div>`;
+ $("#gridGraticule").innerHTML=g.graticule.join("")+`<div class="empty" id="emGraticule">🔍 No topics match · సరిపోలే అంశాలు లేవు</div>`;
+ $("#gridTime").innerHTML=g.timezones.join("")+`<div class="empty" id="emTime">🔍 No topics match · సరిపోలే అంశాలు లేవు</div>`;
+ $("#gridCarto").innerHTML=g.carto.join("")+`<div class="empty" id="emCarto">🔍 No topics match · సరిపోలే అంశాలు లేవు</div>`;
+ $$("[data-star]").forEach(b=>b.addEventListener("click",()=>togMark(b.dataset.star)));
+ $$("[data-chk]").forEach(b=>b.addEventListener("click",()=>togDone(b.dataset.chk)));
+ syncCards();
+}
+function togMark(id){if(marks.has(id)){marks.delete(id);toast("☆ Bookmark removed")}else{marks.add(id);toast("★ Bookmarked · బుక్‌మార్క్ అయింది")}store.set("marks",[...marks]);syncCards();applyFilter();dash();chime()}
+function togDone(id){if(done.has(id)){done.delete(id);toast("○ Marked pending")}else{done.add(id);toast("✓ Revised! · పునశ్చరించారు!")}store.set("done",[...done]);syncCards();applyFilter();dash();chime()}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.dataset.tid;c.classList.toggle("done",done.has(id));c.querySelector(".tstar").setAttribute("aria-pressed",marks.has(id));c.querySelector(".tchk").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let shown=0;
+ $$(".tc").forEach(c=>{
+  const id=c.dataset.tid;let ok=true;
+  if(filter==="marked")ok=marks.has(id);else if(filter==="done")ok=done.has(id);else if(filter==="pending")ok=!done.has(id);
+  if(ok&&term)ok=c.textContent.toLowerCase().includes(term);
+  c.style.display=ok?"":"none";if(ok)shown++;
+ });
+ [["Nature","#emNature"],["Earth","#emEarth"],["Graticule","#emGraticule"],["Time","#emTime"],["Carto","#emCarto"]].forEach(([g,sel])=>{
+  const grid=$("#grid"+g);if(!grid)return;
+  const vis=[...grid.querySelectorAll(".tc")].some(c=>c.style.display!=="none");
+  const em=$(sel);if(em)em.classList.toggle("show",!vis);
+ });
+ $("#tCount").textContent=shown+" / "+TOPICS.length+" topics shown";
+ const badge=term?shown+" results · ఫలితాలు":"";
+ $("#nMain").textContent=badge;$("#nMob").textContent=badge;
+ $("#sbMain").classList.toggle("has",!!term);$("#sbMob").classList.toggle("has",!!term);
+}
+
+/* ═════════ APPROACHES & FLOWS ═════════ */
+function renderExplorers(){
+ $("#thRail").innerHTML=THEORIES.map((t,i)=>`<button class="rbtn${i===0?" active":""}" role="tab" aria-selected="${i===0}" data-ti="${i}" style="--rc:var(${t.c})">
+  <span class="ri">${t.ico}</span><b>${t.t.en}</b><span class="te">${t.t.te}</span><small>${t.who.en}</small></button>`).join("");
+ $$("#thRail .rbtn").forEach(b=>b.addEventListener("click",()=>selTheory(+b.dataset.ti)));selTheory(0);
+ $("#branchFlow").innerHTML=BRANCH_FLOW.map((h,i)=>`${i>0?'<span class="farrow" aria-hidden="true">➜</span>':""}
+  <div class="fstep" style="--fc:${h.c}"><b>${bi(h.t)}</b><p>${bi(h.p)}</p><span class="fk">${h.k.en} · ${h.k.te}</span></div>`).join("");
+ $("#seasonFlow").innerHTML=SEASON_FLOW.map((h,i)=>`${i>0?'<span class="farrow" aria-hidden="true">➜</span>':""}
+  <div class="fstep" style="--fc:${h.c}"><b>${bi(h.t)}</b><p>${bi(h.p)}</p><span class="fk">${h.k.en} · ${h.k.te}</span></div>`).join("");
+ $("#istFlow").innerHTML=IST_STATES.map((h,i)=>`${i>0?'<span class="farrow" aria-hidden="true">➜</span>':""}
+  <div class="fstep" style="--fc:${h.c}"><b>${bi(h.t)}</b><p>${bi(h.p)}</p><span class="fk">${h.k.en} · ${h.k.te}</span></div>`).join("");
+ $("#latLonTable tbody").innerHTML=LAT_LON_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#projTable tbody").innerHTML=PROJ_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#soiGrid").innerHTML=SOI_COLORS.map(t=>`<div class="term" style="--tc:var(${t.c})"><b>${t.w}</b><span class="te">${t.t}</span><p>${bi(t.m)}</p></div>`).join("");
+ $("#idlPanel").innerHTML=`<span class="rd-d">📅 180° Meridian · Pacific Ocean · 24-Hour Boundary</span><h3>${bi({en:"How the Calendar Changes Across the International Date Line",te:"అంతర్జాతీయ దినరేఖ (180°) వద్ద తేదీ మార్పు నియమం"})}</h3>
+  <div class="rd-cols"><div class="ec"><h4>✈️ East → West (Americas → Asia)</h4><p>${bi({en:"Crossing from 180°W into 180°E (Eastern Hemisphere): <b>ADD 1 day (+1 date)</b>. Example: Sunday night instantly becomes Monday night (you skip a day).",te:"అమెరికా నుండి ఆసియా వైపు దాటితే: <b>1 రోజు కూడాలి (+1 తేదీ)</b>. ఆదివారం కాస్తా సోమవారం అవుతుంది."})}</p></div>
+  <div class="ec"><h4>🚢 West → East (Asia → Americas)</h4><p>${bi({en:"Crossing from 180°E into 180°W (Western Hemisphere): <b>SUBTRACT 1 day (−1 date)</b>. Example: Monday morning becomes Sunday morning (you repeat a day!).",te:"ఆసియా నుండి అమెరికా వైపు దాటితే: <b>1 రోజు తీసివేయాలి (−1 తేదీ)</b>. సోమవారం మళ్ళీ ఆదివారం అవుతుంది!"})}</p></div>
+  <div class="ec"><h4>〰️ Why does IDL zigzag?</h4><p>${bi({en:"Deviates east/west around <b>Bering Strait, Aleutians, Fiji, Samoa &amp; Kiribati</b> so island nations aren't split into two different working days simultaneously.",te:"బేరింగ్ జలసంధి, ఫిజీ, కిరిబాటి వంటి దేశాల్లో ఒకే దేశంలో ఒకేసారి రెండు వేర్వేరు తేదీలు రాకుండా వంపులు తిరుగుతుంది."})}</p></div></div>`;
+ renderEarthChart();
+}
+function selTheory(i){
+ const t=THEORIES[i];
+ $$("#thRail .rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+ const el=$("#thDetail");el.style.setProperty("--rc",`var(${t.c})`);
+ el.innerHTML=`<span class="rd-d">${t.ico} ${t.who.en} · ${t.who.te}</span><h3>${bi(t.t)}</h3>
+  <p style="margin-top:10px;font-size:.87rem">${bi(t.claim)}</p>
+  <div class="rd-cols two"><div class="ec"><h4>✅ Evidence / Examples · ఆధారం</h4><p>${bi(t.ev)}</p></div>
+  <div class="ec"><h4>⚠️ Critique / Limitation · పరిమితి</h4><p>${bi(t.prob)}</p></div></div>`;
+ el.style.animation="none";void el.offsetWidth;el.style.animation="";
+}
+function renderEarthChart(){
+ $("#earthChart").innerHTML=EARTH_CHART.map((d,i)=>{const pct=(d.v/d.max*100),lbl=lang==="te"?d.r.te:d.r.en,inside=pct>=52;return `<div class="cbar" style="--cc:var(${d.col});--cd:${(i*.09).toFixed(2)}s">
+  <div class="cl">${bi(d.n)}</div>
+  <div class="ctrack"><div class="cfill" data-w="${pct.toFixed(1)}" style="width:${chartPlayed?pct.toFixed(1)+"%":"0"}">${inside?`<span>${lbl}</span>`:""}</div>${inside?"":`<span class="crole-out">${lbl}</span>`}</div>
+  <div class="cn">${d.u}</div></div>`}).join("");
+}
+function playChart(){$$("#earthChart .cfill").forEach(f=>{f.style.width=f.dataset.w+"%"})}
+
+/* ═════════ INTERACTIVE GLOBE SVG ═════════ */
+function drawGlobe(){
+ const svg=$("#globeSvg"),W=680,H=460,cx=260,cy=230,R=172;
+ const surf=cssv("--surface2"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ let g=`<rect width="${W}" height="${H}" fill="${surf}"/>
+  <circle cx="${cx}" cy="${cy}" r="${R}" fill="${cssv('--ocean')}" opacity=".14" stroke="${ink}" stroke-width="2"/>
+  <ellipse cx="${cx}" cy="${cy}" rx="${R*.45}" ry="${R}" fill="none" stroke="${line}" stroke-width="1.4"/>
+  <line x1="${cx}" y1="${cy-R}" x2="${cx}" y2="${cy+R}" stroke="${cssv('--cosmos')}" stroke-width="2" stroke-dasharray="5 4"/>
+  <text x="${cx}" y="${cy-R-12}" text-anchor="middle" font-size="11" font-weight="900" fill="${ink}">90° N (${tbi("North Pole","ఉత్తర ధ్రువం")})</text>
+  <text x="${cx}" y="${cy+R+18}" text-anchor="middle" font-size="11" font-weight="900" fill="${ink}">90° S (${tbi("South Pole","దక్షిణ ధ్రువం")})</text>
+  <rect x="${cx-R}" y="193" width="${R*2}" height="74" fill="${cssv('--terra')}" opacity=".08"/>`;
+ GLOBE_ZONES.forEach(z=>{
+  const col=cssv(z.c),dy=z.y-cy,hw=Math.sqrt(Math.max(0,R*R-dy*dy)),on=z.id===curGlobe;
+  const lbl=lang==="te"?z.n.te.split(" (")[0]:z.n.en.split(" (")[0];
+  g+=`<g class="gzone" data-gz="${z.id}" tabindex="0" role="button" aria-label="${z.n.en}">
+   <line x1="${cx-hw}" y1="${z.y}" x2="${cx+hw}" y2="${z.y}" stroke="${col}" stroke-width="${on?5:3}" stroke-dasharray="${z.id==='equator'?'none':'7 4'}"/>
+   <line x1="${cx+hw}" y1="${z.y}" x2="465" y2="${z.y}" stroke="${col}" stroke-width="1.4" opacity=".6"/>
+   <circle cx="${cx+hw}" cy="${z.y}" r="${on?7:5}" fill="${col}" stroke="${ink}" stroke-width="1.5"/>
+   <text x="472" y="${z.y-2}" font-size="12" font-weight="900" fill="${on?col:ink}">${lbl}</text>
+   <text x="472" y="${z.y+13}" font-size="10.5" font-weight="700" fill="${col}">${z.deg}</text></g>`;
+ });
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>${g}`;
+ svg.querySelectorAll(".gzone").forEach(el=>{
+  const go=()=>selGlobe(el.dataset.gz);
+  el.addEventListener("click",go);
+  el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function selGlobe(id){
+ const z=GLOBE_ZONES.find(x=>x.id===id)||GLOBE_ZONES[1];curGlobe=z.id;
+ const el=$("#globeInfo");el.style.setProperty("--ec",`var(${z.c})`);
+ el.innerHTML=`<span class="ev-tag">${z.deg}</span><h3>${bi(z.n)}</h3><p>${bi(z.d)}</p>
+  <div class="ec" style="margin-top:12px"><h4>🇮🇳 Exam Focus · పరీక్ష ముఖ్యాంశం</h4><p>${bi(z.ex)}</p></div>`;
+ el.style.animation="none";void el.offsetWidth;el.style.animation="";
+ drawGlobe();
+}
+
+/* ═════════ INTERACTIVE CONTOUR EXPLORER ═════════ */
+function initContours(){
+ $("#contourBtns").innerHTML=CONTOURS.map((c,i)=>`<button class="cbtn${c.id===curContour?" active":""}" data-ci="${c.id}"><b>${c.n.en}</b><span class="te">${c.n.te}</span></button>`).join("");
+ $$("#contourBtns .cbtn").forEach(b=>b.addEventListener("click",()=>selContour(b.dataset.ci)));
+ selContour(curContour);
+}
+function selContour(id){
+ curContour=id;const c=CONTOURS.find(x=>x.id===id)||CONTOURS[1];
+ $$("#contourBtns .cbtn").forEach(b=>b.classList.toggle("active",b.dataset.ci===id));
+ const el=$("#contourInfo");el.style.setProperty("--ec","var(--ocean)");
+ el.innerHTML=`<span class="ev-tag">${bi(c.tag)}</span><h3>${bi(c.n)}</h3><p>${bi(c.d)}</p>
+  <div class="ec" style="margin-top:12px"><h4>💡 Identification Rule · గుర్తింపు సూత్రం</h4><p>${bi(c.rule)}</p></div>`;
+ drawContourSvg(id);
+}
+function drawContourSvg(id){
+ const svg=$("#contourSvg"),surf=cssv("--surface2"),ink=cssv("--ink"),soft=cssv("--ink-soft"),br=cssv("--sand"),oc=cssv("--ocean");
+ let left="",right="";
+ if(id==="hill"){
+  left=[25,52,80,108].map((r,i)=>`<ellipse cx="165" cy="195" rx="${r*1.1}" ry="${r*.85}" fill="none" stroke="${br}" stroke-width="2.2"/><text x="${165+r*1.1-14}" y="199" font-size="10" font-weight="800" fill="${ink}">${400-i*100}</text>`).join("");
+  right=`<path d="M360,295 Q460,280 515,105 Q570,280 650,295" fill="none" stroke="${br}" stroke-width="3.5"/><line x1="360" y1="295" x2="650" y2="295" stroke="${ink}" stroke-width="1.5"/>`;
+ }else if(id==="valley"){
+  left=[0,1,2,3].map(i=>`<path d="M55,${75+i*35} Q165,${265-i*30} 275,${75+i*35}" fill="none" stroke="${br}" stroke-width="2.2"/><text x="278" y="${80+i*35}" font-size="10" font-weight="800" fill="${ink}">${400-i*100}m</text>`).join("")+
+   `<path d="M165,115 L165,320" stroke="${oc}" stroke-width="3" stroke-dasharray="6 3"/>`;
+  right=`<path d="M360,115 L475,275 L535,275 L650,115" fill="none" stroke="${br}" stroke-width="3.5"/><circle cx="505" cy="272" r="6" fill="${oc}"/>`;
+ }else if(id==="spur"){
+  left=[0,1,2,3].map(i=>`<path d="M55,${295-i*35} Q165,${105+i*30} 275,${295-i*35}" fill="none" stroke="${br}" stroke-width="2.2"/><text x="278" y="${298-i*35}" font-size="10" font-weight="800" fill="${ink}">${400-i*100}m</text>`).join("");
+  right=`<path d="M360,130 L470,175 L650,295" fill="none" stroke="${br}" stroke-width="3.5"/>`;
+ }else if(id==="cliff"){
+  left=[0,1,2,3].map(i=>`<path d="M50,${110+i*42} C120,${105+i*42} 145,${185} 180,${185} C215,${185} 240,${105+i*42} 285,${110+i*42}" fill="none" stroke="${br}" stroke-width="2.2"/>`).join("")+
+   `<path d="M180,85 L180,295" stroke="${oc}" stroke-width="3"/>`;
+  right=`<path d="M360,115 L495,115 L505,285 L650,285" fill="none" stroke="${br}" stroke-width="3.5"/><path d="M498,115 Q515,190 512,285" fill="none" stroke="${oc}" stroke-width="3" stroke-dasharray="5 3"/>`;
+ }else if(id==="plateau"){
+  left=[35,50,66].map((d,i)=>`<rect x="${50+i*12}" y="${95+i*12}" width="${230-i*24}" height="${195-i*24}" rx="40" fill="none" stroke="${br}" stroke-width="2.2"/>`).join("")+
+   `<text x="165" y="196" text-anchor="middle" font-size="11" font-weight="800" fill="${ink}">FLAT 500m</text>`;
+  right=`<path d="M360,295 L425,135 L585,135 L650,295" fill="none" stroke="${br}" stroke-width="3.5"/>`;
+ }else{
+  left=`<ellipse cx="105" cy="195" rx="45" ry="60" fill="none" stroke="${br}" stroke-width="2.2"/><ellipse cx="105" cy="195" rx="22" ry="30" fill="none" stroke="${br}" stroke-width="2.2"/>
+   <ellipse cx="225" cy="195" rx="45" ry="60" fill="none" stroke="${br}" stroke-width="2.2"/><ellipse cx="225" cy="195" rx="22" ry="30" fill="none" stroke="${br}" stroke-width="2.2"/>
+   <path d="M45,120 Q165,160 285,120 M45,270 Q165,230 285,270" fill="none" stroke="${br}" stroke-width="2"/>`;
+  right=`<path d="M360,285 Q425,105 465,195 Q505,220 545,195 Q585,105 650,285" fill="none" stroke="${br}" stroke-width="3.5"/>`;
+ }
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <rect width="680" height="390" fill="${surf}"/>
+  <line x1="335" y1="25" x2="335" y2="365" stroke="${cssv('--line')}" stroke-dasharray="6 6"/>
+  <text x="165" y="34" text-anchor="middle" font-size="12.5" font-weight="900" fill="${ink}">${tbi("TOP VIEW (CONTOUR MAP)","పై చూపు (కాంటూరు పటం)")}</text>
+  <text x="505" y="34" text-anchor="middle" font-size="12.5" font-weight="900" fill="${ink}">${tbi("SIDE PROFILE (CROSS-SECTION)","అడ్డుకోత ఆకారం")}</text>
+  ${left}${right}
+  <text x="165" y="366" text-anchor="middle" font-size="10.5" fill="${soft}">${tbi("Numbers = Elevation above MSL (m)","సంఖ్యలు = సముద్ర మట్టం నుండి ఎత్తు (మీ)")}</text>
+  <text x="505" y="366" text-anchor="middle" font-size="10.5" fill="${soft}">${tbi("Slope profile along AB","AB వెంబడి వాలు ఆకారం")}</text>`;
+}
+
+/* ═════════ LIVE EARTH, SEASONS & TIME STUDIO (CANVAS) ═════════ */
+const S={preset:"mar21",tilt:23.5,lon:82.5,lat:23.5,utc:6.5,speed:0.5,rays:true,grid:true,ist:true,paused:false};
+let cv,ctx,CW=800,CH=500,dpr=1,raf=0,lastT=0,inView=false;
+const DECL={mar21:0,jun21:23.5,sep23:0,dec22:-23.5};
+function fmtTime(h){const m=((Math.round(h*60)%1440)+1440)%1440;return `${String(Math.floor(m/60)).padStart(2,"0")}:${String(m%60).padStart(2,"0")}`}
+function fmtOffset(lon){const m=Math.round(lon*4),s=m>=0?"+":"−",a=Math.abs(m);return `${s}${String(Math.floor(a/60)).padStart(2,"0")}:${String(a%60).padStart(2,"0")}`}
+
+function resizeCanvas(){
+ if(!cv)return;const box=cv.parentElement,w=box.clientWidth||800;dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,w);CH=Math.round(CW*10/16);cv.width=Math.round(CW*dpr);cv.height=Math.round(CH*dpr);cv.style.height=CH+"px";ctx.setTransform(dpr,0,0,dpr,0,0);drawEarth();
+}
+function drawEarth(){
+ if(!ctx)return;
+ const bg=ctx.createLinearGradient(0,0,CW,CH);bg.addColorStop(0,"#070b14");bg.addColorStop(1,"#13223b");ctx.fillStyle=bg;ctx.fillRect(0,0,CW,CH);
+ // stars
+ ctx.fillStyle="rgba(255,245,220,.55)";for(let i=0;i<55;i++)ctx.fillRect((i*137%100)/100*CW,(i*79%100)/100*CH,1.4,1.4);
+ const cx=CW*.48,cy=CH*.5,R=Math.min(CW,CH)*.33;
+ const decl=DECL[S.preset]??0;
+ const effDecl=(decl/23.5)*S.tilt; // scales with user tilt slider!
+ // Sun rays from right
+ if(S.rays){
+  const sunX=CW*.92,sunY=cy;
+  const sg=ctx.createRadialGradient(sunX,sunY,4,sunX,sunY,70);sg.addColorStop(0,"#fff7c2");sg.addColorStop(.35,"#ffca4d");sg.addColorStop(1,"rgba(255,180,40,0)");
+  ctx.fillStyle=sg;ctx.beginPath();ctx.arc(sunX,sunY,70,0,6.283);ctx.fill();
+  ctx.strokeStyle="rgba(255,215,100,.42)";ctx.lineWidth=1.5;ctx.setLineDash([6,5]);
+  [-.65,-.32,0,.32,.65].forEach(f=>{ctx.beginPath();ctx.moveTo(sunX-28,cy+f*R);ctx.lineTo(cx+R*.85,cy+f*R);ctx.stroke()});
+  ctx.setLineDash([]);
+ }
+ // Globe base
+ ctx.save();ctx.beginPath();ctx.arc(cx,cy,R,0,6.283);ctx.clip();
+ const eg=ctx.createRadialGradient(cx+R*.3,cy-R*.2,R*.1,cx,cy,R*1.2);
+ eg.addColorStop(0,"#3aa7cf");eg.addColorStop(.6,"#146d8c");eg.addColorStop(1,"#0c2a42");
+ ctx.fillStyle=eg;ctx.fillRect(cx-R,cy-R,R*2,R*2);
+ ctx.restore();
+ // Let's draw tilted Earth clearly:
+ ctx.save();ctx.translate(cx,cy);ctx.rotate(-effDecl*Math.PI/180);
+ ctx.beginPath();ctx.arc(0,0,R,0,6.283);ctx.clip();
+ const eg2=ctx.createRadialGradient(R*.25,-R*.2,R*.1,0,0,R*1.2);eg2.addColorStop(0,"#3ca9d4");eg2.addColorStop(.65,"#146d8c");eg2.addColorStop(1,"#0c283e");
+ ctx.fillStyle=eg2;ctx.fillRect(-R,-R,R*2,R*2);
+ // Grid lines in tilted frame
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,255,255,.22)";ctx.lineWidth=1;
+  [-66.5,-23.5,0,23.5,66.5].forEach(lat=>{
+   const y=-R*Math.sin(lat*Math.PI/180);
+   ctx.strokeStyle=lat===0?"rgba(255,202,77,.8)":"rgba(255,255,255,.25)";
+   ctx.lineWidth=lat===0?2:1;
+   ctx.beginPath();ctx.moveTo(-R,y);ctx.lineTo(R,y);ctx.stroke();
+  });
+  // Meridians spaced every 30 deg relative to subsolar meridian (90° from terminator -> facing right = 90°E relative to center!)
+  const subSolarLon=(12-S.utc)*15;
+  for(let lon=-180;lon<180;lon+=30){
+   const rel=((lon-subSolarLon+90)+540)%360-180; // 0 = center front, +90 = facing right (Sun!)
+   const rx=R*Math.sin(rel*Math.PI/180);
+   if(Math.abs(rel)<=90){
+    ctx.strokeStyle="rgba(255,255,255,.18)";ctx.lineWidth=1;
+    ctx.beginPath();ctx.ellipse(0,0,Math.max(1,Math.abs(rx)),R,0,0,6.283);ctx.stroke();
+   }
+  }
+ }
+ // Highlight GMT 0°, IST 82.5°E & Observer Lon
+ const subSolarLon=(12-S.utc)*15;
+ const drawMeridian=(lon,col,w,lbl)=>{
+  const rel=((lon-subSolarLon)+540)%360-180; // +90 is facing sun on right! Wait: if sun is at right (+X), subsolar is at +X edge (rel=0 is +X). Let's make X = R * cos(lat) * sin(rel + 90)? Better:
+  // Let's fix spherical projection cleanly:
+  // Sun is at +X (right). So subSolarLon must project to X = +R!
+  // Let alpha = (lon - subSolarLon) in radians. Then X = R*cos(lat)*cos(alpha)? No, when alpha=0 (subsolar), X=+R! When alpha=-90° (6 AM), X=0 (front center)!
+  // Let's check: Earth rotates West->East (lon increases eastward).
+  // At 12:00 local (subsolar), alpha = 0 -> X = +R (facing Sun).
+  // At 06:00 local (sunrise, 90° West of subsolar), alpha = -90° -> sin(alpha) = -1, cos(alpha)=0 -> X = 0, Z > 0 (front center!).
+  // Yes!! X = R * cos(lat) * cos(alpha), Z (front) = -R * cos(lat) * sin(alpha)! Let's verify:
+  // Wait: if Earth spins W->E, a point at 06:00 (alpha = -90°) moves toward 12:00 (alpha = 0°) -> Z > 0 means visible on front face! So alpha goes -90° -> 0° -> +90°.
+  const a=lon-subSolarLon,ar=a*Math.PI/180,vis=Math.sin(ar)<=0.05;
+  ctx.save();ctx.strokeStyle=col;ctx.lineWidth=w;if(!vis)ctx.setLineDash([4,4]);
+  ctx.beginPath();
+  for(let lat=-90;lat<=90;lat+=6){
+   const lr=lat*Math.PI/180,px=R*Math.cos(lr)*Math.cos(ar),py=-R*Math.sin(lr);
+   if(lat===-90)ctx.moveTo(px,py);else ctx.lineTo(px,py);
+  }
+  ctx.stroke();ctx.restore();
+  if(lbl&&vis){ctx.fillStyle=col;ctx.font="800 10px Manrope,sans-serif";ctx.fillText(lbl,R*Math.cos(ar)*.92,14)}
+ };
+ if(S.ist){drawMeridian(0,"rgba(255,255,255,.7)",1.6,"GMT 0°");drawMeridian(82.5,"#67d494",2.6,"IST 82.5°E")}
+ drawMeridian(S.lon,"#ffca4d",2.4,"");
+ // Observer dot
+ const ar=(S.lon-subSolarLon)*Math.PI/180,lr=S.lat*Math.PI/180;
+ const ox=R*Math.cos(lr)*Math.cos(ar),oy=-R*Math.sin(lr),ovis=Math.sin(ar)<=0;
+ ctx.fillStyle=ovis?"#ff7a4f":"#ffb89e";ctx.strokeStyle="#fff";ctx.lineWidth=2;
+ ctx.beginPath();ctx.arc(ox,oy,ovis?6.5:4.5,0,6.283);ctx.fill();ctx.stroke();
+ ctx.restore();
+ // Terminator / Night shadow (always left half in un-rotated frame because Sun is on the right!)
+ if(S.rays){
+  ctx.save();ctx.beginPath();ctx.arc(cx,cy,R,0,6.283);ctx.clip();
+  ctx.fillStyle="rgba(6,10,20,.68)";ctx.fillRect(cx-R,cy-R,R,R*2);
+  ctx.strokeStyle="rgba(255,202,77,.85)";ctx.lineWidth=2.5;
+  ctx.beginPath();ctx.moveTo(cx,cy-R);ctx.lineTo(cx,cy+R);ctx.stroke();
+  ctx.restore();
+ }
+ // Tilted Axis poles outside sphere
+ ctx.save();ctx.translate(cx,cy);ctx.rotate(-effDecl*Math.PI/180);
+ ctx.strokeStyle="#ffca4d";ctx.lineWidth=2.2;ctx.beginPath();ctx.moveTo(0,-R-18);ctx.lineTo(0,R+18);ctx.stroke();
+ ctx.fillStyle="#eef3f8";ctx.font="800 11px Manrope,sans-serif";
+ ctx.fillText("N",4,-R-10);ctx.fillText("S",4,R+18);
+ ctx.restore();
+ // Outer rim
+ ctx.strokeStyle="rgba(255,255,255,.35)";ctx.lineWidth=2;ctx.beginPath();ctx.arc(cx,cy,R,0,6.283);ctx.stroke();
+ if(S.rays){ctx.fillStyle="#ffca4d";ctx.font="800 11px Manrope,sans-serif";ctx.fillText(tbi("SUNLIGHT ☀","సూర్యకాంతి ☀"),CW*.80,cy+R*.85);ctx.fillStyle="rgba(200,220,245,.75)";ctx.fillText(tbi("NIGHT 🌙","రాత్రి 🌙"),cx-R-48,cy+R*.85)}
+}
+function studioTick(ts){
+ raf=requestAnimationFrame(studioTick);
+ const dt=Math.min(.1,(ts-lastT)/1000)||.016;lastT=ts;
+ if(!inView||S.paused||S.speed===0)return;
+ S.utc=(S.utc+dt*S.speed*1.2)%24;
+ $("#sUtc").value=Math.round(S.utc*2)/2;
+ updateStudioUI();drawEarth();
+}
+function updateStudioUI(){
+ const decl=DECL[S.preset]??0,effDecl=(decl/23.5)*S.tilt;
+ const localH=(S.utc+S.lon/15+24)%24;
+ const day=localH>=6&&localH<=18;
+ // Check polar 24h day/night
+ let stateTxt=day?tbi("Day · పగలు","పగలు"):tbi("Night · రాత్రి","రాత్రి");
+ if(Math.abs(effDecl)>0.5){
+  if(S.lat*effDecl>0&&Math.abs(S.lat)>=90-Math.abs(effDecl))stateTxt=tbi("24h Midnight Sun ☀","24గం పగలు ☀");
+  else if(S.lat*effDecl<0&&Math.abs(S.lat)>=90-Math.abs(effDecl))stateTxt=tbi("24h Polar Night 🌙","24గం రాత్రి 🌙");
+ }
+ $("#vTilt").textContent=S.tilt.toFixed(1)+"°";
+ $("#vLon").textContent=S.lon===0?"0° GMT":(S.lon>0?`${S.lon}° E`:`${Math.abs(S.lon)}° W`);
+ $("#vLat").textContent=S.lat===0?"0° Eq":(S.lat>0?`${S.lat}° N`:`${Math.abs(S.lat)}° S`);
+ $("#vUtc").textContent=fmtTime(S.utc);
+ $("#vSpeed").textContent=S.speed+"×";
+ $("#roLocal").textContent=fmtTime(localH);
+ $("#roOffset").textContent=fmtOffset(S.lon);
+ $("#roSubsolar").textContent=effDecl===0?"0.0° Eq":(effDecl>0?`+${effDecl.toFixed(1)}° N`:`${effDecl.toFixed(1)}° S`);
+ $("#roDayState").textContent=stateTxt;
+ $("#studioNote").innerHTML=bi({
+  en:`At <b>${$("#vLon").textContent}</b>, solar time differs from Greenwich by <b>${fmtOffset(S.lon)}</b> (${Math.abs(S.lon)}° × 4 min = ${Math.round(Math.abs(S.lon)*4)} min). Direct vertical rays hit <b>${$("#roSubsolar").textContent}</b>.`,
+  te:`<b>${$("#vLon").textContent}</b> వద్ద స్థానిక సమయం గ్రీన్విచ్ కంటే <b>${fmtOffset(S.lon)}</b> తేడా (${Math.abs(S.lon)}° × 4 నిమి = ${Math.round(Math.abs(S.lon)*4)} నిమి). సూర్యకిరణాలు <b>${$("#roSubsolar").textContent}</b> పై నిలువుగా పడుతున్నాయి.`});
+ $("#studioLegend").innerHTML=[`UTC ${fmtTime(S.utc)}`,`${tbi("Tilt","వంపు")} ${S.tilt}°`,`${tbi("Circle of Illumination","ప్రకాశ వృత్తం")} = ${S.rays?"ON":"OFF"}`].map(x=>`<span class="lg">${x}</span>`).join("");
+}
+function studioSync(){
+ $("#sPreset").value=S.preset;$("#sTilt").value=S.tilt;$("#sLon").value=S.lon;$("#sLat").value=S.lat;$("#sUtc").value=S.utc;$("#sSpeed").value=S.speed;
+ $("#tgRays").setAttribute("aria-pressed",S.rays);$("#tgGrid").setAttribute("aria-pressed",S.grid);
+ $("#tgIst").setAttribute("aria-pressed",S.ist);$("#tgPause").setAttribute("aria-pressed",S.paused);
+ updateStudioUI();drawEarth();
+}
+function initStudio(){
+ cv=$("#earthCanvas");ctx=cv.getContext("2d",{alpha:false});
+ resizeCanvas();studioSync();
+ if("ResizeObserver" in window)new ResizeObserver(()=>resizeCanvas()).observe(cv.parentElement);else window.addEventListener("resize",resizeCanvas);
+ if("IntersectionObserver" in window)new IntersectionObserver(es=>es.forEach(e=>inView=e.isIntersecting),{threshold:.05}).observe(cv);else inView=true;
+ lastT=performance.now();raf=requestAnimationFrame(studioTick);
+}
+
+/* ═════════ LIVE SCALE R.F. CONVERTER ═════════ */
+function updateRF(){
+ const raw=parseFloat($("#rfKm").value);
+ const km=Number.isFinite(raw)?Math.min(100000,Math.max(0.001,raw)):0.5;
+ const denom=Math.round(km*100000);
+ $("#rfOut").textContent="1 : "+denom.toLocaleString("en-IN");
+ let cat=denom<=10000?tbi("Cadastral (Very Large Scale)","కడాస్ట్రల్ (అతిపెద్ద మాపకం)"):denom<=100000?tbi("Topographical (Large-Medium Scale)","టోపోగ్రాఫికల్ (పెద్ద-మధ్యమ)"):denom<=1000000?tbi("Wall / Regional (Medium-Small)","ప్రాంతీయ (చిన్న-మధ్యమ)"):tbi("Atlas / Globe (Small Scale)","అట్లాస్ (చిన్న మాపకం)");
+ $("#rfCat").textContent=cat;
+}
+
+/* ═════════ MIND MAPS ═════════ */
+const MAPS={
+master:{center:{en:"UNIT 1 · GEOGRAPHY",te:"యూనిట్ 1 · భూగోళం"},sub:"18 Syllabus Topics · 8 Clusters",c1:"--ocean",c2:"--cosmos",nodes:[
+ {t:{en:"Nature & Scope",te:"స్వభావం & పరిధి"},s:{en:"Eratosthenes · Spatial",te:"ఎరటోస్తనీస్"},tgt:"t1",c:"--c-1"},
+ {t:{en:"Branches & Links",te:"శాఖలు & బంధాలు"},s:{en:"Physical · Human · GIS",te:"భౌతిక · మానవ"},tgt:"t2",c:"--c-2"},
+ {t:{en:"Earth Shape & Size",te:"భూమి ఆకారం"},s:{en:"Geoid · 6378 vs 6357",te:"జియోయిడ్"},tgt:"t5",c:"--c-4"},
+ {t:{en:"Motions & Seasons",te:"భ్రమణం & రుతువులు"},s:{en:"23.5° tilt · Solstices",te:"అక్షపు వంపు"},tgt:"t9",c:"--c-3"},
+ {t:{en:"Lat & Lon Grid",te:"అక్షాంశ-రేఖాంశాలు"},s:{en:"Parallels · Great Circles",te:"బృహద్ వృత్తాలు"},tgt:"t6",c:"--c-5"},
+ {t:{en:"Time, IST & IDL",te:"సమయం, IST & IDL"},s:{en:"82.5°E (+5:30) · 180°",te:"5 రాష్ట్రాలు"},tgt:"t12",c:"--c-6"},
+ {t:{en:"Scale & Projections",te:"మాపకం & ప్రక్షేపణ"},s:{en:"R.F. · Mercator · Cone",te:"మెర్కేటర్"},tgt:"t16",c:"--c-7"},
+ {t:{en:"Contours & Signs",te:"కాంటూరులు & గుర్తులు"},s:{en:"V-Valley · SOI Colours",te:"లోయ · స్పర్"},tgt:"t18",c:"--c-8"}]},
+carto:{center:{en:"GRATICULE & MAPS",te:"గ్రిడ్ & పటాలు"},sub:"Exam Traps & Models",c1:"--terra",c2:"--gold",nodes:[
+ {t:{en:"5 Major Parallels",te:"5 ముఖ్య అక్షాంశాలు"},s:{en:"0° · 23.5° · 66.5°",te:"తాప మండలాలు"},tgt:"globeSvg",c:"--c-4"},
+ {t:{en:"Great Circles",te:"బృహద్ వృత్తాలు"},s:{en:"Equator + Meridians",te:"విమాన మార్గాలు"},tgt:"t14",c:"--c-5"},
+ {t:{en:"15° = 1 Hour",te:"15° = 1 గంట"},s:{en:"1° = 4 min · EGA/WLS",te:"సమయ గణన"},tgt:"t11",c:"--c-2"},
+ {t:{en:"IST 5 States",te:"IST 5 రాష్ట్రాలు"},s:{en:"UMACO · Mirzapur",te:"తెలంగాణ కాదు"},tgt:"istFlow",c:"--c-3"},
+ {t:{en:"IDL 180° Rule",te:"దినరేఖ నియమం"},s:{en:"Asia +1 · America −1",te:"తేదీ మార్పు"},tgt:"idlPanel",c:"--c-6"},
+ {t:{en:"R.F. Scale Math",te:"R.F. మాపకం"},s:{en:"Small denom = Large",te:"1:50k vs 1:1M"},tgt:"rfKm",c:"--c-7"},
+ {t:{en:"Projections",te:"ప్రక్షేపణలు"},s:{en:"Mercator vs Mollweide",te:"ఆకారం vs వైశాల్యం"},tgt:"projTable",c:"--c-1"},
+ {t:{en:"Contour Relief",te:"కాంటూరు భూస్వరూపం"},s:{en:"Valley · Spur · Cliff",te:"లోయ · స్పర్"},tgt:"contourSvg",c:"--c-8"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapCarto"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=386,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=206,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10.2" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="11" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="18.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="14.5" font-weight="700" fill="#dceeff">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="18.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="11" font-weight="700" fill="#dceeff">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="142" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--ocean)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("carto");if(mapsPlayed)playLinks();
+ drawGlobe();selGlobe(curGlobe);drawContourSvg(curContour);renderEarthChart();if(chartPlayed)playChart();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals();updateRF()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playChart();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playChart,200);co.disconnect()}}),{threshold:.25});
+ co.observe($("#earthChart"));
+ const ids=["maps","nature","earth","graticule","timezones","studio","cartography","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapCarto"),(b.dataset.dl==="master"?"unit1-geography-universe":"unit1-graticule-maps")+".svg")));
+ // studio controls
+ $("#sPreset").addEventListener("change",e=>{S.preset=e.target.value;studioSync()});
+ $("#sTilt").addEventListener("input",e=>{S.tilt=+e.target.value;studioSync()});
+ $("#sLon").addEventListener("input",e=>{S.lon=+e.target.value;studioSync()});
+ $("#sLat").addEventListener("input",e=>{S.lat=+e.target.value;studioSync()});
+ $("#sUtc").addEventListener("input",e=>{S.utc=+e.target.value;studioSync()});
+ $("#sSpeed").addEventListener("input",e=>{S.speed=+e.target.value;studioSync()});
+ $("#tgRays").addEventListener("click",()=>{S.rays=!S.rays;studioSync()});
+ $("#tgGrid").addEventListener("click",()=>{S.grid=!S.grid;studioSync()});
+ $("#tgIst").addEventListener("click",()=>{S.ist=!S.ist;studioSync()});
+ $("#tgPause").addEventListener("click",()=>{S.paused=!S.paused;studioSync()});
+ $("#btnIst").addEventListener("click",()=>{S.lon=82.5;S.lat=25.1;S.utc=6.5;studioSync();toast("🇮🇳 Jumped to IST 82°30′ E (Mirzapur) · 12:00 Noon IST")});
+ $("#btnIdl").addEventListener("click",()=>{S.lon=180;S.lat=0;S.utc=12;studioSync();toast("📅 Jumped to 180° IDL (Pacific)")});
+ $("#studioReset").addEventListener("click",()=>{Object.assign(S,{preset:"mar21",tilt:23.5,lon:82.5,lat:23.5,utc:6.5,speed:0.5,rays:true,grid:true,ist:true,paused:false});studioSync();toast("↺ Studio reset")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`earth-studio-${S.preset}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // R.F. converter
+ $("#rfKm").addEventListener("input",updateRF);updateRF();
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised topics, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();initContours();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>

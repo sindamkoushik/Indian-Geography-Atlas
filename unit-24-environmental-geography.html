@@ -1,0 +1,1461 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Prakṛti &amp; Paryāvaraṇa — Unit 24: Environmental Geography of India | భారతదేశ పర్యావరణ భూగోళశాస్త్రం</title>
+<meta name="description" content="Bilingual English-Telugu study atlas for Indian Geography Unit 24 (All 30 Topics): Environmental Geography, Ecosystems (Forest, Grassland, Desert, Mountain, Coastal/Marine, Wetland/103 Ramsar), Food Webs, Ecological Pyramids (10% Law), Succession, Biodiversity, Deforestation, Desertification & Land Degradation (29.7%), Air (NCAP/NAQI 8), Water, Soil, Noise, Marine & Plastic Pollution (SUP Ban), Climate Change, GHGs, Carbon Cycle & MISHTI, Ozone (Montreal/Kigali), EIA 2006, Conservation & Environmental Laws (EPA 1986, WPA '72/'22, Van Adhiniyam '23, NGT '10).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — Canopy forest, Wetland teal, Ocean indigo, Solar amber, Terracotta soil, Slate ═════════ */
+:root{
+  --bg:#f4f8f4; --bg2:#e1ece2; --surface:#ffffff; --surface2:#edf4ee; --overlay:rgba(255,255,255,.93);
+  --ink:#132117; --ink-soft:#3d5444; --ink-faint:#68806f; --line:rgba(19,33,23,.15);
+  --gold:#c97a10; --brick:#a84420; --indigo:#1f528c; --teal:#0b7a68; --olive:#397324; --slate:#455668;
+  --success:#1e7a46; --warn:#c97a10; --danger:#a82e2e; --info:#1f528c;
+  --c-1:#1e7a46; --c-2:#0b7a68; --c-3:#1f528c; --c-4:#c97a10;
+  --c-5:#a84420; --c-6:#455668; --c-7:#7a4e26; --c-8:#5d3c85;
+  --shadow:0 10px 28px rgba(19,33,23,.11); --shadow-lg:0 26px 62px rgba(19,33,23,.18);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#072113 0%,#1e7a46 30%,#0b7a68 58%,#1f528c 82%,#c97a10 100%);
+  --grad-fire:linear-gradient(120deg,#1e7a46,#0b7a68);
+  --grad-cool:linear-gradient(120deg,#1f528c,#5d3c85);
+  --grad-dawn:linear-gradient(120deg,#1e7a46,#c97a10 58%,#a84420);
+  --grain:.05;
+}
+[data-theme="night"]{
+  --bg:#09110c; --bg2:#040806; --surface:#111c15; --surface2:#0c150f; --overlay:rgba(17,28,21,.94);
+  --ink:#eef6f0; --ink-soft:#b4c8ba; --ink-faint:#708777; --line:rgba(238,246,240,.16);
+  --gold:#ffc44d; --brick:#ff8862; --indigo:#75aaff; --teal:#4be0c8; --olive:#84d957; --slate:#97abc0;
+  --success:#5ee394; --warn:#ffc44d; --danger:#ff7a7a; --info:#75aaff;
+  --c-1:#5ee394; --c-2:#4be0c8; --c-3:#75aaff; --c-4:#ffc44d;
+  --c-5:#ff8862; --c-6:#97abc0; --c-7:#d9aa73; --c-8:#cc98f0;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#05180e 0%,#135430 30%,#075447 58%,#173a64 82%,#7b4b08 100%);
+  --grain:.08;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--olive)}
+a{color:var(--olive)}
+::selection{background:var(--gold);color:#132117}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--olive),var(--teal),var(--indigo));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--olive) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.26;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--olive),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--gold),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--teal),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--indigo),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--olive),var(--teal),var(--indigo),var(--gold),var(--brick));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-fire)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--olive);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--olive);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-fire);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--olive);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-cool);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--olive);background:color-mix(in srgb,var(--olive) 12%,transparent);border:1px solid color-mix(in srgb,var(--olive) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--olive),var(--teal) 36%,var(--indigo) 68%,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--olive);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--olive) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--indigo) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--olive);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--olive) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--teal) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--olive);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--gold);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--teal);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--indigo);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-fire)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.cool i{background:var(--grad-cool)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--olive);color:var(--olive)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--gold);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-fire))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--gold),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-fire));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--gold);color:var(--gold)}
+.tstar[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"🌿";position:absolute;left:0;top:8px;font-size:.64rem}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--gold) 15%,transparent);border:1px dashed color-mix(in srgb,var(--gold) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--brick)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--olive);color:var(--ink)}
+.chip.active{background:var(--grad-fire);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--olive));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--olive));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.rd-cols.two{grid-template-columns:1fr 1fr}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--gold);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--olive));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--olive));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (ECOSYSTEM CARRYING CAPACITY, POLLUTION CONTROL & NET-ZERO LAB) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--olive);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--brick),var(--gold),var(--olive));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--olive);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--olive)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.01rem;line-height:1.25;color:var(--olive)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#09130c;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.verdict.warn{border-left-color:var(--danger)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:206px 1fr 86px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0;overflow:hidden}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.85rem;color:var(--cc);text-align:right;white-space:nowrap}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--olive),var(--teal),var(--indigo));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--olive);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--gold)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--olive),var(--teal),var(--gold));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-fire)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--olive)}
+.fcd.cur{background:var(--olive);color:#fff;border-color:var(--olive)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-fire);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--gold) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--gold) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--brick);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-fire);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--olive)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:120px 1fr 74px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Prakrti and Paryavarana — home">
+      <span class="bmark">🌿</span>
+      <span><b>Prakṛti &amp; Paryāvaraṇa</b><small>Unit 24 · Environmental Geography</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#pillars" data-spy="pillars">Ecosystems &amp; Ecology</a>
+      <a href="#sector" data-spy="sector">Degradation &amp; Pollution</a>
+      <a href="#conflicts" data-spy="conflicts">Climate, EIA &amp; Laws</a>
+      <a href="#studio" data-spy="studio">Eco-Balance Lab</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain"><span class="si">🔍</span><input type="search" id="sMain" placeholder="Search ISFR, Ramsar, NGT…" aria-label="Search syllabus"><button class="sc" id="cMain" aria-label="Clear search">✕</button><span class="scount" id="nMain"></span></div>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <div class="lseg" role="group" aria-label="Language mode">
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false">తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-label="Toggle sound" aria-pressed="true">🔔</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle daylight or night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+
+<div class="srow" id="sRow"><div class="sbox" id="sbMob"><span class="si">🔍</span><input type="search" id="sMob" placeholder="Search NCAP, EPA 1986, MISHTI…"><button class="sc" id="cMob" aria-label="Clear">✕</button><span class="scount" id="nMob"></span></div></div>
+<div class="mpanel" id="mPanel"><nav aria-label="Mobile menu"><a href="#maps">Mind Maps · మ్యాప్‌లు</a><a href="#pillars">Ecosystems &amp; Ecology · జీవావరణం</a><a href="#sector">Degradation &amp; Pollution · కాలుష్యం</a><a href="#conflicts">Climate, EIA &amp; Laws · వాతావరణ చట్టాలు</a><a href="#studio">Eco-Balance Lab · పర్యావరణ ల్యాబ్</a><a href="#practice">Quiz · క్విజ్ (18)</a><a href="#cards">Flashcards · ఫ్లాష్‌కార్డ్‌లు</a><a href="#revision">Revision · పునశ్చరణ</a></nav></div>
+
+<!-- ═════════ HERO ═════════ -->
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 6 · Environmental &amp; Disaster · Unit 24 (All 30 Topics) · పర్యావరణ భూగోళశాస్త్రం</span>
+        <h1 class="rv" style="--d:.07s">Environmental <span class="gr">Geography of India</span></h1>
+        <p class="tl te-font rv" style="--d:.13s">జీవావరణ వ్యవస్థలు, జీవవైవిధ్యం, కాలుష్య నియంత్రణ, వాతావరణ మార్పు, EIA &amp; పర్యావరణ చట్టాలు</p>
+        <p class="lede rv" style="--d:.19s">
+          <span class="en">Master every link in India's ecological web across all <b>30 syllabus themes</b>: from <b>6 Indian Biomes, 103 Ramsar Wetlands &amp; ISFR 2023 (25.17% Forest+Tree Cover)</b>, Food Webs, <b>10% Pyramids &amp; Succession</b> to <b>29.7% Land Degradation (ISRO Atlas)</b>, <b>NCAP / NAQI 8 Pollutants</b>, Water–Soil–Noise–Marine–Plastic <b>(2022 SUP Ban)</b> pollution, <b>Panchamrit / Net-Zero 2070</b>, <b>Carbon Cycle / MISHTI</b>, <b>Kigali Ozone Amendment</b>, <b>EIA 2006</b> &amp; <b>EPA '86 / WPA '22 / Van Adhiniyam '23 / NGT '10</b>.</span>
+          <span class="te">భారత పర్యావరణ భూగోళశాస్త్రంలోని మొత్తం <b>30 అంశాలను</b> నేర్చుకోండి: <b>6 ప్రధాన జీవావరణాలు, 103 రామ్‌సర్ చిత్తడి నేలలు &amp; ISFR 2023 (25.17% అటవీ–వృక్ష కవర్)</b>, ఆహార వలయాలు, 10% శక్తి పిరమిడ్లు నుండి <b>29.7% భూమి క్షీణత</b>, <b>NCAP/NAQI 8 కాలుష్య కారకాలు</b>, జల–మృత్తిక–ధ్వని–సముద్ర–ప్లాస్టిక్ కాలుష్యం, <b>పంచామృత్ / Net-Zero 2070</b>, కిగాలీ ఓజోన్ సవరణ, <b>EIA 2006</b> &amp; <b>EPA '86 / NGT 2010</b> చట్టాల వరకు సమగ్రంగా చదవండి.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">🌿 Eco-Balance &amp; Net-Zero Lab <span class="te">పర్యావరణ ల్యాబ్</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>25.17%</b>ISFR 2023 Cover</span>
+          <span class="chip-s"><b>103 Sites</b>Ramsar Wetlands</span>
+          <span class="chip-s"><b>29.7% TGA</b>ISRO Degraded Land</span>
+          <span class="chip-s"><b>8 Gases/PM</b>NAQI · 40% NCAP</span>
+          <span class="chip-s"><b>2070</b>Net-Zero · NGT '10</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Indian Environmental Geography Nexus linking Biomes & Ecosystems, Trophic Flows, Land & Plastic Pollution, Panchamrit Climate, EIA and Indian Laws">
+            <text x="150" y="22" text-anchor="middle" font-size="10.4" font-weight="900" fill="var(--olive)" letter-spacing=".8">ECO-NEXUS · పర్యావరణ సమగ్ర వలయం</text>
+            <circle cx="150" cy="152" r="95" fill="none" stroke="var(--olive)" stroke-width="2" stroke-dasharray="5 4"/>
+            <circle cx="150" cy="60" r="25" fill="#1e7a46"/><text x="150" y="59" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">BIOMES</text><text x="150" y="70" text-anchor="middle" font-size="6.2" fill="#ffe6c4">25.17% · 103</text>
+            <circle cx="240" cy="122" r="25" fill="#0b7a68"/><text x="240" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">TROPHIC</text><text x="240" y="132" text-anchor="middle" font-size="6.2" fill="#ffe6c4">10% · Webs</text>
+            <circle cx="206" cy="226" r="25" fill="#a84420"/><text x="206" y="225" text-anchor="middle" font-size="6.6" font-weight="900" fill="#fff">POLLUTION</text><text x="206" y="236" text-anchor="middle" font-size="6.2" fill="#ffe6c4">NCAP · SUP</text>
+            <circle cx="94" cy="226" r="25" fill="#1f528c"/><text x="94" y="225" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">CLIMATE</text><text x="94" y="236" text-anchor="middle" font-size="6.2" fill="#ffe6c4">2070 · Sink</text>
+            <circle cx="60" cy="122" r="25" fill="#c97a10"/><text x="60" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">LAWS</text><text x="60" y="132" text-anchor="middle" font-size="6.2" fill="#ffe6c4">EPA · NGT</text>
+            <circle cx="150" cy="152" r="35" fill="#5d3c85" stroke="#fff" stroke-width="2"/>
+            <text x="150" y="149" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">ECOSPHERE</text>
+            <text x="150" y="162" text-anchor="middle" font-size="6.6" font-weight="700" fill="#ffe6c4">30 Topics</text>
+            <text x="150" y="286" text-anchor="middle" font-size="8.2" font-weight="800" fill="var(--ink-soft)">MISHTI · KIGALI · EIA '06 · VAN ADHINIYAM '23</text>
+          </svg>
+        </div>
+        <span class="ftag f1">ISFR '23: 25.17% Cover</span>
+        <span class="ftag f2">103 Ramsar Sites</span>
+        <span class="ftag f3">NAQI 8 · SUP Ban</span>
+        <span class="ftag f4">EPA '86 · NGT '10</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1e7a46"/><stop offset="1" stop-color="#c97a10"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 16</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--indigo),var(--brick))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Ecosystems, Biomes &amp; Ecological Processes — Scope, Ecosystem Structure/Function, Terrestrial &amp; Aquatic Systems, Forests (25.17% ISFR 2023), Grasslands &amp; Deserts, Mountains &amp; Coasts/Mangroves (MISHTI), Wetlands (103 Ramsar), Food Webs &amp; 10% Pyramids, Succession &amp; Biodiversity Hotspots. Right: Degradation, Pollution, Climate &amp; Legal Shield — Deforestation &amp; 29.7% Land Degradation, Air (NCAP/NAQI 8), Water/Soil/Noise, Marine &amp; Plastic (2022 SUP Ban), Climate/GHGs (Panchamrit 2070), Carbon Sinks &amp; Ozone (Kigali), EIA 2006 &amp; Indian Laws (EPA '86, WPA '22, Van Adhiniyam '23, NGT '10).</span>
+      <span class="te">ఎడమ: జీవావరణ వ్యవస్థలు &amp; సూత్రాలు — అర్థం, అడవులు (ISFR '23: 25.17%), గడ్డి–ఎడారి–పర్వత–తీర (MISHTI) &amp; 103 రామ్‌సర్ చిత్తడి నేలలు, ఆహార గొలుసులు–పిరమిడ్లు (10% నియమం), అనుక్రమణ &amp; జీవవైవిధ్యం. కుడి: అటవీ నిర్మూలన &amp; 29.7% భూమి క్షీణత, వాయు (NCAP/NAQI), జల–మృత్తిక–ధ్వని–సముద్ర–ప్లాస్టిక్ కాలుష్యం, పంచామృత్ 2070, కార్బన్ సింక్–ఓజోన్, EIA 2006 &amp; భారత పర్యావరణ చట్టాలు (EPA, WPA, NGT).</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Ecosystems, Trophic Pyramids, Succession &amp; Biodiversity <span class="te">జీవావరణ వ్యవస్థలు, శక్తి పిరమిడ్లు &amp; జీవవైవిధ్యం</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Indian ecosystems forest grassland desert mountain coastal marine 103 Ramsar wetlands trophic pyramids succession biodiversity mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card / table · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Degradation, 6 Pollutions, Climate, EIA &amp; Indian Laws <span class="te">భూక్షీణత, 6 రకాల కాలుష్యాలు, వాతావరణం, EIA &amp; చట్టాలు</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Land degradation 29.7 percent NCAP NAQI air water soil noise marine plastic pollution Panchamrit 2070 EIA 2006 EPA WPA NGT laws mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → explorer / topic · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ ECOSYSTEMS, TROPHIC FLOWS & BIODIVERSITY ═════════ -->
+<section id="pillars">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--olive);background:color-mix(in srgb,var(--olive) 12%,transparent);border-color:color-mix(in srgb,var(--olive) 34%,transparent)">Topics 1–13 · పర్యావరణ భూగోళశాస్త్రం, జీవావరణ వ్యవస్థలు &amp; జీవవైవిధ్యం</span>
+      <h2>Ecosystems, Trophic Energy Pyramid &amp; Biodiversity Hotspots <span class="te">జీవావరణ రకాలు, శక్తి పిరమిడ్, అనుక్రమణ &amp; జీవవైవిధ్యం</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any trophic tier of the Ecological Energy Stack (<b>PR</b> Primary Producers 100% → <b>HC</b> Herbivores 10% → <b>SC</b> Carnivores 1% → <b>AP</b> Apex/Decomposers 0.1%) to master Lindeman's 10% Law &amp; Biogeochemical cycling.</span>
+      <span class="te">జీవావరణ శక్తి పిరమిడ్ స్థాయిలపై (<b>PR, HC, SC, AP</b>) క్లిక్ చేసి లిండెమాన్ 10% శక్తి నియమం &amp; పోషక చక్రాలను తెలుసుకోండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="envSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive Trophic Energy Stack: Primary Producers 100%, Herbivores 10%, Secondary Carnivores 1%, Apex & Decomposers 0.1%"></svg></div>
+      <div class="expinfo rv" id="envInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">📊 Key Indian Ecological &amp; Environmental Indicators (% of India / Targets) <span class="te">భారత పర్యావరణ &amp; భూవినియోగ గణాంకాలు (ISFR '23, SAC-ISRO, NDC)</span></h2></div>
+    <div class="chart rv" id="envChart"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 16 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridPillars"></div>
+  </div>
+</section>
+
+<!-- ═════════ DEGRADATION & ALL 6 TYPES OF POLLUTION ═════════ -->
+<section id="sector">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--brick);background:color-mix(in srgb,var(--brick) 14%,transparent);border-color:color-mix(in srgb,var(--brick) 40%,transparent)">Topics 14–23 · పర్యావరణ క్షీణత, 29.7% భూక్షీణత &amp; 6 రకాల కాలుష్యాలు</span>
+      <h2>Land Degradation, Deforestation &amp; Six Pollution Domains <span class="te">అటవీ నిర్మూలన, ఎడారీకరణ &amp; వాయు–జల–మృత్తిక–ధ్వని–సముద్ర–ప్లాస్టిక్ కాలుష్యాలు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="rRail" role="tablist" aria-label="7 Indian environmental geography themes"></div>
+    <div class="rdetail rv" id="rDetail" style="--d:.06s"></div>
+
+    <div class="tgrid" id="gridSector" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🌏 India's Major Ecosystems, Biomes &amp; Conservation Flags Matrix <span class="te">భారత ప్రధాన జీవావరణ వ్యవస్థలు &amp; రక్షణ ప్రణాళికల పట్టిక</span></h2></div>
+    <div class="tw rv"><table id="ecoTable"><thead><tr><th>Ecosystem Type · జీవావరణ రకం</th><th>Indian Regions &amp; Species · భారత ప్రాంతాలు</th><th>Core Functions &amp; Value · ప్రధాన విలువ</th><th>Key Threats &amp; Programmes · ముప్పులు &amp; చర్యలు</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🏭 All 6 Pollution Domains: Sources, Indicators &amp; Indian Standards <span class="te">6 కాలుష్య రకాలు: వనరులు, సూచికలు &amp; భారత నియంత్రణ చట్టాలు</span></h2></div>
+    <div class="tw rv"><table id="polTable"><thead><tr><th>Pollution Type · కాలుష్యం</th><th>Major Indian Sources · ప్రధాన వనరులు</th><th>Key Metrics / Toxins · కొలమానాలు</th><th>Regulatory Action · నియంత్రణ చర్యలు</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ CLIMATE CHANGE, CARBON, OZONE, EIA & INDIAN LAWS ═════════ -->
+<section id="conflicts">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 34%,transparent)">Topics 24–30 · వాతావరణ మార్పు, కార్బన్–ఓజోన్, EIA 2006 &amp; పర్యావరణ చట్టాలు</span>
+      <h2>Climate Change (Net-Zero 2070), Carbon Sinks, Ozone, EIA &amp; Laws <span class="te">పంచామృత్ 2070, కార్బన్ సింక్, ఓజోన్ రక్షణ, EIA 2006 &amp; భారత చట్టాలు</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="flow rv" id="planFlow"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🔑 High-Yield Ecological &amp; Legal Contrasts <span class="te">కీలక పర్యావరణ &amp; చట్టపరమైన పోలికలు</span></h2></div>
+    <div class="termgrid rv" id="propGrid"></div>
+
+    <div class="tgrid" id="gridConflicts" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">⚖️ Key Environmental Laws, Institutions &amp; Global Treaties Matrix <span class="te">భారత పర్యావరణ చట్టాలు, సంస్థలు &amp; అంతర్జాతీయ ఒప్పందాల పట్టిక</span></h2></div>
+    <div class="tw rv"><table id="lawTable"><thead><tr><th>Act / Treaty · చట్టం / ఒప్పందం</th><th>Year &amp; Anchor · సంవత్సరం &amp; ఆధారం</th><th>Jurisdiction &amp; Powers · అధికార పరిధి</th><th>Critical Exam Nuance · పరీక్షా సూక్ష్మాంశం</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ INTERACTIVE ECO-BALANCE, POLLUTION ABATEMENT & NET-ZERO LAB ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--olive);background:color-mix(in srgb,var(--olive) 12%,transparent);border-color:color-mix(in srgb,var(--olive) 36%,transparent)">Interactive Lab · ఇంటరాక్టివ్ పర్యావరణ సమతుల్యత &amp; Net-Zero ల్యాబ్</span>
+      <h2>Carrying Capacity, Pollution Control &amp; Climate Sink Lab <span class="te">జీవావరణ సామర్థ్యం, కాలుష్య నియంత్రణ &amp; కార్బన్ సింక్ ల్యాబ్</span></h2>
+      <p><span class="en">Adjust <b>Forest, Wetland &amp; Carbon Sink Restoration (ISFR/MISHTI/Ramsar)</b> and <b>Clean Air, ETP &amp; Plastic Abatement (NCAP/SUP)</b>, and toggle <b>Strict EIA 2006 &amp; NGT Compliance</b> &amp; <b>Panchamrit 500 GW Renewable Transition</b> to simulate India's ecological health.</span>
+      <span class="te"><b>అటవీ–చిత్తడినేల–కార్బన్ సింక్</b>, <b>వాయు–జల–ప్లాస్టిక్ కాలుష్య నియంత్రణ</b>, <b>కఠిన EIA/NGT అమలు</b> మరియు <b>500 GW పంచామృత్ పునరుత్పాదక ఇంధనం</b> నియంత్రణలను మార్చి పర్యావరణ సమతుల్యతను పరీక్షించండి.</span></p>
+    </div>
+
+    <div class="lab rv">
+      <div class="lab-ctrl">
+        <h3>🎛️ Environmental Policy Controls <span class="te">పర్యావరణ నియంత్రణలు</span></h3>
+        <p>Select an environmental scenario or tune restoration and abatement sliders.</p>
+        <div class="ctrl">
+          <label for="uPreset">Policy Regime · పరిస్థితి</label>
+          <select id="uPreset">
+            <option value="panchamrit_ideal">Panchamrit + Strong EIA/NGT + Sink Restoration</option>
+            <option value="unchecked_degradation">Unchecked Extractive Growth (Low EIA &amp; Smog)</option>
+            <option value="wetland_bio">Biodiversity, MISHTI Mangrove &amp; 103 Ramsar Focus</option>
+            <option value="clean_air_plastic">Urban NCAP Air + ZLD Water + SUP Ban Drive</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="uSink">Forests, Wetlands &amp; Carbon Sinks <span class="val" id="vSink">82%</span></label><input type="range" id="uSink" min="15" max="100" value="82"></div>
+        <div class="ctrl"><label for="uPoll">NCAP Air, ETP Water &amp; SUP Control <span class="val" id="vPoll">80%</span></label><input type="range" id="uPoll" min="10" max="100" value="80"></div>
+        <div class="toggles">
+          <button class="tg" id="tgEia" aria-pressed="true"><span>Strict EIA 2006 Public Hearing &amp; NGT Enforcement · కఠిన EIA/NGT</span><span class="sw"></span></button>
+          <button class="tg" id="tgRen" aria-pressed="true"><span>Panchamrit 500 GW &amp; Kigali HFC Phase-Down · 500 GW శక్తి</span><span class="sw"></span></button>
+          <button class="tg" id="tgGrid" aria-pressed="true"><span>Show 70% sustainable threshold target · గ్రిడ్ &amp; లక్ష్యం</span><span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b2" id="btnIdeal">🌿 Sustainable India</button>
+          <button class="btn b3" id="btnDeg">⚠️ Ecological Crisis</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+
+      <div class="lab-view">
+        <div class="readouts">
+          <div class="ro"><b id="roBio">83%</b><span>Biodiversity &amp; Sink Health · జీవవైవిధ్యం</span></div>
+          <div class="ro"><b id="roClean">82%</b><span>Air, Water &amp; Soil Purity · స్వచ్ఛత</span></div>
+          <div class="ro"><b id="roClim">80/100</b><span>EIA &amp; Net-Zero Score · పాలనా స్కోరు</span></div>
+          <div class="ro"><b id="roVerdict">Ecological Equilibrium</b><span>Outcome · స్థితి</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="envCanvas" aria-label="Ecosystem health, pollution purity, EIA governance and Net-Zero readiness canvas"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--olive);background:color-mix(in srgb,var(--olive) 12%,transparent);border-color:color-mix(in srgb,var(--olive) 36%,transparent)">Exam Practice · పరీక్షా సాధన (18 Questions)</span>
+      <h2>18 Bilingual UPSC / State PSC Practice MCQs <span class="te">18 ద్విభాషా పరీక్షా ప్రశ్నలు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="qshell rv">
+      <div class="qmain">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts"><button class="btn b1" id="qNext" style="display:none">Next →</button><button class="btn b3" id="qRestart">↺ Restart</button></div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT"></h3><p class="te" id="qrTt"></p><p id="qrS"></p>
+          <div class="qrbar"><i id="qrBar"></i></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">Try again · మళ్లీ</button><button class="btn b2" id="qShuf">🔀 Shuffle</button></div>
+          <div class="qrev" id="qrRev"></div>
+        </div>
+      </div>
+      <aside class="qside">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18</small></div>
+        <div class="qinfo">🏅 <b>Best score:</b> <span id="qBest">—</span><p style="margin-top:8px">Covers ISFR 2023 (25.17%), 103 Ramsar Sites, MISHTI Mangroves, Lindeman 10% Law &amp; Inverted Pyramids, Ecological Succession, 29.7% Land Degradation, NCAP &amp; NAQI 8 Pollutants, Eutrophication/BOD, Plastic SUP Ban 2022, Panchamrit 2070, 2.5–3 BT Sink, Montreal vs Kigali, EIA 2006, EPA '86, WPA '22, Van Adhiniyam '23 &amp; NGT '10 exclusions.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Active Recall · ఫ్లాష్‌కార్డ్‌లు</span>
+      <h2>18 Flip Flashcards <span class="te">18 రివిజన్ ఫ్లాష్‌కార్డ్‌లు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="fcshell rv">
+      <div class="fcstage">
+        <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click or press Space to flip">
+          <span class="fcknown">KNOWN ✓</span>
+          <div class="fcf fcfront"><span class="fcl">Front · ప్రశ్న (click / Space to flip)</span><div class="fct" id="fcF"></div></div>
+          <div class="fcf fcback"><span class="fcl">Back · సమాధానం</span><div class="fct" id="fcB"></div></div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">↻ Flip</button><button class="btn b3" id="fcNext">Next →</button>
+          <button class="btn b2" id="fcKnow">✓ I know this</button><button class="btn b3" id="fcShuf">🔀 Shuffle</button>
+          <span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <aside class="fcside">
+        <h3>Card Navigator · కార్డులు</h3>
+        <div class="fcdots" id="fcDots"></div>
+        <p class="fchint">Shortcuts: <kbd>←</kbd> <kbd>→</kbd> navigate, <kbd>Space</kbd> flip.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION + MNEMONICS ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--olive);background:color-mix(in srgb,var(--olive) 12%,transparent);border-color:color-mix(in srgb,var(--olive) 36%,transparent)">Last-Hour Revision · తుది పునశ్చరణ &amp; షార్ట్‌కట్‌లు</span>
+      <h2>16-Topic Master Sheet &amp; 15 Memory Shortcuts <span class="te">16 అంశాల మాస్టర్ పట్టిక &amp; 15 గుర్తుంచుకునే కోడ్‌లు</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Topic · అంశం</th><th>One-line exam takeaway · పరీక్షా సారాంశం</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv"><h3>🎯 Unit 24 Exam Strategy · పరీక్ష వ్యూహం</h3><ol>
+      <li><span class="en"><b>Pin Latest Numbers (ISFR 2023 + Ramsar + SAC-ISRO):</b> Quote <b>25.17% Forest+Tree cover</b> (21.76% Forest + 3.41% Tree = 8,27,357 sq km), <b>103 Ramsar wetlands</b> (Tamil Nadu tops), and <b>29.7% land degradation (97.85 M ha)</b> from ISRO's Atlas.</span><span class="te"><b>తాజా గణాంకాలు:</b> ISFR 2023 మొత్తం అటవీ+వృక్ష కవర్ <b>25.17%</b> (8,27,357 చ.కి.మీ), <b>103 రామ్‌సర్ సైట్లు</b> (తమిళనాడు ప్రథమం) మరియు ISRO ప్రకారం <b>29.7% భూమి క్షీణత</b>.</span></li>
+      <li><span class="en"><b>Statutory Traps (NGT 2010 + WPA 2022 + Van Adhiniyam 2023):</b> Remember NGT handles 7 civil laws but <b>EXCLUDES Wildlife Protection Act 1972 &amp; Forest Rights Act 2006</b>; WPA 2022 trimmed schedules from <b>6 to 4</b>; Van Adhiniyam 2023 adds a <b>100-km border security exemption</b>.</span><span class="te"><b>చట్టపరమైన సూక్ష్మాలు:</b> NGT పరిధిలో 7 చట్టాలున్నా <b>వన్యప్రాణి చట్టం 1972 &amp; FRA 2006 మినహాయించబడ్డాయి</b>; 2022 WPA సవరణ షెడ్యూళ్లను 6 నుండి 4 కు తగ్గించింది!</span></li>
+      <li><span class="en"><b>Climate &amp; Pollution Checklist:</b> Contrast <b>Montreal Protocol (CFCs) vs Kigali Amendment (HFCs)</b>, name the <b>8 NAQI pollutants</b> (excl. CO2/CH4!), and tie <b>Panchamrit 500 GW / 2.5–3 BT Sink / MISHTI</b> to India's <b>Net-Zero 2070</b> target.</span><span class="te"><b>వాతావరణ &amp; కాలుష్య కోడ్:</b> మాంట్రియల్ (CFC) vs కిగాలీ (HFC), NAQI 8 కాలుష్య కారకాలు (CO2 ఇందులో ఉండదు!), మరియు పంచామృత్–MISHTI ద్వారా 2070 Net-Zero.</span></li>
+    </ol></div>
+  </div>
+</section>
+
+<footer><div class="wrap fgrid">
+  <div><p class="fbrand">🌿 Prakṛti &amp; Paryāvaraṇa · Indian Geography Unit 24</p><p>Bilingual English–Telugu Interactive Study Atlas · Synthesised from MoEFCC / FSI (ISFR 2023), PIB (103 Ramsar Sites, NCAP, SUP Ban 2022, Panchamrit NDC, MISHTI), SAC-ISRO Land Degradation Atlas, CPCB NAQI, and Indian Environmental Statutes (WPA '72/'22, Water/Air Acts, FCA/Van Adhiniyam '23, EPA '86, NGT '10).</p></div>
+  <p>Works offline · Progress saved locally (<code>geo24_*</code>).</p>
+</div></footer>
+
+<button class="fab" id="fab" aria-label="Back to top">↑</button>
+<div class="twrap" id="toasts" aria-live="polite"></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const cssv=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const tbi=(e,t)=>lang==="te"?t:e;
+const bi=x=>{if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`};
+const shuffle=a=>{const b=[...a];for(let i=b.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[b[i],b[j]]=[b[j],b[i]]}return b};
+const store={p:"geo24_",get(k,d){try{const v=localStorage.getItem(this.p+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem(this.p+k,JSON.stringify(v))}catch(e){}},en(k,a,d){const v=this.get(k,d);return a.includes(v)?v:d},arr(k){const v=this.get(k,[]);return Array.isArray(v)?v:[]}};
+function toast(m){const w=$("#toasts"),el=document.createElement("div");el.className="toast";el.textContent=m;w.appendChild(el);setTimeout(()=>{el.classList.add("out");setTimeout(()=>el.remove(),320)},2400)}
+function dlSvg(svg,name){const s=new XMLSerializer().serializeToString(svg),b=new Blob(['<?xml version="1.0"?>\n'+s],{type:"image/svg+xml"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();URL.revokeObjectURL(u);toast("⬇ SVG saved · "+name)}
+
+/* ═════════ 16 TOPIC CARDS (ALL 30 SYLLABUS TOPICS) ═════════ */
+const TOPICS=[
+{id:"t1",n:1,g:"pillars",acc:"linear-gradient(120deg,var(--c-1),var(--c-2))",t:{en:"1. Scope & Ecosystem Structure / Terrestrial vs Aquatic",te:"1. పర్యావరణ భూగోళశాస్త్రం & జీవావరణ నిర్మాణం"},f:[
+ {en:"<b>Spatial Ecology Bridge:</b> Studies <b>Man–Environment interactions</b> across the lithosphere, hydrosphere, atmosphere and biosphere — uniting <b>abiotic</b> drivers (monsoon, soil, solar flux) with <b>biotic</b> trophic communities (producers, consumers, decomposers).",te:"<b>మనిషి–ప్రకృతి సంబంధం:</b> శిలా, జల, వాయు &amp; జీవ ఆవరణాల మధ్య పరస్పర చర్యలను — నిర్జీవ కారకాలు &amp; సజీవ (ఉత్పత్తిదారులు, వినియోగదారులు, విచ్ఛిన్నకారులు) భాగాల ద్వారా అధ్యయనం చేస్తుంది."},
+ {en:"<b>Ecosystem Functions &amp; Major Divide:</b> Driven by unidirectional <b>energy flow</b> and cyclic <b>biogeochemical nutrient cycles</b>. Splits into <b>Terrestrial biomes</b> (Forest, Grassland, Desert, Mountain) and <b>Aquatic biomes</b> (Freshwater lentic/lotic &amp; Marine estuaries/reefs).",te:"<b>పనితీరు &amp; రకాలు:</b> ఏకదిశా శక్తి ప్రవాహం &amp; పోషక చక్రాలతో నడుస్తుంది; ప్రధానంగా <b>భూసంబంధ (అటవీ, గడ్డి, ఎడారి, పర్వత)</b> &amp; <b>జల (మంచినీటి, సముద్ర)</b> జీవావరణాలుగా విభజిస్తారు."}],
+ m:{code:"Abiotic + Biotic = Ecosystem · Unidirectional Energy · Cyclic Nutrients",en:"Energy flows ONE way (lost as heat); carbon/nitrogen/phosphorus cycle endlessly",te:"శక్తి ఒకే దిశలో ప్రవహిస్తుంది, కానీ పోషకాలు చక్రీయంగా తిరుగుతాయి."}},
+
+{id:"t2",n:2,g:"pillars",acc:"linear-gradient(120deg,var(--olive),var(--gold))",t:{en:"2. Forest Ecosystems (ISFR 2023) & Grasslands",te:"2. భారత అటవీ (ISFR '23) & గడ్డి మైదాన జీవావరణాలు"},f:[
+ {en:"<b>Forest Ecosystems &amp; ISFR 2023:</b> Span Champion &amp; Seth types (Tropical Evergreen Western Ghats/NE, Deciduous teak/sal, Thorn, Montane, Littoral mangroves). Per <b>ISFR 2023</b>, total <b>Forest &amp; Tree Cover = 8,27,357 sq km (25.17%)</b> — 21.76% Forest + 3.41% Tree (+1,445 sq km rise).",te:"<b>ISFR 2023 అటవీ నివేదిక:</b> సతతహరిత, ఆకురాల్చు, కంటక, పర్వత &amp; మడ అడవులతో భారత మొత్తం <b>అటవీ+వృక్ష కవర్ 25.17%</b> (21.76% అటవీ + 3.41% వృక్ష కవర్ = 8,27,357 చ.కి.మీ)."},
+ {en:"<b>Grassland Ecosystems (Savannas &amp; Shola-Meadows):</b> India's under-protected grass biomes — <b>Banni</b> (Kutch), <b>Terai tall grasslands</b> (Dudhwa/Kaziranga), <b>Deccan/Dry Semi-Arid pastures</b> (Great Indian Bustard habitat) &amp; Himalayan Alpine Bugyals — wrongly labelled 'wastelands'.",te:"<b>గడ్డి మైదానాలు:</b> కచ్ లోని <b>బన్నీ</b>, తెరాయ్ గడ్డిభూములు, దక్కన్ శుష్క భూములు (గ్రేట్ ఇండియన్ బస్టర్డ్ నివాసం) &amp; హిమాలయ ఆల్పైన్ బుగ్యాల్స్ కీలక గడ్డి జీవావరణాలు."}],
+ tip:{en:"Always break down ISFR 2023 cleanly: 21.76% Forest Cover + 3.41% Tree Cover = 25.17% Total Cover (8,27,357 sq km), moving toward the 33% National Forest Policy goal!",te:"ISFR 2023: అటవీ విస్తీర్ణం 21.76% + వృక్ష కవర్ 3.41% = మొత్తం 25.17% (జాతీయ లక్ష్యం 33%)."}},
+
+{id:"t3",n:3,g:"pillars",acc:"linear-gradient(120deg,var(--c-4),var(--c-5))",t:{en:"3. Desert & Mountain Ecosystems of India",te:"3. భారత ఎడారి & పర్వత జీవావరణ వ్యవస్థలు"},f:[
+ {en:"<b>Hot &amp; Cold Desert Ecosystems:</b> <b>Thar Desert</b> (Rajasthan/Gujarat — xerophytes like Khejri, wild ass in Rann, Bustard) shows high adaptability to &lt;250 mm rain; <b>Trans-Himalayan Cold Desert</b> (Ladakh, Lahaul–Spiti — sparse alpine scrub, snow leopard, Tibetan wild ass).",te:"<b>ఉష్ణ &amp; శీతల ఎడారులు:</b> థార్ ఎడారి (ఖేజ్రీ వృక్షాలు, కచ్ అడవి గాడిద) &amp; లడఖ్–స్పితి <b>శీతల ఎడారి</b> (మంచు చిరుత, ఆల్పైన్ పొదలు) తక్కువ వర్షపాతం–తీవ్ర ఉష్ణోగ్రతలకు అనుకూలించాయి."},
+ {en:"<b>Mountain Ecosystems (Altitudinal Zonation):</b> Himalayas &amp; Western Ghats stack distinct belts with elevation — foothill Sal/Evergreen → temperate Pine/Oak/Deodar → sub-alpine Birch/Rhododendron → alpine pastures &amp; glaciers — acting as Asia's <b>Water Towers</b> &amp; landslide-sensitive zones.",te:"<b>పర్వత ఎత్తు శ్రేణులు:</b> దిగువ సాల్/సతతహరిత నుండి సమశీతోష్ణ దేవదారు, ఉప-ఆల్పైన్ రోడోడెండ్రాన్ &amp; మంచు శిఖరాల వరకు ఎత్తు బట్టి జీవావరణం మారుతూ నదులకు జన్మనిస్తుంది."}],
+ m:{code:"Thar (Hot) + Ladakh/Spiti (Cold) · Altitude Mimics Latitude",en:"Climbing 1,000 m up the Himalayas shifts biomes as fast as moving hundreds of km poleward",te:"హిమాలయాల ఎత్తు పెరిగేకొద్దీ అక్షాంశాల వలెనే వృక్షజాల మండలాలు మారుతాయి."}},
+
+{id:"t4",n:4,g:"pillars",acc:"linear-gradient(120deg,var(--c-2),var(--c-3))",t:{en:"4. Coastal, Marine & Wetland Ecosystems (103 Ramsar)",te:"4. తీర–సముద్ర & చిత్తడి నేలలు (103 రామ్‌సర్ సైట్లు)"},f:[
+ {en:"<b>Coastal &amp; Marine Ecosystems:</b> India's 7,516.6 km coast hosts <b>Mangroves</b> (Sundarbans largest halophytic delta, Bhitarkanika, Pichavaram, Coringa AP — protected under <b>MISHTI</b>), <b>Coral Reefs</b> (Gulf of Mannar, Lakshadweep atolls, Gulf of Kutch, A&amp;N) &amp; seagrass beds.",te:"<b>తీర–సముద్ర వ్యవస్థలు:</b> సుందర్‌బన్స్, భితర్‌కనికా &amp; ఏపీ లోని <b>కోరింగా మడ అడవులు (MISHTI)</b> మరియు గల్ఫ్ ఆఫ్ మన్నార్, లక్షద్వీప్, అండమాన్ పగడపు దిబ్బలు తీరాన్ని తుఫాన్ల నుండి కాపాడతాయి."},
+ {en:"<b>Wetland Ecosystems (103 Ramsar Sites):</b> 'Kidneys of the landscape' filtering silt &amp; floods — Chilika, Loktak (floating phumdis), Keoladeo, Kolleru (AP), Sambhar. India reached <b>103 Ramsar Sites</b> (adding Sukhna Chandigarh &amp; Sauj Jheel UP; <b>Tamil Nadu</b> leads state count).",te:"<b>చిత్తడి నేలలు (103 రామ్‌సర్):</b> చిల్కా, లోక్‌తక్, కొల్లేరు వంటివి వరదలు–కాలుష్యాన్ని వడపోస్తాయి; సుఖ్నా &amp; సౌజ్ జీల్ చేరికతో భారత్ లో <b>103 రామ్‌సర్ సైట్లు</b> (తమిళనాడు ప్రథమం) ఉన్నాయి."}],
+ tip:{en:"Two flagship coastal/wetland anchors: MISHTI for shoreline mangroves + 103 Ramsar sites (Tamil Nadu highest count, plus Chilika, Kolleru & Loktak)!",te:"MISHTI మడ అడవుల పునరుద్ధరణకు కాగా, భారత్‌లో 103 రామ్‌సర్ చిత్తడి నేలలు (తమిళనాడులో అత్యధికం) ఉన్నాయి!"}},
+
+{id:"t5",n:5,g:"pillars",acc:"linear-gradient(120deg,var(--c-8),var(--c-2))",t:{en:"5. Food Chains, Webs, Ecological Pyramids & Succession",te:"5. ఆహార వలయాలు, శక్తి పిరమిడ్లు & జీవావరణ అనుక్రమణ"},f:[
+ {en:"<b>Food Webs &amp; Lindeman's 10% Law:</b> Grazing &amp; detritus chains interlink into resilient <b>Food Webs</b>. Only ~10% energy transfers per trophic step (rest lost as respiration heat). Consequently, <b>Pyramid of Energy is ALWAYS upright</b>, whereas <b>Biomass (ocean)</b> &amp; <b>Numbers (single tree)</b> can be inverted!",te:"<b>10% శక్తి నియమం &amp; పిరమిడ్లు:</b> ఆహార గొలుసులు కలిసిన ఆహార వలయం స్థిరత్వాన్నిస్తుంది. ప్రతి స్థాయికి ~10% శక్తే వెళ్తుంది కాబట్టి <b>శక్తి పిరమిడ్ ఎల్లప్పుడూ నిలువుగా</b> ఉంటుంది (సముద్ర జీవరాశి పిరమిడ్ తలకిందులుగా ఉండవచ్చు)."},
+ {en:"<b>Ecological Succession &amp; Bioaccumulation:</b> Directional species turnover from <b>Pioneer community</b> (lichens/mosses on bare rock — Hydrarch/Xerarch) via Seral stages to stable <b>Climax community</b>; persistent toxins (DDT/mercury) concentrate upward (<b>Biomagnification</b>).",te:"<b>అనుక్రమణ &amp; బయోమాగ్నిఫికేషన్:</b> పయనీర్ జాతుల నుండి క్లైమాక్స్ అడవి వరకు సహజ మార్పు జరుగుతుంది; విష రసాయనాలు ఆహార గొలుసు పైకి పోయేకొద్దీ సాంద్రీకృతమవుతాయి."}],
+ m:{code:"Energy Pyramid = ALWAYS Upright (10%) · Ocean Biomass = Inverted",en:"Watch the exam trap: single large tree Numbers pyramid & aquatic phytoplankton Biomass pyramid invert!",te:"శక్తి పిరమిడ్ ఎప్పుడూ నిలువు; సముద్ర జీవరాశి (Biomass) & చెట్టు సంఖ్యా పిరమిడ్ తలకిందులుగా ఉంటాయి!"}},
+
+{id:"t6",n:6,g:"pillars",acc:"linear-gradient(120deg,var(--c-1),var(--c-4))",t:{en:"6. Biodiversity, Hotspots & Ecosystem Services",te:"6. జీవవైవిధ్యం, హాట్‌స్పాట్లు & పర్యావరణ సేవలు"},f:[
+ {en:"<b>4 Global Biodiversity Hotspots in India:</b> Though India spans ~2.4% global land, it anchors 4 hotspots: <b>Himalayas</b>, <b>Indo-Burma</b>, <b>Western Ghats–Sri Lanka</b> &amp; <b>Sundaland (Nicobar Islands)</b> — protected via 18 Biosphere Reserves, 106+ National Parks, Project Tiger/Elephant/Cheetah.",te:"<b>భారత్‌లోని 4 హాట్‌స్పాట్లు:</b> హిమాలయాలు, ఇండో–బర్మా, పశ్చిమ కనుమలు–శ్రీలంక &amp; సుందాలాండ్ (నికోబార్) దీవుల్లో అపారమైన స్థానిక జాతులున్నాయి."},
+ {en:"<b>Four Categories of Ecosystem Services (MEA):</b> 1) <b>Provisioning</b> (timber, fish, medicines), 2) <b>Regulating</b> (monsoon moderation, pollination, flood buffering, carbon sink), 3) <b>Supporting</b> (soil formation, photosynthesis), 4) <b>Cultural</b> (sacred groves like Devrai/Oran).",te:"<b>4 రకాల పర్యావరణ సేవలు:</b> 1) ప్రొవిజనింగ్ (ఆహారం, కలప), 2) రెగ్యులేటింగ్ (వాతావరణ నియంత్రణ, పరాగసంపర్కం), 3) సపోర్టింగ్ (మట్టి ఏర్పడటం), 4) కల్చరల్ (పవిత్ర తోపులు)."}],
+ tip:{en:"Sacred Groves are top Biodiversity + Cultural Service icons: Devarakadu (Karnataka), Kavu (Kerala), Devrai (Maharashtra), Orans (Rajasthan)!",te:"పవిత్ర తోపులు (Sacred Groves): కేరళ లో 'కావు', మహారాష్ట్ర లో 'దేవరాయ్', రాజస్థాన్ లో 'ఓరాన్' ప్రసిద్ధి!"}},
+
+{id:"t7",n:7,g:"sector",acc:"linear-gradient(120deg,var(--c-5),var(--c-7))",t:{en:"7. Environmental Degradation, Deforestation & Desertification",te:"7. పర్యావరణ క్షీణత, అటవీ నిర్మూలన & ఎడారీకరణ"},f:[
+ {en:"<b>Environmental &amp; Land Degradation (29.7% TGA):</b> Per <b>SAC–ISRO Desertification &amp; Land Degradation Atlas</b>, <b>97.85 million hectares (29.7% of India)</b> suffers degradation led by <b>water erosion</b> (sheet/gully — Chambal ravines), vegetation loss, wind erosion (Thar) &amp; salinization.",te:"<b>SAC–ISRO భూక్షీణత అట్లాస్:</b> భారత మొత్తం భూభాగంలో <b>29.7% (97.85 మిలియన్ హెక్టార్లు)</b> నీటి కోత, వృక్ష క్షీణత, గాలి కోత &amp; లవణీయత వల్ల క్షీణించింది."},
+ {en:"<b>Deforestation Drivers &amp; Recovery:</b> Linear infra diversion, open-cast mining, shifting jhum &amp; monoculture plantations fragment wildlife corridors; countered by <b>CAMPA</b> compensatory afforestation, <b>Green India Mission</b>, <b>26 M ha UNCCD LDN</b> pledge &amp; WDC-PMKSY.",te:"<b>నిర్మూలన కారణాలు &amp; నివారణ:</b> గనులు, రోడ్లు &amp; వృక్ష నరికివేతతో అడవులు చీలిపోతున్నాయి; CAMPA, గ్రీన్ ఇండియా మిషన్ &amp; UNCCD 26M హె. పునరుద్ధరణతో ఎదుర్కొంటున్నారు."}],
+ m:{code:"ISRO Atlas: 29.7% (97.85 M ha) · Top Driver = Water Erosion",en:"Salinity/alkalinity from canal over-irrigation (Punjab/Haryana) is a growing anthropogenic land degrader",te:"నీటి కోత ప్రథమ కారణం కాగా, అతి సాగు వల్ల మట్టి చౌడుబారడం (లవణీయత) మరో పెద్ద సమస్య."}},
+
+{id:"t8",n:8,g:"sector",acc:"linear-gradient(120deg,var(--c-6),var(--c-3))",t:{en:"8. Air Pollution, NCAP & National Air Quality Index (NAQI)",te:"8. వాయు కాలుష్యం, NCAP & జాతీయ వాయు నాణ్యతా సూచీ (NAQI)"},f:[
+ {en:"<b>Indian Air Pollution Drivers:</b> Urban vehicular/construction dust, coal thermal emissions (fly ash, SO2/NOx), household biomass smoke &amp; winter <b>Indo-Gangetic stubble burning + temperature inversion</b> trapping smog across Delhi-NCR.",te:"<b>వాయు కాలుష్య కారణాలు:</b> వాహనాలు, నిర్మాణ ధూళి, బొగ్గు విద్యుత్ కేంద్రాలు &amp; శీతాకాలంలో గంగా మైదానంలో పంట వ్యర్థాల దహనం–ఉష్ణోగ్రత విలోమనం."},
+ {en:"<b>NAQI 8 Pollutants &amp; NCAP (2019):</b> NAQI tracks <b>8 pollutants</b> — <b>PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb</b> (NOT CO2!). <b>NCAP</b> targets up to <b>40% PM reduction by 2026</b> (PRANA portal) alongside <b>BS-VI fuel</b>, PM Ujjwala LPG &amp; CAQM GRAP.",te:"<b>NAQI 8 కారకాలు &amp; NCAP:</b> NAQI లో PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb ఉంటాయి (CO2 లేదు!). NCAP 2026 నాటికి <b>40% PM తగ్గింపు</b> లక్ష్యంతో పనిచేస్తోంది."}],
+ tip:{en:"Classic UPSC Prelims trap: Carbon Dioxide (CO2) & Methane (CH4) are GHGs, NOT among the 8 National Air Quality Index (NAQI) criteria pollutants!",te:"పరీక్ష చిట్కా: CO2 మరియు మీథేన్ గ్రీన్‌హౌస్ వాయువులు — ఇవి NAQI లోని 8 వాయు కాలుష్య కారకాల జాబితాలో లేవు!"}},
+
+{id:"t9",n:9,g:"sector",acc:"linear-gradient(120deg,var(--c-3),var(--c-2))",t:{en:"9. Water Pollution, Eutrophication & Ganga/Groundwater",te:"9. జల కాలుష్యం, యూట్రోఫికేషన్ & గంగా–భూగర్భజల సంక్షోభం"},f:[
+ {en:"<b>Point &amp; Non-Point Contaminants:</b> Untreated urban municipal sewage, industrial textile/tannery effluents (chromium), and fertilizer/pesticide runoff cause algal blooms &amp; <b>Eutrophication</b> (spiking <b>BOD / COD</b> &amp; depleting Dissolved Oxygen).",te:"<b>జల కాలుష్య మూలాలు:</b> శుద్ధి చేయని మురుగునీరు, తోళ్ల–రసాయన ఫ్యాక్టరీ వ్యర్థాలు &amp; ఎరువుల ప్రవాహం వల్ల నదుల్లో శైవలాలు పెరిగి (యూట్రోఫికేషన్) <b>BOD</b> పెరుగుతుంది."},
+ {en:"<b>Geogenic Toxins &amp; Clean-Up Drives:</b> <b>Arsenic</b> contamination across Ganga–Brahmaputra alluvium (WB/Bihar/Assam) and <b>Fluoride</b> in Deccan/Rajasthan hard-rock aquifers; tackled via <b>Namami Gange (NMCG)</b>, AMRUT STPs &amp; ZLD (Zero Liquid Discharge) textile clusters.",te:"<b>భూగర్భ విష రసాయనాలు:</b> గంగా–బ్రహ్మపుత్ర బెల్టులో <b>ఆర్సెనిక్</b>, దక్కన్–రాజస్థాన్ రాళ్లలో <b>ఫ్లోరైడ్</b> సమస్యలున్నాయి; వీటికి నమామి గంగే, STPలు &amp; ZLD అమలవుతున్నాయి."}],
+ m:{code:"High BOD = High Organic Pollution · Bengal/Bihar = Arsenic · Deccan = Fluoride",en:"Higher Biochemical Oxygen Demand (BOD) means microbes consume oxygen faster, suffocating fish",te:"నీటిలో BOD ఎక్కువైతే కరిగిన ఆక్సిజన్ (DO) తగ్గి చేపలు–జలచరాలు నశిస్తాయి."}},
+
+{id:"t10",n:10,g:"sector",acc:"linear-gradient(120deg,var(--c-7),var(--c-5))",t:{en:"10. Soil & Noise Pollution in India",te:"10. మృత్తిక (నేల) & ధ్వని కాలుష్యం"},f:[
+ {en:"<b>Soil Pollution &amp; Bioremediation:</b> Excess NPK fertilizer imbalance, heavy-metal leachates from unlined landfills/e-waste, industrial fly-ash &amp; microplastics kill earthworms/mycorrhizae; cured via <b>Soil Health Cards</b>, neem-urea, phytoremediation &amp; Hazardous Waste Rules.",te:"<b>నేల కాలుష్యం:</b> మితిమీరిన రసాయన ఎరువులు, ఇ-వ్యర్థాలు–చెత్త నుండి భార లోహాలు, పారిశ్రామిక బూడిద నేల సారాన్ని చంపుతాయి; మట్టి ఆరోగ్య కార్డులు &amp; సేంద్రియ విధానాలు పరిష్కారం."},
+ {en:"<b>Noise Pollution (dB Standards under EPA 1986):</b> Highway traffic, construction, generators &amp; loudspeakers trigger hypertension and wildlife stress; regulated under <b>Noise Pollution (Regulation and Control) Rules, 2000</b> with daytime/night limits across 4 zones.",te:"<b>ధ్వని కాలుష్యం (EPA 1986 నియమాలు):</b> వాహనాలు, యంత్రాలు &amp; లౌడ్ స్పీకర్ల శబ్దాలను పారిశ్రామిక (75/70 dB), వాణిజ్య (65/55), నివాస (55/45) &amp; నిశ్శబ్ద మండలాలుగా (50/40 dB) నియంత్రిస్తారు."}],
+ tip:{en:"Remember daytime / night Noise Rules (2000) limits under EPA 1986: Silence Zone (50/40 dB), Residential (55/45 dB), Commercial (65/55 dB), Industrial (75/70 dB)!",te:"ధ్వని నియమాలు (పగలు/రాత్రి dB): నిశ్శబ్ద (50/40), నివాస (55/45), వాణిజ్య (65/55), పారిశ్రామిక (75/70)!"}},
+
+{id:"t11",n:11,g:"sector",acc:"linear-gradient(120deg,var(--c-8),var(--c-3))",t:{en:"11. Marine & Plastic Pollution (2022 Single-Use Plastic Ban)",te:"11. సముద్ర & ప్లాస్టిక్ కాలుష్యం (2022 SUP నిషేధం)"},f:[
+ {en:"<b>Marine Pollution &amp; Ghost Nets:</b> Riverine plastic plumes, coastal sewage outfalls, oil spills (tanker routes across Arabian Sea), thermal power cooling discharges &amp; microplastic ingestion threaten coral bleaching &amp; artisanal fisheries under <b>MARPOL</b> &amp; Blue Flag beaches.",te:"<b>సముద్ర కాలుష్యం:</b> నదుల ద్వారా సముద్రంలో చేరే ప్లాస్టిక్, చమురు తెట్టు, రసాయనాలు &amp; మైక్రోప్లాస్టిక్లు పగడపు దిబ్బలు మరియు మత్స్య సంపదను దెబ్బతీస్తున్నాయి."},
+ {en:"<b>Plastic Waste Management &amp; July 1, 2022 SUP Ban:</b> India banned identified low-utility <b>Single-Use Plastics (SUP)</b> (cutlery, straws, earbuds, thermocol decor, thin candy sticks) effective <b>July 1, 2022</b> alongside mandatory <b>Extended Producer Responsibility (EPR)</b> &amp; >120-micron bag rules.",te:"<b>ప్లాస్టిక్ నియంత్రణ (జూలై 1, 2022):</b> స్ట్రాలు, ప్లేట్లు, కట్లరీ, థర్మాకోల్ వంటి <b>సింగిల్-యూజ్ ప్లాస్టిక్ (SUP)</b> పై దేశవ్యాప్త నిషేధం &amp; కంపెనీలకు తప్పనిసరి <b>EPR రీసైక్లింగ్</b> అమలైంది."}],
+ m:{code:"SUP Ban = July 1, 2022 · EPR = Producer Pays · 120 Microns Carry Bags",en:"Microplastics (<5 mm) enter human food chains via marine shellfish and coastal salt",te:"5 మి.మీ కంటే చిన్న మైక్రోప్లాస్టిక్లు చేపలు–ఉప్పు ద్వారా మానవ ఆహార గొలుసులోకి చేరుతున్నాయి."}},
+
+{id:"t12",n:12,g:"conflicts",acc:"linear-gradient(120deg,var(--c-5),var(--gold))",t:{en:"12. Climate Change, Global Warming & Greenhouse Gases",te:"12. వాతావరణ మార్పు, భూతాపం & గ్రీన్‌హౌస్ వాయువులు"},f:[
+ {en:"<b>GHGs &amp; Radiative Forcing:</b> Long-wave terrestrial radiation is trapped by <b>CO2</b> (coal/cement), <b>Methane CH4</b> (wetlands/paddy/livestock — high short-term GWP), <b>Nitrous Oxide N2O</b> (fertilizers), <b>HFCs/SF6</b> &amp; <b>Black Carbon</b> soot speeding Himalayan glacier melt.",te:"<b>గ్రీన్‌హౌస్ వాయువులు (GHGs):</b> CO2, మీథేన్ (వరి/పశువులు), నైట్రస్ ఆక్సైడ్ (ఎరువులు), HFCలు &amp; బ్లాక్ కార్బన్ మసి హిమాలయ హిమానీనదాల కరుగుదలను వేగవంతం చేస్తున్నాయి."},
+ {en:"<b>India's Updated NDC &amp; Panchamrit (COP26 → Net Zero 2070):</b> Committed to <b>500 GW non-fossil capacity</b>, <b>50% renewable share</b>, <b>1 billion tonnes</b> projected emission cut, <b>&lt;45% GDP emissions intensity reduction</b> by 2030 &amp; <b>Net Zero by 2070</b> alongside NAPCC (8 Missions) &amp; Mission LiFE.",te:"<b>భారత పంచామృత్ (Net-Zero 2070):</b> 2030 నాటికి 500 GW శిలాజేతర విద్యుత్, 50% పునరుత్పాదక శక్తి, &lt;45% కర్బన తీవ్రత తగ్గింపు &amp; <b>2070 నాటికి నెట్-జీరో</b> లక్ష్యం."}],
+ tip:{en:"Distinguish NAPCC (2008: 8 National Missions like Solar & Himalayan Ecosystem) from Panchamrit (2021/22 NDC: 500 GW / 50% / 1 BT / 45% / Net-Zero 2070)!",te:"NAPCC లో 8 జాతీయ మిషన్లు ఉండగా, పంచామృత్ 2030 & 2070 వాతావరణ లక్ష్యాలను నిర్దేశిస్తుంది!"}},
+
+{id:"t13",n:13,g:"conflicts",acc:"linear-gradient(120deg,var(--c-1),var(--c-3))",t:{en:"13. Carbon Cycle, Carbon Sequestration & MISHTI Blue Carbon",te:"13. కార్బన్ చక్రం, కార్బన్ సీక్వెస్ట్రేషన్ & MISHTI"},f:[
+ {en:"<b>Global Carbon Flux &amp; Sink Reservoirs:</b> Carbon cycles between atmosphere, biosphere photosynthesis, soils (organic humus), oceans (dissolved carbonate — world's largest active sink) and lithosphere fossil fuels; fossil combustion breaks geological equilibrium.",te:"<b>కార్బన్ చక్రం:</b> కిరణజన్య సంయోగక్రియ, మట్టి హ్యూమస్, మహాసముద్రాలు &amp; శిలాజ నిల్వల మధ్య కార్బన్ తిరుగుతుంది; బొగ్గు–చమురు దహనం ఈ సమతుల్యతను దెబ్బతీసింది."},
+ {en:"<b>Natural &amp; Tech Sequestration:</b> India's NDC pledges an <b>additional carbon sink of 2.5–3 billion tonnes CO2-eq by 2030</b> via forests/trees, soil organic carbon, <b>Green Credit Programme</b>, CCUS industrial capture and <b>MISHTI</b> coastal blue-carbon mangroves.",te:"<b>భారత కార్బన్ సింక్ లక్ష్యం:</b> అడవులు–వృక్షాలు, నేల కార్బన్ &amp; తీర మడ అడవుల (<b>MISHTI బ్లూ కార్బన్</b>) ద్వారా 2030 నాటికి <b>2.5–3 బిలియన్ టన్నుల CO2</b> అదనపు సింక్ నిర్మించనుంది."}],
+ m:{code:"Green Carbon = Forests · Blue Carbon = Mangroves/Seagrass (MISHTI)",en:"Coastal mangroves sequester carbon at rates several times higher per hectare than terrestrial forests",te:"భూ అడవుల కంటే తీర మడ అడవులు హెక్టారుకు కొన్ని రెట్లు ఎక్కువ కార్బన్‌ను బంధిస్తాయి."}},
+
+{id:"t14",n:14,g:"conflicts",acc:"linear-gradient(120deg,var(--c-8),var(--c-4))",t:{en:"14. Ozone Layer Depletion: Montreal Protocol & Kigali",te:"14. ఓజోన్ పొర క్షీణత: మాంట్రియల్ & కిగాలీ సవరణ"},f:[
+ {en:"<b>Stratospheric Ozone Shield vs Tropospheric Smog:</b> 'Good ozone' (15–35 km stratosphere) blocks UV-B/C rays; destroyed catalytically by chlorine/bromine from <b>CFCs, Halons &amp; Methyl Bromide</b> (measured in <b>Dobson Units</b>). Conversely, ground-level ozone is a toxic NAQI pollutant.",te:"<b>స్ట్రాటోస్పియర్ ఓజోన్ (మంచిది) vs నేల ఓజోన్ (కాలుష్యం):</b> CFCలు–హలోన్లు స్ట్రాటోస్పియర్ ఓజోన్ పొరను నాశనం చేస్తాయి (డాబ్సన్ యూనిట్లలో కొలుస్తారు); కానీ నేల స్థాయి ఓజోన్ హానికరం."},
+ {en:"<b>Montreal (1987) → Kigali Amendment (2016):</b> Montreal successfully phased out CFCs/HCFCs. When industry replaced them with <b>HFCs</b> (ozone-safe but extreme GHGs), nations adopted the <b>Kigali Amendment</b> (ratified by India) to phase down HFCs too.",te:"<b>మాంట్రియల్ నుండి కిగాలీ వరకు:</b> 1987 మాంట్రియల్ ఒప్పందం CFCలను అరికట్టగా, ప్రత్యామ్నాయంగా వచ్చిన శక్తివంతమైన గ్రీన్‌హౌస్ వాయువు <b>HFCల తగ్గింపునకు 2016 కిగాలీ సవరణ</b> వచ్చింది."}],
+ tip:{en:"Never equate HFCs with ozone depletion: CFCs & HCFCs deplete ozone (Montreal); HFCs are ozone-friendly but potent GHGs phased down by Kigali!",te:"CFCలు ఓజోన్‌ను నాశనం చేస్తాయి; HFCలు ఓజోన్‌కు సురక్షితమే కానీ తీవ్ర భూతాప కారకాలు — అందుకే కిగాలీ సవరణ తెచ్చారు!"}},
+
+{id:"t15",n:15,g:"conflicts",acc:"linear-gradient(120deg,var(--c-2),var(--c-6))",t:{en:"15. Environmental Impact Assessment (EIA) & Conservation",te:"15. పర్యావరణ ప్రభావ మదింపు (EIA 2006) & సుస్థిర సంరక్షణ"},f:[
+ {en:"<b>EIA Notification 2006 (under EPA 1986):</b> Mandates 4 stages before Environmental Clearance — <b>1) Screening, 2) Scoping, 3) Public Consultation</b> (affected locals), <b>4) Appraisal</b> by EAC/SEAC — dividing projects into <b>Category A</b> (Central MoEFCC) &amp; <b>Category B1/B2</b> (State SEIAA).",te:"<b>EIA నోటిఫికేషన్ 2006 (EPA 1986):</b> స్క్రీనింగ్, స్కోపింగ్, ప్రజాభిప్రాయ సేకరణ (Public Hearing) &amp; మదింపు అనే 4 దశల్లో Category-A (కేంద్రం), B1/B2 (రాష్ట్రం SEIAA) అనుమతులిస్తాయి."},
+ {en:"<b>Conservation &amp; Sustainable Pathways:</b> Balances <b>In-situ</b> (National Parks, Biosphere Reserves, 103 Ramsar sites) &amp; <b>Ex-situ</b> (seed banks, zoos) protection with <b>Inter-generational Equity</b>, <b>Polluter Pays</b>, <b>Precautionary Principle</b> &amp; green budgeting.",te:"<b>సంరక్షణ సూత్రాలు:</b> ఇన్-సిటు (జాతీయ పార్కులు, బయోస్పియర్) &amp; ఎక్స్-సిటు సంరక్షణతో పాటు కాలుష్యకారుడు చెల్లించాలి, ముందుజాగ్రత్త &amp; అంతర్-తరాల సమానత్వ సూత్రాలు అమలవుతున్నాయి."}],
+ m:{code:"EIA 4 Steps = Screen · Scope · Public Hearing · Appraise (Cat A vs B)",en:"Category B2 projects skip detailed EIA report & public hearing, speeding smaller clearances",te:"కేటగిరీ-A కేంద్ర EAC కి, కేటగిరీ-B రాష్ట్ర SEIAA కి వెళ్తుంది."}},
+
+{id:"t16",n:16,g:"conflicts",acc:"linear-gradient(120deg,var(--c-4),var(--c-1))",t:{en:"16. Important Environmental Laws & Institutions in India",te:"16. భారతదేశపు ప్రధాన పర్యావరణ చట్టాలు & సంస్థలు"},f:[
+ {en:"<b>Constitutional &amp; Statutory Shield:</b> <b>Art. 48A</b> (DPSP) &amp; <b>Art. 51A(g)</b> (Duty via 42nd CAA '76) + Art. 21. Core Acts: <b>WPA 1972</b> (amended 2022: 6→4 Schedules, CITES), <b>Water Act 1974</b> (created CPCB/SPCB), <b>Air Act 1981</b>, <b>FCA 1980 → Van Adhiniyam 2023</b> (100-km border exemption) &amp; <b>EPA 1986</b> (umbrella after Bhopal).",te:"<b>భారత పర్యావరణ చట్టాలు:</b> అధికరణ 48A &amp; 51A(g); వన్యప్రాణి చట్టం 1972 ('22 సవరణ), నీటి చట్టం 1974 (CPCB), వాయు చట్టం 1981, అటవీ చట్టం 1980 (2023 సవరణ) &amp; EPA 1986."},
+ {en:"<b>NGT Act 2010 &amp; Key Institutions:</b> Specialized <b>National Green Tribunal</b> decides environmental cases within 6 months across 7 Acts — <b>excluding WPA 1972 &amp; FRA 2006</b>. Supported by <b>CPCB</b>, <b>NBA</b> (Biodiversity Act 2002), <b>FSI</b>, <b>WII</b> &amp; <b>NTCA</b>.",te:"<b>NGT 2010 &amp; సంస్థలు:</b> NGT 7 చట్టాలపై 6 నెలల్లో తీర్పునిస్తుంది — కానీ <b>వన్యప్రాణి చట్టం '72 &amp; అటవీ హక్కుల చట్టం '06 దీనికి మినహాయింపు</b>! తోడుగా CPCB, NBA, FSI, NTCA ఉన్నాయి."}],
+ tip:{en:"Top Legal Exam Fact: The National Green Tribunal (NGT 2010) has NO direct jurisdiction over Wildlife (Protection) Act 1972 and Forest Rights Act 2006!",te:"అతి ముఖ్యమైన పరీక్షా ప్రశ్న: NGT 2010 పరిధిలోకి వన్యప్రాణి సంరక్షణ చట్టం (1972) మరియు అటవీ హక్కుల చట్టం (2006) రావు!"}}
+];
+
+/* ═════════ REVISION MASTER SUMMARY KEYS ═════════ */
+const KEYS={
+ t1:{en:"Abiotic + Biotic ecosystem; unidirectional energy vs cyclic nutrients; Terrestrial vs Aquatic biomes",te:"నిర్జీవ+సజీవ వ్యవస్థ; ఏకదిశా శక్తి & చక్రీయ పోషకాలు; భూ vs జల జీవావరణాలు"},
+ t2:{en:"ISFR 2023: 25.17% cover (21.76% Forest + 3.41% Tree = 8,27,357 sq km); Banni & Terai grasslands",te:"ISFR '23: 25.17% (21.76% అటవీ + 3.41% వృక్ష కవర్); బన్నీ–తెరాయ్–బుగ్యాల్స్ గడ్డి మైదానాలు"},
+ t3:{en:"Thar (Hot) vs Ladakh/Spiti (Cold) deserts; Himalayan altitudinal vegetation & glacial zonation",te:"థార్ ఉష్ణ vs లడఖ్/స్పితి శీతల ఎడారులు; ఎత్తు బట్టి మారే హిమాలయ వృక్ష శ్రేణులు"},
+ t4:{en:"Sundarbans/Coringa mangroves (MISHTI) + Coral reefs + 103 Ramsar Wetlands (Tamil Nadu leads)",te:"మడ అడవులు (MISHTI), పగడపు దిబ్బలు + 103 రామ్‌సర్ చిత్తడి నేలలు (తమిళనాడు ప్రథమం)"},
+ t5:{en:"Lindeman 10% Law: Energy pyramid ALWAYS upright; Ocean biomass/Tree numbers invert; Biomagnification",te:"10% శక్తి నియమం: శక్తి పిరమిడ్ ఎప్పుడూ నిలువు; సముద్ర జీవరాశి పిరమిడ్ తలకిందులు; అనుక్రమణ"},
+ t6:{en:"4 Hotspots (Himalaya, Indo-Burma, W.Ghats, Sundaland) + 4 MEA services + Sacred Groves (Kavu/Devrai)",te:"భారత్ లో 4 జీవవైవిధ్య హాట్‌స్పాట్లు + 4 పర్యావరణ సేవలు + పవిత్ర తోపులు (కావు/దేవరాయ్)"},
+ t7:{en:"SAC-ISRO Atlas: 29.7% TGA (97.85 M ha) degraded (water erosion #1); CAMPA & UNCCD 26 M ha LDN",te:"ISRO అట్లాస్: 29.7% (97.85M హె.) భూక్షీణత; CAMPA, గ్రీన్ ఇండియా & 26M హె. పునరుద్ధరణ"},
+ t8:{en:"NAQI 8 pollutants (PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb — NOT CO2!); NCAP 40% PM cut by '26",te:"NAQI లో 8 కారకాలు (CO2 లేదు!); NCAP ద్వారా 2026 నాటికి 40% PM తగ్గింపు లక్ష్యం"},
+ t9:{en:"Eutrophication spikes BOD & drops DO; Gangetic Arsenic vs Deccan Fluoride; Namami Gange & ZLD",te:"యూట్రోఫికేషన్ BOD పెంచుతుంది; గంగా బెల్ట్ ఆర్సెనిక్ vs దక్కన్ ఫ్లోరైడ్; నమామి గంగే & ZLD"},
+ t10:{en:"Heavy metals/NPK soil contamination; Noise Rules 2000 (Silence 50/40 dB to Industrial 75/70 dB)",te:"నేలలో భారలోహాలు–ఎరువుల కాలుష్యం; 2000 ధ్వని నియమాలు (50/40 నుండి 75/70 dB)"},
+ t11:{en:"Microplastics & MARPOL marine protection; July 1, 2022 Single-Use Plastic (SUP) ban + EPR rules",te:"సముద్ర మైక్రోప్లాస్టిక్స్ & జూలై 1, 2022 సింగిల్-యూజ్ ప్లాస్టిక్ (SUP) నిషేధం + EPR"},
+ t12:{en:"CO2/CH4/N2O/Black Carbon; Panchamrit (500 GW, 50% RE, -1 BT, <45% intensity) & Net Zero 2070",te:"పంచామృత్ 2030 (500 GW, 50% RE, <45% తీవ్రత తగ్గింపు) & 2070 నెట్-జీరో లక్ష్యం"},
+ t13:{en:"Ocean/Soil/Forest carbon flux; 2.5–3 BT CO2-eq NDC sink by 2030 + MISHTI mangrove blue carbon",te:"2030 నాటికి 2.5–3 బిలియన్ టన్నుల అదనపు కార్బన్ సింక్ + MISHTI మడ అడవుల బ్లూ కార్బన్"},
+ t14:{en:"Dobson Units: CFCs/Halons cut by Montreal ('87); climate-warming HFCs phased down by Kigali ('16)",te:"మాంట్రియల్ ('87) CFCలను తగ్గించగా, భూతాప HFCల తగ్గింపునకు 2016 కిగాలీ సవరణ వచ్చింది"},
+ t15:{en:"EIA 2006 (Screen/Scope/Public Hearing/Appraise: Cat A vs B) + In-situ/Ex-situ + Polluter Pays",te:"EIA 2006 4 దశలు (Cat-A vs B), ఇన్-సిటు/ఎక్స్-సిటు & కాలుష్యకారుడు చెల్లించే సూత్రం"},
+ t16:{en:"WPA '72 ('22: 4 Sch), Water '74 (CPCB), Air '81, FCA '80 ('23: 100km), EPA '86 & NGT '10 (excl. WPA/FRA)",te:"WPA '72 ('22: 4 షెడ్యూళ్లు), CPCB '74, Van Adhiniyam '23, EPA '86 & NGT '10 (WPA/FRA మినహా)"}
+};
+
+/* ═════════ TROPHIC ENERGY PYRAMID INTERACTIVE SVG ═════════ */
+const ENV_TIERS=[
+{id:"PR",n:{en:"Trophic Level 1: Primary Producers (100% Energy Base)",te:"స్థాయి 1: ప్రాథమిక ఉత్పత్తిదారులు (100% శక్తి)"},tag:"ISFR '23: 25.17% Forest+Tree · Algae · MISHTI Mangroves · Grasses",c:"--c-1",y:42,h:70,col:"#1e7a46",
+ d:{en:"Autotrophs (tropical forests, savanna grasses, ocean phytoplankton, coastal mangroves) fix sunlight via photosynthesis, anchoring terrestrial food webs and sequestering CO2.",te:"అడవులు, గడ్డి, మడ అడవులు & సముద్ర శైవలాలు కిరణజన్య సంయోగక్రియ ద్వారా సూర్యరశ్మిని ఆహారంగా మరియు కార్బన్ సింక్‌గా మారుస్తాయి."},
+ key:{en:"Base of India's 2.5–3 BT CO2-eq NDC sink; note aquatic biomass pyramid inverts above tiny phytoplankton!",te:"సముద్రంలో శైవలాల జీవరాశి తక్కువగా ఉండి పై స్థాయి చేపల జీవరాశి ఎక్కువగా ఉండే 'విలోమ పిరమిడ్' కనిపిస్తుంది!"}},
+{id:"HC",n:{en:"Trophic Level 2: Primary Consumers / Herbivores (10%)",te:"స్థాయి 2: ప్రాథమిక వినియోగదారులు / శాకాహారులు (10%)"},tag:"Lindeman 10% Law · Deer, Elephants, Zooplankton & Locusts",c:"--c-2",y:112,h:70,col:"#0b7a68",
+ d:{en:"Per Lindeman's 10% Law (1942), herbivores capture only ~10% of net primary energy as biomass, losing ~90% through respiration, movement and metabolic heat.",te:"లిండెమాన్ 10% నియమం ప్రకారం ఉత్పత్తిదారుల శక్తిలో కేవలం 10% మాత్రమే శాకాహారులకు అందుతుంది; మిగిలిన 90% ఉష్ణంగా నష్టమవుతుంది."},
+ key:{en:"Shrinking grasslands (Banni/Deccan) and invasive Prosopis juliflora hit native herbivores directly.",te:"గడ్డి మైదానాలు తగ్గడం & ఆక్రమణ మొక్కలు శాకాహార వన్యప్రాణుల మనుగడను దెబ్బతీస్తాయి."}},
+{id:"SC",n:{en:"Trophic Level 3: Secondary Consumers (1% Energy)",te:"స్థాయి 3: ద్వితీయ వినియోగదారులు (1% శక్తి)"},tag:"Frogs, Raptors, Reptiles, Pelagic Fish & Forest Carnivores",c:"--c-3",y:182,h:70,col:"#1f528c",
+ d:{en:"Receive ~1% of original producer energy. Vulnerable to habitat fragmentation and persistent toxins like DDT/mercury/microplastics concentrating along the food chain.",te:"మొదటి స్థాయి శక్తిలో ~1% మాత్రమే ఇక్కడికి చేరుతుంది; ఆహార గొలుసులో రసాయనాలు & మైక్రోప్లాస్టిక్లు ఇక్కడ ఎక్కువగా పేరుకుపోతాయి."},
+ key:{en:"Diclofenac kidney failure in cattle bioaccumulated into India's vultures — sparking vulture-safe zones.",te:"పశువుల డిక్లోఫెనాక్ మందు గద్దల మరణాలకు కారణమై (బయోమాగ్నిఫికేషన్) భారతదేశంలో గద్దల సంరక్షణకు దారితీసింది."}},
+{id:"AP",n:{en:"Level 4: Apex Predators (0.1%) & Decomposers",te:"స్థాయి 4: అగ్ర మాంసాహారులు (0.1%) & విచ్ఛిన్నకారులు"},tag:"Tiger, Snow Leopard, Gharial + Fungi/Bacteria Nutrient Cyclers",c:"--c-4",y:252,h:70,col:"#c97a10",
+ d:{en:"Umbrella species (Bengal Tiger, Snow Leopard, Asiatic Lion) cap food webs while fungi & detritivore bacteria return C, N and P back into soil/water for Producers.",te:"పులి, మంచు చిరుత వంటి అగ్ర జాతులు పర్యావరణ సమతుల్యతను కాపాడగా; శిలీంధ్రాలు–బ్యాక్టీరియా పోషకాలను నేలలోకి తిరిగి చేర్చుతాయి."},
+ key:{en:"Protected under WPA 1972 (4 schedules post-2022) & Project Tiger/Cheetah corridors.",te:"WPA 1972 & ప్రాజెక్ట్ టైగర్ కారిడార్ల ద్వారా అగ్ర వన్యప్రాణులను రక్షిస్తున్నారు."}}
+];
+
+const ENV_CHART=[
+{n:{en:"1. Degraded Land (ISRO)",te:"1. క్షీణించిన భూమి (ISRO)"},v:29.70,max:35,col:"--c-5",r:{en:"97.85 M ha · Water erosion #1",te:"97.85M హె. · నీటి కోత ప్రథమం"}},
+{n:{en:"2. Total Green Cover ('23)",te:"2. మొత్తం హరిత కవర్ ('23)"},v:25.17,max:35,col:"--c-1",r:{en:"8,27,357 sq km (ISFR 2023)",te:"8,27,357 చ.కి.మీ (ISFR '23)"}},
+{n:{en:"3. Forest Cover Alone ('23)",te:"3. అటవీ విస్తీర్ణం ('23)"},v:21.76,max:35,col:"--c-2",r:{en:"7,15,343 sq km Forest area",te:"7,15,343 చ.కి.మీ అటవీ కవర్"}},
+{n:{en:"4. Lindeman Trophic Transfer",te:"4. ఆహార స్థాయి శక్తి ప్రసరణ"},v:10.00,max:35,col:"--c-4",r:{en:"10% Energy passes up each trophic step",te:"ప్రతి స్థాయికి ~10% శక్తి బదిలీ"}},
+{n:{en:"5. Tree Cover Outside Forest",te:"5. అటవీ వెలుపల వృక్ష కవర్"},v:3.41,max:35,col:"--c-3",r:{en:"3.41% Tree Cover (1,12,014 sq km)",te:"3.41% వృక్ష కవర్ (1,12,014 చ.కి.మీ)"}},
+{n:{en:"6. India Share of World Land",te:"6. ప్రపంచ భూభాగంలో భారత్"},v:2.40,max:35,col:"--c-8",r:{en:"2.4% Land hosting 4 Biodiversity Hotspots",te:"2.4% భూమిలో 4 జీవవైవిధ్య హాట్‌స్పాట్లు"}}
+];
+
+const R_TABS=[
+{id:"eco",ico:"🌳",c:"--c-1",t:{en:"6 Biomes, ISFR 2023 & 103 Ramsar",te:"6 జీవావరణాలు, ISFR '23 & 103 రామ్‌సర్"},who:{en:"Forests · Grasslands · Reefs · Wetlands",te:"భూ & జల జీవావరణాలు"},
+ claim:{en:"India compresses tropical rainforests, Thar desert, alpine glaciers & coral atolls into 2.4% of global land.",te:"ప్రపంచ భూభాగంలో 2.4% లోనే భారత్ ఉష్ణమండల వర్షాధార అడవులు, ఎడారులు, మంచు పర్వతాలు & పగడపు దిబ్బలను కలిగి ఉంది."},
+ ev:{en:"<b>Stats:</b> ISFR 2023 cover = 25.17% (8,27,357 sq km); 103 Ramsar wetlands (Tamil Nadu tops); 4 Global Hotspots.",te:"<b>గణాంకాలు:</b> ISFR 2023 హరిత కవర్ 25.17%; 103 రామ్‌సర్ సైట్లు (తమిళనాడు ప్రథమం); 4 హాట్‌స్పాట్లు."},
+ prob:{en:"<b>Action:</b> Protect non-forest grasslands (Banni/Bugyals), restore mangroves via MISHTI & link corridors.",te:"<b>చర్యలు:</b> బన్నీ–బుగ్యాల్స్ గడ్డి భూములను, MISHTI తో మడ అడవులను & వన్యప్రాణి కారిడార్లను రక్షించడం."}},
+{id:"troph",ico:"🔺",c:"--c-4",t:{en:"Trophic Webs, Pyramids & Succession",te:"ఆహార వలయాలు, పిరమిడ్లు & అనుక్రమణ"},who:{en:"10% Law · Biomass Inversion · Climax",te:"శక్తి ప్రవాహం & అనుక్రమణ"},
+ claim:{en:"Energy pyramids never invert, whereas marine biomass and toxic bioaccumulation invert sharply up trophic tiers.",te:"శక్తి పిరమిడ్ ఎప్పుడూ తలకిందులు కాదు, కానీ సముద్ర జీవరాశి పిరమిడ్ & విష పదార్థాల సాంద్రీకరణ పైకి పెరుగుతాయి."},
+ ev:{en:"<b>Rules:</b> Lindeman 10% energy transfer; Pioneer → Seral → Climax succession; DDT/Diclofenac biomagnification.",te:"<b>సూత్రాలు:</b> 10% శక్తి బదిలీ; పయనీర్ నుండి క్లైమాక్స్ అనుక్రమణ; డిక్లోఫెనాక్ వంటి మందుల బయోమాగ్నిఫికేషన్."},
+ prob:{en:"<b>Action:</b> Eliminate persistent pesticides, safeguard keystone/apex species & preserve diverse native food webs.",te:"<b>చర్యలు:</b> హానికర రసాయనాలను నిషేధించి అగ్ర జాతులు & స్థానిక ఆహార వలయాలను కాపాడటం."}},
+{id:"deg",ico:"🏜️",c:"--c-5",t:{en:"Deforestation & 29.7% Land Degradation",te:"అటవీ నిర్మూలన & 29.7% భూమి క్షీణత"},who:{en:"SAC-ISRO Atlas · 97.85 M ha · UNCCD LDN",te:"భూమి క్షీణత & ఎడారీకరణ"},
+ claim:{en:"Water erosion, overgrazing, mining & canal salinisation have degraded nearly three-tenths of India's landmass.",te:"నీటి కోత, అతి మేత, గనులు & కాలువ లవణీయత వల్ల భారత భూభాగంలో దాదాపు 29.7% క్షీణించింది."},
+ ev:{en:"<b>Data:</b> 97.85 million ha (29.7% TGA) degraded per SAC-ISRO; Aravalli, Chambal ravines & Deccan worst hit.",te:"<b>డేటా:</b> SAC-ISRO ప్రకారం 97.85 మిలియన్ హెక్టార్లు క్షీణించాయి; చంబల్, ఆరావళి, దక్కన్ ప్రాంతాల్లో తీవ్ర ప్రభావం."},
+ prob:{en:"<b>Action:</b> WDC-PMKSY 2.0 watershed treatment, CAMPA native forests, Aravalli Green Wall & 26 M ha LDN target.",te:"<b>పరిష్కారం:</b> వాటర్‌షెడ్ WDC-PMKSY 2.0, CAMPA దేశీయ వనాలు & 2030 నాటికి 26M హె. పునరుద్ధరణ."}},
+{id:"air",ico:"💨",c:"--c-6",t:{en:"Air, Noise & Plastic (NCAP / NAQI / SUP)",te:"వాయు, ధ్వని & ప్లాస్టిక్ కాలుష్య నియంత్రణ"},who:{en:"NAQI 8 · 40% NCAP · July '22 SUP Ban",te:"NAQI 8 · NCAP · SUP నిషేధం"},
+ claim:{en:"Particulate smog, urban noise & single-use plastics impose severe public-health burdens demanding source cuts.",te:"సూక్ష్మ ధూళి కణాలు, నగర శబ్దం & సింగిల్ యూజ్ ప్లాస్టిక్ మానవ ఆరోగ్యంపై తీవ్ర ప్రభావం చూపుతున్నాయి."},
+ ev:{en:"<b>Rules:</b> NAQI tracks 8 items (PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb); NCAP cuts PM up to 40%; SUP banned July 1, 2022.",te:"<b>నియమాలు:</b> NAQI 8 కారకాలు (CO2 లేదు); NCAP 40% తగ్గింపు; 2022 జూలై 1 నుండి SUP నిషేధం & EPR అమలు."},
+ prob:{en:"<b>Action:</b> BS-VI EV shift, happy-seeder stubble recycling, PRANA tracking & 100% plastic EPR traceability.",te:"<b>చర్యలు:</b> BS-VI/EV రవాణా, పంట వ్యర్థాల రీసైక్లింగ్ & పూర్తి స్థాయి ప్లాస్టిక్ EPR ట్రాకింగ్."}},
+{id:"wat",ico:"💧",c:"--c-3",t:{en:"Water, Soil & Marine Pollution Control",te:"జల, నేల & సముద్ర కాలుష్య నియంత్రణ"},who:{en:"BOD/DO · Arsenic/Fluoride · MARPOL",te:"యూట్రోఫికేషన్ & మైక్రోప్లాస్టిక్స్"},
+ claim:{en:"Untreated urban sewage, farm nutrients and geogenic toxins poison rivers, soils and coastal marine reefs.",te:"శుద్ధి చేయని మురుగు, ఎరువుల ప్రవాహం & ఆర్సెనిక్–ఫ్లోరైడ్ విషాలు నదులు, నేల మరియు తీర సముద్రాలను కలుషితం చేస్తున్నాయి."},
+ ev:{en:"<b>Threats:</b> Eutrophication cuts Dissolved Oxygen (spiking BOD); Arsenic in Bengal/Bihar vs Fluoride in Deccan; microplastics.",te:"<b>సమస్యలు:</b> యూట్రోఫికేషన్ BOD పెంచుతుంది; బెంగాల్/బీహార్ ఆర్సెనిక్ vs దక్కన్ ఫ్లోరైడ్; సముద్ర మైక్రోప్లాస్టిక్లు."},
+ prob:{en:"<b>Action:</b> 100% urban sewage STPs (Namami Gange/AMRUT), industrial ZLD, Soil Health Cards & coastal MARPOL.",te:"<b>చర్యలు:</b> 100% మురుగు శుద్ధి (నమామి గంగే), పారిశ్రామిక ZLD, మట్టి కార్డులు & తీర ప్లాస్టిక్ కట్టడి."}},
+{id:"cli",ico:"🌡️",c:"--c-8",t:{en:"Climate, Carbon Sinks & Kigali Ozone",te:"వాతావరణ మార్పు, కార్బన్ సింక్ & ఓజోన్"},who:{en:"Panchamrit 2070 · 2.5–3 BT · Kigali",te:"నెట్-జీరో 2070 & కిగాలీ"},
+ claim:{en:"India's climate strategy unites clean energy scaling, blue/green carbon sinks and dual Montreal–Kigali gas phase-downs.",te:"స్వచ్ఛ ఇంధనం, బ్లూ–గ్రీన్ కార్బన్ సింక్‌లు మరియు మాంట్రియల్–కిగాలీ వాయు తగ్గింపులతో భారత్ వాతావరణ మార్పును ఎదుర్కొంటోంది."},
+ ev:{en:"<b>Goals:</b> 500 GW non-fossil, 50% RE, <45% intensity drop & 2.5–3 BT CO2 sink (MISHTI) by 2030; Net Zero 2070.",te:"<b>లక్ష్యాలు:</b> 2030 నాటికి 500 GW, 50% RE, 2.5–3 BT సింక్ (MISHTI), 2070 Net-Zero; CFC (మాంట్రియల్) vs HFC (కిగాలీ)."},
+ prob:{en:"<b>Action:</b> Scale green hydrogen, grid storage, mangrove sinks & HFC-free cooling under Kigali Amendment.",te:"<b>చర్యలు:</b> గ్రీన్ హైడ్రోజన్, మడ అడవుల పెంపకం & కిగాలీ ఒప్పందం ప్రకారం సురక్షిత కూలింగ్ సాంకేతికత."}},
+{id:"law",ico:"⚖️",c:"--c-7",t:{en:"EIA 2006 & Indian Environmental Laws",te:"EIA 2006 & భారత పర్యావరణ చట్టాలు"},who:{en:"EPA '86 · WPA '22 · Van '23 · NGT '10",te:"చట్టాలు & సంస్థాగత రక్షణ"},
+ claim:{en:"Article 48A & 51A(g) anchor India's statutory pyramid, though recent exemptions test ecological safeguards.",te:"రాజ్యాంగ అధికరణ 48A & 51A(g) ఆధారంగా ఏర్పడిన భారత పర్యావరణ చట్టాలు పర్యావరణ పరిరక్షణకు బలమైన కవచం."},
+ ev:{en:"<b>Laws:</b> EPA 1986 (EIA 2006 4 steps); WPA 1972 (2022: 4 Sch); Van Adhiniyam '23 (100km border); NGT '10 (excludes WPA/FRA).",te:"<b>చట్టాలు:</b> EPA '86 (EIA '06), WPA '22 (4 షెడ్యూళ్లు), వన్ అధినియం '23, NGT 2010 (WPA/FRA మినహా)."},
+ prob:{en:"<b>Balance:</b> Protect deemed forests & authentic public hearings while delivering swift NGT environmental justice.",te:"<b>సమతుల్యత:</b> నైసర్గిక అడవులు & ప్రజాభిప్రాయ సేకరణను కాపాడుతూ NGT ద్వారా త్వరిత న్యాయం అందించడం."}}
+];
+
+const ECO_ROWS=[
+[{en:"1. <b>Forest Ecosystems</b> (ISFR 2023)",te:"1. <b>అటవీ జీవావరణం</b> (ISFR '23)"},{en:"Western Ghats, NE Evergreen, Central Teak/Sal, Himalayan Pine/Deodar",te:"పశ్చిమ కనుమలు, ఈశాన్యం, మధ్యభారత టేకు/సాల్, హిమాలయ దేవదారు"},{en:"<b>25.17% Forest+Tree cover</b> (8,27,357 sq km); watershed & carbon sink",te:"మొత్తం కవర్ 25.17%; వర్షాధార జలనిల్వ & కార్బన్ బంధనం"},{en:"Linear fragmentation, jhum & Van Adhiniyam '23 deemed forest debate",te:"రహదారులు, అటవీ నరికివేత → CAMPA & గ్రీన్ ఇండియా మిషన్"}],
+[{en:"2. <b>Grassland Ecosystems</b>",te:"2. <b>గడ్డి మైదాన జీవావరణం</b>"},{en:"Banni (Kutch), Terai tall grass (Dudhwa), Deccan dry, Himalayan Bugyals",te:"బన్నీ (కచ్), తెరాయ్, దక్కన్ శుష్క మైదానాలు, ఆల్పైన్ బుగ్యాల్స్"},{en:"Carbon-rich root soils; Great Indian Bustard & rhino grazing",te:"బలమైన మట్టి వేర్లు; గ్రేట్ ఇండియన్ బస్టర్డ్ & ఖడ్గమృగ నివాసం"},{en:"Wrongly classified as 'wastelands' → solar/tree planting & Prosopis",te:"బంజరు భూములుగా తప్పుగా చూడటం & ఆక్రమణ మొక్కల విస్తరణ"}],
+[{en:"3. <b>Desert Ecosystems</b> (Hot & Cold)",te:"3. <b>ఎడారి జీవావరణం</b> (ఉష్ణ & శీతల)"},{en:"Thar (RJ/GJ — Khejri, Wild Ass) & Cold Trans-Himalaya (Ladakh, Spiti)",te:"థార్ ఉష్ణ ఎడారి & లడఖ్–స్పితి శీతల ఎడారి (మంచు చిరుత)"},{en:"Extreme xerophytic adaptation; specialized desert endemism",te:"తీవ్ర ఎండ/చలి & తక్కువ నీటికి ప్రత్యేక జీవ అనుకూలత"},{en:"Wind erosion, canal waterlogging & mining → DDP/WDC & Aravalli Wall",te:"ఇసుక కదలిక & లవణీయత → ఆరావళి గ్రీన్ వాల్ & UNCCD"}],
+[{en:"4. <b>Mountain Ecosystems</b>",te:"4. <b>పర్వత జీవావరణం</b>"},{en:"Himalayan belts (Sal → Conifer → Alpine snow) & Nilgiri/Shola hills",te:"హిమాలయ ఎత్తు శ్రేణులు & నీలగిరి షోలా గడ్డి అడవులు"},{en:"Asia's 'Water Towers'; rich medicinal flora & endemic pollinators",te:"నదుల పుట్టినిల్లు; ఔషధ మొక్కలు & విలక్షణ జీవవైవిధ్యం"},{en:"Warming glacier retreat, cloudbursts & slope cuts → HADP & Council",te:"హిమనీనదాల కరుగుదల, కొండచరియలు → పర్యావరణ మోత సామర్థ్య నిబంధనలు"}],
+[{en:"5. <b>Coastal & Marine Ecosystems</b>",te:"5. <b>తీర & సముద్ర జీవావరణం</b>"},{en:"Mangroves (Sundarbans, Bhitarkanika, Coringa AP) & Coral Reefs (Mannar/Lakshadweep)",te:"మడ అడవులు (సుందర్‌బన్స్, కోరింగా) & పగడపు దిబ్బలు"},{en:"Cyclone bio-shields, fish nurseries & highest blue-carbon density",te:"తుఫాన్ల కవచం, చేపల సంతతి & అత్యధిక బ్లూ కార్బన్ నిల్వ"},{en:"Coral bleaching, oil spills & ports → CRZ Rules & MISHTI mangroves",te:"ఉష్ణోగ్రత పెరుగుదల, ప్లాస్టిక్ → CRZ నియమాలు & MISHTI పథకం"}],
+[{en:"6. <b>Wetland Ecosystems</b> (103 Ramsar)",te:"6. <b>చిత్తడి నేలలు</b> (103 రామ్‌సర్)"},{en:"Chilika, Loktak (phumdis), Kolleru (AP), Keoladeo, Sukhna, Sauj Jheel",te:"చిల్కా, లోక్‌తక్, కొల్లేరు (AP), సుఖ్నా, సౌజ్ జీల్"},{en:"Natural flood sponges, groundwater recharge & migratory bird flyways",te:"వరద నియంత్రణ, భూగర్భజల రీఛార్జ్ & వలస పక్షుల విడిది"},{en:"Encroachment & sewage eutrophication → 103 Ramsar & NPCA protection",te:"ఆక్రమణలు & మురుగు కాలుష్యం → 103 రామ్‌సర్ సైట్ల రక్షణ"}]
+];
+
+const POL_ROWS=[
+[{en:"1. <b>Air Pollution</b>",te:"1. <b>వాయు కాలుష్యం</b>"},{en:"Vehicles, coal plants, construction dust & IGP winter stubble burning",te:"వాహనాలు, బొగ్గు పవర్, ధూళి & పంట వ్యర్థాల దహనం"},{en:"<b>NAQI 8 pollutants:</b> PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb",te:"NAQI 8: PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb"},{en:"Air Act 1981 · NCAP (up to <b>40% PM cut by '26</b>) · BS-VI & CAQM GRAP",te:"వాయు చట్టం 1981 · NCAP 40% తగ్గింపు & PRANA పోర్టల్"}],
+[{en:"2. <b>Water Pollution</b>",te:"2. <b>జల కాలుష్యం</b>"},{en:"Untreated municipal sewage, tannery/dye units & fertilizer runoff",te:"మురుగునీరు, తోళ్ల–రంగుల పరిశ్రమలు & రసాయన ఎరువులు"},{en:"<b>BOD/COD</b>, Dissolved Oxygen, Eutrophication, Bengal <b>Arsenic</b> / Deccan <b>Fluoride</b>",te:"BOD పెరుగుదల, యూట్రోఫికేషన్, ఆర్సెనిక్ & ఫ్లోరైడ్"},{en:"Water Act 1974 · Namami Gange STPs · Industrial ZLD norms",te:"నీటి చట్టం 1974 · నమామి గంగే STPలు & పారిశ్రామిక ZLD"}],
+[{en:"3. <b>Soil Pollution</b>",te:"3. <b>మృత్తిక కాలుష్యం</b>"},{en:"Over-applied urea/pesticides, landfill leachates, fly ash & e-waste",te:"అధిక ఎరువులు–పురుగుమందులు, ఇ-వ్యర్థాలు & బూడిద"},{en:"Heavy metals (Pb/Cd/Cr), pH imbalance & declining organic carbon",te:"భార లోహాలు (సీసం, క్రోమియం) & సేంద్రియ కర్బన లోపం"},{en:"Soil Health Cards · E-Waste & Hazardous Waste Rules · Bioremediation",te:"మట్టి ఆరోగ్య కార్డులు · ఇ-వ్యర్థాల నియమాలు & బయోరిమీడియేషన్"}],
+[{en:"4. <b>Noise Pollution</b>",te:"4. <b>ధ్వని కాలుష్యం</b>"},{en:"Traffic horns, construction, diesel gensets & loudspeakers",te:"ట్రాఫిక్, నిర్మాణాలు, జనరేటర్లు & లౌడ్ స్పీకర్లు"},{en:"<b>Decibels (dB):</b> Silence 50/40 · Res 55/45 · Comm 65/55 · Ind 75/70 (Day/Night)",te:"పగలు/రాత్రి dB: నిశ్శబ్ద 50/40 · నివాస 55/45 · పారిశ్రామిక 75/70"},{en:"<b>Noise Rules 2000</b> notified under EPA 1986; night curfew 10 pm–6 am",te:"EPA 1986 కింద ధ్వని నియమాలు 2000 & రాత్రి వేళ ఆంక్షలు"}],
+[{en:"5. <b>Marine Pollution</b>",te:"5. <b>సముద్ర కాలుష్యం</b>"},{en:"River plastic runoff, untreated coastal sewage, oil tankers & thermal effluent",te:"నదీ ప్లాస్టిక్, మురుగు, చమురు ఒలికిపోవడం & వేడి నీరు"},{en:"Coral bleaching, algal red tides & hypoxic ocean 'dead zones'",te:"పగడపు దిబ్బల బ్లీచింగ్, ఎరుపు ఆల్గే & ఆక్సిజన్ లోప మండలాలు"},{en:"MARPOL convention · CRZ Notification · Clean Seas & Blue Flag beaches",te:"MARPOL ఒప్పందం · CRZ నిబంధనలు & స్వచ్ఛ సాగర్ సురక్షిత సాగర్"}],
+[{en:"6. <b>Plastic Pollution</b>",te:"6. <b>ప్లాస్టిక్ కాలుష్యం</b>"},{en:"Single-use cutlery/packaging, thermocol & synthetic microfibers",te:"సింగిల్ యూజ్ కట్లరీ, కవర్లు, థర్మాకోల్ & మైక్రోప్లాస్టిక్"},{en:"Microplastics (&lt;5 mm) &amp; toxic bisphenol/phthalate leachates",te:"5 మి.మీ కంటే చిన్న మైక్రోప్లాస్టిక్స్ &amp; విష రసాయనాలు"},{en:"<b>July 1, 2022 SUP Ban</b> · >120 micron bag rule · Mandatory Plastic EPR",te:"2022 జూలై 1 SUP నిషేధం · >120 మైక్రాన్ల సంచులు &amp; EPR నిబంధన"}]
+];
+
+const LAW_ROWS=[
+[{en:"1. <b>Wildlife (Protection) Act</b>",te:"1. <b>వన్యప్రాణి సంరక్షణ చట్టం</b>"},{en:"1972 (Amended <b>2022</b>) · Project Tiger ('73)",te:"1972 (2022 సవరణ)"},{en:"National Parks, Sanctuaries, Conservation Reserves; NTCA &amp; CITES compliance",te:"జాతీయ పార్కులు, అభయారణ్యాలు; NTCA &amp; CITES అమలు"},{en:"2022 Amendment cut schedules <b>6 → 4</b>; <b>EXCLUDED from NGT</b> jurisdiction!",te:"2022 సవరణ 6 షెడ్యూళ్లను 4 కు తగ్గించింది; NGT పరిధిలో లేదు!"}],
+[{en:"2. <b>Water ('74) &amp; Air ('81) Acts</b>",te:"2. <b>జల ('74) &amp; వాయు ('81) చట్టాలు</b>"},{en:"1974 &amp; 1981 (Central &amp; State Boards)",te:"1974 &amp; 1981 (CPCB / SPCB)"},{en:"Created <b>CPCB &amp; SPCBs</b>; sets Consent-to-Operate, effluent &amp; emission standards",te:"CPCB &amp; SPCB లను ఏర్పాటు చేసి పరిశ్రమల కాలుష్య నియంత్రణ"},{en:"Air Act 1987 amendment explicitly brought <b>Noise</b> under air pollution!",te:"1987 సవరణ ద్వారా ధ్వనిని కూడా వాయు కాలుష్యంలో చేర్చారు."}],
+[{en:"3. <b>Forest (Conservation) Act → Van Adhiniyam</b>",te:"3. <b>అటవీ సంరక్షణ చట్టం → వన్ అధినియం</b>"},{en:"1980 (Godavarman '96) → <b>2023 Amendment</b>",te:"1980 → 2023 సవరణ"},{en:"Requires prior central clearance before diverting forest land for mining/roads",te:"అటవీ భూమిని ఇతర అవసరాలకు మార్చాలంటే కేంద్రం అనుమతి తప్పనిసరి"},{en:"2023 Act limits scope to notified/recorded forests &amp; exempts linear infra within <b>100 km of borders</b>",te:"2023 చట్టం సరిహద్దుల నుండి 100 కి.మీ లోపు రహదారులకు మినహాయింపునిచ్చింది."}],
+[{en:"4. <b>Environment (Protection) Act (EPA)</b>",te:"4. <b>పర్యావరణ పరిరక్షణ చట్టం (EPA)</b>"},{en:"<b>1986</b> (Post-Bhopal 1984 · Art. 253)",te:"1986 (భోపాల్ విపత్తు తర్వాత)"},{en:"Umbrella Act empowering <b>EIA 2006</b>, CRZ Rules, Noise Rules &amp; Plastic/E-Waste Rules",te:"EIA 2006, CRZ, ధ్వని &amp; ప్లాస్టిక్ నియమాలకు మూలమైన ఛత్ర చట్టం"},{en:"Overrides conflicting provisions across Water, Air &amp; local statutes for rapid standards",te:"జల, వాయు కాలుష్యాల సమన్వయానికి కేంద్రానికి విస్తృతాధికారాలిస్తుంది."}],
+[{en:"5. <b>Biological Diversity Act &amp; NGT Act</b>",te:"5. <b>జీవవైవిధ్య (2002) &amp; NGT చట్టం (2010)</b>"},{en:"2002 (NBA/SBB/BMC) &amp; <b>2010 (NGT · Art. 21)</b>",te:"2002 (NBA) &amp; 2010 (NGT)"},{en:"NBA regulates access-benefit sharing (ABS); NGT resolves <b>7 civil env Acts in 6 months</b>",te:"NBA జీవవనరుల ప్రయోజన భాగస్వామ్యం; NGT 7 పర్యావరణ చట్టాల విచారణ"},{en:"NGT explicitly <b>EXCLUDES Wildlife Act 1972 &amp; Forest Rights Act (FRA 2006)</b>",te:"వన్యప్రాణి చట్టం 1972 మరియు అటవీ హక్కుల చట్టం 2006 NGT పరిధిలో లేవు!"}],
+[{en:"6. <b>Montreal ('87) · Kigali ('16) · Paris ('15)</b>",te:"6. <b>మాంట్రియల్ · కిగాలీ · పారిస్ ఒప్పందం</b>"},{en:"Global Atmosphere &amp; Ozone/Climate Treaties",te:"అంతర్జాతీయ వాతావరణ ఒప్పందాలు"},{en:"Montreal phases out CFCs; Kigali phases down HFCs; Paris frames India's <b>Panchamrit 2070</b>",te:"మాంట్రియల్ CFC, కిగాలీ HFC తగ్గింపు; పారిస్ కింద పంచామృత్ 2070"},{en:"India leads via <b>ISA</b>, <b>MISHTI</b>, <b>Mission LiFE</b> &amp; 2.5–3 BT carbon sink",te:"ISA, MISHTI మడ అడవులు &amp; మిషన్ LiFE లతో భారత్ ముందంజ"}]
+];
+
+const PLAN_FLOW=[
+{c:"var(--c-1)",t:{en:"1. Map &amp; Assess Baseline",te:"1. పర్యావరణ మదింపు"},p:{en:"Track ISFR forests, SAC-ISRO degraded tracts (29.7%), 103 Ramsar wetlands &amp; carrying capacity.",te:"ISFR అడవులు, 29.7% క్షీణించిన భూమి &amp; 103 రామ్‌సర్ సైట్ల పరిస్థితిని GIS తో లెక్కించడం."},k:{en:"Ecological Audit",te:"జియో-మదింపు"}},
+{c:"var(--c-3)",t:{en:"2. Strict EIA &amp; Legal Deterrence",te:"2. కఠిన EIA &amp; చట్టాలు"},p:{en:"Enforce 4-stage EIA 2006 public hearings, Polluter Pays &amp; 6-month NGT civil compliance.",te:"EIA 2006 ప్రజాభిప్రాయ సేకరణ, కాలుష్యకారుడు చెల్లించే సూత్రం &amp; NGT నిబంధనల అమలు."},k:{en:"EPA / NGT Shield",te:"చట్ట రక్షణ"}},
+{c:"var(--c-5)",t:{en:"3. Abate All 6 Pollutions",te:"3. 6 కాలుష్యాల కట్టడి"},p:{en:"Target NCAP (-40% PM), ZLD industrial STPs, Soil Health Cards, Noise curbs &amp; SUP plastic EPR.",te:"NCAP 40% ధూళి తగ్గింపు, STPలు, మట్టి ఆరోగ్యం, ధ్వని నియంత్రణ &amp; SUP ప్లాస్టిక్ నిషేధం."},k:{en:"Clean Air &amp; Water",te:"స్వచ్ఛత"}},
+{c:"var(--c-2)",t:{en:"4. Restore Sinks &amp; Biomes",te:"4. జీవావరణ పునరుద్ధరణ"},p:{en:"Scale MISHTI mangroves, CAMPA native forests, 26 M ha UNCCD LDN &amp; wildlife corridors.",te:"MISHTI మడ అడవులు, CAMPA దేశీయ వనాలు, 26M హె. పునరుద్ధరణ &amp; గడ్డిభూముల రక్షణ."},k:{en:"2.5–3 BT Sink",te:"కార్బన్ సింక్"}},
+{c:"var(--c-4)",t:{en:"5. Panchamrit → Net Zero 2070",te:"5. పంచామృత్ → 2070"},p:{en:"Reach 500 GW non-fossil, 50% renewables, Kigali HFC phase-down &amp; Mission LiFE.",te:"500 GW పునరుత్పాదక విద్యుత్, కిగాలీ HFC తగ్గింపు &amp; 2070 నాటికి నెట్-జీరో సాధన."},k:{en:"Net-Zero 2070",te:"సుస్థిర భవిష్యత్తు"}}
+];
+
+const PROPS=[
+{w:"Energy Pyramid vs Biomass / Number Pyramid",t:"శక్తి పిరమిడ్ vs జీవరాశి / సంఖ్యా పిరమిడ్",c:"--c-1",m:{en:"Energy pyramid is ALWAYS upright (10% transfer rule). Marine Biomass pyramid is inverted (tiny fast-reproducing phytoplankton support larger fish); a single large tree shows an inverted Number pyramid.",te:"శక్తి పిరమిడ్ ఎప్పుడూ నిలువుగా ఉంటుంది; సముద్ర జీవరాశి (శైవలాల కంటే చేపలు ఎక్కువ) & ఒక మర్రిచెట్టుపై సంఖ్యా పిరమిడ్లు తలకిందులుగా ఉంటాయి."}},
+{w:"Primary Succession vs Secondary Succession",t:"ప్రాథమిక vs ద్వితీయ జీవావరణ అనుక్రమణ",c:"--c-2",m:{en:"Primary succession pioneers bare rock, sand dunes or cooled lava lacking soil (slow, via lichens); Secondary succession recolonizes disturbed soil after forest fire or abandoned farms (much faster).",te:"ప్రాథమిక అనుక్రమణ మట్టి లేని రాళ్లపై లైకెన్లతో నెమ్మదిగా మొదలవుతుంది; ద్వితీయ అనుక్రమణ అగ్నిప్రమాదం లేదా వదిలిన పొలాల మట్టిపై వేగంగా జరుగుతుంది."}},
+{w:"In-Situ Conservation vs Ex-Situ Conservation",t:"ఇన్-సిటు vs ఎక్స్-సిటు జీవవైవిధ్య సంరక్షణ",c:"--c-3",m:{en:"In-situ protects species inside natural ecosystems (18 Biosphere Reserves, 106+ National Parks, 103 Ramsar wetlands, Sacred Groves); Ex-situ safeguards gametes/plants outside habitats (seed banks, zoos, cryo-banks).",te:"ఇన్-సిటు అంటే సహజ ఆవాసాల్లో రక్షణ (జాతీయ పార్కులు, రామ్‌సర్); ఎక్స్-సిటు అంటే ఆవాసం వెలుపల (జూలు, విత్తన బ్యాంకులు) రక్షణ."}},
+{w:"Montreal Protocol (CFCs) vs Kigali (HFCs)",t:"మాంట్రియల్ (CFC) vs కిగాలీ సవరణ (HFC)",c:"--c-8",m:{en:"Montreal (1987) phased out ozone-depleting CFCs/HCFCs enabling Antarctic ozone recovery; Kigali (2016) phases down replacement HFCs because they have thousands of times CO2's warming potency.",te:"మాంట్రియల్ ఒప్పందం ఓజోన్ నాశక CFCలను ఆపగా, కిగాలీ సవరణ ఓజోన్‌కు సురక్షితమే అయినా తీవ్ర భూతాపాన్ని పెంచే HFCలను తగ్గిస్తుంది."}},
+{w:"BOD (Biochemical) vs COD (Chemical Oxygen)",t:"BOD vs COD జల కాలుష్య సూచికలు",c:"--c-5",m:{en:"BOD measures dissolved oxygen needed by microbes to break down biodegradable sewage over 5 days at 20°C; COD measures oxygen needed to oxidize ALL organic & synthetic chemicals (COD ≥ BOD).",te:"BOD అంటే బ్యాక్టీరియాకు జీవ వ్యర్థాలను కుళ్లగట్టడానికి పట్టే ఆక్సిజన్; COD అన్ని రసాయన కాలుష్యాల ఆక్సీకరణ ఆక్సిజన్‌ను కొలుస్తుంది (ఎప్పుడూ COD ≥ BOD)."}},
+{w:"WPA 1972 (2022) vs NGT Act 2010 Jurisdiction",t:"వన్యప్రాణి చట్టం vs NGT 2010 పరిధి",c:"--c-4",m:{en:"NGT settles civil disputes rapidly (6 months) under 7 laws (Water, Air, FCA, EPA, Biodiversity, Public Liability); Wildlife Protection Act 1972 (4 schedules post-'22) & Forest Rights Act 2006 sit OUTSIDE NGT!",te:"NGT 7 చట్టాలపై పనిచేస్తుంది; కానీ 2022లో 4 షెడ్యూళ్లుగా మారిన వన్యప్రాణి చట్టం 1972 & అటవీ హక్కుల చట్టం 2006 NGT పరిధికి వెలుపల ఉన్నాయి!"}}
+];
+
+/* ═════════ QUIZ (18 — BALANCED KEYS A/B/C/D: 5/4/5/4) ═════════ */
+const QUIZ=[
+{q:{en:"According to ISFR 2023 (Forest Survey of India), what percentage of India's geographical area is under combined Forest and Tree Cover?",te:"ఇండియా స్టేట్ ఆఫ్ ఫారెస్ట్ రిపోర్ట్ (ISFR 2023) ప్రకారం భారతదేశ మొత్తం భౌగోళిక విస్తీర్ణంలో అటవీ మరియు వృక్ష కవర్ శాతం ఎంత?"},o:[{en:"25.17% total (21.76% Forest Cover + 3.41% Tree Cover = 8,27,357 sq km)",te:"మొత్తం 25.17% (21.76% అటవీ కవర్ + 3.41% వృక్ష కవర్ = 8,27,357 చ.కి.మీ)"},{en:"33.00% exactly reached nationwide",te:"సరిగ్గా 33.00% పూర్తయింది"},{en:"12.40% only across India",te:"12.40% మాత్రమే"},{en:"45.50% forest cover",te:"45.50% అటవీ కవర్"}],a:0,e:{en:"Combined cover rose by 1,445 sq km over the previous assessment, edging closer to the National Forest Policy's 33% goal.",te:"మునుపటి నివేదికతో పోలిస్తే మొత్తం కవర్ 1,445 చ.కి.మీ పెరిగింది."}},
+{q:{en:"India's tally of Ramsar Wetlands of International Importance recently reached which milestone, and which state holds the highest number?",te:"భారతదేశంలో అంతర్జాతీయ ప్రాముఖ్యత గల రామ్‌సర్ చిత్తడి నేలల సంఖ్య ఇటీవల ఎంతకు చేరింది మరియు ఏ రాష్ట్రంలో అత్యధికంగా ఉన్నాయి?"},o:[{en:"42 sites — Punjab highest",te:"42 సైట్లు — పంజాబ్"},{en:"75 sites — Bihar highest",te:"75 సైట్లు — బీహార్"},{en:"103 Ramsar sites (including recent additions Sukhna Wetland & Sauj Jheel) — Tamil Nadu holds the highest state count",te:"103 రామ్‌సర్ సైట్లు (ఇటీవలి సుఖ్నా & సౌజ్ జీల్ తో) — తమిళనాడులో అత్యధిక సైట్లు ఉన్నాయి"},{en:"150 sites — Rajasthan highest",te:"150 సైట్లు — రాజస్థాన్"}],a:2,e:{en:"Also remember Kolleru Lake in Andhra Pradesh alongside Chilika (Odisha) and Loktak (Manipur floating phumdis).",te:"ఆంధ్రప్రదేశ్‌లోని కొల్లేరు, ఒడిశాలోని చిల్కా & మణిపూర్‌లోని లోక్‌తక్ ప్రసిద్ధ రామ్‌సర్ సైట్లు."}},
+{q:{en:"Why can a Pyramid of Biomass be inverted in open marine ecosystems while a Pyramid of Energy is ALWAYS upright?",te:"సముద్ర జీవావరణంలో 'జీవరాశి పిరమిడ్ (Pyramid of Biomass)' తలకిందులుగా ఉండవచ్చు కానీ 'శక్తి పిరమిడ్' ఎప్పుడూ నిలువుగానే ఎందుకు ఉంటుంది?"},o:[{en:"Oceans receive zero sunlight",te:"సముద్రంలో సూర్యరశ్మి ఉండదు"},{en:"Fast-reproducing phytoplankton maintain small standing biomass at once yet feed larger fish/whales, whereas Lindeman's 10% Law dictates unidirectional heat loss per energy step",te:"చిన్న శైవలాలు (ఫైటోప్లాంక్టన్) తక్కువ జీవరాశిని కలిగి ఉన్నా వేగంగా పునరుత్పత్తి చెంది పెద్ద చేపలకు ఆహారమవుతాయి; కానీ 10% నియమం వల్ల ప్రతి స్థాయిలో శక్తి తగ్గుతూనే ఉంటుంది"},{en:"Marine fish perform photosynthesis directly",te:"చేపలు కిరణజన్య సంయోగక్రియ చేస్తాయి"},{en:"Decomposers create new solar energy",te:"విచ్ఛిన్నకారులు కొత్త శక్తిని సృష్టిస్తాయి"}],a:1,e:{en:"Similarly, a single giant banyan tree feeding thousands of insects produces an inverted Pyramid of Numbers!",te:"ఇదే విధంగా ఒకే మర్రిచెట్టుపై ఆధారపడే వేల పక్షులు–కీటకాలు తలకిందుల సంఖ్యా పిరమిడ్‌కు ఉదాహరణ."}},
+{q:{en:"Identify India's 4 Global Biodiversity Hotspots accurately:",te:"భారతదేశంలో విస్తరించి ఉన్న 4 ప్రపంచ జీవవైవిధ్య హాట్‌స్పాట్ల సరైన జతను గుర్తించండి:"},o:[{en:"Thar Desert, Chambal Ravines, Punjab & Sundarbans",te:"థార్, చంబల్, పంజాబ్ & సుందర్‌బన్స్"},{en:"Deccan Basalt, Ganga Delta, Ladakh & Kutch",te:"దక్కన్, గంగా, లడఖ్ & కచ్"},{en:"Malwa Plateau, Kathiawar, Konkan & Marathwada",te:"మాల్వా, కథియావార్, కొంకణ్ & మరాఠ్వాడా"},{en:"Himalayas, Indo-Burma, Western Ghats–Sri Lanka and Sundaland (covering Nicobar Islands)",te:"హిమాలయాలు, ఇండో–బర్మా, పశ్చిమ కనుమలు–శ్రీలంక మరియు సుందాలాండ్ (నికోబార్ దీవులు)"}],a:3,e:{en:"With just ~2.4% of world land, India shelters 4 of Earth's richest endemic biodiversity hotspots.",te:"కేవలం 2.4% భూభాగంలోనే భారత్ 4 కీలక హాట్‌స్పాట్లకు నిలయంగా ఉంది."}},
+{q:{en:"Per SAC–ISRO's Desertification & Land Degradation Atlas of India, what share of India's landmass is degraded & what is its #1 process?",te:"ISRO అంతరిక్ష అనువర్తన కేంద్రం (SAC) నివేదిక ప్రకారం భారతదేశంలో ఎంత భూభాగం క్షీణించింది మరియు దానికి ప్రథమ కారణం ఏమిటి?"},o:[{en:"29.7% of Total Geographical Area (97.85 million hectares), driven foremost by Water Erosion (followed by vegetation degradation & wind erosion)",te:"మొత్తం భూభాగంలో 29.7% (97.85 మిలియన్ హెక్టార్లు) — నీటి కోత ప్రథమ కారణం, తర్వాత వృక్ష క్షీణత & గాలి కోత"},{en:"5.0% solely from urban highways",te:"కేవలం 5.0% హైవేల వల్ల"},{en:"80.0% covered by glaciers",te:"80% హిమానీనదాలు"},{en:"Zero land degradation exists in drylands",te:"భూమి క్షీణతే లేదు"}],a:0,e:{en:"India targets restoring 26 million hectares of degraded land by 2030 under UNCCD Land Degradation Neutrality.",te:"2030 నాటికి 2.6 కోట్ల హెక్టార్ల బంజరు/క్షీణ భూమిని పునరుద్ధరించాలని భారత్ UNCCD కింద లక్ష్యంగా పెట్టుకుంది."}},
+{q:{en:"Which combination lists ALL 8 pollutants monitored under India's National Air Quality Index (NAQI)?",te:"భారత జాతీయ వాయు నాణ్యతా సూచీ (NAQI) కింద పర్యవేక్షించబడే 8 వాయు కాలుష్య కారకాల సరైన జాబితా ఏది?"},o:[{en:"CO2, CH4, CFCs, HFCs, N2O, SF6, Helium & Radon",te:"CO2, CH4, CFCలు, HFCలు, N2O"},{en:"Only Dust & Smoke",te:"కేవలం దుమ్ము & పొగ"},{en:"PM10, PM2.5, NO2, SO2, CO, O3 (Ozone), NH3 (Ammonia) and Pb (Lead) — note CO2 is NOT included",te:"PM10, PM2.5, NO2, SO2, CO, ఓజోన్ (O3), అమ్మోనియా (NH3) మరియు సీసం (Pb) — ఇందులో CO2 ఉండదు"},{en:"Oxygen, Nitrogen, Argon & Water Vapour only",te:"ఆక్సిజన్, నైట్రోజన్, ఆర్గాన్"}],a:2,e:{en:"National Clean Air Programme (NCAP, Jan 2019) complements NAQI by targeting up to 40% particulate reduction by 2026.",te:"2019లో ప్రారంభమైన NCAP 2026 నాటికి సూక్ష్మ ధూళి కణాలను (PM) 40% వరకు తగ్గించాలని లక్ష్యంగా పెట్టుకుంది."}},
+{q:{en:"Match the groundwater geogenic poison & biological water quality impact correctly: Bengal–Bihar Alluvium / Deccan Hard Rocks / Algal Eutrophication:",te:"భూగర్భజల విష రసాయనాలు & జల కాలుష్య ప్రభావాల సరైన జతను గుర్తించండి: బెంగాల్–బీహార్ / దక్కన్–రాజస్థాన్ / యూట్రోఫికేషన్:"},o:[{en:"Oxygen surge — Neon — Argon",te:"ఆక్సిజన్ పెరుగుదల — నియాన్"},{en:"Arsenic contamination (Bengal/Bihar/Assam) — Fluoride excess (Deccan/Rajasthan aquifers) — Sharp spike in BOD & fish kill",te:"ఆర్సెనిక్ (బెంగాల్/బీహార్/అస్సాం) — ఫ్లోరైడ్ (దక్కన్/రాజస్థాన్) — BOD పెరిగి ఆక్సిజన్ లోపంతో చేపల మరణం"},{en:"Only snowmelt acidity",te:"మంచు ఆమ్లత్వం మాత్రమే"},{en:"Pure mountain spring water",te:"స్వచ్ఛమైన పర్వత జలం"}],a:1,e:{en:"Arsenic causes black-foot/skin keratosis lesions, whereas excess fluoride leads to dental and skeletal fluorosis.",te:"ఆర్సెనిక్ చర్మ వ్యాధులను, ఫ్లోరైడ్ దంత–ఎముకల ఫ్లోరోసిస్‌ను కలిగిస్తాయి."}},
+{q:{en:"What strict waste regulation came into effect nationwide across India starting July 1, 2022?",te:"2022 జూలై 1 నుండి భారతదేశవ్యాప్తంగా అమల్లోకి వచ్చిన కీలక వ్యర్థ నియంత్రణ నిబంధన ఏమిటి?"},o:[{en:"Ban on all stainless-steel utensils",te:"స్టీల్ పాత్రలపై నిషేధం"},{en:"Mandatory 100% plastic packaging in schools",te:"పాఠశాలల్లో ప్లాస్టిక్ తప్పనిసరి"},{en:"Banning cotton cloth carry bags",te:"నూలు సంచులపై నిషేధం"},{en:"Nationwide ban on identified low-utility Single-Use Plastic (SUP) items (cutlery, straws, earbuds, thermocol decor) + EPR mandate",te:"తక్కువ వినియోగం–అధిక వ్యర్థాలు మిగిల్చే సింగిల్-యూజ్ ప్లాస్టిక్ (SUP — స్ట్రాలు, కట్లరీ, ఇయర్‌బడ్స్, థర్మాకోల్) పై దేశవ్యాప్త నిషేధం & EPR"}],a:3,e:{en:"Paired with >120-micron minimum thickness for plastic carry bags and digital CPCB EPR compliance portals.",te:"120 మైక్రాన్ల కంటే తక్కువ మందం గల ప్లాస్టిక్ క్యారీ బ్యాగ్‌లను నిషేధించి CPCB పోర్టల్ ద్వారా పర్యవేక్షిస్తున్నారు."}},
+{q:{en:"Which set lists India's 'Panchamrit' climate pledges (2030 NDC & 2070 goal) accurately?",te:"భారతదేశపు 'పంచామృత్' వాతావరణ లక్ష్యాల (2030 NDC & 2070 నెట్-జీరో) సరైన అంశాలు ఏవి?"},o:[{en:"500 GW non-fossil capacity, 50% energy from renewables, -1 BT emissions, <45% intensity reduction by 2030 & Net Zero by 2070",te:"2030 నాటికి 500 GW శిలాజేతర శక్తి, 50% పునరుత్పాదక శక్తి, 1 బి.టన్నుల తగ్గింపు, <45% తీవ్రత తగ్గింపు & 2070 నాటికి నెట్-జీరో"},{en:"50 GW solar & Net Zero by 2200",te:"50 GW సౌర & 2200 నెట్-జీరో"},{en:"Doubling coal dependency to 90% by 2050",te:"బొగ్గు వాడకాన్ని 90% కు పెంచడం"},{en:"Banning hydropower & wind turbines",te:"జలవిద్యుత్ నిషేధం"}],a:0,e:{en:"Backed by India's additional carbon sink pledge of 2.5–3 billion tonnes CO2-eq via forests/trees & MISHTI coastal mangroves.",te:"అడవులు & MISHTI మడ అడవుల ద్వారా 2.5–3 బిలియన్ టన్నుల అదనపు కార్బన్ సింక్ లక్ష్యం దీనికి తోడుగా ఉంది."}},
+{q:{en:"How does the Kigali Amendment (2016) expand upon the historic Montreal Protocol (1987)?",te:"1987 నాటి మాంట్రియల్ ఒప్పందం తర్వాత 2016 'కిగాలీ సవరణ' ఎందుకు తీసుకువచ్చారు?"},o:[{en:"Montreal regulates soil salinity; Kigali governs dams",te:"మాంట్రియల్ నేల లవణీయతకు, కిగాలీ ఆనకట్టలకు"},{en:"Kigali bans all agricultural rice paddies",te:"కిగాలీ వరి సాగును నిషేధిస్తుంది"},{en:"Montreal phased out ozone-depleting CFCs/HCFCs; Kigali phases down climate-warming HFCs that had replaced CFCs in cooling equipment",te:"మాంట్రియల్ ఓజోన్ నాశక CFC/HCFCలను తొలగించగా, వాటి స్థానే వచ్చిన తీవ్ర భూతాప కారక HFCలను తగ్గించేందుకు కిగాలీ సవరణ తెచ్చారు"},{en:"Both promote CFC spray cans",te:"రెండూ CFCలను ప్రోత్సహిస్తాయి"}],a:2,e:{en:"India formally ratified the Kigali Amendment, balancing cold-chain growth with global warming mitigation.",te:"భారతదేశం కిగాలీ సవరణను ఆమోదించి కూలింగ్ పరిశ్రమలో పర్యావరణ అనుకూల ప్రత్యామ్నాయాలకు మారుతోంది."}},
+{q:{en:"Why is the National Green Tribunal (NGT Act, 2010) barred from hearing cases directly under Wildlife (Protection) Act 1972 & FRA 2006?",te:"నేషనల్ గ్రీన్ ట్రిబ్యునల్ (NGT చట్టం 2010) వన్యప్రాణి సంరక్షణ చట్టం (1972) మరియు అటవీ హక్కుల చట్టం (2006) కేసులను నేరుగా ఎందుకు విచారించలేదు?"},o:[{en:"Because NGT covers only aviation tariffs",te:"NGT కేవలం విమాన చార్జీలకే పరిమితం"},{en:"NGT's statutory civil jurisdiction under Schedule I covers only 7 listed Acts (Water, Air, FCA, EPA, BioDiv, Public Liability) explicitly excluding WPA '72 & FRA '06",te:"NGT మొదటి షెడ్యూల్‌లో Water, Air, EPA, FCA, BioDiv వంటి 7 పర్యావరణ చట్టాలు మాత్రమే ఉండగా, WPA 1972 & FRA 2006 మినహాయించబడ్డాయి"},{en:"Wildlife does not live in Indian forests",te:"అడవుల్లో వన్యప్రాణులు లేవు"},{en:"NGT was abolished in 2015",te:"NGT 2015లో రద్దయింది"}],a:1,e:{en:"Even so, NGT resolves civil questions across those 7 Acts with a statutory endeavor to dispose of cases within 6 months.",te:"అయినప్పటికీ ఆ 7 చట్టాల కింద పర్యావరణ వివాదాలను 6 నెలల్లో పరిష్కరించేందుకు NGT వేగంగా పనిచేస్తుంది."}},
+{q:{en:"What major structural & strategic shifts were introduced by the Wildlife (Protection) Amendment Act, 2022 & Van Adhiniyam, 2023?",te:"వన్యప్రాణి సంరక్షణ సవరణ చట్టం (2022) మరియు వన్ (సంరక్షణ ఏవం సంవర్ధన్) అధినియం (2023) తెచ్చిన ప్రధాన మార్పులు ఏవి?"},o:[{en:"WPA 2022 increased schedules from 2 to 20",te:"WPA 2022 షెడ్యూళ్లను 20కి పెంచింది"},{en:"Both transferred forests to foreign governments",te:"అడవులను విదేశాలకు ఇచ్చాయి"},{en:"Van Adhiniyam banned all highways in Himalayas",te:"హిమాలయ హైవేలను నిషేధించింది"},{en:"WPA 2022 trimmed schedules from 6 → 4 aligning with CITES; Van Adhiniyam 2023 exempted strategic linear projects within 100 km of borders & narrowed forest scope",te:"WPA 2022 షెడ్యూళ్లను 6 నుండి 4 కు తగ్గించి CITES కు అనుగుణంగా మార్చగా; 2023 వన్ అధినియం సరిహద్దుల 100 కి.మీ లోపు వ్యూహాత్మక ప్రాజెక్టులకు మినహాయింపునిచ్చింది"}],a:3,e:{en:"Critics note the 2023 amendment narrows protection for unrecorded 'deemed forests' previously covered under T.N. Godavarman (1996).",te:"1996 గోదావర్మన్ తీర్పు పరిధిలోని నమోదు కాని 'డీమ్డ్ ఫారెస్ట్'ల రక్షణ పై 2023 చట్ట ప్రభావం గురించి చర్చ కొనసాగుతోంది."}},
+{q:{en:"What is the exact 4-stage legal sequence in India's Environmental Impact Assessment (EIA Notification 2006 under EPA 1986)?",te:"EPA 1986 కింద 2006 EIA నోటిఫికేషన్ ప్రకారం పర్యావరణ అనుమతి పొందే సరైన 4 దశల క్రమం ఏది?"},o:[{en:"Screening → Scoping → Public Consultation (affected locals) → Appraisal (EAC / SEAC for Category A vs Category B)",te:"స్క్రీనింగ్ → స్కోపింగ్ → ప్రజాభిప్రాయ సేకరణ (Public Consultation) → మదింపు (EAC/SEAC)"},{en:"Demolition → Taxing → Voting → Ignoring",te:"కూల్చివేత → పన్ను → ఓటింగ్"},{en:"Mining first → Public hearing 10 years later",te:"తవ్వకం తర్వాత 10 ఏళ్లకు విచారణ"},{en:"Appraisal only without baseline monitoring",te:"సమాచారం లేకుండానే అనుమతి"}],a:0,e:{en:"Category A projects obtain Environment Clearance from Central MoEFCC; Category B projects go to State-level SEIAA.",te:"కేటగిరీ-A ప్రాజెక్టులకు కేంద్ర MoEFCC, కేటగిరీ-B ప్రాజెక్టులకు రాష్ట్ర SEIAA అనుమతులు ఇస్తాయి."}},
+{q:{en:"Why does the MISHTI scheme hold dual strategic & environmental value along India's coastline?",te:"భారత తీరప్రాంతాల్లో 'మిష్టి (MISHTI)' పథకానికి పర్యావరణపరంగా & వాతావరణపరంగా రెండింటిలోనూ అత్యధిక ప్రాధాన్యత ఎందుకు ఉంది?"},o:[{en:"It clears all beaches for coal shipping terminals",te:"బొగ్గు టెర్మినళ్ల కోసం తీరాన్ని తవ్వుతుంది"},{en:"It introduces freshwater sharks into farms",te:"పొలాల్లోకి సముద్ర చేపలను తెస్తుంది"},{en:"Promotes coastal mangroves (Sundarbans, Bhitarkanika, Coringa) acting as cyclone bio-shields and ultra-dense 'Blue Carbon' sinks",te:"సుందర్‌బన్స్, భితర్‌కనికా, కోరింగా వంటి తీర మడ అడవులను పెంచి తుఫాన్ల రక్షణ కవచంగా & అత్యధిక సాంద్రత గల 'బ్లూ కార్బన్' సింక్‌గా పనిచేస్తుంది"},{en:"It replaces coral reefs with concrete dykes",te:"పగడపు దిబ్బల స్థానంలో కాంక్రీట్ గోడలు కడుతుంది"}],a:2,e:{en:"Mangrove Initiative for Shoreline Habitats and Tangible Incomes (MISHTI) supports community livelihoods alongside coastal carbon capture.",te:"తీరప్రాంత మత్స్యకారులకు ఉపాధి కల్పిస్తూనే తీర కార్బన్ శోషణను MISHTI వేగవంతం చేస్తోంది."}},
+{q:{en:"Under EPA 1986 Noise Pollution Rules (2000), match the permissible Day / Night decibel (dB) cap for Silence Zone & Residential Zone:",te:"EPA 1986 ధ్వని కాలుష్య నియమాల (2000) ప్రకారం నిశ్శబ్ద మండలం & నివాస మండలాల పగలు/రాత్రి అనుమతించబడిన డెసిబెల్ (dB) పరిమితులు ఏవి?"},o:[{en:"120/110 dB & 100/90 dB",te:"120/110 dB & 100/90 dB"},{en:"Silence Zone (hospitals/schools): 50 dB Day / 40 dB Night · Residential Zone: 55 dB Day / 45 dB Night",te:"నిశ్శబ్ద మండలం (ఆసుపత్రులు/పాఠశాలలు): 50 dB పగలు / 40 dB రాత్రి · నివాస మండలం: 55 dB పగలు / 45 dB రాత్రి"},{en:"10 dB Day / 5 dB Night",te:"10 dB పగలు / 5 dB రాత్రి"},{en:"Noise is exempt from all laws",te:"ధ్వని పై చట్టాలేవీ లేవు"}],a:1,e:{en:"Commercial zone allows 65/55 dB and Industrial zone permits 75/70 dB; Air Act (1987 amendment) also recognizes noise as air pollutant.",te:"వాణిజ్య ప్రాంతాల్లో 65/55 dB, పారిశ్రామిక ప్రాంతాల్లో 75/70 dB పరిమితులు వర్తిస్తాయి."}},
+{q:{en:"What distinguishes 'Banni' (Kutch), 'Bugyals' (Himalaya) & 'Shola' grasslands within India's environmental geography?",te:"భారత పర్యావరణ భూగోళశాస్త్రంలో కచ్ లోని 'బన్నీ', హిమాలయాల్లోని 'బుగ్యాల్స్' & నీలగిరి 'షోలా' గడ్డిభూముల ప్రత్యేకత ఏమిటి?"},o:[{en:"They are industrial concrete parking lots",te:"అవి కాంక్రీట్ పార్కింగ్ స్థలాలు"},{en:"They exist only inside Rajasthan coal pits",te:"బొగ్గు గనుల్లో మాత్రమే ఉంటాయి"},{en:"They are lifeless volcanic craters",te:"నిర్జీవ అగ్నిపర్వత బిలాలు"},{en:"They are biodiverse native Grassland–Meadow ecosystems storing underground root carbon and sustaining pastoralists & endemic fauna",te:"నేలలో కర్బనాన్ని నిల్వ చేస్తూ పశుపోషకులకు, వన్యప్రాణులకు ఆధారమైన స్వదేశీ గడ్డి మైదాన జీవావరణ వ్యవస్థలు"}],a:3,e:{en:"Ecologists caution against planting exotic tree monocultures over natural savannas and alpine meadows simply to count tree cover.",te:"సహజ గడ్డి మైదానాల్లో విదేశీ వృక్షాల తోటలు నాటడం అక్కడి స్థానిక జీవవైవిధ్యాన్ని దెబ్బతీస్తుందని పర్యావరణవేత్తలు హెచ్చరిస్తున్నారు."}},
+{q:{en:"Why was the Environment (Protection) Act, 1986 enacted as an 'Umbrella Legislation' after the 1984 Bhopal Gas Tragedy?",te:"1984 భోపాల్ గ్యాస్ దుర్ఘటన తర్వాత 1986లో 'పర్యావరణ పరిరక్షణ చట్టం (EPA)' ను సమగ్ర 'అంబ్రెల్లా చట్టం'గా ఎందుకు రూపొందించారు?"},o:[{en:"To empower the Centre under Art. 253 to coordinate CPCB/SPCBs, regulate hazardous chemicals, set emission norms & notify rules like EIA & CRZ",te:"అధికరణ 253 కింద కేంద్రానికి విస్తృతాధికారాలిచ్చి విష రసాయనాల నియంత్రణ, CPCB/SPCB సమన్వయం & EIA, CRZ, వ్యర్థ నియమాలను జారీ చేయడానికి"},{en:"To legalize hazardous gas leaks in cities",te:"విష వాయువుల విడుదలను అనుమతించడానికి"},{en:"To dissolve the Supreme Court",te:"సుప్రీంకోర్టును రద్దు చేయడానికి"},{en:"To abolish coastal monitoring",te:"తీర నిఘాను తొలగించడానికి"}],a:0,e:{en:"Prior Water ('74) and Air ('81) Acts acted piecemeal without unified hazardous-substance liability powers.",te:"గతంలో ఉన్న జల, వాయు చట్టాల్లో లేని ప్రమాదకర రసాయనాల నియంత్రణ & ఏకీకృత అధికారాలను EPA 1986 అందించింది."}},
+{q:{en:"What causes 'Biomagnification' in aquatic ecosystems, and what tragic Indian conservation crisis famously proved it?",te:"జల జీవావరణాల్లో 'బయోమాగ్నిఫికేషన్' ఎలా జరుగుతుంది మరియు భారతదేశంలో దానిని నిరూపించిన ప్రసిద్ధ జీవవైవిధ్య సంక్షోభం ఏది?"},o:[{en:"Water evaporation turning salt into pure gold",te:"నీరు ఆవిరై బంగారం కావడం"},{en:"Plant roots absorbing atmospheric oxygen",te:"వేర్లు ఆక్సిజన్ పీల్చడం"},{en:"Non-degradable toxins (DDT, mercury, diclofenac) accumulate in tissues and multiply in concentration at higher trophic levels — causing catastrophic collapse of Indian vultures",te:"విచ్ఛిన్నం కాని విష పదార్థాలు (DDT, పాదరసం, డిక్లోఫెనాక్) ఆహార గొలుసు పై స్థాయికి వెళ్లేకొద్దీ సాంద్రీకృతమై, భారత గద్దల జనాభాను తీవ్రంగా దెబ్బతీశాయి"},{en:"Rainfall cooling river water evenly",te:"వర్షం నదులను చల్లబరచడం"}],a:2,e:{en:"India banned veterinary Diclofenac and established Vulture Breeding Centres (Pinjore) leading to steady population stabilization.",te:"పశువుల డిక్లోఫెనాక్ మందును నిషేధించి, పింజోర్ తదితర కేంద్రాల్లో గద్దల పునరుత్పత్తిని చేపట్టారు."}}
+];
+
+/* ═════════ FLASHCARDS (18) ═════════ */
+const FC=[
+{f:{en:"State India's exact ISFR 2023 Forest, Tree & Total Green Cover percentages.",te:"ISFR 2023 ప్రకారం భారతదేశ అటవీ, వృక్ష & మొత్తం హరిత కవర్ శాతాలు ఎంత?"},b:{en:"Forest Cover = 21.76% (7,15,343 sq km) + Tree Cover = 3.41% (1,12,014 sq km) = Total 25.17% (8,27,357 sq km), a +1,445 sq km increase.",te:"అటవీ కవర్ 21.76% + వృక్ష కవర్ 3.41% = మొత్తం 25.17% (8,27,357 చ.కి.మీ; +1,445 చ.కి.మీ పెరుగుదల)."}},
+{f:{en:"Give India's Ramsar wetland tally, top state & flagship Andhra/NE/Odisha wetlands.",te:"భారతదేశ రామ్‌సర్ చిత్తడి నేలల సంఖ్య, ప్రథమ రాష్ట్రం & ప్రసిద్ధ చిత్తడి నేలలు ఏవి?"},b:{en:"103 Ramsar Sites total (recent additions: Sukhna Wetland Chandigarh & Sauj Jheel UP). Tamil Nadu holds the most sites. Key ones: Kolleru (AP), Chilika (OD), Loktak (MN).",te:"మొత్తం 103 రామ్‌సర్ సైట్లు (తమిళనాడు ప్రథమం). ముఖ్యమైనవి: కొల్లేరు (AP), చిల్కా (ఒడిశా), లోక్‌తక్ (మణిపూర్)."}},
+{f:{en:"Explain Lindeman's 10% Law & why Energy Pyramids never invert while Biomass/Numbers can.",te:"లిండెమాన్ 10% నియమం & శక్తి పిరమిడ్ ఎందుకు తలకిందులు కాదు?"},b:{en:"Only ~10% energy transfers per trophic link (~90% lost as heat) → Energy pyramid ALWAYS upright. Aquatic Biomass inverts (fast phytoplankton); single tree Numbers invert (many insects).",te:"ప్రతి స్థాయికి ~10% శక్తే బదిలీ అవుతుంది కాబట్టి శక్తి పిరమిడ్ ఎప్పుడూ నిలువుగా ఉంటుంది; సముద్ర జీవరాశి & ఒక చెట్టు సంఖ్యా పిరమిడ్లు తలకిందులవుతాయి."}},
+{f:{en:"Distinguish Pioneer, Seral & Climax stages in Ecological Succession (Primary vs Secondary).",te:"జీవావరణ అనుక్రమణలో పయనీర్, సీరల్ & క్లైమాక్స్ దశలు + ప్రాథమిక vs ద్వితీయ తేడా?"},b:{en:"Primary starts on bare rock/sand lacking soil (lichens slow); Secondary rebuilds on disturbed soil (after fire/farm — fast). Progresses Pioneer → Seral stages → stable Climax community.",te:"మట్టి లేని రాళ్లపై మొదలయ్యేది ప్రాథమికం (నెమ్మది); అడవి మంటలు/పొలాల మట్టిపై మొదలయ్యేది ద్వితీయం (వేగవంతం) → క్లైమాక్స్ స్థితి."}},
+{f:{en:"List India's 4 Global Biodiversity Hotspots & name 4 categories of Ecosystem Services.",te:"భారత్ లోని 4 జీవవైవిధ్య హాట్‌స్పాట్లు & 4 రకాల పర్యావరణ సేవలు ఏవి?"},b:{en:"Hotspots: Himalaya, Indo-Burma, Western Ghats–Sri Lanka, Sundaland (Nicobar). MEA Services: 1) Provisioning, 2) Regulating, 3) Supporting, 4) Cultural (Sacred Groves).",te:"హాట్‌స్పాట్లు: హిమాలయ, ఇండో–బర్మా, పశ్చిమ కనుమలు, సుందాలాండ్. సేవలు: ప్రొవిజనింగ్, రెగ్యులేటింగ్, సపోర్టింగ్, కల్చరల్."}},
+{f:{en:"Quote SAC–ISRO Land Degradation Atlas figure, top driver & India's 2030 UNCCD target.",te:"SAC–ISRO అట్లాస్ ప్రకారం భారత భూమి క్షీణత శాతం, ప్రధాన కారణం & 2030 లక్ష్యం?"},b:{en:"29.7% of Total Geographical Area (97.85 million ha) is degraded — led by Water Erosion, vegetation loss & wind erosion. UNCCD pledge: restore 26 million ha by 2030.",te:"29.7% భూమి (97.85M హె.) క్షీణించింది (నీటి కోత ప్రథమం). UNCCD కింద 2030 నాటికి 2.6 కోట్ల హె. పునరుద్ధరణ లక్ష్యం."}},
+{f:{en:"Name India's under-protected Grasslands & both Hot + Cold Desert zones.",te:"భారతదేశపు ప్రధాన గడ్డి మైదానాలు మరియు ఉష్ణ + శీతల ఎడారి ప్రాంతాలు ఏవి?"},b:{en:"Grasslands: Banni (Kutch), Terai (Dudhwa/Kaziranga), Deccan savannas (Bustard), Alpine Bugyals & Nilgiri Shola. Deserts: Thar (Hot) & Ladakh/Spiti (Cold).",te:"గడ్డిభూములు: బన్నీ, తెరాయ్, దక్కన్, బుగ్యాల్స్ & షోలా. ఎడారులు: థార్ (ఉష్ణ) & లడఖ్/స్పితి (శీతల)."}},
+{f:{en:"List ALL 8 NAQI Criteria Pollutants & state NCAP's 2026 target.",te:"NAQI లోని 8 వాయు కాలుష్య కారకాలు & NCAP 2026 లక్ష్యం ఏమిటి?"},b:{en:"PM10, PM2.5, NO2, SO2, CO, O3 (Ozone), NH3 (Ammonia), Pb (Lead) — NOT CO2/CH4! NCAP (Jan 2019) targets up to 40% PM cut by 2026 via PRANA.",te:"PM10, PM2.5, NO2, SO2, CO, O3, NH3, Pb (CO2 ఉండదు!). NCAP 2026 నాటికి 40% PM తగ్గింపు లక్ష్యం."}},
+{f:{en:"Explain Eutrophication, BOD vs COD & India's two classic groundwater geogenic toxins.",te:"యూట్రోఫికేషన్, BOD vs COD మరియు భారత భూగర్భజల విష రసాయనాలు ఏవి?"},b:{en:"Nutrient runoff triggers algal blooms → microbes consume Dissolved Oxygen (spiking BOD; COD ≥ BOD). Arsenic taints Ganga–Brahmaputra alluvium; Fluoride hits Deccan/Rajasthan hard rocks.",te:"ఎరువులతో శైవలాలు పెరిగి ఆక్సిజన్ తగ్గి BOD పెరుగుతుంది. గంగా–బ్రహ్మపుత్ర బెల్ట్‌లో ఆర్సెనిక్, దక్కన్/రాజస్థాన్‌లో ఫ్లోరైడ్ సమస్యలున్నాయి."}},
+{f:{en:"State Noise Pollution Rules (2000) Day/Night limits & Soil/Bioremediation tools.",te:"2000 ధ్వని కాలుష్య నియమాల పగలు/రాత్రి dB పరిమితులు & మట్టి కాలుష్య నివారణ?"},b:{en:"Silence 50/40 dB, Residential 55/45, Commercial 65/55, Industrial 75/70 dB (under EPA 1986). Soil pollution from NPK imbalance/heavy metals cured by Soil Health Cards & phytoremediation.",te:"నిశ్శబ్ద 50/40, నివాస 55/45, వాణిజ్య 65/55, పారిశ్రామిక 75/70 dB. మట్టి కాలుష్యానికి సాయిల్ హెల్త్ కార్డులు & బయోరిమీడియేషన్."}},
+{f:{en:"Summarize India's July 1, 2022 Single-Use Plastic Ban & Marine Pollution controls.",te:"జూలై 1, 2022 సింగిల్-యూజ్ ప్లాస్టిక్ (SUP) నిషేధం & సముద్ర కాలుష్య నియంత్రణ?"},b:{en:"Banned identified low-utility SUPs (cutlery, straws, earbuds, thermocol decor) + >120-micron bag rule + mandatory EPR. Marine control uses MARPOL, CRZ rules & MISHTI coastal stewardship.",te:"స్ట్రాలు, కట్లరీ, థర్మాకోల్ వంటి SUPల నిషేధం + EPR అమలు. సముద్ర రక్షణకు MARPOL & CRZ నియమాలు."}},
+{f:{en:"Recite all 5 'Panchamrit' pledges (2030 NDC + Net Zero 2070).",te:"భారతదేశపు 5 'పంచామృత్' వాతావరణ లక్ష్యాలను (2030 & 2070) చెప్పండి."},b:{en:"By 2030: 1) 500 GW non-fossil power, 2) 50% energy from renewables, 3) Cut 1 billion tonnes CO2, 4) <45% GDP emissions intensity cut; plus 5) Net Zero by 2070!",te:"2030 నాటికి 500 GW శిలాజేతర విద్యుత్, 50% RE, 1 BT తగ్గింపు, <45% కర్బన తీవ్రత తగ్గింపు & 2070 నాటికి నెట్-జీరో!"}},
+{f:{en:"Quote India's Carbon Sink NDC target & explain MISHTI's Blue Carbon role.",te:"భారతదేశపు కార్బన్ సింక్ NDC లక్ష్యం & MISHTI 'బ్లూ కార్బన్' పాత్ర ఏమిటి?"},b:{en:"Create additional carbon sink of 2.5 to 3 billion tonnes CO2-eq by 2030 via forests & trees. MISHTI restores shoreline mangroves (Sundarbans, Coringa, Bhitarkanika) storing dense blue carbon.",te:"2030 నాటికి 2.5–3 బిలియన్ టన్నుల అదనపు కార్బన్ సింక్ నిర్మాణం; తీర మడ అడవులను MISHTI ద్వారా పెంచి బ్లూ కార్బన్ నిల్వ చేస్తారు."}},
+{f:{en:"Contrast Montreal Protocol (1987) vs Kigali Amendment (2016) & 'Good vs Bad Ozone'.",te:"మాంట్రియల్ ('87) vs కిగాలీ ('16) & మంచి vs చెడు ఓజోన్ మధ్య తేడా?"},b:{en:"Stratospheric 'good ozone' (Dobson Units) shields UV rays — protected by Montreal phasing out CFCs/HCFCs. Kigali phases down HFCs (ozone-safe but strong GHGs). Ground-level ozone is toxic smog.",te:"స్ట్రాటోస్పియర్ ఓజోన్ (CFCల నుండి మాంట్రియల్ రక్షణ) UV ను ఆపుతుంది; భూతాప HFCలను కిగాలీ తగ్గిస్తుంది. నేల ఓజోన్ కాలుష్యం."}},
+{f:{en:"List the 4 stages of India's EIA Notification (2006) & Category A vs Category B.",te:"EIA నోటిఫికేషన్ 2006 లోని 4 దశలు & కేటగిరీ-A vs B తేడా ఏమిటి?"},b:{en:"Notified under EPA 1986: 1) Screening, 2) Scoping, 3) Public Consultation, 4) Appraisal. Category A cleared by Central MoEFCC (EAC); Category B by State SEIAA (SEAC).",te:"1) స్క్రీనింగ్, 2) స్కోపింగ్, 3) ప్రజాభిప్రాయ సేకరణ, 4) మదింపు. Cat-A కేంద్రం (EAC), Cat-B రాష్ట్రం (SEIAA)."}},
+{f:{en:"Compare WPA 1972 (2022 Amendment) vs Van Adhiniyam 2023 key changes.",te:"వన్యప్రాణి సవరణ 2022 మరియు వన్ అధినియం 2023 తెచ్చిన కీలక మార్పులు?"},b:{en:"WPA 2022 cut schedules from 6 → 4 aligning with CITES & curbing invasive species. Van Adhiniyam 2023 narrowed forest scope to recorded lands & exempted border linear infra within 100 km.",te:"WPA 2022 షెడ్యూళ్లను 6→4 కు తగ్గించింది; 2023 వన్ అధినియం సరిహద్దు 100 కి.మీ ప్రాజెక్టులకు మినహాయింపునిచ్చింది."}},
+{f:{en:"Name the 7 Acts under NGT 2010 & the TWO major Acts excluded from its jurisdiction!",te:"NGT 2010 పరిధిలోని 7 చట్టాలు మరియు మినహాయించబడిన రెండు ప్రధాన చట్టాలు ఏవి?"},b:{en:"Includes Water '74, Water Cess '77, Air '81, FCA '80, EPA '86, Public Liability '91 & Biodiversity '02 (6-month target). EXCLUDES Wildlife Protection Act 1972 & Forest Rights Act 2006!",te:"7 చట్టాలపై NGT విచారణ జరుపుతుంది — కానీ వన్యప్రాణి చట్టం (1972) & అటవీ హక్కుల చట్టం (2006) NGT పరిధిలోకి రావు!"}},
+{f:{en:"State 3 Unit 24 items tied directly to Andhra Pradesh & Telangana environment.",te:"యూనిట్ 24 లో ఆంధ్రప్రదేశ్ & తెలంగాణలకు ప్రత్యక్షంగా సంబంధించిన 3 పర్యావరణ అంశాలు?"},b:{en:"1) Kolleru Lake (AP Ramsar wetland) & Coringa Mangroves (Godavari delta / MISHTI); 2) Eastern Ghats biodiversity & Papikonda/Nallamala forests; 3) Deccan hard-rock Fluoride mitigation & Krishna-Godavari wetlands.",te:"1) కొల్లేరు రామ్‌సర్ & కోరింగా మడ అడవులు (MISHTI); 2) తూర్పు కనుమలు–నల్లమల అడవులు; 3) దక్కన్ ఫ్లోరైడ్ నియంత్రణ."}}
+];
+
+/* ═════════ MNEMONICS (15) ═════════ */
+const MN=[
+{t:{en:"ISFR 2023 Split",te:"ISFR 2023 అటవీ శాతాలు"},code:"21.76% Forest + 3.41% Tree = 25.17% (+1,445 sq km)",p:{en:"Total 8,27,357 sq km marching toward 33% National Forest Policy goal.",te:"21.76% అటవీ + 3.41% వృక్ష కవర్ = మొత్తం 25.17% (లక్ష్యం 33%)."}},
+{t:{en:"India 103 Ramsar Sites",te:"103 రామ్‌సర్ సైట్లు"},code:"103 Wetlands · TN #1 · Sukhna & Sauj Jheel Latest",p:{en:"Includes Kolleru (AP), Chilika (OD) & floating phumdis at Loktak (MN).",te:"మొత్తం 103 చిత్తడి నేలలు; తమిళనాడు ప్రథమం; కొల్లేరు, చిల్కా, లోక్‌తక్ ప్రసిద్ధి."}},
+{t:{en:"Pyramid Inversion Rule",te:"పిరమిడ్ నియమం"},code:"Energy = ALWAYS Upright (10%) · Ocean Biomass = Inverted",p:{en:"Lindeman 10% Law drops energy 100 → 10 → 1 → 0.1%; phytoplankton mass inverts.",te:"శక్తి పిరమిడ్ ఎప్పుడూ నిలువు; సముద్ర జీవరాశి & మర్రిచెట్టు సంఖ్యా పిరమిడ్లు తలకిందులు."}},
+{t:{en:"4 Biodiversity Hotspots",te:"భారత్ 4 హాట్‌స్పాట్లు"},code:"H–I–W–S = Himalaya · Indo-Burma · W.Ghats · Sundaland",p:{en:"2.4% global land packs 4 hotspots & 4 MEA services (Prov/Reg/Supp/Cult).",te:"హిమాలయ, ఇండో–బర్మా, పశ్చిమ కనుమలు, సుందాలాండ్ (నికోబార్) = HIWS."}},
+{t:{en:"ISRO Degraded Land",te:"ISRO భూక్షీణత అట్లాస్"},code:"29.7% TGA (97.85 M ha) · #1 Water Erosion → 26 M ha LDN",p:{en:"Combines WDC-PMKSY, CAMPA & Aravalli Green Wall to restore 26 M ha by 2030.",te:"29.7% క్షీణత; 2030 నాటికి 2.6 కోట్ల హె. పునరుద్ధరణ లక్ష్యం."}},
+{t:{en:"NAQI 8 Pollutants",te:"NAQI 8 కాలుష్య కారకాలు"},code:"PM10 · PM2.5 · NO2 · SO2 · CO · O3 · NH3 · Pb (NO CO2!)",p:{en:"Paired with NCAP (Jan 2019) targeting up to 40% particulate cut by 2026.",te:"8 కారకాల్లో CO2, CH4 లేవు! NCAP 2026 నాటికి 40% PM తగ్గింపు లక్ష్యం."}},
+{t:{en:"Water Geogenic Twins",te:"భూగర్భ విష రసాయనాలు"},code:"Bengal–Bihar = Arsenic · Deccan–RJ = Fluoride · High BOD",p:{en:"Eutrophication spikes BOD/COD & chokes Dissolved Oxygen for fish.",te:"గంగా మైదానంలో ఆర్సెనిక్, దక్కన్‌లో ఫ్లోరైడ్; యూట్రోఫికేషన్ BOD పెంచుతుంది."}},
+{t:{en:"Noise Limits Ladder",te:"ధ్వని dB నిచ్చెన"},code:"50/40 (Sil) · 55/45 (Res) · 65/55 (Com) · 75/70 (Ind)",p:{en:"Add +5 or +10 dB moving up Silence → Residential → Commercial → Industrial!",te:"నిశ్శబ్ద నుండి పారిశ్రామిక మండలానికి పగలు/రాత్రి dB క్రమంగా పెరుగుతాయి."}},
+{t:{en:"SUP Plastic Rules '22",te:"SUP ప్లాస్టిక్ నిషేధం"},code:"July 1, 2022 SUP Ban · >120 Microns · EPR Producer",p:{en:"Stops microplastics (<5 mm) & coastal marine debris alongside MARPOL.",te:"2022 జూలై 1 నుండి సింగిల్ యూజ్ ప్లాస్టిక్ నిషేధం & తప్పనిసరి EPR."}},
+{t:{en:"Panchamrit 5 Targets",te:"పంచామృత్ 5 లక్ష్యాలు"},code:"500 GW · 50% RE · -1 BT · <45% Int. (2030) + Net-Zero 2070",p:{en:"Plus 2.5–3 BT CO2 additional forest/MISHTI mangrove sink by 2030.",te:"2030 లో 500 GW/50% RE/<45% తీవ్రత/2.5–3 BT సింక్; 2070 లో నెట్-జీరో."}},
+{t:{en:"Ozone Twin Protocols",te:"ఓజోన్ రెండు ఒప్పందాలు"},code:"Montreal ('87) = CFCs/Ozone ↔ Kigali ('16) = HFCs/Warming",p:{en:"Stratospheric ozone measured in Dobson Units; surface ozone is smog.",te:"మాంట్రియల్ (CFC) ఓజోన్ కోసం; కిగాలీ (HFC) భూతాపం తగ్గింపు కోసం."}},
+{t:{en:"EIA 2006 4 Steps",te:"EIA 2006 4 దశలు"},code:"S–S–P–A = Screen · Scope · Public Hearing · Appraise",p:{en:"Category A goes to MoEFCC (EAC); Category B goes to State SEIAA.",te:"స్క్రీన్ → స్కోప్ → ప్రజాభిప్రాయం → మదింపు; Cat-A కేంద్రం, B రాష్ట్రం."}},
+{t:{en:"Laws Chronology Chain",te:"భారత పర్యావరణ చట్టాలు"},code:"WPA '72 → Water '74 → FCA '80 → Air '81 → EPA '86 → NGT '10",p:{en:"Updated by WPA '22 (6→4 Schedules) & Van Adhiniyam '23 (100km border).",te:"1972 వన్యప్రాణి → '74 నీరు → '80 అటవీ → '81 వాయు → '86 EPA → 2010 NGT."}},
+{t:{en:"NGT 2 Major Exclusions",te:"NGT మినహాయింపు జంట"},code:"NGT = 7 Civil Acts (6 mo) · NO WPA '72 & NO FRA '06!",p:{en:"Wildlife Protection Act 1972 & Forest Rights Act 2006 stay outside NGT.",te:"NGT 7 చట్టాలే విచారిస్తుంది — WPA '72 & FRA '06 దీనికి మినహాయింపు!"}},
+{t:{en:"Constitutional Duties",te:"రాజ్యాంగ నిబంధనలు"},code:"Art. 48A (State DPSP) + Art. 51A(g) (Citizen) + Art. 21",p:{en:"42nd Amendment (1976) enshrined state & citizen environmental duty; NGT anchors Art. 21.",te:"42వ సవరణ ('76) ద్వారా 48A, 51A(g) చేరాయి; అధికరణ 21 జీవించే హక్కు స్వచ్ఛ పర్యావరణాన్నిస్తుంది."}}
+];
+
+/* ═════════ STATE ═════════ */
+let lang=store.en("lang",["en","te","both"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=typeof store.get("sound",true)==="boolean"?store.get("sound",true):true;
+let done=new Set(store.arr("done")),marks=new Set(store.arr("marks")),known=new Set(store.arr("known"));
+let best=(()=>{const b=store.get("best",null);return typeof b==="number"&&Number.isFinite(b)&&b>=0&&b<=100?b:null})(),filter="all",term="",mapsPlayed=false,cardsInView=false,chartPlayed=false;
+let curTier="PR";
+
+/* ═════════ RENDER TOPICS ═════════ */
+function card(t){
+ const f=t.f.map(x=>`<li>${bi(x)}</li>`).join("");
+ const tip=t.tip?`<div class="tip"><b>📝 Exam tip · పరీక్ష చిట్కా</b>${bi(t.tip)}</div>`:"";
+ const mn=t.m?`<div class="mn"><b>💡 Shortcut · షార్ట్‌కట్</b><span class="code">${t.m.code}</span> — ${bi(t.m)}</div>`:"";
+ return `<article class="tc rv" id="${t.id}" data-tid="${t.id}" style="--acc:${t.acc}">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div>
+   <div class="tacts"><button class="tstar" data-star="${t.id}" aria-pressed="false" aria-label="Bookmark">★</button><button class="tchk" data-chk="${t.id}" aria-pressed="false" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${f}</ul>${tip}${mn}</article>`;
+}
+function renderTopics(){
+ const g={pillars:[],sector:[],conflicts:[]};
+ TOPICS.forEach(t=>g[t.g].push(card(t)));
+ $("#gridPillars").innerHTML=g.pillars.join("")+`<div class="empty" id="emPillars">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridSector").innerHTML=g.sector.join("")+`<div class="empty" id="emSector">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridConflicts").innerHTML=g.conflicts.join("")+`<div class="empty" id="emConflicts">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $$("[data-star]").forEach(b=>b.addEventListener("click",()=>togMark(b.dataset.star)));
+ $$("[data-chk]").forEach(b=>b.addEventListener("click",()=>togDone(b.dataset.chk)));
+ syncCards();
+}
+function togMark(id){if(marks.has(id)){marks.delete(id);toast("☆ Bookmark removed")}else{marks.add(id);toast("★ Bookmarked · బుక్‌మార్క్ అయింది")}store.set("marks",[...marks]);syncCards();applyFilter();dash();chime()}
+function togDone(id){if(done.has(id)){done.delete(id);toast("○ Marked pending")}else{done.add(id);toast("✓ Revised! · పునశ్చరించారు!")}store.set("done",[...done]);syncCards();applyFilter();dash();chime()}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.dataset.tid;c.classList.toggle("done",done.has(id));c.querySelector(".tstar").setAttribute("aria-pressed",marks.has(id));c.querySelector(".tchk").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let shown=0;
+ $$(".tc").forEach(c=>{
+  const id=c.dataset.tid;let ok=true;
+  if(filter==="marked")ok=marks.has(id);else if(filter==="done")ok=done.has(id);else if(filter==="pending")ok=!done.has(id);
+  if(ok&&term)ok=c.textContent.toLowerCase().includes(term);
+  c.style.display=ok?"":"none";if(ok)shown++;
+ });
+ [["Pillars","#emPillars"],["Sector","#emSector"],["Conflicts","#emConflicts"]].forEach(([g,sel])=>{
+  const grid=$("#grid"+g);if(!grid)return;
+  const vis=[...grid.querySelectorAll(".tc")].some(c=>c.style.display!=="none");
+  const em=$(sel);if(em)em.classList.toggle("show",!vis);
+ });
+ $("#tCount").textContent=shown+" / "+TOPICS.length+" cards shown";
+ const badge=term?shown+" results · ఫలితాలు":"";
+ $("#nMain").textContent=badge;$("#nMob").textContent=badge;
+ $("#sbMain").classList.toggle("has",!!term);$("#sbMob").classList.toggle("has",!!term);
+}
+
+/* ═════════ EXPLORERS, FLOWS & CHARTS ═════════ */
+function renderExplorers(){
+ $("#rRail").innerHTML=R_TABS.map((t,i)=>`<button class="rbtn${i===0?" active":""}" role="tab" aria-selected="${i===0}" data-ti="${i}" style="--rc:var(${t.c})">
+  <span class="ri">${t.ico}</span><b>${t.t.en}</b><span class="te">${t.t.te}</span><small>${t.who.en}</small></button>`).join("");
+ $$("#rRail .rbtn").forEach(b=>b.addEventListener("click",()=>selR(+b.dataset.ti)));selR(0);
+ $("#planFlow").innerHTML=PLAN_FLOW.map((h,i)=>`${i>0?'<span class="farrow" aria-hidden="true">➜</span>':""}
+  <div class="fstep" style="--fc:${h.c}"><b>${bi(h.t)}</b><p>${bi(h.p)}</p><span class="fk">${h.k.en} · ${h.k.te}</span></div>`).join("");
+ $("#propGrid").innerHTML=PROPS.map(t=>`<div class="term" style="--tc:var(${t.c})"><b>${t.w}</b><span class="te">${t.t}</span><p>${bi(t.m)}</p></div>`).join("");
+ $("#ecoTable tbody").innerHTML=ECO_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#polTable tbody").innerHTML=POL_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#lawTable tbody").innerHTML=LAW_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ renderEnvChart();
+}
+function selR(i){
+ const t=R_TABS[i];
+ $$("#rRail .rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+ const el=$("#rDetail");el.style.setProperty("--rc",`var(${t.c})`);
+ el.innerHTML=`<span class="rd-d">${t.ico} ${t.who.en} · ${t.who.te}</span><h3>${bi(t.t)}</h3>
+  <p style="margin-top:10px;font-size:.87rem">${bi(t.claim)}</p>
+  <div class="rd-cols two"><div class="ec"><h4>🌿 Facts &amp; Indicators · వివరాలు</h4><p>${bi(t.ev)}</p></div>
+  <div class="ec"><h4>📌 Conservation Action · చర్యలు</h4><p>${bi(t.prob)}</p></div></div>`;
+ el.style.animation="none";void el.offsetWidth;el.style.animation="";
+}
+function renderEnvChart(){
+ $("#envChart").innerHTML=ENV_CHART.map((d,i)=>{const pct=(d.v/d.max*100),lbl=lang==="te"?d.r.te:d.r.en,inside=pct>=60;return `<div class="cbar" style="--cc:var(${d.col});--cd:${(i*.07).toFixed(2)}s">
+  <div class="cl">${bi(d.n)}</div>
+  <div class="ctrack"><div class="cfill" data-w="${pct.toFixed(1)}" style="width:${chartPlayed?pct.toFixed(1)+"%":"0"}">${inside?`<span>${lbl}</span>`:""}</div>${inside?"":`<span class="crole-out">${lbl}</span>`}</div>
+  <div class="cn">${d.v.toFixed(2)}%</div></div>`}).join("");
+}
+function playCharts(){$$("#envChart .cfill").forEach(f=>{f.style.width=f.dataset.w+"%"})}
+
+/* ═════════ TROPHIC ENERGY PYRAMID INTERACTIVE SVG ═════════ */
+function drawEnvSvg(){
+ const svg=$("#envSvg"),surf=cssv("--surface2"),ink=cssv("--ink"),soft=cssv("--ink-soft");
+ let g=`<rect width="680" height="420" fill="${surf}"/>`;
+ ENV_TIERS.forEach(p=>{
+  const on=p.id===curTier,strokeCol=on?"#ffc44d":ink;
+  const lbl=lang==="te"?p.n.te.split(" (")[0]:p.n.en.split(" (")[0];
+  g+=`<g class="izone" data-tier="${p.id}" tabindex="0" role="button" aria-label="${p.n.en}">
+   <rect x="65" y="${p.y}" width="550" height="${p.h}" rx="7" fill="${p.col}" opacity="${on?1:.84}" stroke="${strokeCol}" stroke-width="${on?3.5:1.2}"/>
+   <text x="84" y="${p.y+p.h/2+4}" font-size="14" font-weight="900" fill="#fff">${p.id}</text>
+   <text x="355" y="${p.y+p.h/2+4}" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">${lbl}</text></g>`;
+ });
+ g+=`<text x="65" y="25" font-size="12" font-weight="900" fill="${ink}">${tbi("ECOLOGICAL TROPHIC & 10% ENERGY FLOW STACK (CLICK)","జీవావరణ ఆహార స్థాయిలు & 10% శక్తి ప్రవాహం (క్లిక్ చేయండి)")}</text>`;
+ g+=`<line x1="65" y1="344" x2="615" y2="344" stroke="${soft}" stroke-width="1.2" stroke-dasharray="4 4"/>`;
+ g+=`<text x="340" y="368" text-anchor="middle" font-size="11.2" font-weight="800" fill="${ink}">${tbi("ISFR '23: 25.17% GREEN COVER · 103 RAMSAR SITES · 4 HOTSPOTS","ISFR '23: 25.17% హరిత కవర్ · 103 రామ్‌సర్ సైట్లు · 4 హాట్‌స్పాట్లు")}</text>`;
+ g+=`<text x="340" y="392" text-anchor="middle" font-size="10.4" font-weight="700" fill="${soft}">${tbi("Energy Pyramid = Always Upright (10%) · Marine Biomass = Inverted · DDT Biomagnification","శక్తి పిరమిడ్ = ఎప్పుడూ నిలువు · సముద్ర జీవరాశి పిరమిడ్ = తలకిందులు")}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>${g}`;
+ svg.querySelectorAll(".izone").forEach(el=>{const go=()=>selTier(el.dataset.tier);el.addEventListener("click",go);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})});
+}
+function selTier(id){
+ const p=ENV_TIERS.find(x=>x.id===id)||ENV_TIERS[0];curTier=p.id;
+ const el=$("#envInfo");el.style.setProperty("--ec",`var(${p.c})`);
+ el.innerHTML=`<span class="ev-tag">${p.tag}</span><h3>${bi(p.n)}</h3><p>${bi(p.d)}</p>
+  <div class="ec" style="margin-top:12px"><h4>🌿 Ecological Rule · ముఖ్యాంశం</h4><p>${bi(p.key)}</p></div>`;
+ drawEnvSvg();
+}
+
+/* ═════════ LIVE ECO-BALANCE, POLLUTION ABATEMENT & NET-ZERO STUDIO ═════════ */
+const S={preset:"panchamrit_ideal",sink:82,poll:80,eia:true,ren:true,grid:true};
+const U_PRESETS={
+ panchamrit_ideal:{sink:82,poll:80,eia:true,ren:true},
+ unchecked_degradation:{sink:24,poll:22,eia:false,ren:false},
+ wetland_bio:{sink:94,poll:64,eia:true,ren:true},
+ clean_air_plastic:{sink:66,poll:92,eia:true,ren:true}
+};
+let cv=null,ctx=null,CW=0,CH=0;
+function resizeCanvas(){
+ if(!cv)return;
+ const r=cv.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,Math.round(r.width));CH=Math.max(200,Math.round(CW*10/16));
+ cv.width=CW*dpr;cv.height=CH*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ drawStudio();
+}
+function computeEnv(){
+ const bio=Math.max(16,Math.min(100,Math.round(S.sink*0.58+(S.eia?20:4)+(S.ren?12:0)+S.poll*0.10)));
+ const clean=Math.max(16,Math.min(100,Math.round(S.poll*0.58+(S.eia?20:4)+(S.ren?12:0)+S.sink*0.10)));
+ const clim=Math.max(14,Math.min(100,Math.round((S.eia?32:6)+(S.ren?36:6)+S.sink*0.18+S.poll*0.14)));
+ const overall=Math.round(bio*0.34+clean*0.33+clim*0.33);
+ let cls="good",verEn="Ecological Equilibrium",verTe="పర్యావరణ సమతుల్యత",noteEn,noteTe;
+ if(!S.eia&&S.poll<45){
+  cls="warn";verEn="Degradation & Smog Crisis";verTe="కాలుష్య & క్షీణత సంక్షోభం";
+  noteEn=`⚠️ <b>Carrying Capacity Breached (${overall}/100):</b> Weak EIA 2006 / NGT checks and high smog/sewage/SUP waste (${S.poll}%) speed up 29.7% land degradation &amp; biodiversity loss!`;
+  noteTe=`⚠️ <b>పర్యావరణ సంక్షోభం (${overall}/100):</b> EIA/NGT పర్యవేక్షణ లేకపోవడం &amp; వాయు–జల కాలుష్యం (${S.poll}%) భూక్షీణతను, జీవవైవిధ్య నష్టాన్ని పెంచుతున్నాయి!`;
+ }else if(!S.ren||S.sink<45){
+  cls="warn";verEn="Carbon Sink & Warming Gap";verTe="కార్బన్ సింక్ లోటు";
+  noteEn=`⚠️ <b>Climate Target Risk (${overall}/100):</b> Meeting Panchamrit 2.5–3 BT CO2 sink &amp; Net-Zero 2070 demands >70% ISFR/MISHTI sinks AND 500 GW/Kigali clean energy!`;
+  noteTe=`⚠️ <b>వాతావరణ లక్ష్య లోటు (${overall}/100):</b> 2030 పంచామృత్ 2.5–3 బి.టన్నుల సింక్ &amp; 2070 నెట్-జీరో కోసం అడవులు, MISHTI &amp; 500 GW శక్తి అత్యవసరం.`;
+ }else if(overall>=70){
+  noteEn=`✅ <b>Sustainable Ecosphere (${overall}/100):</b> ISFR/MISHTI &amp; 103 Ramsar (${S.sink}%) + NCAP/ZLD/SUP (${S.poll}%) + EIA/NGT &amp; Panchamrit keep India on its Net-Zero 2070 path!`;
+  noteTe=`✅ <b>సుస్థిర పర్యావరణ సమతుల్యత (${overall}/100):</b> అడవులు–రామ్‌సర్ (${S.sink}%), NCAP–SUP నియంత్రణ (${S.poll}%), EIA/NGT &amp; పంచామృత్ భారతాన్ని Net-Zero 2070 దిశగా నడుపుతున్నాయి!`;
+ }else{
+  verEn="Transitional Recovery";verTe="పునరుద్ధరణ దశ";
+  noteEn=`ℹ️ <b>Moderate Stability (${overall}/100):</b> Scale green sinks, STPs &amp; NCAP air compliance past 70% to secure fragile ecosystems.`;
+  noteTe=`ℹ️ <b>మధ్యస్థ స్థితి (${overall}/100):</b> వాయు–జల శుద్ధి &amp; కార్బన్ సింక్‌లను 70% పైకి తీసుకెళ్లండి.`;
+ }
+ return{bio,clean,clim,overall,cls,verEn,verTe,noteEn,noteTe};
+}
+function drawStudio(){
+ if(!ctx)return;
+ const m=computeEnv(),sc=CH/500;
+ ctx.fillStyle="#09130c";ctx.fillRect(0,0,CW,CH);
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,255,255,.06)";ctx.lineWidth=1;
+  for(let y=CH*.2;y<CH;y+=CH*.15){ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(CW,y);ctx.stroke()}
+  for(let x=CW*.1;x<CW;x+=CW*.12){ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,CH);ctx.stroke()}
+ }
+ const padX=CW*.10,baseY=CH*.84,maxH=CH*.56,colW=(CW-padX*2)/4;
+ const capY=baseY-maxH*.70;
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,196,77,.65)";ctx.setLineDash([6,5]);ctx.lineWidth=2;
+  ctx.beginPath();ctx.moveTo(padX*.6,capY);ctx.lineTo(CW-padX*.6,capY);ctx.stroke();ctx.setLineDash([]);
+  ctx.fillStyle="rgba(255,196,77,.92)";ctx.font=`800 ${Math.max(10,11*sc)}px Manrope,sans-serif`;ctx.textAlign="right";
+  ctx.fillText(tbi("70% Ecological Carrying-Capacity Target","70% సుస్థిర పర్యావరణ ప్రమాణం"),CW-padX*.65,capY-7);
+ }
+ const bars=[
+  {lbl:tbi("Bio & Carbon Sink","జీవవైవిధ్యం"),v:m.bio,c:m.bio>=65?"#5ee394":"#ffc44d"},
+  {lbl:tbi("Air/Water/SUP","స్వచ్ఛత సూచిక"),v:m.clean,c:"#4be0c8"},
+  {lbl:tbi("EIA & Net-Zero","పాలన & 2070"),v:m.clim,c:"#75aaff"},
+  {lbl:tbi("Eco Equilibrium","సమగ్ర సమతుల్యత"),v:m.overall,c:m.overall>=70?"#5ee394":"#ffc44d"}
+ ];
+ bars.forEach((b,i)=>{
+  const bw=Math.min(92*sc,colW*.58),x=padX+i*colW+(colW-bw)/2,bh=maxH*(b.v/100),y=baseY-bh;
+  const g=ctx.createLinearGradient(0,y,0,baseY);g.addColorStop(0,b.c);g.addColorStop(1,"rgba(9,19,12,.78)");
+  ctx.fillStyle=g;ctx.fillRect(x,y,bw,bh);
+  ctx.strokeStyle=b.c;ctx.lineWidth=2;ctx.strokeRect(x,y,bw,bh);
+  ctx.fillStyle="#fff";ctx.font=`900 ${Math.max(12,15*sc)}px Fraunces,serif`;ctx.textAlign="center";
+  ctx.fillText(b.v+"%",x+bw/2,y-9);
+  ctx.fillStyle="rgba(238,246,240,.92)";ctx.font=`800 ${Math.max(10,12*sc)}px Manrope,'Noto Sans Telugu',sans-serif`;
+  ctx.fillText(b.lbl,x+bw/2,baseY+22*sc);
+ });
+ ctx.fillStyle="rgba(255,255,255,.92)";ctx.font=`900 ${Math.max(12,14*sc)}px Fraunces,sans-serif`;ctx.textAlign="left";
+ ctx.fillText(tbi("ENVIRONMENTAL LAB · ISFR, NCAP, EIA 2006 & PANCHAMRIT 2070","పర్యావరణ ల్యాబ్ · అడవులు, కాలుష్య నియంత్రణ, EIA & నెట్-జీరో"),CW*.04,CH*.10);
+ ctx.fillStyle="rgba(94,227,148,.95)";ctx.font=`800 ${Math.max(10,12*sc)}px Manrope,sans-serif`;
+ ctx.fillText(tbi(`Sinks/Wetlands: ${S.sink}% | NCAP/ETP/SUP: ${S.poll}% | EIA/NGT: ${S.eia?"ON":"OFF"} | 500GW/Kigali: ${S.ren?"ON":"OFF"}`,`సింక్: ${S.sink}% | కాలుష్య కట్టడి: ${S.poll}% | EIA/NGT: ${S.eia?"ON":"OFF"} | 500GW/కిగాలీ: ${S.ren?"ON":"OFF"}`),CW*.04,CH*.18);
+}
+function updateStudioUI(){
+ const m=computeEnv();
+ $("#vSink").textContent=S.sink+"%";$("#vPoll").textContent=S.poll+"%";
+ $("#roBio").textContent=m.bio+"%";
+ $("#roClean").textContent=m.clean+"%";
+ $("#roClim").textContent=m.clim+"/100";
+ $("#roVerdict").textContent=tbi(m.verEn,m.verTe);
+ const note=$("#studioNote");note.className="verdict "+m.cls;note.innerHTML=lang==="te"?m.noteTe:m.noteEn;
+ $("#studioLegend").innerHTML=`<span class="lg">🟩 Bio/Sinks ${m.bio}%</span><span class="lg">🟦 Air/Water/SUP ${m.clean}%</span><span class="lg">📘 EIA/2070 ${m.clim}/100</span><span class="lg">🌿 Eco-Health ${m.overall}/100</span>`;
+}
+function studioSync(){$("#uPreset").value=S.preset;$("#uSink").value=S.sink;$("#uPoll").value=S.poll;$("#tgEia").setAttribute("aria-pressed",S.eia);$("#tgRen").setAttribute("aria-pressed",S.ren);$("#tgGrid").setAttribute("aria-pressed",S.grid);updateStudioUI();drawStudio()}
+function initStudio(){cv=$("#envCanvas");ctx=cv.getContext("2d");resizeCanvas();window.addEventListener("resize",resizeCanvas);studioSync()}
+
+/* ═════════ MIND MAPS ═════════ */
+const MAPS={
+master:{center:{en:"ECOLOGY & BIOMES",te:"జీవావరణం & జీవవైవిధ్యం"},sub:"ISFR 25.17% · 103 Ramsar · 10% Law · 4 Hotspots",c1:"--olive",c2:"--teal",nodes:[
+ {t:{en:"Scope & Functions",te:"నిర్మాణం & జల/భూ వ్యవస్థలు"},s:{en:"Abiotic + Biotic · Nutrient Cycles",te:"ఏకదిశా శక్తి vs పోషక చక్రం"},tgt:"t1",c:"--c-1"},
+ {t:{en:"Forests & Grasslands",te:"అడవులు (25.17%) & గడ్డిభూములు"},s:{en:"ISFR 2023 · Banni · Terai · Bugyals",te:"21.76% అటవీ + 3.41% వృక్ష కవర్"},tgt:"t2",c:"--c-2"},
+ {t:{en:"Deserts & Mountains",te:"ఎడారులు & పర్వత శ్రేణులు"},s:{en:"Thar + Ladakh · Altitudinal Belts",te:"ఉష్ణ–శీతల ఎడారులు & జల గోపురాలు"},tgt:"t3",c:"--c-4"},
+ {t:{en:"Coastal & 103 Wetlands",te:"తీర, మడ & 103 రామ్‌సర్"},s:{en:"MISHTI Mangroves · Reefs · TN #1",te:"సుందర్‌బన్స్, కోరింగా, కొల్లేరు"},tgt:"t4",c:"--c-3"},
+ {t:{en:"Trophic Energy Stack",te:"10% శక్తి పిరమిడ్ నమూనా"},s:{en:"Click 4 Ecological Trophic Tiers",te:"క్లిక్ చేసి పిరమిడ్ స్థాయిలు చూడండి"},tgt:"envSvg",c:"--c-8"},
+ {t:{en:"Webs, Pyramids & Seres",te:"ఆహార వలయం & అనుక్రమణ"},s:{en:"10% Law · Pioneer → Climax",te:"విలోమ సముద్ర పిరమిడ్ & బయోమాగ్నిఫికేషన్"},tgt:"t5",c:"--c-5"},
+ {t:{en:"Hotspots & Sacred Groves",te:"4 హాట్‌స్పాట్లు & సేవలు"},s:{en:"HIWS · Provisioning to Cultural",te:"కావు, దేవరాయ్ & ఓరాన్ తోపులు"},tgt:"t6",c:"--c-7"},
+ {t:{en:"6 Ecosystems Matrix",te:"6 జీవావరణ వ్యవస్థల పట్టిక"},s:{en:"Biomes, Species & Threats Table",te:"భారత జీవావరణ సమగ్ర పట్టిక"},tgt:"ecoTable",c:"--c-6"}]},
+south:{center:{en:"POLLUTION & LAWS",te:"కాలుష్యం, వాతావరణం & చట్టాలు"},sub:"29.7% Degraded · NAQI 8 · 2070 · EIA '06 · NGT",c1:"--brick",c2:"--indigo",nodes:[
+ {t:{en:"Degradation & Desertification",te:"భూమి క్షీణత (29.7% ISRO)"},s:{en:"97.85 M ha · Water Erosion #1 · 26M LDN",te:"CAMPA, గ్రీన్ ఇండియా & UNCCD"},tgt:"t7",c:"--c-5"},
+ {t:{en:"Air Pollution & NCAP",te:"వాయు కాలుష్యం (NCAP / NAQI)"},s:{en:"8 Pollutants (NO CO2) · 40% Cut '26",te:"BS-VI, PRANA & పంట వ్యర్థాలు"},tgt:"t8",c:"--c-6"},
+ {t:{en:"Water, Arsenic & BOD",te:"జల కాలుష్యం & యూట్రోఫికేషన్"},s:{en:"Arsenic/Fluoride · Namami Gange",te:"BOD పెరుగుదల & పారిశ్రామిక ZLD"},tgt:"t9",c:"--c-3"},
+ {t:{en:"Soil, Noise, Marine & SUP",te:"మృత్తిక, ధ్వని, సముద్ర & SUP"},s:{en:"dB Rules '00 · July '22 SUP Ban · EPR",te:"మైక్రోప్లాస్టిక్స్ & MARPOL"},tgt:"polTable",c:"--c-7"},
+ {t:{en:"Climate & Panchamrit '70",te:"వాతావరణ మార్పు & నెట్-జీరో"},s:{en:"500 GW · 50% RE · <45% Int. · 2070",te:"మిథేన్, CO2 & బ్లాక్ కార్బన్"},tgt:"t12",c:"--c-4"},
+ {t:{en:"Carbon Sink & Kigali Ozone",te:"కార్బన్ సింక్ & కిగాలీ ఓజోన్"},s:{en:"2.5–3 BT Sink · MISHTI · Montreal/Kigali",te:"CFC vs HFC తగ్గింపు ఒప్పందాలు"},tgt:"t13",c:"--c-2"},
+ {t:{en:"EIA 2006 & Conservation",te:"EIA 2006 & సుస్థిర సంరక్షణ"},s:{en:"Screen/Scope/Public Hearing/Appraise",te:"Cat-A vs B & కాలుష్యకారుడు చెల్లించు"},tgt:"t15",c:"--c-1"},
+ {t:{en:"Indian Environmental Laws",te:"భారత పర్యావరణ చట్టాలు"},s:{en:"EPA '86 · WPA '22 · Van '23 · NGT '10",te:"చట్టాలు & NGT మినహాయింపుల పట్టిక"},tgt:"lawTable",c:"--c-8"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=386,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=206,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10.2" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="11" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="14" font-weight="700" fill="#ffe6c4">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="11" font-weight="700" fill="#ffe6c4">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="142" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--olive)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("south");if(mapsPlayed)playLinks();
+ drawEnvSvg();selTier(curTier);renderEnvChart();if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.15});
+ co.observe($("#envChart"));
+ const ids=["maps","pillars","sector","conflicts","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"unit24-ecosystems-biomes":"unit24-pollution-climate-laws")+".svg")));
+ // studio controls
+ $("#uPreset").addEventListener("change",e=>{S.preset=e.target.value;const pr=U_PRESETS[S.preset];S.sink=pr.sink;S.poll=pr.poll;S.eia=pr.eia;S.ren=pr.ren;studioSync()});
+ $("#uSink").addEventListener("input",e=>{S.sink=+e.target.value;studioSync()});
+ $("#uPoll").addEventListener("input",e=>{S.poll=+e.target.value;studioSync()});
+ $("#tgEia").addEventListener("click",()=>{S.eia=!S.eia;studioSync()});
+ $("#tgRen").addEventListener("click",()=>{S.ren=!S.ren;studioSync()});
+ $("#tgGrid").addEventListener("click",()=>{S.grid=!S.grid;studioSync()});
+ $("#btnIdeal").addEventListener("click",()=>{S.preset="panchamrit_ideal";S.sink=86;S.poll=86;S.eia=true;S.ren=true;studioSync();toast("🌿 Sustainable Equilibrium Active!")});
+ $("#btnDeg").addEventListener("click",()=>{S.preset="unchecked_degradation";S.sink=24;S.poll=22;S.eia=false;S.ren=false;studioSync();toast("⚠️ Ecological Carrying-Capacity Alert!")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`india-environment-${S.preset}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>

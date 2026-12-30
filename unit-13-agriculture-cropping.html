@@ -1,0 +1,1506 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Kṛṣi &amp; Dhānya — Unit 13: Agriculture &amp; Cropping Patterns | భారతదేశ వ్యవసాయం</title>
+<meta name="description" content="Bilingual English-Telugu study atlas for Indian Geography Unit 13: Farming Types, Shifting Cultivation, Dryland Farming, Kharif-Rabi-Zaid Seasons, 357.7 MMT Foodgrains, Cash/Oilseed/Plantation Crops, Horticulture & Spices, Cropping Intensity, 15 Agro-Climatic & 20 Agro-Ecological Regions, Rainbow Revolutions, MSP (22+FRP), e-NAM, Landholdings (~1.08 ha), PMFBY, PM-KISAN & Natural Farming.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — Crop emerald, Harvest amber, Soil rust, Monsoon cobalt, Spice ochre, Berry violet ═════════ */
+:root{
+  --bg:#f5f6f1; --bg2:#e5e8dc; --surface:#fdfdf9; --surface2:#ecf0e4; --overlay:rgba(253,253,249,.93);
+  --ink:#1a201d; --ink-soft:#4b5550; --ink-faint:#76827c; --line:rgba(26,32,29,.15);
+  --gold:#c47a12; --cobalt:#1a528a; --emerald:#1a6b43; --rust:#9e4422; --slate:#46574f; --violet:#5f3a7a;
+  --success:#1a6b43; --warn:#c47a12; --danger:#9e4422; --info:#1a528a;
+  --c-1:#1a6b43; --c-2:#c47a12; --c-3:#1a528a; --c-4:#9e4422;
+  --c-5:#5f3a7a; --c-6:#46574f; --c-7:#805824; --c-8:#146b73;
+  --shadow:0 10px 28px rgba(26,32,29,.11); --shadow-lg:0 26px 62px rgba(26,32,29,.18);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#0f261b 0%,#1a6b43 32%,#146b73 56%,#c47a12 82%,#9e4422 100%);
+  --grad-fire:linear-gradient(120deg,#1a6b43,#c47a12);
+  --grad-cool:linear-gradient(120deg,#1a528a,#146b73);
+  --grad-dawn:linear-gradient(120deg,#c47a12,#9e4422 58%,#5f3a7a);
+  --grain:.05;
+}
+[data-theme="night"]{
+  --bg:#0c110f; --bg2:#060907; --surface:#141b17; --surface2:#0f1512; --overlay:rgba(20,27,23,.94);
+  --ink:#eef3f0; --ink-soft:#b4c1ba; --ink-faint:#76827c; --line:rgba(238,243,240,.16);
+  --gold:#ffc44d; --cobalt:#6aaef9; --emerald:#56d690; --rust:#ff8266; --slate:#9db5aa; --violet:#cc98ec;
+  --success:#56d690; --warn:#ffc44d; --danger:#ff8266; --info:#6aaef9;
+  --c-1:#56d690; --c-2:#ffc44d; --c-3:#6aaef9; --c-4:#ff8266;
+  --c-5:#cc98ec; --c-6:#9db5aa; --c-7:#d9aa73; --c-8:#4ed8d2;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#07160f 0%,#114a2e 32%,#0d4a50 56%,#7b4d09 82%,#622813 100%);
+  --grain:.08;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--emerald)}
+a{color:var(--emerald)}
+::selection{background:var(--gold);color:#1a201d}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--emerald),var(--gold),var(--cobalt));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--emerald) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.26;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--emerald),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--gold),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--cobalt),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--rust),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--emerald),var(--gold),var(--cobalt),var(--rust),var(--violet));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-fire)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--emerald);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--emerald);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-fire);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--emerald);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-cool);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--emerald);background:color-mix(in srgb,var(--emerald) 12%,transparent);border:1px solid color-mix(in srgb,var(--emerald) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--emerald),var(--gold) 38%,var(--cobalt) 70%,var(--rust));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--emerald);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--emerald) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--cobalt) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--emerald);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--emerald) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--gold) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--emerald);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--gold);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--cobalt);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--rust);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-fire)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.cool i{background:var(--grad-cool)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--emerald);color:var(--emerald)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--gold);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-fire))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--gold),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-fire));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--gold);color:var(--gold)}
+.tstar[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"🌾";position:absolute;left:0;top:8px;font-size:.64rem}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--gold) 15%,transparent);border:1px dashed color-mix(in srgb,var(--gold) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--emerald)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--emerald);color:var(--ink)}
+.chip.active{background:var(--grad-fire);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--emerald));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--emerald));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.rd-cols.two{grid-template-columns:1fr 1fr}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--gold);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--emerald));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--emerald));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (EVERGREEN FARMING, SOIL HEALTH & CROP RESILIENCE CANVAS) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--emerald);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--emerald),var(--gold),var(--rust));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--emerald);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--emerald)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.01rem;line-height:1.25;color:var(--emerald)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0e1b15;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.verdict.warn{border-left-color:var(--danger)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:192px 1fr 78px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.88rem;color:var(--cc);text-align:right}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--emerald),var(--gold),var(--cobalt));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--emerald);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--gold)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--emerald),var(--gold),var(--cobalt));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-fire)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--emerald)}
+.fcd.cur{background:var(--emerald);color:#fff;border-color:var(--emerald)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-fire);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--gold) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--gold) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--emerald);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-fire);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--emerald)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:112px 1fr 68px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Krsi and Dhanya — home">
+      <span class="bmark">🌾</span>
+      <span><b>Kṛṣi &amp; Dhānya</b><small>Unit 13 · Indian Agriculture</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#pillars" data-spy="pillars">Seasons &amp; Major Crops</a>
+      <a href="#sector" data-spy="sector">Plantations, ACZ &amp; Revs</a>
+      <a href="#conflicts" data-spy="conflicts">MSP, Land &amp; Natural</a>
+      <a href="#studio" data-spy="studio">Farm Studio</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain">
+        <span class="si">🔍</span>
+        <input id="sMain" type="search" placeholder="Search 16 cards…" aria-label="Search topics">
+        <button class="sc" id="cMain" aria-label="Clear search">✕</button>
+        <span class="scount" id="nMain"></span>
+      </div>
+      <div class="lseg" role="group" aria-label="Language">
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false" class="te-font">తె</button>
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-pressed="true" aria-label="Mute or unmute chime" title="Sound on/off">🔔</button>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle day / night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+<div class="srow" id="sRow">
+  <div class="sbox" id="sbMob">
+    <span class="si">🔍</span>
+    <input id="sMob" type="search" placeholder="Search 16 cards…" aria-label="Search topics">
+    <button class="sc" id="cMob" aria-label="Clear search">✕</button>
+    <span class="scount" id="nMob"></span>
+  </div>
+</div>
+<div class="mpanel" id="mPanel">
+  <nav aria-label="Mobile">
+    <a href="#maps">🧠 Mind Maps · మైండ్ మ్యాప్‌లు</a>
+    <a href="#pillars">🌾 Farming Types, Seasons, Food &amp; Cash Crops · పంటలు</a>
+    <a href="#sector">☕ Plantations, Spices, 15 ACZ &amp; Revolutions · తోటపంటలు &amp; విప్లవాలు</a>
+    <a href="#conflicts">🏛️ Landholdings, MSP, e-NAM, PMFBY &amp; Natural Farming · విధానాలు</a>
+    <a href="#studio">⚙️ Live Evergreen Farming &amp; Crop Resilience Studio · ప్రయోగశాల</a>
+    <a href="#practice">📝 Quiz · క్విజ్</a>
+    <a href="#cards">🃏 Flashcards · ఫ్లాష్‌కార్డ్‌లు</a>
+    <a href="#revision">⚡ Revision · పునశ్చరణ</a>
+  </nav>
+</div>
+
+<main id="top">
+<!-- ═════════ HERO ═════════ -->
+<div class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 3 · Economic Geography · Unit 13 · Agriculture</span>
+        <h1 class="rv" style="--d:.08s"><span class="gr">Agriculture</span> &amp; Cropping Patterns</h1>
+        <div class="tl te rv" style="--d:.14s">యూనిట్ 13: భారతదేశ వ్యవసాయం, పంటల కాలావధులు, హరిత విప్లవాలు &amp; పథకాలు</div>
+        <p class="lede rv" style="--d:.2s">
+          <span class="en">Complete mastery of all 36 syllabus topics: Farming typologies (Shifting/Dryland/Plantation/Mixed), Kharif–Rabi–Zaid seasons, 357.73 MMT record foodgrains, Cash/Oilseed/Plantation &amp; Spice geographies, Cropping Intensity (~145–150%), 15 Agro-Climatic Zones vs 20 AERs, Rainbow Revolutions, Mechanisation, e-NAM, 22 MSP + FRP, Landholdings (~1.08 ha), PMFBY, PM-KISAN &amp; Natural Farming (NMNF).</span>
+          <span class="te">మొత్తం 36 సిలబస్ అంశాలు: వ్యవసాయ రకాలు (పోడు/మెట్ట/తోటలు), ఖరీఫ్–రబీ–జైద్ పంటలు, 357.73 MMT ఆహార ధాన్యాలు, వాణిజ్య–నూనెగింజ–సుగంధ పంటలు, పంటల తీవ్రత, 15 వ్యవసాయ–వాతావరణ మండలాలు, హరిత–శ్వేత–నీల విప్లవాలు, MSP, e-NAM, భూకమతాలు, PMFBY, PM-KISAN &amp; సహజ వ్యవసాయం.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">⚙️ Open Farm Studio <span class="te">వ్యవసాయ ప్రయోగశాల</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>357.7 MMT</b>2024–25 Foodgrains</span>
+          <span class="chip-s"><b>~145–150%</b>Crop Intensity</span>
+          <span class="chip-s"><b>~1.08 ha</b>86% Small/Marginal</span>
+          <span class="chip-s"><b>15 ACZ / 20</b>Agro Regions</span>
+          <span class="chip-s"><b>22 + FRP</b>CACP Price Shield</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Indian Agriculture system linking Kharif, Rabi, Zaid, Plantation/Horticulture and Evergreen/NMNF around 357.7 MMT Food Security">
+            <text x="150" y="22" text-anchor="middle" font-size="11" font-weight="900" fill="var(--emerald)" letter-spacing="1.1">CROPPING NEXUS · పంటల వలయం</text>
+            <circle cx="150" cy="152" r="95" fill="none" stroke="var(--emerald)" stroke-width="2" stroke-dasharray="5 4"/>
+            <circle cx="150" cy="60" r="25" fill="#1a6b43"/><text x="150" y="59" text-anchor="middle" font-size="8.5" font-weight="900" fill="#fff">KHARIF</text><text x="150" y="70" text-anchor="middle" font-size="7" fill="#ffe6c4">Jun–Oct Rain</text>
+            <circle cx="240" cy="122" r="25" fill="#c47a12"/><text x="240" y="121" text-anchor="middle" font-size="8.5" font-weight="900" fill="#fff">RABI</text><text x="240" y="132" text-anchor="middle" font-size="7" fill="#ffe6c4">Oct–Mar Wheat</text>
+            <circle cx="206" cy="226" r="25" fill="#1a528a"/><text x="206" y="225" text-anchor="middle" font-size="8.5" font-weight="900" fill="#fff">ZAID</text><text x="206" y="236" text-anchor="middle" font-size="7" fill="#ffe6c4">Mar–Jun Melon</text>
+            <circle cx="94" cy="226" r="25" fill="#9e4422"/><text x="94" y="225" text-anchor="middle" font-size="7.4" font-weight="900" fill="#fff">CASH / OIL</text><text x="94" y="236" text-anchor="middle" font-size="6.8" fill="#ffe6c4">Cotton · Cane</text>
+            <circle cx="60" cy="122" r="25" fill="#5f3a7a"/><text x="60" y="121" text-anchor="middle" font-size="7" font-weight="900" fill="#fff">PLANT / HORT</text><text x="60" y="132" text-anchor="middle" font-size="6.8" fill="#ffe6c4">Tea · Spices</text>
+            <circle cx="150" cy="152" r="35" fill="#146b73" stroke="#fff" stroke-width="2"/>
+            <text x="150" y="149" text-anchor="middle" font-size="8.8" font-weight="900" fill="#fff">EVERGREEN</text>
+            <text x="150" y="162" text-anchor="middle" font-size="7.4" font-weight="700" fill="#ffe6c4">357.7 MMT</text>
+            <text x="150" y="286" text-anchor="middle" font-size="8.4" font-weight="800" fill="var(--ink-soft)">NFSA SECURITY + FARMER PROSPERITY</text>
+          </svg>
+        </div>
+        <span class="ftag f1">UP #1 Rice · Wheat · Cane</span>
+        <span class="ftag f2">Shree Anna Millets (RJ)</span>
+        <span class="ftag f3">15 Agro-Climatic Zones</span>
+        <span class="ftag f4">PMFBY 2% / 1.5% / 5%</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a6b43"/><stop offset="1" stop-color="#c47a12"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 16</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--violet),var(--cobalt))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Farming Typologies (Shifting/Dryland/Mixed), Kharif–Rabi–Zaid Calendar, Foodgrains (357.7 MMT), Cash &amp; Oilseed Crops, Plantation &amp; Horticulture, Cropping Intensity &amp; Disparities. Right: 15 ACZ / 20 AER, Rainbow Revolutions, Landholdings (~1.08 ha), MSP (22+FRP), e-NAM &amp; Storage, PMFBY/KCC, Natural Farming &amp; Food Security.</span>
+      <span class="te">ఎడమ: వ్యవసాయ రకాలు, ఖరీఫ్–రబీ–జైద్ కాలాలు, ఆహార–వాణిజ్య–నూనె పంటలు, తోటపంటలు, సుగంధ ద్రవ్యాలు &amp; పంటల తీవ్రత. కుడి: 15 వ్యవసాయ మండలాలు, హరిత విప్లవాలు, భూకమతాలు, MSP, e-NAM, PMFBY &amp; సహజ వ్యవసాయం.</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Farming Types, Seasons &amp; Crops <span class="te">రకాలు, కాలాలు &amp; ప్రధాన పంటలు</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Indian farming types, seasons and crop distribution mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Zones, Revolutions &amp; Agri Policy <span class="te">మండలాలు, విప్లవాలు &amp; విధానాలు</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Agro-climatic zones, revolutions, MSP and sustainable farming mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → explorer / topic · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ SEASONS, TYPOLOGIES, CROPS & PRODUCER SHARES ═════════ -->
+<section id="pillars">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--emerald);background:color-mix(in srgb,var(--emerald) 12%,transparent);border-color:color-mix(in srgb,var(--emerald) 34%,transparent)">Topics 1–13 &amp; 17–20 · కాలావధులు &amp; ప్రధాన పంటలు</span>
+      <h2>Cropping Seasons, Farming Systems, Food–Cash–Oilseed Crops &amp; Crop Dominance <span class="te">పంట కాలావధులు, వ్యవసాయ పద్ధతులు &amp; పంటల అగ్రస్థాన రాష్ట్రాలు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any tier on India's Agricultural Seasons diagram to compare Kharif, Rabi, Zaid and Perennial/Plantation crop calendars and rainfall drivers.</span>
+      <span class="te">ఖరీఫ్, రబీ, జైద్ &amp; తోటపంటల కాలావధులపై క్లిక్ చేసి విత్తన–కోత నెలలు &amp; పంట ఉదాహరణలు చూడండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="cropSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive agricultural seasons diagram: Kharif, Rabi, Zaid, Perennial"></svg></div>
+      <div class="expinfo rv" id="cropInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">📊 Flagship Crop Concentration &amp; Structural Benchmarks (MoA / Economic Survey) <span class="te">భారత పంటల ఏకాగ్రత &amp; భూకమత సూచికలు</span></h2></div>
+    <div class="chart rv" id="cropChart"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 16 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridPillars"></div>
+  </div>
+</section>
+
+<!-- ═════════ PLANTATIONS, HORTICULTURE, 15 AGRO-ZONES & REVOLUTIONS ═════════ -->
+<section id="sector">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent);border-color:color-mix(in srgb,var(--gold) 40%,transparent)">Topics 14–16 &amp; 21–27 · తోటపంటలు, మండలాలు &amp; విప్లవాలు</span>
+      <h2>Plantation Crops, Horticulture, 15 Agro-Climatic Zones &amp; Rainbow Revolutions <span class="te">తోటపంటలు, ఉద్యానవనం, 15 వ్యవసాయ మండలాలు &amp; విప్లవాలు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="rRail" role="tablist" aria-label="7 Indian agrarian themes"></div>
+    <div class="rdetail rv" id="rDetail" style="--d:.06s"></div>
+
+    <div class="tgrid" id="gridSector" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🌈 Indian Agricultural Revolutions &amp; Shifting Cultivation Glossary <span class="te">వ్యవసాయ విప్లవాలు &amp; పోడు సాగు పేర్లు</span></h2></div>
+    <div class="tw rv"><table id="revTable"><thead><tr><th>Revolution / System · విప్లవం</th><th>Focus Crop / Sector · రంగం</th><th>Architect / Institution · ఆద్యుడు</th><th>Outcome &amp; Exam Distinction · ముఖ్యాంశం</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ LANDHOLDINGS, MSP, CREDIT, INSURANCE & NATURAL FARMING ═════════ -->
+<section id="conflicts">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--cobalt);background:color-mix(in srgb,var(--cobalt) 12%,transparent);border-color:color-mix(in srgb,var(--cobalt) 34%,transparent)">Topics 28–36 · మార్కెటింగ్, MSP, భూకమతాలు &amp; సహజ సాగు</span>
+      <h2>Land Reforms, MSP, e-NAM, Credit, PMFBY, Organic–Natural &amp; Resilient Farming <span class="te">భూ సంస్కరణలు, MSP, e-NAM, PMFBY &amp; సుస్థిర వ్యవసాయం</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="shead rv" style="margin-bottom:12px"><h2 style="font-size:1.26rem">🔄 Flowchart: Farm-to-Fork Security, Resilience &amp; Income Support Cycle <span class="te">రైతు భద్రత &amp; ఆహార భద్రతా చక్రం</span></h2></div>
+    <div class="flow rv" id="planFlow"></div>
+
+    <div class="tgrid" id="gridConflicts" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🧭 Crucial Agri Distinctions &amp; Definitions <span class="te">పరీక్షా కీలక వ్యత్యాసాలు</span></h2></div>
+    <div class="termgrid rv" id="propGrid"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🏆 State Leaders (2024–25) &amp; Flagship Farmer Support Policies <span class="te">అగ్ర రాష్ట్రాలు &amp; ప్రభుత్వ రైతు పథకాలు</span></h2></div>
+    <div class="tw rv"><table id="stateCropTable"><thead><tr><th>Crop / Group · పంట</th><th>#1 Top State · ప్రథమ రాష్ట్రం</th><th>Runner-Up States · ద్వితీయ రాష్ట్రాలు</th><th>Agro-Ecological Belt · ప్రాంతం</th></tr></thead><tbody></tbody></table></div>
+    <div class="tw rv" style="margin-top:18px"><table id="policyTable"><thead><tr><th>Scheme / Institution · పథకం</th><th>Launched / Body · సంస్థ</th><th>Key Rule / Mandate · నిబంధన</th><th>Exam Key · పరీక్ష కీ</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ LIVE EVERGREEN FARMING, SOIL HEALTH & CROP RESILIENCE STUDIO ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Interactive Lab · ప్రత్యక్ష ప్రయోగశాల</span>
+      <h2>⚙️ Live Evergreen Farming, Crop Diversification &amp; Farm Income Studio <span class="te">సతతహరిత వ్యవసాయం, పంట వైవిధ్యం &amp; రైతు ఆదాయ ప్రయోగశాల</span></h2>
+      <p><span class="en">Adjust <b>Chemical &amp; Water Intensity</b> and <b>Crop Diversification &amp; Soil Organic Health</b>—or toggle <b>DSR + Drip Irrigation</b> and <b>PMFBY + e-NAM Market Shield</b>—to test Foodgrain Output, Soil–Water Sustainability &amp; Farmer Resilience!</span>
+      <span class="te"><b>రసాయన–నీటి ఒత్తిడి</b>, <b>పంట వైవిధ్యం &amp; నేల ఆరోగ్యం</b> మార్చి ఆహార దిగుబడి, భూగర్భజల భద్రత &amp; రైతు ఆదాయ స్థిరత్వాన్ని పరీక్షించండి!</span></p>
+    </div>
+    <div class="lab">
+      <div class="lab-ctrl rv">
+        <h3>Agronomy controls · నియంత్రణలు</h3>
+        <p><span class="en">Compare intensive monoculture vs Evergreen systems</span><span class="te">ఏకపంట విధానం vs సతతహరిత సాగు చూడండి</span></p>
+        <div class="ctrl"><label for="aPreset">Indian Farming Model · సాగు నమూనా</label>
+          <select id="aPreset">
+            <option value="evergreen_smart">Evergreen Integrated Model (DSR + Pulses + FPO)</option>
+            <option value="punjab_mono">Green-Rev Rice–Wheat Monoculture (Aquifer Stress)</option>
+            <option value="natural_div">NMNF Natural Farming + Shree Anna Millets</option>
+            <option value="dryland_risk">Rainfed Uninsured Dryland (Drought Shock)</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="aInt">Water &amp; Chemical Intensity <span class="val" id="vInt">45% (Bal)</span></label><input type="range" id="aInt" min="20" max="95" step="5" value="45"></div>
+        <div class="ctrl"><label for="aDiv">Crop Diversification &amp; Soil OM <span class="val" id="vDiv">70% (High)</span></label><input type="range" id="aDiv" min="15" max="90" step="5" value="70"></div>
+        <div class="toggles">
+          <button class="tg" id="tgDsr" aria-pressed="true">Direct Seeded Rice (DSR) + Drip Irrigation <span class="sw"></span></button>
+          <button class="tg" id="tgMkt" aria-pressed="true">PMFBY Insurance + e-NAM + FPO Access <span class="sw"></span></button>
+          <button class="tg" id="tgGrid" aria-pressed="true">Show Evergreen Benchmark (70%+) <span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b1" id="btnEver">🌿 Evergreen Optimal</button>
+          <button class="btn b2" id="btnMono">⚠️ Aquifer Trap</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+      <div class="lab-view rv" style="--d:.08s">
+        <div class="readouts">
+          <div class="ro"><b id="roYield">90/100 Yield</b><span>Nutrition &amp; Output · దిగుబడి</span></div>
+          <div class="ro"><b id="roSoil">Healthy Soil/GW</b><span>Aquifer &amp; Humus · నేల/నీరు</span></div>
+          <div class="ro"><b id="roRisk">Shielded</b><span>Price &amp; Weather Risk · భద్రత</span></div>
+          <div class="ro"><b id="roVerdict">Evergreen Ready</b><span>System Grade · స్థితి</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="agriCanvas" aria-label="Interactive Indian agriculture crop diversification, groundwater balance and farmer resilience simulator" role="img"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,transparent);border-color:color-mix(in srgb,var(--danger) 34%,transparent)">Self Test · స్వీయ పరీక్ష</span>
+      <h2>Unit 13 Practice Quiz <span class="te">యూనిట్ 13 అభ్యాస క్విజ్</span></h2>
+      <p><span class="en">18 competitive-exam MCQs spanning Kharif–Rabi–Zaid seasons, 357.73 MMT Foodgrains &amp; State Leaders (2024–25), Shifting Cultivation names, Cropping Intensity, Coffee/Rubber/Tea/Coconut/Arecanut, 15 ACZ vs 20 AER, Rainbow Revolutions, Marginal/Small Landholdings, 22 MSP + FRP, PMFBY premiums, e-NAM, Natural Farming (NMNF) &amp; PM-KISAN.</span>
+      <span class="te">పంట కాలావధులు, 357.73 MMT ఆహార ధాన్యాలు, పోడు పేర్లు, పంటల తీవ్రత, తోటపంటలు, 15 మండలాలు, విప్లవాలు, భూకమతాలు, MSP/FRP, PMFBY, e-NAM &amp; సహజ సాగుపై 18 ప్రశ్నలు.</span></p>
+    </div>
+    <div class="qshell">
+      <div class="qmain rv">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts">
+            <button class="btn b1" id="qNext" style="display:none">Next → <span class="te">తదుపరి</span></button>
+            <button class="btn b3" id="qRestart">↺ Restart</button>
+          </div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT">Quiz complete!</h3><div class="te" id="qrTt">క్విజ్ పూర్తయింది!</div>
+          <div class="qrbar"><i id="qrBar"></i></div><p id="qrS" style="font-weight:800"></p>
+          <div class="qrev" id="qrRev"></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">↺ Retry</button><button class="btn b2" id="qShuf">🔀 Shuffle &amp; Retry</button></div>
+        </div>
+      </div>
+      <div class="qside rv" style="--d:.1s">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18 correct</small></div>
+        <div class="qinfo">🏅 Best on this device: <b id="qBest">—</b><br><span class="te">ఈ పరికరంలో ఉత్తమ స్కోరు</span></div>
+        <div class="qinfo">💡 <span class="en">Loop: answer → read explanation → mark card ✓ above → re-attempt. Target 16+/18.</span><span class="te">చక్రం: జవాబు → వివరణ → కార్డ్ ✓ → మళ్లీ ప్రయత్నం. లక్ష్యం 16+/18.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--gold);background:color-mix(in srgb,var(--gold) 15%,transparent);border-color:color-mix(in srgb,var(--gold) 42%,transparent)">Active Recall · చురుకైన జ్ఞాపకం</span>
+      <h2>Flashcard Deck <span class="te">ఫ్లాష్‌కార్డ్ డెక్</span></h2>
+      <p><span class="en">Click to flip. Mark what you know; shuffle to break order-memory. Keyboard: <kbd>←</kbd> <kbd>→</kbd> <kbd>Space</kbd>.</span>
+      <span class="te">తిప్పడానికి క్లిక్ చేయండి. తెలిసినవి గుర్తించండి; క్రమ-జ్ఞాపకం పోగొట్టేందుకు షఫుల్. కీబోర్డ్: <kbd>←</kbd> <kbd>→</kbd> <kbd>Space</kbd>.</span></p>
+    </div>
+    <div class="fcshell">
+      <div class="rv">
+        <div class="fcstage">
+          <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click to flip">
+            <div class="fcf fcfront"><span class="fcknown">✓ KNOWN</span><div class="fcl">Question · ప్రశ్న</div><div class="fct" id="fcF"></div></div>
+            <div class="fcf fcback"><div class="fcl">Answer · జవాబు</div><div class="fct" id="fcB"></div></div>
+          </div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">🔄 Flip</button>
+          <button class="btn b3" id="fcNext">Next →</button><button class="btn b2" id="fcKnow">✓ I know this</button>
+          <button class="btn b3" id="fcShuf">🔀 Shuffle</button><span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <div class="fcside rv" style="--d:.1s">
+        <h3>Deck map · డెక్ పటం</h3><div class="fcdots" id="fcDots"></div>
+        <p class="fchint"><span class="en">Green = known. Click a number to jump. Known cards persist on this device.</span><span class="te">ఆకుపచ్చ = తెలిసినవి. సంఖ్య నొక్కి వెళ్లండి. తెలిసిన కార్డ్‌లు ఈ పరికరంలో నిలుస్తాయి.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv"><span class="kick">Final Sweep · తుది పునశ్చరణ</span>
+      <h2>Master Revision &amp; Mnemonic Bank <span class="te">మాస్టర్ పునశ్చరణ &amp; మెమొరిక్ బ్యాంక్</span></h2></div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Topic · అంశం</th><th>One-line exam key · ఒక్క ముక్క పరీక్ష కీ</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv">
+      <h3>🎯 5-Step Exam Loop · 5-దశల పరీక్షా చక్రం</h3>
+      <ol>
+        <li><span class="en"><b>Seasons, Systems &amp; Rankings (3 min):</b> Kharif (Jun–Oct), Rabi (Oct–Mar), Zaid (Mar–Jun); Record 357.73 MMT foodgrains; UP #1 Total/Rice/Wheat/Sugarcane, MP #1 Pulses, RJ #1 Millets/Mustard, MH #1 Cotton/Soybean, GJ #1 Groundnut, WB #1 Jute.</span><span class="te"><b>కాలాలు &amp; అగ్ర రాష్ట్రాలు (3 నిమి.):</b> ఖరీఫ్–రబీ–జైద్; 357.73 MMT; UP (ధాన్యం/వరి/గోధుమ/చెరకు), MP (పప్పులు), RJ (చిరుధాన్యాలు/ఆవాలు).</span></li>
+        <li><span class="en"><b>Plantations, Spices &amp; Cropping Math (3 min):</b> Assam Tea, Karnataka Coffee (~70%) &amp; Arecanut, Kerala Rubber (~75%+) &amp; Coconut area (TN #1 Prod); Intensity = GCA÷NSA×100 (~145–150%); Shifting names (*Jhum*, *Podu*, *Bewar*, *Kumari*).</span><span class="te"><b>తోటపంటలు &amp; సూత్రం (3 నిమి.):</b> అస్సాం టీ, కర్ణాటక కాఫీ/వక్క, కేరళ రబ్బరు, TN కొబ్బరి ఉత్పత్తి; పంటల తీవ్రత = GCA÷NSA×100.</span></li>
+        <li><span class="en"><b>Zones &amp; Rainbow Revolutions (3 min):</b> 15 Agro-Climatic Zones (Planning Comm.) vs 20 Agro-Ecological Regions (NBSS&amp;LUP); Green/Evergreen (Swaminathan), White (Kurien), Blue (Hiralal), Yellow (Pitroda Oilseeds).</span><span class="te"><b>మండలాలు &amp; విప్లవాలు (3 నిమి.):</b> 15 ACZ vs 20 AER; హరిత/సతతహరిత, శ్వేత, నీల &amp; పసుపు విప్లవాలు.</span></li>
+        <li><span class="en"><b>Policy, MSP, Credit &amp; Natural Farming (3 min):</b> Avg Farm ~1.08 ha (&gt;85% Marginal+Small); CACP 22 MSP + Sugarcane FRP; PMFBY 2%/1.5%/5%; PM-KISAN ₹6,000; e-NAM; Sikkim 100% Organic + NMNF Natural Farming + NICRA/DSR.</span><span class="te"><b>విధానాలు &amp; సహజ సాగు (3 నిమి.):</b> ~1.08 ha భూకమతం; 22 MSP + FRP; PMFBY (2/1.5/5%); e-NAM, సిక్కిం ఆర్గానిక్ &amp; NMNF.</span></li>
+        <li><span class="en"><b>Test &amp; Seal (10 min):</b> score 16+/18 on quiz, flip all 18 flashcards, mark cards ✓, print for revision.</span><span class="te"><b>పరీక్ష &amp; ముద్ర (10 నిమి.):</b> క్విజ్‌లో 16+/18, 18 కార్డ్‌లు తిప్పండి, కార్డ్‌లు ✓, ప్రింట్.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><div class="fbrand">Kṛṣi &amp; Dhānya · కృషి &amp; ధాన్యం</div>
+      <p><span class="en">Bilingual exam atlas · Indian Geography · Unit 13: Agriculture &amp; Cropping Patterns · Compiled from MoA&amp;FW, Economic Survey 2024–25, ICAR/NBSS&amp;LUP &amp; CACP open sources.</span>
+      <span class="te">ద్విభాషా పరీక్షా అట్లాస్ · భారత భూగోళశాస్త్రం · యూనిట్ 13: వ్యవసాయం · MoA&amp;FW, ICAR &amp; CACP సంకలనం.</span></p></div>
+    <p>🌾 357.7 MMT Foodgrains · 15 ACZ / 20 AER · 22 MSP + FRP · ~1.08 ha Holding · NMNF</p>
+  </div>
+</footer>
+
+<button class="fab" id="fab" aria-label="Back to top">↑</button>
+<div class="twrap" id="toasts" aria-live="polite"></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k,f){try{const v=localStorage.getItem("geo13_"+k);return v==null?f:JSON.parse(v)}catch(e){return f}},set(k,v){try{localStorage.setItem("geo13_"+k,JSON.stringify(v))}catch(e){}},
+ arr(k){const v=this.get(k,[]);return Array.isArray(v)?v.filter(x=>typeof x==="string"||typeof x==="number"):[]},
+ en(k,opts,f){const v=this.get(k,f);return opts.includes(v)?v:f}};
+const bi=x=>{if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`};
+const tbi=(en,te)=>lang==="en"?en:(lang==="te"?te:`${en} · ${te}`);
+function toast(m){const t=document.createElement("div");t.className="toast";t.textContent=m;$("#toasts").appendChild(t);setTimeout(()=>{t.classList.add("out");setTimeout(()=>t.remove(),320)},2500)}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function dlSvg(el,name){const c=el.cloneNode(true);c.setAttribute("xmlns","http://www.w3.org/2000/svg");
+ const b=new Blob([new XMLSerializer().serializeToString(c)],{type:"image/svg+xml"});const u=URL.createObjectURL(b),a=document.createElement("a");
+ a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);toast("⬇ SVG exported · ఎగుమతి అయింది")}
+
+/* ═════════ 16 COMPREHENSIVE CARDS COVERING ALL 36 UNIT 13 TOPICS ═════════ */
+const TOPICS=[
+{id:"t1",n:1,g:"pillars",acc:"linear-gradient(120deg,var(--emerald),var(--gold))",t:{en:"1. Role & Classification of Farming Systems in India",te:"1. భారత వ్యవసాయ ప్రాముఖ్యత & వ్యవసాయ రకాలు"},f:[
+ {en:"<b>Economic Backbone:</b> Employs ~45%+ of India's workforce and contributes ~18% of GVA, underpinning rural demand &amp; agro-industries.",te:"<b>ఆర్థిక ఆధారం:</b> ~45%+ శ్రామిక శక్తికి ఉపాధినిస్తూ ~18% GVA అందిస్తుంది."},
+ {en:"<b>Core Typologies:</b> (1) <b>Intensive Subsistence</b> (tiny holdings, high labour, Indo-Gangetic rice/wheat); (2) <b>Extensive Commercial</b> (large mechanized tracts — less common in India); (3) <b>Plantation</b> (estate monoculture: tea, coffee, rubber); (4) <b>Mixed Farming</b> (crops + dairy livestock on same farm).",te:"<b>రకాలు:</b> జీవనాధార సాగు, వాణిజ్య సాగు, తోటపంటలు (టీ/కాఫీ/రబ్బరు) &amp; మిశ్రమ వ్యవసాయం (పంటలు + పశుపోషణ)."}],
+ m:{code:"Mixed = Crop+Livestock · Multiple = >1 Crop/yr",en:"Never confuse Mixed Farming (crop+dairy) with Mixed Cropping (2+ crops sown together)",te:"మిశ్రమ వ్యవసాయం (పంటలు+పశువులు) vs మిశ్రమ పంటలు (ఒకే పొలంలో 2 పంటలు)"}},
+
+{id:"t2",n:2,g:"pillars",acc:"linear-gradient(120deg,var(--rust),var(--emerald))",t:{en:"2. Shifting Cultivation, Dryland & Irrigated Agriculture",te:"2. పోడు (షిఫ్టింగ్), మెట్ట & నీటిపారుదల వ్యవసాయం"},f:[
+ {en:"<b>Shifting (Slash-and-Burn):</b> Known locally as <b>Jhum</b> (NE India), <b>Podu / Penda</b> (Andhra Pradesh/Odisha), <b>Bewar / Dahiya</b> (MP), <b>Kumari</b> (Western Ghats), <b>Waltre</b> (SE RJ) &amp; <b>Kuruwa</b> (Jharkhand).",te:"<b>పోడు పేర్లు:</b> ఈశాన్యంలో <b>ఝూమ్</b>, AP/ఒడిశాలో <b>పోడు</b>, MPలో బేవర్, పశ్చిమ కనుమలలో కుమారి, జార్ఖండ్‌లో కురువా."},
+ {en:"<b>Dryland vs Irrigated:</b> <b>Rainfed / Dryland (~50%+ Net Sown Area)</b> produces ~40% foodgrains &amp; bulk millets/pulses/cotton (<b>CRIDA</b> Hyderabad leads research). <b>Irrigated (~55% Gross Cropped Area)</b> uses wells/tubewells (~62%+) &amp; canals.",te:"<b>మెట్ట vs నీటిపారుదల:</b> ~50%+ వర్షాధార మెట్ట భూమి చిరుధాన్యాలు–పప్పులను ఇస్తుంది (CRIDA హైదరాబాద్); ~55% సాగు నీటిపారుదల కింద ఉంది."}],
+ tip:{en:"Exam match favorite: Jhum (NE), Podu (AP/OD), Kumari (Western Ghats), Bewar (MP), Khil (Himalayan belt)!",te:"ఝూమ్ (NE), పోడు (AP/OD), కుమారి (పశ్చిమ కనుమలు), బేవర్ (MP) ఎప్పుడూ పరీక్షలో అడుగుతారు!"}},
+
+{id:"t3",n:3,g:"pillars",acc:"linear-gradient(120deg,var(--cobalt),var(--emerald))",t:{en:"3. Three Cropping Seasons — Kharif, Rabi & Zaid",te:"3. మూడు పంట కాలావధులు: ఖరీఫ్, రబీ & జైద్"},f:[
+ {en:"<b>Kharif (Jun–Oct, SW Monsoon):</b> Sown with onset of June rains, harvested Sept–Oct. Water/heat-loving: <b>Rice, Maize, Jowar, Bajra, Tur (Arhar), Cotton, Jute, Groundnut, Soybean</b>.",te:"<b>ఖరీఫ్ (జూన్–అక్టోబర్):</b> నైరుతి రుతుపవన పంటలు — వరి, మొక్కజొన్న, జొన్న, సజ్జ, కందులు, పత్తి, జనపనార, వేరుశనగ, సోయాబీన్."},
+ {en:"<b>Rabi (Oct–Mar, Winter) &amp; Zaid (Mar–Jun):</b> Rabi thrives on residual moisture + <b>Western Disturbances</b>: <b>Wheat, Barley, Gram (Chana), Mustard, Peas</b>. Zaid fills hot dry summer gap: <b>Watermelon, Muskmelon, Cucumber, Fodder</b>.",te:"<b>రబీ (అక్టోబర్–మార్చి) &amp; జైద్ (వేసవి):</b> రబీ పంటలు — గోధుమ, బార్లీ, శనగలు, ఆవాలు. జైద్ పంటలు — పుచ్చకాయ, కర్బూజా, దోస."}],
+ m:{code:"Aus–Aman–Boro = WB 3 Rice Crops!",en:"West Bengal & Odisha river deltas harvest 3 paddy crops annually via irrigation & monsoon",te:"పశ్చిమ బెంగాల్‌లో 'ఆస్, అమన్, బోరో' అని ఏడాదికి 3 వరి పంటలు పండిస్తారు"}},
+
+{id:"t4",n:4,g:"pillars",acc:"linear-gradient(120deg,var(--gold),var(--emerald))",t:{en:"4. Major Food Crops — Rice, Wheat, Millets & Pulses (357.7 MMT)",te:"4. ప్రధాన ఆహార పంటలు: వరి, గోధుమ, చిరుధాన్యాలు & పప్పులు"},f:[
+ {en:"<b>Record 357.73 MMT Foodgrains (2024–25):</b> Top states: <b>Uttar Pradesh (#1 overall ~17.9%)</b>, MP (~13%) &amp; Punjab (~9.2%). <b>Rice:</b> UP, Telangana, WB (high heat/water &gt;100 cm). <b>Wheat:</b> UP (#1), MP, Punjab (50–75 cm cool winter).",te:"<b>357.73 MMT రికార్డు (2024–25):</b> మొత్తం ఆహార ధాన్యాలు, వరి &amp; గోధుమలో <b>ఉత్తరప్రదేశ్ (#1)</b> అగ్రగామి; తెలంగాణ &amp; WB వరిలో ప్రముఖం."},
+ {en:"<b>Millets (Shree Anna) &amp; Pulses:</b> <b>Rajasthan (#1 Millets)</b> leads Bajra/Jowar ahead of Karnataka (Ragi #1). <b>Madhya Pradesh (#1 Pulses)</b>, Maharashtra &amp; Rajasthan supply nitrogen-fixing protein crops (Gram, Tur, Moong, Urad).",te:"<b>శ్రీ అన్న &amp; పప్పులు:</b> చిరుధాన్యాలలో <b>రాజస్థాన్ (#1)</b>, రాగులలో కర్ణాటక; పప్పుధాన్యాలలో <b>మధ్యప్రదేశ్ (#1)</b> &amp; మహారాష్ట్ర."}],
+ tip:{en:"India is the world's largest producer, consumer & importer of Pulses, and 2nd largest in Rice & Wheat!",te:"భారత్ పప్పుధాన్యాల ఉత్పత్తి & వినియోగంలో ప్రపంచ #1; వరి & గోధుమలలో #2!"}},
+
+{id:"t5",n:5,g:"pillars",acc:"linear-gradient(120deg,var(--rust),var(--gold))",t:{en:"5. Cash Crops & Oilseeds — Cotton, Cane, Jute, Oil & Tobacco",te:"5. వాణిజ్య పంటలు & నూనెగింజలు"},f:[
+ {en:"<b>Cash Fibres &amp; Sugar:</b> <b>Cotton</b> (black regur soil, 210 frost-free days — <b>Maharashtra #1</b> &amp; Gujarat); <b>Sugarcane</b> (<b>UP #1</b> &amp; MH high-sucrose); <b>Jute</b> ('Golden Fibre' Ganga–Brahmaputra delta — <b>West Bengal #1</b>); <b>Tobacco</b> (AP Rajahmundry CTRI &amp; Gujarat).",te:"<b>వాణిజ్య పంటలు:</b> పత్తి — మహారాష్ట్ర/గుజరాత్; చెరకు — UP (#1); జనపనార — పశ్చిమ బెంగాల్ (#1); పొగాకు — AP &amp; గుజరాత్."},
+ {en:"<b>Oilseeds Trio:</b> <b>Groundnut</b> led by <b>Gujarat (#1)</b> &amp; Rajasthan; <b>Soybean</b> led by <b>Maharashtra (#1)</b> &amp; Madhya Pradesh; <b>Rapeseed–Mustard</b> (Rabi) dominated by <b>Rajasthan (#1)</b> &amp; UP.",te:"<b>నూనెగింజలు:</b> వేరుశనగ = గుజరాత్ (#1); సోయాబీన్ = మహారాష్ట్ర/MP; ఆవాలు = రాజస్థాన్ (#1)."}],
+ m:{code:"RJ = Mustard+Millets · GJ = Groundnut · WB = Jute",en:"MH #1 Cotton & Soybean; UP #1 Foodgrains, Wheat, Rice & Sugarcane (2024–25)",te:"UP (#1 చెరకు/ధాన్యాలు), MH (#1 పత్తి/సోయా), WB (#1 జనపనార), RJ (#1 ఆవాలు)"}},
+
+{id:"t6",n:6,g:"pillars",acc:"linear-gradient(120deg,var(--cobalt),var(--violet))",t:{en:"6. Cropping Intensity, Rotation & Yield Disparities",te:"6. పంటల తీవ్రత, పంట మార్పిడి & ప్రాంతీయ అసమానతలు"},f:[
+ {en:"<b>Cropping Intensity (~145–150%+):</b> Formula = <b>(Gross Cropped Area ÷ Net Sown Area) × 100</b>. Exceeds 180–190% in irrigated Punjab/Haryana/WB, stays near 110–120% in rainfed Rajasthan/Deccan plateaus.",te:"<b>పంటల తీవ్రత:</b> (మొత్తం సాగు ÷ నికర సాగు) × 100 = <b>~145–150%</b>. పంజాబ్–హర్యానాలో 185%+ కాగా, మెట్ట ప్రాంతాల్లో 115% ఉంది."},
+ {en:"<b>Crop Rotation &amp; Yield Gap:</b> Rotating cereal with leguminous pulses/mustard restores soil nitrogen &amp; breaks pest cycles. Eastern Gangetic &amp; rainfed yields still lag NW Green Revolution tracts by 30–40%.",te:"<b>పంట మార్పిడి:</b> వరి/గోధుమ తర్వాత పప్పుధాన్యాలు వేయడం వల్ల నేలలో నత్రజని స్థిరీకరణ జరిగి తెగుళ్లు తగ్గుతాయి."}],
+ tip:{en:"Multiple Cropping = 2+ sequential crops on the same field in a year; Intercropping = 2+ crops in distinct rows simultaneously.",te:"బహుళ పంటలు = ఒకే ఏడాది వరుస పంటలు; అంతర పంటలు = ఒకేసారి వరుసలలో 2 పంటలు."}},
+
+{id:"t7",n:7,g:"sector",acc:"linear-gradient(120deg,var(--emerald),var(--c-8))",t:{en:"7. Plantation Crops — Tea, Coffee, Rubber, Coconut, Arecanut",te:"7. తోటపంటలు: టీ, కాఫీ, రబ్బరు, కొబ్బరి & వక్క"},f:[
+ {en:"<b>Beverage Giants:</b> <b>Tea</b> (well-drained acidic hill slopes, 150–300 cm — <b>Assam #1 ~50%</b>, WB Darjeeling/Dooars, Nilgiris TN). <b>Coffee</b> (shade-grown Arabica &amp; Robusta — <b>Karnataka #1 ~70%</b> Bababudan/Kodagu, Kerala, TN).",te:"<b>టీ &amp; కాఫీ:</b> టీలో <b>అస్సాం (#1 ~50%)</b> &amp; డార్జిలింగ్; కాఫీలో <b>కర్ణాటక (#1 ~70%)</b> కూర్గ్–బాబాబుడాన్ కొండలు ప్రసిద్ధి."},
+ {en:"<b>Rubber, Coconut &amp; Arecanut:</b> <b>Natural Rubber</b> (hot humid equatorial &gt;200 cm — <b>Kerala #1</b> + Tripura); <b>Coconut</b> (<b>Tamil Nadu #1 production</b>, Kerala #1 area); <b>Arecanut</b> (<b>Karnataka #1</b> Shimoga–Uttara Kannada).",te:"<b>రబ్బరు, కొబ్బరి &amp; వక్క:</b> రబ్బరు = కేరళ (#1); కొబ్బరి ఉత్పత్తి = తమిళనాడు (#1); వక్క = కర్ణాటక (#1)."}],
+ m:{code:"Assam Tea · KA Coffee/Areca · KL Rubber · TN Coconut",en:"Coffee arrived in India via 17th-century Bababudan Hills (Chikmagalur, Karnataka)",te:"టీ=అస్సాం · కాఫీ/వక్క=కర్ణాటక · రబ్బరు=కేరళ · కొబ్బరి ఉత్పత్తి=తమిళనాడు"}},
+
+{id:"t8",n:8,g:"sector",acc:"linear-gradient(120deg,var(--gold),var(--rust))",t:{en:"8. Horticulture, Floriculture, Spices & Medicinal Plants",te:"8. ఉద్యానవన, పూల, సుగంధ ద్రవ్యాలు & ఔషధ మొక్కలు"},f:[
+ {en:"<b>Golden Revolution &amp; Horticulture (&gt;355 MMT):</b> Total fruit–vegetable–flower output exceeds foodgrain tonnage! Top states: <b>Uttar Pradesh</b> (vegetables), <b>Maharashtra/AP</b> (fruits — Ratnagiri mango, Nashik grapes, AP mango/banana), Tamil Nadu/KA floriculture.",te:"<b>స్వర్ణ విప్లవం (&gt;355 MMT):</b> పండ్లు–కూరగాయల ఉత్పత్తి ఆహార ధాన్యాలను మించింది; UP, మహారాష్ట్ర &amp; AP అగ్రస్థానంలో ఉన్నాయి."},
+ {en:"<b>Spices ('Spice Bowl') &amp; Saffron:</b> <b>MP &amp; Rajasthan</b> lead total volume (coriander, cumin, garlic); <b>Andhra Pradesh</b> leads Dry Chillies (Guntur) &amp; Turmeric; <b>Kerala</b> leads Black Pepper &amp; Cardamom; J&amp;K Karewas produce GI <b>Saffron</b>.",te:"<b>సుగంధ ద్రవ్యాలు:</b> MP/RJ (ధనియాలు, జీలకర్ర), AP (గుంటూరు మిర్చి, పసుపు), కేరళ (మిరియాలు, యాలకులు), కాశ్మీర్ కరేవాలు (కుంకుమపువ్వు)."}],
+ tip:{en:"MIDH (Mission for Integrated Development of Horticulture) + NHB promote protected polyhouse floriculture & cold chains.",te:"MIDH పథకం ఉద్యానవన, పూల సాగు & కోల్డ్ చైన్ మౌలిక వసతులను ప్రోత్సహిస్తుంది."}},
+
+{id:"t9",n:9,g:"sector",acc:"linear-gradient(120deg,var(--cobalt),var(--c-8))",t:{en:"9. 15 Agro-Climatic Zones (ACZ) vs 20 Agro-Ecological Regions (AER)",te:"9. 15 వ్యవసాయ–వాతావరణ మండలాలు vs 20 వ్యవసాయ–పర్యావరణ ప్రాంతాలు"},f:[
+ {en:"<b>15 Agro-Climatic Zones (Planning Commission, 1989):</b> Divided by physiography, climate, soils &amp; water for crop planning — e.g., Zone 6 <b>Trans-Gangetic Plains</b> (Punjab/Haryana Green-Rev belt), Zone 11–12 East/West Coasts, Zone 14 Western Dry (Thar), Zone 15 Islands.",te:"<b>15 మండలాలు (ప్లానింగ్ కమిషన్):</b> ట్రాన్స్-గంగా (పంజాబ్–హర్యానా), తూర్పు/పశ్చిమ తీరాలు, పశ్చిమ శుష్క ప్రాంతం (థార్) &amp; ద్వీపాలు."},
+ {en:"<b>20 Agro-Ecological Regions (ICAR NBSS&amp;LUP, Nagpur):</b> Finer scientific mapping layering <b>Length of Growing Period (LGP)</b>, soil taxonomy &amp; bio-climate (subdivided further into 60 sub-regions).",te:"<b>20 వ్యవసాయ–పర్యావరణ ప్రాంతాలు (NBSS&amp;LUP):</b> పంట పెరుగుదల కాలం (LGP), నేలల వర్గీకరణ &amp; వాతావరణ ఆధారంగా 20 ప్రాంతాలు (60 ఉప ప్రాంతాలు)."}],
+ m:{code:"15 ACZ (Planning Comm.) · 20 AER (NBSS&LUP)",en:"ICAR-NBSS&LUP is headquartered in Nagpur; Zone 6 Trans-Gangetic = highest intensity",te:"15 ACZ = ప్లానింగ్ కమిషన్ · 20 AER = NBSS&LUP నాగ్‌పూర్"}},
+
+{id:"t10",n:10,g:"sector",acc:"linear-gradient(120deg,var(--emerald),var(--slate))",t:{en:"10. Green Revolution & Swaminathan's Evergreen Revolution",te:"10. హరిత విప్లవం & సతతహరిత విప్లవం"},f:[
+ {en:"<b>Green Revolution (Late 1960s):</b> <b>Norman Borlaug</b> (global) &amp; <b>Dr. M.S. Swaminathan</b> (India) paired dwarf <b>HYV Wheat/Rice seeds</b> (Kalyan Sona, IR-8), assured canal/tubewell irrigation &amp; NPK fertilizers across Punjab–Haryana–West UP — turning famine-risk India food-self-sufficient.",te:"<b>హరిత విప్లవం (1960లు):</b> డా. ఎం.ఎస్. స్వామినాథన్ &amp; బోర్లాగ్ ఆధ్వర్యంలో HYV గోధుమ/వరి, నీటిపారుదల &amp; ఎరువులతో ఆహార స్వావలంబన సాధ్యమైంది."},
+ {en:"<b>Evergreen Revolution:</b> Coined by Swaminathan to fix Green-Rev flaws (groundwater crash, soil salinity, biodiversity loss) — targeting <b>'productivity in perpetuity without ecological or social harm'</b>.",te:"<b>సతతహరిత విప్లవం:</b> పర్యావరణానికి, భూగర్భజలాలకు నష్టం కలగకుండా నిరంతర ఉత్పాదకత సాధించడమే సతతహరిత విప్లవ లక్ష్యం."}],
+ tip:{en:"BGREI (Bringing Green Revolution to Eastern India) spreads sustainable water-rich paddy/wheat gains to Bihar, Odisha, WB & Assam.",te:"BGREI పథకం తూర్పు భారతంలోని జలసమృద్ధి రాష్ట్రాలకు హరిత విప్లవ ప్రయోజనాలను విస్తరిస్తుంది."}},
+
+{id:"t11",n:11,g:"sector",acc:"linear-gradient(120deg,var(--c-8),var(--gold))",t:{en:"11. Rainbow Revolutions — White, Blue, Yellow & Allied",te:"11. శ్వేత, నీల, పసుపు & అనుబంధ విప్లవాలు"},f:[
+ {en:"<b>White &amp; Blue:</b> <b>White Revolution / Operation Flood (1970, Dr. Verghese Kurien, NDDB Anand)</b> made India <b>#1 in Milk</b>. <b>Blue Revolution (Dr. Hiralal Chaudhuri &amp; Arun Krishnan)</b> + <b>PMMSY</b> boosted aquaculture &amp; marine fisheries (#2 global).",te:"<b>శ్వేత &amp; నీల విప్లవం:</b> వర్గీస్ కురియన్ (ఆనంద్ డెయిరీ) భారత్‌ను పాలలో #1 చేశారు; హీరాలాల్ చౌదరి నీల విప్లవంతో మత్స్య సంపద పెరిగింది."},
+ {en:"<b>Yellow &amp; Colour Spectrum:</b> <b>Yellow</b> = Oilseeds (Sam Pitroda TMO); <b>Golden</b> = Horticulture/Honey; <b>Silver</b> = Eggs; <b>Pink</b> = Onion/Prawns; <b>Grey</b> = Fertilizers; <b>Round</b> = Potato.",te:"<b>ఇతర విప్లవాలు:</b> పసుపు (నూనెగింజలు — సామ్ పిట్రోడా), స్వర్ణ (పండ్లు/తేనె), రజత (గుడ్లు), గులాబీ (ఉల్లి/రొయ్యలు), రౌండ్ (బంగాళాదుంప)."}],
+ m:{code:"Kurien White · Pitroda Yellow · Chaudhuri Blue",en:"Together with Green & Golden, these form India's Rainbow Revolution",te:"శ్వేత = పాలు · పసుపు = నూనెగింజలు · నీల = చేపలు"}},
+
+{id:"t12",n:12,g:"sector",acc:"linear-gradient(120deg,var(--cobalt),var(--rust))",t:{en:"12. Agricultural Mechanisation & Soil/Drone Tech",te:"12. వ్యవసాయ యాంత్రీకరణ & కిసాన్ డ్రోన్ సాంకేతికత"},f:[
+ {en:"<b>Mechanisation (~45–47% India Level):</b> Tractors &amp; threshers dominate Punjab/Haryana, while small-farm tools suffer underfragmented plots. <b>SMAM (Sub-Mission on Agri Mechanisation)</b> funds <b>Custom Hiring Centres (CHCs)</b> so small farmers rent harvesters cheaply.",te:"<b>యాంత్రీకరణ (SMAM):</b> చిన్న రైతుల కోసం 'కస్టమ్ హైరింగ్ సెంటర్ల (CHCs)' ద్వారా ట్రాక్టర్లు &amp; కోత యంత్రాలను తక్కువ అద్దెకు అందిస్తారు."},
+ {en:"<b>Precision Tech:</b> <b>Namo Drone Didi / Kisan Drones</b> spray Nano-Urea &amp; pesticides cutting water use; <b>Soil Health Card (2015)</b> tests 12 parameters (N, P, K, S, pH, EC, OC, Zn, Fe, Cu, Mn, B) every cycle.",te:"<b>సూక్ష్మ సాంకేతికత:</b> కిసాన్ డ్రోన్లు నానో-యూరియా పిచికారీ చేస్తాయి; సాయిల్ హెల్త్ కార్డు 12 నేల పోషకాలను పరీక్షిస్తుంది."}],
+ tip:{en:"Happy Seeder / Super SMS attachments sow Rabi wheat straight through standing Kharif rice stubble, preventing NCR winter smog!",te:"హ్యాపీ సీడర్ యంత్రం వరి గడ్డిని కాల్చకుండానే నేరుగా గోధుమ విత్తడానికి ఉపయోగపడుతుంది."}},
+
+{id:"t13",n:13,g:"conflicts",acc:"linear-gradient(120deg,var(--rust),var(--gold))",t:{en:"13. Land Reforms & Marginal-Dominated Landholdings (~1.08 ha)",te:"13. భూ సంస్కరణలు & చిన్న కమతాల నిర్మాణం (~1.08 హెక్టార్లు)"},f:[
+ {en:"<b>Four Post-Independence Reforms:</b> Abolition of <b>Zamindari/Intermediaries</b> (~20M tenants gained rights), <b>Tenancy protection</b>, <b>Land Ceilings</b> (variable enforcement) &amp; <b>Chakbandi (Consolidation)</b> in Punjab/Haryana/UP + voluntary <b>Bhoodan</b> (Vinoba Bhave 1951).",te:"<b>భూ సంస్కరణలు:</b> జమీందారీ రద్దు, కౌలుదారీ రక్షణ, భూ గరిష్ట పరిమితి &amp; చక్‌బందీ (భూ సమీకరణ); వినోబా భావే భూదాన ఉద్యమం."},
+ {en:"<b>Fragmented Holdings Structure:</b> Average operational holding shrank to <b>~1.08 ha</b>. <b>Marginal (&le;1 ha) + Small (1–2 ha)</b> account for <b>~86%+</b> of all holdings (~68% marginal alone!), demanding FPO aggregation &amp; SVAMITVA/DILRMP digital titles.",te:"<b>కమతాల విచ్ఛిన్నం:</b> సగటు భూకమతం ~1.08 హెక్టార్లు. మార్జినల్ (≤1 ha) + చిన్న (1–2 ha) రైతులు <b>~86%</b> మంది ఉన్నారు; వీరికి FPOలు కీలకం."}],
+ m:{code:"Marginal ≤1 ha · Small 1–2 ha · ~86% Combined",en:"10,000 FPOs scheme helps fragmented ~1.08 ha smallholders bargain collectively",te:"మార్జినల్ (≤1 ha) + చిన్న రైతులు (1–2 ha) కలిసి మొత్తం రైతుల్లో ~86% ఉన్నారు"}},
+
+{id:"t14",n:14,g:"conflicts",acc:"linear-gradient(120deg,var(--gold),var(--cobalt))",t:{en:"14. MSP (22+FRP), Marketing, e-NAM & Storage",te:"14. కనీస మద్దతు ధర (MSP), e-NAM & గిడ్డంగులు"},f:[
+ {en:"<b>Price Support Architecture:</b> Recommended by <b>CACP</b> (targeting ≥1.5× A2+FL paid-out + family labour cost). Centre announces <b>MSP for 22 mandated crops</b> (7 cereals, 5 pulses, 7 oilseeds, 3 commercial: copra/cotton/jute) + mandatory <b>FRP (Fair &amp; Remunerative Price)</b> for Sugarcane.",te:"<b>MSP &amp; FRP (CACP):</b> 22 పంటలకు (7 ధాన్యాలు, 5 పప్పులు, 7 నూనెగింజలు, 3 వాణిజ్య) MSP &amp; చెరకుకు చట్టబద్ధమైన <b>FRP</b> ప్రకటిస్తారు."},
+ {en:"<b>Marketing &amp; Warehousing:</b> <b>e-NAM</b> links 1,389+ APMC mandis into a transparent national digital market; <b>WDRA</b> issues negotiable <b>e-NWRs</b> preventing post-harvest distress sales alongside FCI/CWC silos.",te:"<b>మార్కెటింగ్:</b> <b>e-NAM</b> దేశవ్యాప్త APMC మండిలను అనుసంధానిస్తుంది; WDRA ఎలక్ట్రానిక్ గిడ్డంగి రశీదులు (e-NWR) అప్పులు పొందడానికి తోడ్పడతాయి."}],
+ tip:{en:"Exam favorite count: MSP = 22 crops (14 Kharif + 6 Rabi + 2 Commercial), PLUS Toria/De-husked coconut, PLUS Sugarcane FRP!",te:"MSP = 22 పంటలు + చెరకుకు మాత్రం FRP (Fair and Remunerative Price) ఇస్తారు."}},
+
+{id:"t15",n:15,g:"conflicts",acc:"linear-gradient(120deg,var(--cobalt),var(--violet))",t:{en:"15. Agri Credit, PMFBY Insurance & Farm Subsidies",te:"15. వ్యవసాయ రుణాలు, పంటల బీమా (PMFBY) & సబ్సిడీలు"},f:[
+ {en:"<b>Institutional Credit &amp; Income Support:</b> <b>NABARD</b> (1982, Shivaraman Committee) refinances RRBs/Co-ops; <b>Kisan Credit Card (KCC, 1998)</b> with 4% prompt-repayment interest subvention; <b>PM-KISAN</b> transfers <b>₹6,000/yr</b> in 3 equal tranches.",te:"<b>రుణాలు &amp; ఆదాయ మద్దతు:</b> నాబార్డ్ (1982), కిసాన్ క్రెడిట్ కార్డ్ (KCC — 4% వడ్డీ రాయితీ) &amp; PM-KISAN (ఏటా ₹6,000 నేరుగా బదిలీ)."},
+ {en:"<b>PMFBY (2016) &amp; Subsidies:</b> Uniform capped farmer premiums: <b>2% Kharif</b>, <b>1.5% Rabi</b> &amp; <b>5% Annual Commercial/Horticultural</b> (rest split by Centre/State). Fertilizer skew: Urea price-controlled vs P&amp;K under Nutrient-Based Subsidy (NBS).",te:"<b>పంట బీమా (PMFBY):</b> రైతు ప్రీమియం — <b>ఖరీఫ్ 2%, రబీ 1.5%, వాణిజ్య/ఉద్యాన 5%</b> మాత్రమే! ఎరువులలో యూరియాపై అధిక సబ్సిడీ ఉంది."}],
+ m:{code:"PMFBY: Kharif 2% · Rabi 1.5% · Comm 5%",en:"Heavy urea subsidy tilts India's N:P:K soil ratio far away from ideal 4:2:1 balance",te:"పంట బీమా ప్రీమియం: ఖరీఫ్ 2% · రబీ 1.5% · వాణిజ్య 5%"}},
+
+{id:"t16",n:16,g:"conflicts",acc:"linear-gradient(120deg,var(--emerald),var(--c-8))",t:{en:"16. Organic, Natural Farming (NMNF), Resilience & Food Security",te:"16. సేంద్రీయ–సహజ వ్యవసాయం (NMNF) & ఆహార భద్రత"},f:[
+ {en:"<b>Organic vs Natural Farming:</b> <b>Sikkim</b> became the world's 1st 100% Organic state (2016), backed by <b>PKVY</b> &amp; MOVCD-NER. <b>National Mission on Natural Farming (NMNF)</b> drops even bought bio-manures, using cow-based <b>Jeevamrit &amp; Beejamrit</b> to cut input costs.",te:"<b>సేంద్రీయ vs సహజ సాగు:</b> 2016లో సిక్కిం తొలి 100% ఆర్గానిక్ రాష్ట్రం; <b>NMNF</b> దేశీయ ఆవుల జీవామృతం–బీజామృతంతో ఖర్చు లేని సహజ సాగును పెంచుతోంది."},
+ {en:"<b>Climate-Resilient Food Security:</b> <b>ICAR-NICRA</b> builds drought/heat varieties; <b>Direct Seeded Rice (DSR)</b> saves ~30% water &amp; methane; <b>NFSA 2013</b> guarantees subsidized grain to ~67% Indians (~81 Cr under PMGKAY).",te:"<b>ఆహార భద్రత:</b> NICRA, DSR వరి సాగు (~30% నీటి ఆదా) &amp; జాతీయ ఆహార భద్రతా చట్టం (NFSA 2013) 81 కోట్ల మందికి ఆహార రక్షణ ఇస్తున్నాయి."}],
+ tip:{en:"Natural Farming (NMNF) ≠ Organic Farming: Organic allows off-farm vermicompost/certified bio-inputs; Natural uses zero external inputs (Jeevamrit/Mulching).",te:"సేంద్రీయ సాగులో బయటి వర్మీకంపోస్ట్ వాడొచ్చు; సహజ వ్యవసాయం (NMNF)లో జీవామృతం–మల్చింగ్ మాత్రమే వాడతారు."}}
+];
+
+const KEYS={
+ t1:{en:"Agri ~18% GVA / ~45%+ jobs; Subsistence, Commercial, Plantation & Mixed (crop+dairy)",te:"వ్యవసాయం ~18% GVA; జీవనాధార, వాణిజ్య, తోట & మిశ్రమ వ్యవసాయం"},
+ t2:{en:"Shifting (Jhum/Podu/Bewar/Kumari); Dryland ~50%+ NSA (CRIDA); Irrigated ~55% GCA",te:"పోడు (ఝూమ్/పోడు/కుమారి); మెట్ట ~50%+ (CRIDA); నీటిపారుదల ~55%"},
+ t3:{en:"Kharif (Jun–Oct Monsoon), Rabi (Oct–Mar Wheat/Mustard), Zaid (Mar–Jun Melon); Aus-Aman-Boro",te:"ఖరీఫ్ (జూన్–అక్టో), రబీ (అక్టో–మార్చి), జైద్ (వేసవి); ఆస్–అమన్–బోరో"},
+ t4:{en:"357.73 MMT (2024–25): UP #1 Food/Rice/Wheat; MP #1 Pulses; Rajasthan #1 Millets; KA #1 Ragi",te:"357.73 MMT (2024–25): UP వరి/గోధుమ, MP పప్పులు, RJ శ్రీ అన్న, KA రాగులు"},
+ t5:{en:"Cotton (MH #1), Cane (UP #1), Jute (WB #1), Groundnut (GJ #1), Soybean (MH #1), Mustard (RJ #1)",te:"పత్తి/సోయా MH, చెరకు UP, జనపనార WB, వేరుశనగ GJ, ఆవాలు RJ"},
+ t6:{en:"Cropping Intensity = GCA÷NSA×100 (~145–150%); Legume rotation fixes N₂; East yield gap",te:"పంటల తీవ్రత = GCA÷NSA×100 (~145–150%); పంట మార్పిడి నత్రజని ఇస్తుంది"},
+ t7:{en:"Tea (Assam #1 ~50%), Coffee (Karnataka #1 ~70%), Rubber (Kerala), Coconut (TN prod), Areca (KA)",te:"టీ (అస్సాం), కాఫీ/వక్క (కర్ణాటక), రబ్బరు (కేరళ), కొబ్బరి (TN ఉత్పత్తి)"},
+ t8:{en:"Golden Rev >355 MMT Horti (UP/MH/AP); Spices: MP/RJ bulk, AP Chillies/Turmeric, KL Pepper, J&K Saffron",te:"స్వర్ణ విప్లవం >355 MMT; మిర్చి/పసుపు AP, మిరియాలు కేరళ, కుంకుమపువ్వు J&K"},
+ t9:{en:"15 Agro-Climatic Zones (Planning Comm.) vs 20 Agro-Ecological Regions / 60 sub (NBSS&LUP)",te:"15 ACZ (ప్లానింగ్ కమిషన్) vs 20 AER / 60 ఉప ప్రాంతాలు (NBSS&LUP)"},
+ t10:{en:"Green Rev (Borlaug/Swaminathan HYV NW belt) → Evergreen ('productivity without eco-harm') + BGREI",te:"హరిత విప్లవం (స్వామినాథన్) → సతతహరిత విప్లవం & తూర్పు BGREI"},
+ t11:{en:"White (Kurien Dairy #1), Blue (Hiralal/PMMSY Fish #2), Yellow (Pitroda Oilseeds), Golden, Silver",te:"శ్వేత (కురియన్), నీల (హీరాలాల్), పసుపు (పిట్రోడా), స్వర్ణ & రజత విప్లవాలు"},
+ t12:{en:"SMAM CHCs (~45% mech), Kisan Drones, Nano-Urea, Happy Seeder, Soil Health Card (12 params)",te:"SMAM యంత్ర అద్దె కేంద్రాలు, కిసాన్ డ్రోన్లు, హ్యాపీ సీడర్ & సాయిల్ కార్డు (12 అంశాలు)"},
+ t13:{en:"Zamindari end/Ceilings/Bhoodan; Avg holding ~1.08 ha; Marginal+Small (<2 ha) = ~86%; 10,000 FPOs",te:"సగటు కమతం ~1.08 ha; చిన్న+సన్నకారు రైతులు ~86%; 10,000 FPOలు"},
+ t14:{en:"CACP 22 MSP (7C+5P+7O+3Com) + Sugarcane FRP; e-NAM APMC grid + WDRA e-NWRs + FCI",te:"CACP 22 పంటల MSP + చెరకు FRP; e-NAM మండి గ్రిడ్ & WDRA e-NWR"},
+ t15:{en:"NABARD (1982), KCC (4%), PM-KISAN ₹6,000; PMFBY 2% Kharif / 1.5% Rabi / 5% Comm; 4:2:1 NPK skew",te:"నాబార్డ్ (1982), KCC, PM-KISAN ₹6,000; PMFBY (2/1.5/5%); యూరియా సబ్సిడీ"},
+ t16:{en:"Sikkim 100% Organic + PKVY; NMNF Natural Farming (Jeevamrit); NICRA, DSR (-30% water) & NFSA 2013",te:"సిక్కిం 100% ఆర్గానిక్, NMNF జీవామృతం, NICRA, DSR వరి & NFSA 2013"}
+};
+
+/* ═════════ CROPPING SEASONS INTERACTIVE SVG ═════════ */
+const SEASON_TIERS=[
+{id:"KH",n:{en:"Kharif Season (Jun–Oct · SW Monsoon)",te:"ఖరీఫ్ కాలం (జూన్–అక్టోబర్ · నైరుతి రుతుపవనాలు)"},tag:"Warm & Wet · Sown June · Harvested Sep–Oct",c:"--c-1",y:42,h:70,col:"#1a6b43",
+ d:{en:"India's primary monsoon cropping cycle relying on SW Monsoon onset and high temperatures (>25°C) across alluvial deltas, black soils and rainfed uplands.",te:"నైరుతి రుతుపవనాల ఆగమనంతో జూన్‌లో విత్తి సెప్టెంబర్–అక్టోబర్‌లో కోసే భారత ప్రధాన వర్షాధార–నీటిపారుదల పంట కాలం."},
+ key:{en:"Rice, Maize, Jowar, Bajra, Ragi, Tur (Arhar), Cotton, Jute, Groundnut & Soybean.",te:"వరి, మొక్కజొన్న, జొన్న, సజ్జ, కందులు, పత్తి, జనపనార, వేరుశనగ & సోయాబీన్."}},
+{id:"RB",n:{en:"Rabi Season (Oct–Mar · Cool & Winter Rains)",te:"రబీ కాలం (అక్టోబర్–మార్చి · శీతాకాల పంటలు)"},tag:"Cool Growth · Warm Ripening · Western Disturbances",c:"--c-2",y:112,h:70,col:"#c47a12",
+ d:{en:"Sown in post-monsoon October–November using residual soil moisture, canal irrigation and beneficial Northwest winter rains from Mediterranean Western Disturbances.",te:"అక్టోబర్–నవంబర్‌లో విత్తి, శీతాకాలపు వెస్ట్రన్ డిస్టర్బెన్స్ వర్షాలు & కాలువ నీటితో మార్చి–ఏప్రిల్‌లో కోసే పంటలు."},
+ key:{en:"Wheat, Barley, Gram (Chana), Lentil (Masoor), Peas & Rapeseed–Mustard.",te:"గోధుమ, బార్లీ, శనగలు, మసూర్, బఠాణీ & ఆవాలు."}},
+{id:"ZD",n:{en:"Zaid Season (Mar–Jun · Hot Summer Interlude)",te:"జైద్ కాలం (మార్చి–జూన్ · వేసవి పంటలు)"},tag:"Short Dry Gap Between Rabi Harvest & Monsoon",c:"--c-3",y:182,h:70,col:"#1a528a",
+ d:{en:"Short-duration summer irrigated crops grown along riverbeds, tanks and tubewell tracts between March and June before June monsoon arrival.",te:"రబీ కోత తర్వాత ఖరీఫ్ మొదలయ్యే లోపు మార్చి–జూన్ మధ్య నదీ తీరాలు & బోరుబావుల కింద పండించే స్వల్పకాలిక వేసవి పంటలు."},
+ key:{en:"Watermelon, Muskmelon, Cucumber, Summer Moong, Gourds & Green Fodder.",te:"పుచ్చకాయ, కర్బూజా, దోస, వేసవి పెసర, తీగజాతి కూరగాయలు & పశుగ్రాసం."}},
+{id:"PR",n:{en:"Perennial & Plantation Cycle (Year-Round Crops)",te:"బహువార్షిక & తోటపంటలు (ఏడాది పొడవునా)"},tag:"12–18 Month Sugarcane + Multi-Year Estates",c:"--c-5",y:252,h:70,col:"#5f3a7a",
+ d:{en:"Long-duration field and hill-slope estate crops spanning multiple seasons, often exported as high-value beverages, fibres, rubber or spices.",te:"ఏడాదికి మించిన కాలం లేదా బహుళ సంవత్సరాల పాటు దిగుబడినిచ్చే వాణిజ్య, తోటపంటలు & సుగంధ ద్రవ్యాలు."},
+ key:{en:"Sugarcane (10–18 mos), Tea, Coffee, Natural Rubber, Coconut, Arecanut & Black Pepper.",te:"చెరకు, టీ, కాఫీ, రబ్బరు, కొబ్బరి, వక్క & మిరియాలు."}}
+];
+
+const CROP_CHART=[
+{n:{en:"Small & Marginal Farms",te:"చిన్న & సన్నకారు కమతాలు"},v:86,max:100,col:"--c-4",r:{en:"Holdings <2 ha (~1.08 ha Avg Operational Size)",te:"2 హెక్టార్ల లోపు కమతాలు (సగటు ~1.08 ha)"}},
+{n:{en:"West Bengal Jute",te:"పశ్చిమ బెంగాల్ జనపనార"},v:78,max:100,col:"--c-7",r:{en:"Lower Gangetic Delta — Golden Fibre Dominance",te:"దిగువ గంగా డెల్టా (#1 వాటా)"}},
+{n:{en:"Kerala Natural Rubber",te:"కేరళ సహజ రబ్బరు"},v:75,max:100,col:"--c-1",r:{en:"Kottayam–Pathanamthitta Humid Foothills (#1 India)",te:"కొట్టాయం–పతనంతిట్ట కొండలు (#1)"}},
+{n:{en:"Karnataka Coffee",te:"కర్ణాటక కాఫీ"},v:70,max:100,col:"--c-5",r:{en:"Kodagu, Chikmagalur & Hassan Shade Estates",te:"కూర్గ్, చిక్కమగళూరు & హాసన్ (~70%)"}},
+{n:{en:"Assam Tea",te:"అస్సాం టీ"},v:50,max:100,col:"--c-3",r:{en:"Brahmaputra & Barak Valleys (#1 India Output)",te:"బ్రహ్మపుత్ర & బరాక్ లోయలు (~50%)"}},
+{n:{en:"Rajasthan Mustard",te:"రాజస్థాన్ ఆవాలు"},v:46,max:100,col:"--c-2",r:{en:"#1 Rapeseed–Mustard Oilseed & Shree Anna Millets",te:"ఆవాలు & శ్రీ అన్న చిరుధాన్యాలలో #1"}},
+{n:{en:"UP Sugarcane",te:"UP చెరకు"},v:45,max:100,col:"--c-8",r:{en:"Upper & Middle Gangetic Belt (#1 India Output)",te:"ఎగువ–మధ్య గంగా మైదానం (#1)"}},
+{n:{en:"UP Total Foodgrains",te:"UP మొత్తం ఆహార ధాన్యాలు"},v:17.9,max:100,col:"--c-1",r:{en:"#1 Foodgrain State (~17.9% of Record 357.73 MMT)",te:"357.73 MMT లో ~17.9% వాటా (#1)"}}
+];
+
+const R_TABS=[
+{id:"bev",ico:"☕",c:"--c-1",t:{en:"Tea & Coffee",te:"టీ & కాఫీ"},who:{en:"Assam ~50% · Karnataka ~70%",te:"పానీయ తోటపంటలు"},
+ claim:{en:"Shade-grown & humid-slope perennial estates earning key agri export revenue.",te:"కొండ వాలులలో పండే పానీయ తోటపంటలు భారత ఎగుమతులలో ప్రముఖ స్థానం కలిగి ఉన్నాయి."},
+ ev:{en:"<b>Leaders:</b> Tea = Assam, WB (Darjeeling/Dooars), TN; Coffee = Karnataka (Kodagu/Chikmagalur).",te:"<b>అగ్రం:</b> టీ = అస్సాం, డార్జిలింగ్; కాఫీ = కర్ణాటక (~70%), కేరళ, తమిళనాడు."},
+ prob:{en:"<b>Need:</b> Small-grower price stability, GI protection & climate-shade adaptation.",te:"<b>అవసరం:</b> చిన్న తోట రైతులకు ధరల స్థిరత్వం, GI రక్షణ & ఉష్ణోగ్రత మార్పు తట్టుకునే రకాలు."}},
+{id:"palm",ico:"🌴",c:"--c-8",t:{en:"Rubber, Coconut & Areca",te:"రబ్బరు, కొబ్బరి & వక్క"},who:{en:"Kerala · Tamil Nadu · Karnataka",te:"తీర & ఉష్ణమండల పంటలు"},
+ claim:{en:"Equatorial humid coast & Western Ghats foothill belts supply tyres, oil & coir.",te:"అధిక వర్షపాతం ఉన్న తీర ప్రాంతాలు సహజ రబ్బరు, కొబ్బరి & వక్క ఉత్పత్తిని అందిస్తాయి."},
+ ev:{en:"<b>Split:</b> Rubber = Kerala (~75%+); Coconut = Tamil Nadu #1 Output (KL #1 Area); Areca = KA.",te:"<b>రాష్ట్రాలు:</b> రబ్బరు = కేరళ; కొబ్బరి ఉత్పత్తి = TN (#1 విస్తీర్ణం KL); వక్క = కర్ణాటక."},
+ prob:{en:"<b>Trend:</b> NE Tripura & Assam emerging as second natural rubber frontier.",te:"<b>కొత్త ప్రాంతం:</b> త్రిపుర & అస్సాంలలో సహజ రబ్బరు సాగు వేగంగా పెరుగుతోంది."}},
+{id:"spice",ico:"🌶️",c:"--c-4",t:{en:"Horticulture & Spices",te:"ఉద్యాన & సుగంధ ద్రవ్యాలు"},who:{en:">355 MMT · Golden Revolution",te:"పండ్లు, కూరగాయలు & మసాలాలు"},
+ claim:{en:"Horticulture output volume surpasses foodgrains; India leads global spice exports.",te:"ఉద్యానవన ఉత్పత్తి ఆహార ధాన్యాలను మించిపోయింది; మసాలా దినుసుల ఎగుమతిలో భారత్ #1."},
+ ev:{en:"<b>Leaders:</b> Vegetables = UP; Spices bulk = MP/RJ; Chillies/Turmeric = AP; Pepper = Kerala; Saffron = J&K.",te:"<b>అగ్రం:</b> కూరగాయలు UP; మిర్చి/పసుపు AP; మిరియాలు కేరళ; కుంకుమపువ్వు J&K."},
+ prob:{en:"<b>Gap:</b> ~15–20% perishable post-harvest loss cured via cold chains & Mega Food Parks.",te:"<b>సమస్య:</b> పంట కోత తర్వాత వృథాను కోల్డ్ స్టోరేజీలు & మెగా ఫుడ్ పార్కులతో తగ్గించాలి."}},
+{id:"zones",ico:"🗺️",c:"--c-3",t:{en:"15 ACZ vs 20 AER",te:"15 ACZ vs 20 AER"},who:{en:"Planning Comm. vs NBSS&LUP",te:"వ్యవసాయ మండలాలు"},
+ claim:{en:"Regional planning aligns crops strictly with local LGP, rainfall & soil taxonomy.",te:"వర్షపాతం, నేల & పెరుగుదల కాలం (LGP) ఆధారంగా పంటల ప్రణాళికకు మండలాలు ఉపయోగపడతాయి."},
+ ev:{en:"<b>Split:</b> 15 Agro-Climatic Zones (NITI/Planning) vs 20 Agro-Ecological Regions (60 sub, ICAR Nagpur).",te:"<b>తేడా:</b> 15 వ్యవసాయ–వాతావరణ మండలాలు vs 20 వ్యవసాయ–పర్యావరణ ప్రాంతాలు (NBSS&LUP)."},
+ prob:{en:"<b>Focus:</b> Shifting water-heavy rice out of Zone 6 (Punjab) back toward Eastern Zone 3–4.",te:"<b>లక్ష్యం:</b> పంజాబ్ వరి ఒత్తిడిని జలసమృద్ధి ఉన్న తూర్పు గంగా–ఒడిశా మండలాలకు మళ్లించడం."}},
+{id:"green",ico:"🌾",c:"--c-2",t:{en:"Green to Evergreen",te:"హరిత → సతతహరిత విప్లవం"},who:{en:"Swaminathan · Borlaug · BGREI",te:"ఆహార స్వావలంబన"},
+ claim:{en:"HYVs ended 1960s food deficits; Evergreen era embeds soil, aquifer & ecology guardrails.",te:"HYV విత్తనాలతో ఆహార లోటు తీరింది; సతతహరిత విప్లవం నేల, నీరు & పర్యావరణ రక్షణపై దృష్టి పెట్టింది."},
+ ev:{en:"<b>Shift:</b> From Punjab–Haryana Wheat/Rice mono-belt toward Eastern BGREI & climate-smart varieties.",te:"<b>మార్పు:</b> పంజాబ్ ఏకపంటల నుండి తూర్పు భారత్ BGREI & వాతావరణ అనుకూల రకాల వైపు మార్పు."},
+ prob:{en:"<b>Fix:</b> Cut Urea overuse (4:2:1 NPK norm) & halt groundwater mining in NW India.",te:"<b>దిద్దుబాటు:</b> యూరియా అతి వినియోగాన్ని తగ్గించి 4:2:1 NPK సమతుల్యతను సాధించాలి."}},
+{id:"rain",ico:"🌈",c:"--c-5",t:{en:"White, Blue & Yellow",te:"శ్వేత, నీల & పసుపు విప్లవాలు"},who:{en:"Kurien · Hiralal · Pitroda",te:"అనుబంధ రంగాలు"},
+ claim:{en:"Allied dairy, fisheries, poultry & oilseed missions diversify small-farmer daily cashflow.",te:"పాడి, మత్స్య, కోళ్ళ & నూనెగింజల విప్లవాలు చిన్న రైతులకు నిరంతర ఆదాయాన్ని ఇస్తాయి."},
+ ev:{en:"<b>Heads:</b> Milk #1 (Operation Flood); Fish #2 (PMMSY); Yellow TMO Oilseeds + NMEO-Oil Palm.",te:"<b>విశేషాలు:</b> పాలలో #1, చేపలలో #2; ఆయిల్ పామ్ & నూనెగింజల స్వావలంబన మిషన్."},
+ prob:{en:"<b>Gap:</b> Edible oil imports (~55%+) addressed via NMEO-Oilseeds & Mustard scaling.",te:"<b>సవాలు:</b> వంట నూనెల దిగుమతి తగ్గించడానికి NMEO-Oilseeds వేగవంతం చేశారు."}},
+{id:"shift",ico:"🔥",c:"--c-6",t:{en:"Shifting & Dryland",te:"పోడు & మెట్ట వ్యవసాయం"},who:{en:"Jhum/Podu · CRIDA ~50% NSA",te:"వర్షాధార సాగు"},
+ claim:{en:"Over half of India's sown acreage remains rainfed, growing climate-hardy Shree Anna & pulses.",te:"సగానికి పైగా సాగు భూమి వర్షాధారంగా ఉండి చిరుధాన్యాలు & పప్పుధాన్యాలకు ప్రధాన వనరుగా ఉంది."},
+ ev:{en:"<b>Names:</b> Jhum (NE), Podu (AP/OD), Bewar (MP), Kumari (WG); CRIDA Hyderabad guides dryland.",te:"<b>పేర్లు:</b> ఝూమ్, పోడు, బేవర్, కుమారి; CRIDA (హైదరాబాద్) మెట్ట వ్యవసాయ పరిశోధనా సంస్థ."},
+ prob:{en:"<b>Upgrade:</b> Watershed check-dams, contour bunds & farm ponds stabilize rainfed yields.",te:"<b>పరిష్కారం:</b> వాటర్‌షెడ్ చెక్-డ్యామ్లు & ఫామ్ పాండ్లతో మెట్ట దిగుబడులు పెంచవచ్చు."}}
+];
+
+const REV_ROWS=[
+[{en:"Green Revolution (1966+)",te:"హరిత విప్లవం"},{en:"Wheat &amp; Rice (HYV Seeds)",te:"గోధుమ &amp; వరి"},{en:"Dr. M.S. Swaminathan / N. Borlaug",te:"ఎం.ఎస్. స్వామినాథన్"},{en:"Made India food-sufficient; concentrated initially in Punjab–Haryana–W.UP",te:"భారత్‌ను ఆహార స్వయంసమృద్ధిగా మార్చింది; తొలుత పంజాబ్–హర్యానా–పశ్చిమ UP లో కేంద్రీకృతం"}],
+[{en:"Evergreen Revolution",te:"సతతహరిత విప్లవం"},{en:"Ecological Sustainable Yield",te:"పర్యావరణ హిత సాగు"},{en:"Dr. M.S. Swaminathan",te:"ఎం.ఎస్. స్వామినాథన్"},{en:"<b>Productivity in perpetuity</b> without groundwater/soil harm; paired with BGREI",te:"భూగర్భజల/నేల నష్టం లేకుండా <b>శాశ్వత ఉత్పాదకత</b>; BGREI తో అనుసంధానం"}],
+[{en:"White Revolution (1970)",te:"శ్వేత విప్లవం"},{en:"Milk / Dairy (Operation Flood)",te:"పాలు / డెయిరీ"},{en:"Dr. Verghese Kurien (NDDB Anand)",te:"వర్గీస్ కురియన్"},{en:"Propelled India to <b>World #1 Milk Producer</b> (&gt;230+ MMT)",te:"భారత్‌ను <b>ప్రపంచ #1 పాల ఉత్పత్తిదారుగా</b> (&gt;230+ MMT) నిలిపింది"}],
+[{en:"Blue Revolution / PMMSY",te:"నీల విప్లవం"},{en:"Marine &amp; Inland Fisheries",te:"మత్స్య సంపద"},{en:"Dr. Hiralal Chaudhuri / Arun Krishnan",te:"హీరాలాల్ చౌదరి"},{en:"India ranks <b>World #2 in Fisheries</b>; AP leads inland aquaculture",te:"మత్స్య ఉత్పత్తిలో భారత్ <b>ప్రపంచ #2</b>; లోతట్టు ఆక్వాకల్చర్‌లో AP అగ్రస్థానం"}],
+[{en:"Yellow Revolution (1986)",te:"పసుపు విప్లవం"},{en:"Oilseeds (Mustard/Groundnut/Soy)",te:"నూనెగింజలు"},{en:"Sam Pitroda (TMO)",te:"సామ్ పిట్రోడా"},{en:"Expanded Mustard (RJ), Soybean (MH/MP), Groundnut (GJ)",te:"ఆవాలు (RJ), సోయాబీన్ (MH/MP), వేరుశనగ (GJ) సాగు విస్తరణ"}],
+[{en:"Golden &amp; Silver Revolutions",te:"స్వర్ణ &amp; రజత విప్లవాలు"},{en:"Horticulture/Honey &amp; Eggs",te:"ఉద్యాన/తేనె &amp; కోడిగుడ్లు"},{en:"Nirpakh Tutej (Golden) / Indira Gandhi (Silver)",te:"నిర్పఖ్ తుతేజ్"},{en:"Horticulture surpassed foodgrains (&gt;355 MMT); AP/TN lead Eggs",te:"ఉద్యానవన ఉత్పత్తి ఆహార ధాన్యాలను మించింది (&gt;355 MMT); గుడ్లలో AP/TN అగ్రస్థానం"}],
+[{en:"Pink, Grey &amp; Round",te:"గులాబీ, బూడిద &amp; రౌండ్"},{en:"Onion/Prawn, Fertilizer, Potato",te:"ఉల్లి/రొయ్యలు, ఎరువులు, ఆలు"},{en:"Durgesh Patel (Pink)",te:"దుర్గేష్ పటేల్"},{en:"High-frequency Prelims MCQ matching table",te:"ప్రిలిమ్స్ పరీక్షల్లో తరచుగా అడిగే జతపరచు పట్టిక"}],
+[{en:"Shifting Cultivation Names",te:"పోడు సాగు పేర్లు"},{en:"Slash-and-Burn Swidden",te:"పోడు / ఝూమ్ సాగు"},{en:"<b>Jhum</b> (NE) · <b>Podu</b> (AP/OD)",te:"ఝూమ్ · పోడు · కుమారి"},{en:"<b>Bewar/Dahiya</b> (MP) · <b>Kumari</b> (W.Ghats) · <b>Kuruwa</b> (JH) · <b>Waltre</b> (RJ)",te:"<b>బేవార్/దహియా</b> (MP) · <b>కుమారి</b> (పశ్చిమ కనుమలు) · <b>కురువా</b> (JH) · <b>వాల్ట్రే</b> (RJ)"}]
+];
+
+const PLAN_FLOW=[
+{c:"var(--c-1)",t:{en:"1. Aggregate & Credit",te:"1. భూమి & రుణం"},p:{en:"Group ~1.08 ha smallholders into FPOs + KCC (4%) & NABARD credit.",te:"చిన్న రైతులను FPOలుగా చేర్చి KCC/నాబార్డ్ రుణాలు ఇవ్వడం."},k:{en:"Empowerment",te:"సాధికారత"}},
+{c:"var(--c-2)",t:{en:"2. Resilient Sowing",te:"2. వాతావరణ అనుకూల సాగు"},p:{en:"Use Soil Health Card, NICRA varieties, DSR paddy & NMNF Natural Farming.",te:"సాయిల్ కార్డ్, DSR వరి & జీవామృతం సహజ సాగు."},k:{en:"Ecology",te:"పర్యావరణం"}},
+{c:"var(--c-3)",t:{en:"3. Risk & Tools Shield",te:"3. బీమా & యాంత్రీకరణ"},p:{en:"Rent SMAM machines via CHCs & cover loss via PMFBY (2%/1.5%/5%).",te:"CHCs ద్వారా యంత్రాలు & PMFBY పంట బీమా రక్షణ."},k:{en:"Protection",te:"రక్షణ"}},
+{c:"var(--c-4)",t:{en:"4. Price & e-NAM Market",te:"4. ధర & e-NAM మార్కెట్"},p:{en:"Ensure 22 MSP / Sugarcane FRP, e-NAM auctions & WDRA e-NWR storage.",te:"22 MSP/FRP మద్దతు ధర, e-NAM & గిడ్డంగి నిల్వ."},k:{en:"Income",te:"ఆదాయం"}},
+{c:"var(--c-5)",t:{en:"5. Nutritional Security",te:"5. పోషకాహార భద్రత"},p:{en:"Deliver NFSA 2013 grains & Millets (Shree Anna) with zero distress.",te:"NFSA 2013 ఆహార భద్రత & చిరుధాన్యాల పోషణ."},k:{en:"Evergreen",te:"సతతహరితం"}}
+];
+
+const PROPS=[
+{w:"Marginal vs Small Farmer",t:"సన్నకారు vs చిన్న రైతు",c:"--c-1",m:{en:"Marginal = up to 1 hectare (~68% farms); Small = 1 to 2 hectares (~18%). Combined ~86% farms operate on <2 ha (national avg ~1.08 ha).",te:"సన్నకారు ≤1 హెక్టారు (~68%); చిన్న రైతులు 1–2 హెక్టార్లు (~18%). మొత్తం రైతుల్లో ~86% వీరే."}},
+{w:"MSP vs Sugarcane FRP",t:"MSP vs చెరకు FRP",c:"--c-2",m:{en:"MSP = non-statutory government floor price for 22 mandated crops (CACP); FRP = legally binding minimum price sugar mills MUST pay farmers.",te:"MSP 22 పంటలకు ప్రభుత్వ మద్దతు ధర; FRP మాత్రం చక్కెర కర్మాగారాలు తప్పనిసరిగా చెల్లించాల్సిన చట్టబద్ధ ధర."}},
+{w:"15 ACZ vs 20 AER",t:"15 ACZ vs 20 AER",c:"--c-3",m:{en:"15 Agro-Climatic Zones = Planning Commission macro-regions; 20 Agro-Ecological Regions = ICAR-NBSS&LUP scientific soil + LGP climate divisions.",te:"15 ACZ ప్లానింగ్ కమిషన్ ప్రణాళికకు; 20 AER NBSS&LUP శాస్త్రీయ నేల & LGP వర్గీకరణ."}},
+{w:"Organic vs Natural (NMNF)",t:"సేంద్రీయ vs సహజ సాగు",c:"--c-8",m:{en:"Organic (PKVY/Sikkim) allows off-farm vermicompost & certified bio-inputs; Natural Farming (NMNF) forbids external inputs using cow Jeevamrit + mulching.",te:"సేంద్రీయంలో వర్మీకంపోస్ట్ వాడొచ్చు; సహజ సాగు (NMNF) లో బయటి ఎరువులు లేకుండా జీవామృతం–మల్చింగ్ మాత్రమే."}},
+{w:"Multiple vs Mixed Farming",t:"బహుళ పంటలు vs మిశ్రమ వ్యవసాయం",c:"--c-7",m:{en:"Multiple Cropping = growing 2–3 crops sequentially in 1 year on same plot; Mixed Farming = combining crop cultivation + dairy/livestock.",te:"బహుళ పంటలు = ఏడాదిలో ఒకే పొలంలో 2–3 పంటలు; మిశ్రమ వ్యవసాయం = పంటలు + పశుపోషణ."}},
+{w:"Green vs Evergreen Rev",t:"హరిత vs సతతహరిత విప్లవం",c:"--c-5",m:{en:"Green Rev (1960s) prioritized max grain output via HYVs + water + urea; Evergreen Rev ensures lasting yield WITHOUT aquifer/soil degradation.",te:"హరిత విప్లవం అధిక దిగుబడికి ప్రాధాన్యమివ్వగా, సతతహరిత విప్లవం పర్యావరణ నష్టం లేని శాశ్వత దిగుబడిని కోరుతుంది."}}
+];
+
+const STATE_CROP_ROWS=[
+[{en:"Total Foodgrains (357.73 MMT)",te:"మొత్తం ఆహార ధాన్యాలు"},{en:"<b>Uttar Pradesh (~17.9%)</b>",te:"ఉత్తరప్రదేశ్ (#1)"},{en:"Madhya Pradesh (~13%), Punjab (~9.2%)",te:"మధ్యప్రదేశ్, పంజాబ్"},{en:"Indo-Gangetic &amp; Central Alluvial Belts",te:"సింధు–గంగా &amp; మధ్య ఒండ్రు మైదాన ప్రాంతాలు"}],
+[{en:"Rice &amp; Wheat (2024–25)",te:"వరి &amp; గోధుమ"},{en:"<b>Uttar Pradesh (#1 in both)</b>",te:"ఉత్తరప్రదేశ్ (#1)"},{en:"Rice: Telangana, WB · Wheat: MP, Punjab",te:"వరి: తెలంగాణ, WB · గోధుమ: MP, పంజాబ్"},{en:"Canal–Tubewell Gangetic, Krishna–Godavari &amp; Delta zones",te:"కాలువ–బోరుబావి గంగా, కృష్ణా–గోదావరి &amp; డెల్టా ప్రాంతాలు"}],
+[{en:"Total Pulses (Tur, Gram)",te:"పప్పుధాన్యాలు"},{en:"<b>Madhya Pradesh (#1)</b>",te:"మధ్యప్రదేశ్ (#1)"},{en:"Maharashtra, Rajasthan",te:"మహారాష్ట్ర, రాజస్థాన్"},{en:"Central Plateau rainfed black &amp; semi-arid loams",te:"మధ్య పీఠభూమి వర్షాధార నల్లరేగడి &amp; అర్ధ-శుష్క నేలలు"}],
+[{en:"Millets (Shree Anna)",te:"చిరుధాన్యాలు (శ్రీ అన్న)"},{en:"<b>Rajasthan (#1)</b>",te:"రాజస్థాన్ (#1)"},{en:"Karnataka (#1 Ragi), Madhya Pradesh",te:"కర్ణాటక (రాగులు #1), MP"},{en:"Thar Western Dry &amp; Deccan rainfed interiors",te:"థార్ పశ్చిమ శుష్క &amp; దక్కన్ వర్షాధార లోతట్టు ప్రాంతాలు"}],
+[{en:"Cotton &amp; Soybean",te:"పత్తి &amp; సోయాబీన్"},{en:"<b>Maharashtra (#1 in both)</b>",te:"మహారాష్ట్ర (#1)"},{en:"Cotton: Gujarat · Soybean: MP, RJ",te:"పత్తి: గుజరాత్ · సోయా: MP"},{en:"Deccan Trap black cotton (Regur) soils",te:"దక్కన్ ట్రాప్ నల్ల పత్తి (రేగూర్) నేలలు"}],
+[{en:"Groundnut &amp; Mustard",te:"వేరుశనగ &amp; ఆవాలు"},{en:"<b>Gujarat (Groundnut) · Rajasthan (Mustard)</b>",te:"గుజరాత్ (వేరుశనగ) · రాజస్థాన్ (ఆవాలు)"},{en:"Groundnut: RJ, MP · Mustard: UP, Haryana",te:"రాజస్థాన్, UP, హర్యానా"},{en:"Saurashtra loams &amp; NW Rabi semi-arid plains",te:"సౌరాష్ట్ర లోమ్ నేలలు &amp; వాయువ్య రబీ అర్ధ-శుష్క మైదానాలు"}],
+[{en:"Sugarcane &amp; Jute",te:"చెరకు &amp; జనపనార"},{en:"<b>UP (Sugarcane) · West Bengal (Jute)</b>",te:"UP (చెరకు) · పశ్చిమ బెంగాల్ (జనపనార)"},{en:"Sugarcane: Maharashtra · Jute: Bihar, Assam",te:"మహారాష్ట్ర, బీహార్, అస్సాం"},{en:"Upper Ganga loams &amp; Lower Ganga active delta",te:"ఎగువ గంగా ఒండ్రు నేలలు &amp; దిగువ గంగా చురుకైన డెల్టా"}],
+[{en:"Plantations (Tea/Coffee/Rubber)",te:"తోటపంటలు"},{en:"<b>Assam (Tea) · Karnataka (Coffee) · Kerala (Rubber)</b>",te:"అస్సాం (టీ) · కర్ణాటక (కాఫీ) · కేరళ (రబ్బరు)"},{en:"Tea: WB · Coconut Prod: Tamil Nadu (#1)",te:"కొబ్బరి ఉత్పత్తి: తమిళనాడు (#1)"},{en:"Humid NE slopes, Western Ghats &amp; coastal plains",te:"తేమ ఈశాన్య వాలులు, పశ్చిమ కనుమలు &amp; తీర మైదానాలు"}]
+];
+
+const POLICY_ROWS=[
+[{en:"CACP MSP &amp; FRP",te:"CACP MSP &amp; FRP"},{en:"Min. of Agriculture",te:"వ్యవసాయ శాఖ"},{en:"<b>22 mandated MSP crops</b> (≥1.5× A2+FL) + binding <b>FRP for Sugarcane</b>",te:"22 పంటలకు MSP &amp; చెరకుకు చట్టబద్ధమైన FRP"},{en:"7 Cereals + 5 Pulses + 7 Oilseeds + 3 Commercial",te:"7 తృణధాన్యాలు + 5 పప్పుధాన్యాలు + 7 నూనెగింజలు + 3 వాణిజ్య పంటలు"}],
+[{en:"PM-KISAN &amp; PMFBY",te:"PM-KISAN &amp; PMFBY"},{en:"Central Sector (2019 / 2016)",te:"కేంద్ర పథకాలు"},{en:"PM-KISAN: <b>₹6,000/yr</b>; PMFBY: <b>2% Kharif, 1.5% Rabi, 5% Comm</b>",te:"PM-KISAN ₹6,000/ఏటా; బీమా ప్రీమియం 2% / 1.5% / 5%"},{en:"Protects ~86% Marginal+Small farmers",te:"~86% సన్నకారు + చిన్న రైతులకు ఆర్థిక రక్షణ"}],
+[{en:"e-NAM &amp; 10,000 FPOs",te:"e-NAM &amp; 10,000 FPOలు"},{en:"SFAC / APMC Grid",te:"SFAC"},{en:"Electronic mandi auctioning across India + FPO aggregation + WDRA <b>e-NWRs</b>",te:"జాతీయ ఎలక్ట్రానిక్ మండి గ్రిడ్ &amp; గిడ్డంగి రశీదులు"},{en:"Eliminates middlemen &amp; distress harvest sale",te:"దళారీల తొలగింపు &amp; తక్కువ ధరకు పంట అమ్మకాల నివారణ"}],
+[{en:"NMNF &amp; PKVY Organic",te:"NMNF &amp; PKVY"},{en:"MoA&amp;FW (2024 / 2015)",te:"వ్యవసాయ శాఖ"},{en:"<b>National Mission on Natural Farming</b> (Jeevamrit/Beejamrit) + PKVY clusters",te:"రసాయన రహిత జీవామృతం సహజ సాగు &amp; సేంద్రీయ క్లస్టర్లు"},{en:"Sikkim = World's 1st 100% Organic State (2016)",te:"సిక్కిం = ప్రపంచంలో తొలి 100% సేంద్రీయ రాష్ట్రం (2016)"}]
+];
+
+/* ═════════ QUIZ (18 — BALANCED KEYS A/B/C/D) ═════════ */
+const QUIZ=[
+{q:{en:"Which combination lists ONLY Kharif (SW Monsoon: June–October) crops grown in India?",te:"భారతదేశంలో కేవలం ఖరీఫ్ (జూన్–అక్టోబర్ రుతుపవన) కాలంలో మాత్రమే పండించే పంటల సమూహం ఏది?"},o:[{en:"Paddy (Rice), Cotton, Maize, Groundnut & Soybean",te:"వరి, పత్తి, మొక్కజొన్న, వేరుశనగ & సోయాబీన్"},{en:"Wheat, Mustard & Gram",te:"గోధుమ, ఆవాలు & శనగలు"},{en:"Barley, Wheat & Peas",te:"బార్లీ, గోధుమ & బఠాణీ"},{en:"Watermelon, Wheat & Mustard",te:"పుచ్చకాయ, గోధుమ & ఆవాలు"}],a:0,e:{en:"Kharif crops start with June SW Monsoon onset (Rice, Cotton, Jowar, Bajra, Tur, Groundnut, Soybean); Wheat/Gram/Mustard are winter Rabi.",te:"వరి, పత్తి, మొక్కజొన్న, వేరుశనగ & సోయాబీన్ ఖరీఫ్ పంటలు; గోధుమ, శనగ, ఆవాలు రబీ పంటలు."}},
+{q:{en:"With record foodgrain production touching 357.73 MMT in 2024–25, which state leads overall Foodgrains, Rice, Wheat AND Sugarcane?",te:"2024–25 లో 357.73 MMT రికార్డు ఆహార ధాన్యాల ఉత్పత్తితో పాటు వరి, గోధుమ & చెరకు ఉత్పత్తిలో ప్రథమ స్థానంలో ఉన్న రాష్ట్రం ఏది?"},o:[{en:"Punjab",te:"పంజాబ్"},{en:"Bihar",te:"బీహార్"},{en:"Uttar Pradesh",te:"ఉత్తరప్రదేశ్"},{en:"Kerala",te:"కేరళ"}],a:2,e:{en:"Uttar Pradesh accounts for ~17.85% of India's 357.73 MMT foodgrains, ranking #1 in Total Foodgrains, Rice, Wheat and Sugarcane (2024–25).",te:"ఉత్తరప్రదేశ్ మొత్తం ఆహార ధాన్యాలలో 17.85% వాటాతో వరి, గోధుమ, చెరకు నాలుగింటిలో #1 గా నిలిచింది."}},
+{q:{en:"In 2024–25 production rankings, which pair correctly names India's #1 Pulses state and #1 Millets (Shree Anna) / Mustard state?",te:"2024–25 గణాంకాల ప్రకారం పప్పుధాన్యాలలో #1 రాష్ట్రం మరియు శ్రీ అన్న చిరుధాన్యాలు / ఆవాలలో #1 రాష్ట్రం జత ఏది?"},o:[{en:"Kerala & Punjab",te:"కేరళ & పంజాబ్"},{en:"Madhya Pradesh (#1 Pulses) & Rajasthan (#1 Millets & Mustard)",te:"మధ్యప్రదేశ్ (#1 పప్పులు) & రాజస్థాన్ (#1 చిరుధాన్యాలు & ఆవాలు)"},{en:"Assam & Goa",te:"అస్సాం & గోవా"},{en:"Jharkhand & Sikkim",te:"జార్ఖండ్ & సిక్కిం"}],a:1,e:{en:"Madhya Pradesh leads Pulses ahead of Maharashtra/Rajasthan; Rajasthan leads Nutri-cereals (Bajra/Millets) & Mustard.",te:"మధ్యప్రదేశ్ పప్పుధాన్యాలలో ప్రథమం కాగా, రాజస్థాన్ చిరుధాన్యాలు & ఆవాలలో అగ్రగామిగా ఉంది."}},
+{q:{en:"Match India's top producing state accurately: Cotton — Groundnut — Jute (Golden Fibre):",te:"పత్తి — వేరుశనగ — జనపనార ఉత్పత్తిలో 2024–25 అగ్ర రాష్ట్రాల సరైన క్రమం ఏది?"},o:[{en:"Punjab — Kerala — Rajasthan",te:"పంజాబ్ — కేరళ — రాజస్థాన్"},{en:"Bihar — Assam — Tamil Nadu",te:"బీహార్ — అస్సాం — తమిళనాడు"},{en:"UP — Karnataka — Odisha",te:"UP — కర్ణాటక — ఒడిశా"},{en:"Maharashtra (Cotton) — Gujarat (Groundnut) — West Bengal (Jute)",te:"మహారాష్ట్ర (పత్తి) — గుజరాత్ (వేరుశనగ) — పశ్చిమ బెంగాల్ (జనపనార)"}],a:3,e:{en:"In 2024–25 estimates, Maharashtra led Cotton & Soybean, Gujarat led Groundnut, and West Bengal dominated Jute in the Lower Ganga delta.",te:"పత్తి & సోయాబీన్‌లో మహారాష్ట్ర, వేరుశనగలో గుజరాత్ & జనపనారలో పశ్చిమ బెంగాల్ ప్రథమ స్థానంలో ఉన్నాయి."}},
+{q:{en:"Which regional name pairing for Shifting Cultivation (slash-and-burn agriculture) in India is 100% CORRECT?",te:"భారతదేశంలోని పోడు (షిఫ్టింగ్) వ్యవసాయ ప్రాంతీయ పేర్లలో 100% సరైన జత ఏది?"},o:[{en:"Jhum (North-East) · Podu (Andhra/Odisha) · Bewar (Madhya Pradesh) · Kumari (Western Ghats)",te:"ఝూమ్ (ఈశాన్యం) · పోడు (ఆంధ్ర/ఒడిశా) · బేవర్ (మధ్యప్రదేశ్) · కుమారి (పశ్చిమ కనుమలు)"},{en:"Jhum (Punjab) · Podu (Ladakh)",te:"ఝూమ్ (పంజాబ్) · పోడు (లడఖ్)"},{en:"Kumari (Thar Desert) · Bewar (Kerala)",te:"కుమారి (థార్) · బేవర్ (కేరళ)"},{en:"Kuruwa (Gujarat) · Waltre (Assam)",te:"కురువా (గుజరాత్) · వాల్ట్రే (అస్సాం)"}],a:0,e:{en:"Jhum (NE), Podu (AP/OD), Bewar/Dahiya (MP), Kumari (Western Ghats), Kuruwa (JH) & Waltre (SE RJ) are classic swidden names.",te:"ఈశాన్యంలో ఝూమ్, AP/ఒడిశాలో పోడు, MPలో బేవర్, పశ్చిమ కనుమలలో కుమారి అని పిలుస్తారు."}},
+{q:{en:"How is India's Cropping Intensity (~145–150% nationally) mathematically calculated?",te:"భారతదేశ పంటల తీవ్రత (Cropping Intensity ~145–150%) ను గణితపరంగా ఎలా లెక్కిస్తారు?"},o:[{en:"Total Rainfall ÷ Population",te:"మొత్తం వర్షపాతం ÷ జనాభా"},{en:"Irrigated Area × Fertilizers",te:"నీటిపారుదల × ఎరువులు"},{en:"(Gross Cropped Area ÷ Net Sown Area) × 100",te:"(మొత్తం సాగు విస్తీర్ణం GCA ÷ నికర సాగు విస్తీర్ణం NSA) × 100"},{en:"Forest Cover ÷ Barren Land",te:"అడవులు ÷ బీడు భూమి"}],a:2,e:{en:"GCA counts fields per crop season harvested, whereas NSA counts physical land once; dividing GCA by NSA × 100 measures multiple-cropping frequency.",te:"ఒకే భూమిలో ఏడాదికి ఎన్నిసార్లు పంటలు వేశారో (GCA ÷ NSA) × 100 సూత్రంతో లెక్కిస్తారు."}},
+{q:{en:"Identify India's leading producing states respectively for Tea, Coffee (~70% share) and Natural Rubber (~75%+):",te:"భారతదేశంలో టీ, కాఫీ (~70%) & సహజ రబ్బరు (~75%+) ఉత్పత్తిలో ప్రథమ స్థానంలో ఉన్న రాష్ట్రాలు వరుసగా ఏవి?"},o:[{en:"Gujarat — Punjab — Bihar",te:"గుజరాత్ — పంజాబ్ — బీహార్"},{en:"Assam (Tea) — Karnataka (Coffee) — Kerala (Rubber)",te:"అస్సాం (టీ) — కర్ణాటక (కాఫీ) — కేరళ (రబ్బరు)"},{en:"Odisha — Haryana — Rajasthan",te:"ఒడిశా — హర్యానా — రాజస్థాన్"},{en:"Sikkim — UP — Maharashtra",te:"సిక్కిం — UP — మహారాష్ట్ర"}],a:1,e:{en:"Assam leads Tea (~50%), Karnataka leads Coffee (Kodagu/Chikmagalur ~70%) & Arecanut, and Kerala dominates Natural Rubber.",te:"టీలో అస్సాం, కాఫీలో కర్ణాటక (~70%) మరియు రబ్బరులో కేరళ అగ్రస్థానంలో ఉన్నాయి."}},
+{q:{en:"How do Tamil Nadu, Kerala and Karnataka lead India's Coconut and Arecanut plantation sectors?",te:"భారతదేశ కొబ్బరి మరియు వక్క (Arecanut) తోటపంటలలో తమిళనాడు, కేరళ & కర్ణాటకల స్థానం ఏమిటి?"},o:[{en:"Punjab leads Coconut & Bihar leads Arecanut",te:"పంజాబ్ & బీహార్"},{en:"Assam produces 90% of Coconuts",te:"అస్సాం 90% కొబ్బరి"},{en:"Jharkhand leads Arecanut",te:"జార్ఖండ్ వక్కలో ప్రథమం"},{en:"Tamil Nadu leads annual Coconut PRODUCTION (Kerala leads Coconut area), while Karnataka leads Arecanut",te:"కొబ్బరి వార్షిక ఉత్పత్తిలో తమిళనాడు (#1 విస్తీర్ణం కేరళ) ప్రథమం కాగా, వక్క ఉత్పత్తిలో కర్ణాటక అగ్రగామి"}],a:3,e:{en:"Tamil Nadu achieves highest coconut yield/production while Kerala has the largest coconut acreage; Karnataka dominates Arecanut.",te:"కొబ్బరి ఉత్పత్తిలో తమిళనాడు, విస్తీర్ణంలో కేరళ & వక్క ఉత్పత్తిలో కర్ణాటక ప్రథమ స్థానాల్లో ఉన్నాయి."}},
+{q:{en:"How many Agro-Climatic Zones (Planning Commission) and Agro-Ecological Regions (ICAR-NBSS&LUP) divide India for crop planning?",te:"వ్యవసాయ ప్రణాళిక కోసం ప్లానింగ్ కమిషన్ & ICAR-NBSS&LUP భారతదేశాన్ని ఎన్ని మండలాలు/ప్రాంతాలుగా విభజించాయి?"},o:[{en:"15 Agro-Climatic Zones (Planning Commission) vs 20 Agro-Ecological Regions (NBSS&LUP)",te:"15 వ్యవసాయ–వాతావరణ మండలాలు (ACZ) vs 20 వ్యవసాయ–పర్యావరణ ప్రాంతాలు (AER)"},{en:"5 ACZ vs 100 AER",te:"5 ACZ vs 100 AER"},{en:"2 ACZ vs 4 AER",te:"2 ACZ vs 4 AER"},{en:"28 States = 28 identical zones",te:"28 రాష్ట్రాలు = 28 మండలాలు"}],a:0,e:{en:"Planning Commission (1989) delineated 15 Agro-Climatic Zones, while ICAR-NBSS&LUP Nagpur refined 20 Agro-Ecological Regions (60 sub-regions).",te:"ప్లానింగ్ కమిషన్ 15 వ్యవసాయ–వాతావరణ మండలాలను, NBSS&LUP 20 వ్యవసాయ–పర్యావరణ ప్రాంతాలను (60 ఉప ప్రాంతాలు) నిర్ణయించింది."}},
+{q:{en:"What distinguishes Dr. M.S. Swaminathan's 'Evergreen Revolution' from the original 1960s 'Green Revolution'?",te:"1960ల నాటి 'హరిత విప్లవం' తో పోలిస్తే ఎం.ఎస్. స్వామినాథన్ ప్రతిపాదించిన 'సతతహరిత విప్లవం' ప్రత్యేకత ఏమిటి?"},o:[{en:"Stopping all irrigation completely",te:"నీటిపారుదలను పూర్తిగా ఆపివేయడం"},{en:"Using triple chemical urea doses",te:"మూడింతల యూరియా వాడటం"},{en:"Achieving productivity in perpetuity WITHOUT ecological, groundwater or soil degradation",te:"భూగర్భజలం, నేల & పర్యావరణానికి నష్టం కలగకుండా శాశ్వత ఉత్పాదకతను సాధించడం"},{en:"Importing 100% of India's wheat",te:"100% గోధుమలు దిగుమతి చేసుకోవడం"}],a:2,e:{en:"Green Revolution raised cereal output via intensive inputs; Evergreen Revolution integrates soil health, water efficiency & biodiversity.",te:"పర్యావరణాన్ని దెబ్బతీయకుండా శాశ్వత దిగుబడి సాధించడమే సతతహరిత విప్లవ లక్ష్యం."}},
+{q:{en:"Which pairing accurately matches India's Yellow Revolution, White Revolution and Blue Revolution focus sectors?",te:"పసుపు విప్లవం, శ్వేత విప్లవం & నీల విప్లవాలకు సంబంధించిన సరైన రంగాలు ఏవి?"},o:[{en:"Coal — Cotton — Timber",te:"బొగ్గు — పత్తి — కలప"},{en:"Oilseeds (Yellow, Sam Pitroda) — Dairy/Milk (White, V. Kurien) — Fisheries (Blue, Hiralal Chaudhuri)",te:"నూనెగింజలు (పసుపు) — పాలు (శ్వేత, వర్గీస్ కురియన్) — మత్స్య సంపద (నీల, హీరాలాల్ చౌదరి)"},{en:"Wheat — Jute — Gold",te:"గోధుమ — జనపనార — బంగారం"},{en:"Spices — Sugar — Bamboo",te:"సుగంధ ద్రవ్యాలు — చక్కెర — వెదురు"}],a:1,e:{en:"White (Operation Flood) made India #1 in Milk; Blue (#2 Fish); Yellow (Technology Mission on Oilseeds) boosted oilseeds.",te:"శ్వేత విప్లవం (పాలు), నీల విప్లవం (చేపలు) మరియు పసుపు విప్లవం (నూనెగింజలు) అనుబంధ రంగాలను మార్చాయి."}},
+{q:{en:"According to India's Agriculture Census, what is the approximate average farm holding size and combined share of Small + Marginal farmers?",te:"వ్యవసాయ గణన ప్రకారం భారతదేశంలో సగటు భూకమత విస్తీర్ణం & చిన్న–సన్నకారు రైతుల వాటా ఎంత?"},o:[{en:"25 hectares avg · 5% Small",te:"25 హెక్టార్లు · 5%"},{en:"10 hectares avg · 20% Marginal",te:"10 హెక్టార్లు · 20%"},{en:"5 hectares avg · 50%",te:"5 హెక్టార్లు · 50%"},{en:"Average ~1.08 ha; Marginal (≤1 ha) + Small (1–2 ha) comprise >85% (~86%) of all holdings",te:"సగటు ~1.08 హెక్టార్లు; సన్నకారు (≤1 ha) + చిన్న (1–2 ha) రైతులు >85% (~86%) ఉన్నారు"}],a:3,e:{en:"Generational fragmentation shrunk India's mean operational farm to ~1.08 ha, making FPOs & SMAM Custom Hiring Centres essential.",te:"భూమి ముక్కలవ్వడం వల్ల సగటు కమతం ~1.08 హెక్టార్లకు పడిపోయింది; 86% మంది చిన్న–సన్నకారు రైతులే."}},
+{q:{en:"For how many mandated crops does the Union Government announce MSP (on CACP advice), and how is Sugarcane priced differently?",te:"CACP సిఫార్సుతో కేంద్ర ప్రభుత్వం ఎన్ని పంటలకు కనీస మద్దతు ధర (MSP) ప్రకటిస్తుంది? చెరకు ధరను ఏ పేరుతో పిలుస్తారు?"},o:[{en:"22 mandated MSP crops (7 Cereals, 5 Pulses, 7 Oilseeds, 3 Commercial) + statutory FRP for Sugarcane",te:"22 పంటలకు MSP + చెరకుకు చట్టబద్ధమైన FRP (Fair and Remunerative Price)"},{en:"5 crops only; no sugarcane price",te:"5 పంటలు మాత్రమే"},{en:"100 crops under RBI",te:"100 పంటలు RBI కింద"},{en:"Wheat & Rice only",te:"వరి & గోధుమ మాత్రమే"}],a:0,e:{en:"CACP recommends MSP for 22 crops (plus toria/de-husked coconut) and legally binding FRP for Sugarcane under the 1966 Control Order.",te:"22 పంటలకు MSP ప్రకటిస్తారు; చెరకుకు మాత్రం మిల్లులు తప్పనిసరిగా చెల్లించే FRP వర్తిస్తుంది."}},
+{q:{en:"What are the uniform capped farmer premium rates under Pradhan Mantri Fasal Bima Yojana (PMFBY)?",te:"ప్రధానమంత్రి ఫసల్ బీమా యోజన (PMFBY) కింద రైతులు చెల్లించే స్థిర ప్రీమియం రేట్లు ఎంత?"},o:[{en:"10% Kharif, 10% Rabi",te:"10% ఖరీఫ్, 10% రబీ"},{en:"Zero for commercial cash crops",te:"వాణిజ్య పంటలకు 0%"},{en:"2% for Kharif, 1.5% for Rabi, and 5% for Annual Commercial/Horticultural crops",te:"ఖరీఫ్‌కు 2%, రబీకి 1.5% & వార్షిక వాణిజ్య/ఉద్యాన పంటలకు 5%"},{en:"25% paid solely by farmer",te:"25% రైతే చెల్లించాలి"}],a:2,e:{en:"PMFBY caps farmer premiums at 2% (Kharif), 1.5% (Rabi) & 5% (Commercial/Horticulture), with remaining actuarial subsidy shared by Centre/States.",te:"రైతుల భారం తగ్గించేందుకు ఖరీఫ్‌కు 2%, రబీకి 1.5%, వాణిజ్య పంటలకు 5% ప్రీమియం మాత్రమే వసూలు చేస్తారు."}},
+{q:{en:"What do e-NAM and WDRA e-NWRs together accomplish for Indian farmers?",te:"భారతీయ రైతులకు e-NAM పోర్టల్ మరియు WDRA ఎలక్ట్రానిక్ రశీదులు (e-NWRs) సంయుక్తంగా ఏమి అందిస్తాయి?"},o:[{en:"Ban interstate grain transport",te:"అంతర్-రాష్ట్ర ధాన్య రవాణాను నిషేధిస్తాయి"},{en:"Link APMC mandis into a national digital market for transparent price discovery & allow warehouse-receipt pledge loans",te:"APMC మండీలను జాతీయ ఆన్‌లైన్ మార్కెట్‌గా కలిపి పారదర్శక ధరలు & గిడ్డంగి నిల్వపై రుణ సౌకర్యం అందిస్తాయి"},{en:"Force sale below MSP",te:"MSP కంటే తక్కువకు అమ్మకం"},{en:"Replace all soil tests",te:"నేల పరీక్షల స్థానంలో"}],a:1,e:{en:"e-NAM unifies APMC bidding digitally, while WDRA's negotiable warehouse receipts (e-NWRs) let farmers wait for better post-harvest prices.",te:"e-NAM ఆన్‌లైన్ వేలం ద్వారా సరైన ధరను, WDRA రశీదులు పంట నిల్వ ఉంచి అప్పు పొందే వెసులుబాటును ఇస్తాయి."}},
+{q:{en:"Identify India's first 100% Organic State (2016) and the cow-based formulations central to the National Mission on Natural Farming (NMNF):",te:"భారతదేశపు తొలి 100% సేంద్రీయ రాష్ట్రం (2016) ఏది? నేషనల్ మిషన్ ఆన్ నేచురల్ ఫార్మింగ్ (NMNF) లో ప్రధానంగా వాడే దేశీయ మిశ్రమాలు ఏవి?"},o:[{en:"Punjab & Chemical DAP",te:"పంజాబ్ & DAP"},{en:"Haryana & Urea",te:"హర్యానా & యూరియా"},{en:"Gujarat & Hydroponic Salts",te:"గుజరాత్ & లవణాలు"},{en:"Sikkim (100% Organic) & Jeevamrit / Beejamrit (external input-free microbial bio-enhancers)",te:"సిక్కిం (100% ఆర్గానిక్) & జీవామృతం / బీజామృతం (రసాయన రహిత సహజ ఎరువులు)"}],a:3,e:{en:"Sikkim attained full organic certification in 2016; NMNF scales zero-external-input Natural Farming via on-farm Jeevamrit, Beejamrit & mulching.",te:"సిక్కిం 2016లో 100% ఆర్గానిక్ రాష్ట్రమైంది; NMNF జీవామృతం–బీజామృతంతో ఖర్చు లేని సహజ సాగును ప్రోత్సహిస్తుంది."}},
+{q:{en:"Which agricultural practice saves ~25–30% groundwater and lowers methane emissions in rice cultivation compared to traditional puddled transplanting?",te:"సాంప్రదాయ వరి నాట్లు వేసే పద్ధతితో పోలిస్తే ~25–30% భూగర్భజలాన్ని ఆదా చేసి మీథేన్ ఉద్గారాలను తగ్గించే పద్ధతి ఏది?"},o:[{en:"Direct Seeded Rice (DSR) alongside micro-irrigation",te:"డైరెక్ట్ సీడెడ్ రైస్ (DSR — వెదజల్లే పద్ధతి)"},{en:"Flooding paddies continuously 15 cm deep",te:"పొలాన్ని ఎప్పుడూ నీటిలో ముంచడం"},{en:"Triple Urea top-dressing",te:"మూడింతల యూరియా"},{en:"Stubble burning after harvest",te:"పంట వ్యర్థాలను కాల్చడం"}],a:0,e:{en:"Direct Seeded Rice (DSR) skips nursery puddling and continuous standing-water flooding, saving ~30% irrigation water and curbing methane.",te:"DSR విధానంలో నారుమడి, దమ్ము లేకుండా నేరుగా విత్తనాలు వేయడం వల్ల ~30% నీరు & మీథేన్ తగ్గుతాయి."}},
+{q:{en:"Which pairing accurately describes PM-KISAN's annual income transfer and India's apex rural credit refinance bank (est. 1982)?",te:"PM-KISAN ద్వారా రైతుకు అందే వార్షిక ఆదాయ సహాయం మరియు 1982లో ఏర్పాటైన అత్యున్నత గ్రామీణ రుణ పునర్విత్త బ్యాంకు జత ఏది?"},o:[{en:"₹1,000/yr & SEBI",te:"₹1,000 & SEBI"},{en:"₹25,000/yr & RBI",te:"₹25,000 & RBI"},{en:"₹6,000/year (in 3 equal ₹2,000 installments) & NABARD (est. July 1982, Shivaraman Committee)",te:"ఏటా ₹6,000 (₹2,000 చొప్పున 3 విడతలు) & నాబార్డ్ (NABARD — 1982, శివరామన్ కమిటీ)"},{en:"Loan waiver only & SBI",te:"రుణమాఫీ & SBI"}],a:2,e:{en:"PM-KISAN supports landholding farmer families with ₹6,000/yr via DBT, while NABARD (1982) coordinates rural credit & FPOs.",te:"PM-KISAN ద్వారా ఏటా ₹6,000, నాబార్డ్ (1982) ద్వారా గ్రామీణ సహకార–ప్రాంతీయ బ్యాంకులకు రుణ సహాయం అందుతాయి."}}
+];
+
+/* ═════════ FLASHCARDS (18) ═════════ */
+const FC=[
+{f:{en:"Distinguish Subsistence vs Commercial, Plantation & Mixed Farming.",te:"జీవనాధార, వాణిజ్య, తోట & మిశ్రమ వ్యవసాయాల మధ్య తేడాలు?"},b:{en:"Subsistence = tiny plots for family food; Commercial = cash crops for market; Plantation = tea/coffee/rubber estates; Mixed Farming = crops + livestock/dairy.",te:"జీవనాధార=కుటుంబ ఆహారం; వాణిజ్య=మార్కెట్ పంటలు; తోట=టీ/కాఫీ; మిశ్రమ=పంటలు+పశువులు."}},
+{f:{en:"List 6 Indian regional names for Shifting Cultivation.",te:"భారతదేశంలో పోడు (షిఫ్టింగ్) సాగుకు గల 6 ప్రాంతీయ పేర్లు?"},b:{en:"Jhum (NE), Podu/Penda (AP/Odisha), Bewar/Dahiya (MP), Kumari (Western Ghats), Kuruwa (Jharkhand), Waltre (SE Rajasthan).",te:"ఝూమ్ (NE), పోడు (AP/OD), బేవర్ (MP), కుమారి (పశ్చిమ కనుమలు), కురువా (JH), వాల్ట్రే (RJ)."}},
+{f:{en:"Compare Kharif, Rabi & Zaid seasons (months + 3 crops each).",te:"ఖరీఫ్, రబీ & జైద్ పంట కాలావధులు (నెలలు + 3 పంటలు)?"},b:{en:"Kharif (Jun–Oct Monsoon): Rice, Cotton, Soybean. Rabi (Oct–Mar Winter): Wheat, Gram, Mustard. Zaid (Mar–Jun Summer): Watermelon, Cucumber, Moong.",te:"ఖరీఫ్ (జూన్–అక్టో): వరి, పత్తి, సోయా; రబీ (అక్టో–మార్చి): గోధుమ, శనగ, ఆవాలు; జైద్: పుచ్చకాయ, దోస."}},
+{f:{en:"2024–25 Record Foodgrains total & top states for Rice, Wheat, Pulses, Millets?",te:"2024–25 ఆహార ధాన్యాల ఉత్పత్తి & వరి, గోధుమ, పప్పులు, చిరుధాన్యాల అగ్ర రాష్ట్రాలు?"},b:{en:"357.73 MMT total (#1 UP ~17.9%). Rice = UP (Telangana, WB); Wheat = UP (MP, Punjab); Pulses = MP; Millets (Shree Anna) = Rajasthan (Ragi = KA).",te:"357.73 MMT; వరి & గోధుమ = UP; పప్పులు = MP; శ్రీ అన్న చిరుధాన్యాలు = రాజస్థాన్."}},
+{f:{en:"Top state for Cotton, Sugarcane, Jute, Groundnut, Soybean & Mustard?",te:"పత్తి, చెరకు, జనపనార, వేరుశనగ, సోయాబీన్ & ఆవాల అగ్ర రాష్ట్రాలు?"},b:{en:"Maharashtra (#1 Cotton & Soybean); UP (#1 Sugarcane); West Bengal (#1 Jute); Gujarat (#1 Groundnut); Rajasthan (#1 Mustard).",te:"మహారాష్ట్ర (పత్తి, సోయా), UP (చెరకు), WB (జనపనార), గుజరాత్ (వేరుశనగ), రాజస్థాన్ (ఆవాలు)."}},
+{f:{en:"Plantation crop leaders: Tea, Coffee, Rubber, Coconut, Arecanut?",te:"టీ, కాఫీ, రబ్బరు, కొబ్బరి & వక్క ఉత్పత్తిలో అగ్ర రాష్ట్రాలు?"},b:{en:"Tea = Assam (~50%); Coffee = Karnataka (~70%); Rubber = Kerala (~75%+); Coconut = Tamil Nadu #1 Production (KL #1 Area); Arecanut = Karnataka.",te:"టీ=అస్సాం, కాఫీ/వక్క=కర్ణాటక, రబ్బరు=కేరళ, కొబ్బరి ఉత్పత్తి=తమిళనాడు."}},
+{f:{en:"Spice & Horticulture Geography: Vegetables, Fruits, Chillies, Pepper, Saffron?",te:"కూరగాయలు, పండ్లు, మిర్చి/పసుపు, మిరియాలు & కుంకుమపువ్వు అగ్ర రాష్ట్రాలు?"},b:{en:"Horticulture >355 MMT: Vegetables = UP; Fruits = MH/AP; Bulk Spices = MP/RJ; Chillies & Turmeric = Andhra Pradesh; Pepper/Cardamom = Kerala; Saffron = J&K.",te:"కూరగాయలు UP, పండ్లు MH/AP, మిర్చి/పసుపు AP, మిరియాలు కేరళ, కుంకుమపువ్వు J&K."}},
+{f:{en:"Cropping Intensity formula, national average & highest-intensity zone?",te:"పంటల తీవ్రత సూత్రం, జాతీయ సగటు & అత్యధిక తీవ్రత ప్రాంతం?"},b:{en:"Cropping Intensity = (GCA ÷ NSA) × 100. India average ~145–150%; Trans-Gangetic Plains (Punjab/Haryana) & WB exceed 185%.",te:"(GCA ÷ NSA) × 100 = ~145–150%; పంజాబ్, హర్యానా, WBలో 185%+ ఉంది."}},
+{f:{en:"Contrast 15 Agro-Climatic Zones vs 20 Agro-Ecological Regions.",te:"15 వ్యవసాయ–వాతావరణ మండలాలు vs 20 వ్యవసాయ–పర్యావరణ ప్రాంతాలు?"},b:{en:"15 ACZs delineated by Planning Commission (1989); 20 AERs (60 sub-regions) refined scientifically by ICAR-NBSS&LUP Nagpur using soils + LGP.",te:"15 ACZ (ప్లానింగ్ కమిషన్); 20 AER / 60 ఉప ప్రాంతాలు (NBSS&LUP నాగ్‌పూర్)."}},
+{f:{en:"Green Revolution vs Evergreen Revolution & BGREI?",te:"హరిత విప్లవం vs సతతహరిత విప్లవం & BGREI?"},b:{en:"Green (1960s, Swaminathan/Borlaug) focused on HYV wheat/rice yield; Evergreen adds ecological/soil sustainability; BGREI expands gains to Eastern India.",te:"హరిత విప్లవం అధిక దిగుబడి; సతతహరిత విప్లవం పర్యావరణ రక్షణతో కూడిన దిగుబడి; BGREI తూర్పు భారత్ కోసం."}},
+{f:{en:"Match White, Blue, Yellow, Golden & Silver Revolutions + pioneers.",te:"శ్వేత, నీల, పసుపు, స్వర్ణ & రజత విప్లవాల రంగాలు & ఆద్యులు?"},b:{en:"White = Milk (Kurien); Blue = Fish (Hiralal Chaudhuri); Yellow = Oilseeds (Sam Pitroda); Golden = Horticulture/Honey (N. Tutej); Silver = Eggs.",te:"శ్వేత (కురియన్-పాలు), నీల (హీరాలాల్-చేపలు), పసుపు (పిట్రోడా-నూనె), స్వర్ణ (పండ్లు), రజత (గుడ్లు)."}},
+{f:{en:"SMAM Custom Hiring Centres, Happy Seeder & Soil Health Card?",te:"SMAM కస్టమ్ హైరింగ్, హ్యాపీ సీడర్ & సాయిల్ హెల్త్ కార్డు?"},b:{en:"CHCs rent tractors/machinery to smallholders; Happy Seeder sows wheat without burning paddy straw; Soil Health Card checks 12 nutrient/pH parameters.",te:"CHCs చిన్న రైతులకు యంత్రాలను అద్దెకిస్తాయి; హ్యాపీ సీడర్ గడ్డి కాల్చకుండా గోధుమ విత్తుతుంది; కార్డు 12 అంశాలను పరీక్షిస్తుంది."}},
+{f:{en:"India's average landholding size, Marginal/Small % & Land Reforms?",te:"భారత సగటు భూకమతం, చిన్న–సన్నకారు % & భూ సంస్కరణలు?"},b:{en:"Avg ~1.08 ha; Marginal (≤1 ha) + Small (1–2 ha) = ~86% of farms. Reforms: Zamindari abolition, tenancy laws, ceilings, Chakbandi & Bhoodan (1951).",te:"సగటు ~1.08 ha; చిన్న+సన్నకారు = ~86%; జమీందారీ రద్దు, చక్‌బందీ & భూదానం."}},
+{f:{en:"MSP (22 crops breakdown) vs Sugarcane FRP?",te:"22 పంటల MSP వర్గీకరణ & చెరకు FRP మధ్య తేడా?"},b:{en:"CACP advises MSP for 22 crops: 7 Cereals, 5 Pulses, 7 Oilseeds, 3 Commercial (Copra/Cotton/Jute). Sugarcane has legally mandatory FRP paid by mills.",te:"MSP = 7 ధాన్యాలు + 5 పప్పులు + 7 నూనె + 3 వాణిజ్య; చెరకుకు మాత్రం చట్టబద్ధమైన FRP ఇస్తారు."}},
+{f:{en:"Role of e-NAM, FPOs & WDRA e-NWRs in Agri Marketing?",te:"వ్యవసాయ మార్కెటింగ్‌లో e-NAM, FPOలు & WDRA e-NWR ల పాత్ర?"},b:{en:"e-NAM networks 1,389+ APMC mandis online; 10,000 FPOs aggregate small farmers; WDRA negotiable e-NWR warehouse receipts provide harvest credit.",te:"e-NAM ఆన్‌లైన్ మండీల గ్రిడ్; FPOలు చిన్న రైతుల సమూహాలు; e-NWR ద్వారా నిల్వ పంటపై రుణం లభిస్తుంది."}},
+{f:{en:"PMFBY uniform premiums, PM-KISAN & NABARD est. year?",te:"PMFBY బీమా ప్రీమియం రేట్లు, PM-KISAN & నాబార్డ్ స్థాపన?"},b:{en:"PMFBY premiums: Kharif 2%, Rabi 1.5%, Commercial/Horti 5%. PM-KISAN = ₹6,000/yr (3 tranches). NABARD established July 1982 (Shivaraman Comm.).",te:"PMFBY: ఖరీఫ్ 2%, రబీ 1.5%, వాణిజ్య 5%; PM-KISAN ₹6,000; నాబార్డ్ 1982."}},
+{f:{en:"Contrast Organic Farming (Sikkim/PKVY) vs Natural Farming (NMNF).",te:"సేంద్రీయ సాగు (సిక్కిం/PKVY) vs సహజ వ్యవసాయం (NMNF)?"},b:{en:"Organic permits certified off-farm vermicompost/manure (Sikkim 1st 100% Organic 2016); NMNF uses zero external inputs via cow Jeevamrit/Beejamrit + mulching.",te:"సేంద్రీయంలో బయటి కంపోస్ట్ వాడొచ్చు (సిక్కిం 2016); NMNFలో జీవామృతం–బీజామృతం & మల్చింగ్ మాత్రమే."}},
+{f:{en:"How do DSR, NICRA & NFSA 2013 link climate resilience & food security?",te:"DSR వరి, NICRA & NFSA 2013 ఆహార భద్రతను ఎలా బలోపేతం చేస్తాయి?"},b:{en:"DSR cuts rice water by ~30% & curbs methane; ICAR-NICRA breeds drought/heat crops; NFSA 2013 (~81 Cr under PMGKAY) ensures legal food security.",te:"DSR ~30% నీరు & మీథేన్ తగ్గిస్తుంది; NICRA కరువు–వేడి తట్టుకునే రకాలను, NFSA 2013 ఆహార రక్షణను ఇస్తాయి."}}
+];
+
+/* ═════════ MNEMONICS (15) ═════════ */
+const MN=[
+{t:{en:"3 Crop Seasons Code",te:"3 పంట కాలాల కోడ్"},code:"Kharif (Wet) · Rabi (Cool) · Zaid (Dry Gap)",p:{en:"Jun–Oct (Rice/Cotton), Oct–Mar (Wheat/Mustard), Mar–Jun (Melon).",te:"ఖరీఫ్ (జూన్–అక్టో), రబీ (అక్టో–మార్చి), జైద్ (మార్చి–జూన్)."}},
+{t:{en:"Shifting Swidden Map",te:"పోడు సాగు మ్యాప్"},code:"Jhum NE · Podu AP/OD · Bewar MP · Kumari WG",p:{en:"Kuruwa (Jharkhand) & Waltre (SE Rajasthan) complete the UPSC list.",te:"ఈశాన్య ఝూమ్ · AP పోడు · MP బేవర్ · పశ్చిమ కనుమల కుమారి."}},
+{t:{en:"2024–25 Food & Fiber Kings",te:"2024–25 అగ్ర రాష్ట్రాలు"},code:"UP (Food/Rice/Wheat/Cane) · MP (Pulses) · MH (Cotton/Soy)",p:{en:"Rajasthan leads Millets & Mustard; Gujarat Groundnut; WB Jute.",te:"UP ధాన్యాలు/చెరకు, MP పప్పులు, MH పత్తి/సోయా, RJ ఆవాలు, GJ వేరుశనగ."}},
+{t:{en:"Plantation State Key",te:"తోటపంటల రాష్ట్ర కీ"},code:"Assam Tea · KA Coffee/Areca · KL Rubber · TN Coconut",p:{en:"Remember: Tamil Nadu leads Coconut PRODUCTION; Kerala leads AREA.",te:"టీ అస్సాం, కాఫీ/వక్క కర్ణాటక, రబ్బరు కేరళ, కొబ్బరి ఉత్పత్తి TN."}},
+{t:{en:"Spice Bowl Specialization",te:"సుగంధ ద్రవ్య కేంద్రాలు"},code:"AP Chillies/Turmeric · KL Pepper · J&K Saffron",p:{en:"MP & Rajasthan lead bulk seed-spice tonnage (Coriander, Cumin).",te:"గుంటూరు మిర్చి/పసుపు AP; మిరియాలు కేరళ; కుంకుమపువ్వు J&K."}},
+{t:{en:"Cropping Intensity Check",te:"పంటల తీవ్రత సూత్రం"},code:"CI = (GCA ÷ NSA) × 100 ≈ 145–150%",p:{en:"Punjab/Haryana/WB hit 185%+; rainfed plateaus hover ~115%.",te:"GCA ÷ NSA × 100; భారత సగటు ~145–150%."}},
+{t:{en:"Agro-Region Pair",te:"వ్యవసాయ మండలాల జత"},code:"15 ACZ (Planning Comm.) · 20 AER (NBSS&LUP)",p:{en:"Zone 6 Trans-Gangetic = intensive Green Revolution core.",te:"15 ACZ (ప్లానింగ్ కమిషన్) vs 20 AER / 60 ఉప (NBSS&LUP)."}},
+{t:{en:"Rainbow Pioneer Code",te:"విప్లవాల ఆద్యుల కోడ్"},code:"Swaminathan Green/Ever · Kurien White · Pitroda Yellow",p:{en:"Hiralal Chaudhuri (Blue Fisheries) & Nirpakh Tutej (Golden Horti).",te:"స్వామినాథన్ హరిత, కురియన్ శ్వేత, పిట్రోడా పసుపు, హీరాలాల్ నీల."}},
+{t:{en:"Soil Card & Straw Trio",te:"నేల & గడ్డి రక్షణ త్రయం"},code:"12-Param Card · Happy Seeder · DSR (-30% Water)",p:{en:"Cuts NCR winter smog, urea overuse (4:2:1 NPK) & rice methane.",te:"12 పరీక్షల సాయిల్ కార్డు, హ్యాపీ సీడర్ & DSR నీటి ఆదా."}},
+{t:{en:"Landholding Numbers",te:"భూకమత గణాంకాలు"},code:"Avg ~1.08 ha · ≤2 ha Small/Marginal = ~86%",p:{en:"Marginal (≤1 ha) alone ~68%; solved via 10,000 FPOs & CHCs.",te:"సగటు ~1.08 ha; చిన్న+సన్నకారు ~86%; FPOలు ప్రధాన పరిష్కారం."}},
+{t:{en:"MSP 22 Formula",te:"22 MSP పంటల లెక్క"},code:"7 Cereals + 5 Pulses + 7 Oilseeds + 3 Comm + FRP",p:{en:"CACP recommends MSP (≥1.5× A2+FL); Sugarcane gets binding FRP.",te:"7 ధాన్యాలు + 5 పప్పులు + 7 నూనెగింజలు + 3 వాణిజ్య + చెరకు FRP."}},
+{t:{en:"PMFBY Insurance Rule",te:"PMFBY ప్రీమియం కోడ్"},code:"2% Kharif · 1.5% Rabi · 5% Commercial",p:{en:"Zero upper cap on government actuarial subsidy share!",te:"ఖరీఫ్ 2%, రబీ 1.5% & వాణిజ్య/ఉద్యాన 5% మాత్రమే ప్రీమియం."}},
+{t:{en:"Market & Credit Quartet",te:"మార్కెట్ & రుణ చతుష్టయం"},code:"NABARD '82 · KCC 4% · PM-KISAN ₹6k · e-NAM",p:{en:"WDRA e-NWR lets farmers borrow against stored crops instead of distress sale.",te:"నాబార్డ్ '82, KCC, PM-KISAN ₹6,000, e-NAM & WDRA e-NWR."}},
+{t:{en:"Organic vs Natural",te:"సేంద్రీయ vs సహజ సాగు"},code:"Sikkim '16 Organic (PKVY) · NMNF = Jeevamrit",p:{en:"Natural Farming uses on-farm cow dung/urine bio-cultures with zero purchase.",te:"సిక్కిం ఆర్గానిక్ (PKVY); NMNF జీవామృతం–బీజామృతం సహజ సాగు."}},
+{t:{en:"Food Security Shield",te:"ఆహార భద్రతా కవచం"},code:"NFSA 2013 (~81 Cr) + Dryland CRIDA + NICRA",p:{en:"Shifts India from calorie security toward millet-pulse nutrition security.",te:"NFSA 2013 (~81 కోట్ల మంది), CRIDA మెట్ట & NICRA వాతావరణ సాగు."}}
+];
+
+/* ═════════ STATE ═════════ */
+let lang=store.en("lang",["en","te","both"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=typeof store.get("sound",true)==="boolean"?store.get("sound",true):true;
+let done=new Set(store.arr("done")),marks=new Set(store.arr("marks")),known=new Set(store.arr("known"));
+let best=(()=>{const b=store.get("best",null);return typeof b==="number"&&Number.isFinite(b)&&b>=0&&b<=100?b:null})(),filter="all",term="",mapsPlayed=false,cardsInView=false,chartPlayed=false;
+let curSeas="KH";
+
+/* ═════════ RENDER TOPICS ═════════ */
+function card(t){
+ const f=t.f.map(x=>`<li>${bi(x)}</li>`).join("");
+ const tip=t.tip?`<div class="tip"><b>📝 Exam tip · పరీక్ష చిట్కా</b>${bi(t.tip)}</div>`:"";
+ const mn=t.m?`<div class="mn"><b>💡 Shortcut · షార్ట్‌కట్</b><span class="code">${t.m.code}</span> — ${bi(t.m)}</div>`:"";
+ return `<article class="tc rv" id="${t.id}" data-tid="${t.id}" style="--acc:${t.acc}">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div>
+   <div class="tacts"><button class="tstar" data-star="${t.id}" aria-pressed="false" aria-label="Bookmark">★</button><button class="tchk" data-chk="${t.id}" aria-pressed="false" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${f}</ul>${tip}${mn}</article>`;
+}
+function renderTopics(){
+ const g={pillars:[],sector:[],conflicts:[]};
+ TOPICS.forEach(t=>g[t.g].push(card(t)));
+ $("#gridPillars").innerHTML=g.pillars.join("")+`<div class="empty" id="emPillars">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridSector").innerHTML=g.sector.join("")+`<div class="empty" id="emSector">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridConflicts").innerHTML=g.conflicts.join("")+`<div class="empty" id="emConflicts">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $$("[data-star]").forEach(b=>b.addEventListener("click",()=>togMark(b.dataset.star)));
+ $$("[data-chk]").forEach(b=>b.addEventListener("click",()=>togDone(b.dataset.chk)));
+ syncCards();
+}
+function togMark(id){if(marks.has(id)){marks.delete(id);toast("☆ Bookmark removed")}else{marks.add(id);toast("★ Bookmarked · బుక్‌మార్క్ అయింది")}store.set("marks",[...marks]);syncCards();applyFilter();dash();chime()}
+function togDone(id){if(done.has(id)){done.delete(id);toast("○ Marked pending")}else{done.add(id);toast("✓ Revised! · పునశ్చరించారు!")}store.set("done",[...done]);syncCards();applyFilter();dash();chime()}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.dataset.tid;c.classList.toggle("done",done.has(id));c.querySelector(".tstar").setAttribute("aria-pressed",marks.has(id));c.querySelector(".tchk").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let shown=0;
+ $$(".tc").forEach(c=>{
+  const id=c.dataset.tid;let ok=true;
+  if(filter==="marked")ok=marks.has(id);else if(filter==="done")ok=done.has(id);else if(filter==="pending")ok=!done.has(id);
+  if(ok&&term)ok=c.textContent.toLowerCase().includes(term);
+  c.style.display=ok?"":"none";if(ok)shown++;
+ });
+ [["Pillars","#emPillars"],["Sector","#emSector"],["Conflicts","#emConflicts"]].forEach(([g,sel])=>{
+  const grid=$("#grid"+g);if(!grid)return;
+  const vis=[...grid.querySelectorAll(".tc")].some(c=>c.style.display!=="none");
+  const em=$(sel);if(em)em.classList.toggle("show",!vis);
+ });
+ $("#tCount").textContent=shown+" / "+TOPICS.length+" cards shown";
+ const badge=term?shown+" results · ఫలితాలు":"";
+ $("#nMain").textContent=badge;$("#nMob").textContent=badge;
+ $("#sbMain").classList.toggle("has",!!term);$("#sbMob").classList.toggle("has",!!term);
+}
+
+/* ═════════ EXPLORERS, FLOWS & CHARTS ═════════ */
+function renderExplorers(){
+ $("#rRail").innerHTML=R_TABS.map((t,i)=>`<button class="rbtn${i===0?" active":""}" role="tab" aria-selected="${i===0}" data-ti="${i}" style="--rc:var(${t.c})">
+  <span class="ri">${t.ico}</span><b>${t.t.en}</b><span class="te">${t.t.te}</span><small>${t.who.en}</small></button>`).join("");
+ $$("#rRail .rbtn").forEach(b=>b.addEventListener("click",()=>selR(+b.dataset.ti)));selR(0);
+ $("#planFlow").innerHTML=PLAN_FLOW.map((h,i)=>`${i>0?'<span class="farrow" aria-hidden="true">➜</span>':""}
+  <div class="fstep" style="--fc:${h.c}"><b>${bi(h.t)}</b><p>${bi(h.p)}</p><span class="fk">${h.k.en} · ${h.k.te}</span></div>`).join("");
+ $("#propGrid").innerHTML=PROPS.map(t=>`<div class="term" style="--tc:var(${t.c})"><b>${t.w}</b><span class="te">${t.t}</span><p>${bi(t.m)}</p></div>`).join("");
+ $("#revTable tbody").innerHTML=REV_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#stateCropTable tbody").innerHTML=STATE_CROP_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#policyTable tbody").innerHTML=POLICY_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ renderCropChart();
+}
+function selR(i){
+ const t=R_TABS[i];
+ $$("#rRail .rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+ const el=$("#rDetail");el.style.setProperty("--rc",`var(${t.c})`);
+ el.innerHTML=`<span class="rd-d">${t.ico} ${t.who.en} · ${t.who.te}</span><h3>${bi(t.t)}</h3>
+  <p style="margin-top:10px;font-size:.87rem">${bi(t.claim)}</p>
+  <div class="rd-cols two"><div class="ec"><h4>📊 Key States &amp; Facts · వివరాలు</h4><p>${bi(t.ev)}</p></div>
+  <div class="ec"><h4>📌 Policy &amp; Strategy · వ్యూహం</h4><p>${bi(t.prob)}</p></div></div>`;
+ el.style.animation="none";void el.offsetWidth;el.style.animation="";
+}
+function renderCropChart(){
+ $("#cropChart").innerHTML=CROP_CHART.map((d,i)=>{const pct=(d.v/d.max*100),lbl=lang==="te"?d.r.te:d.r.en,inside=pct>=60;return `<div class="cbar" style="--cc:var(${d.col});--cd:${(i*.07).toFixed(2)}s">
+  <div class="cl">${bi(d.n)}</div>
+  <div class="ctrack"><div class="cfill" data-w="${pct.toFixed(1)}" style="width:${chartPlayed?pct.toFixed(1)+"%":"0"}">${inside?`<span>${lbl}</span>`:""}</div>${inside?"":`<span class="crole-out">${lbl}</span>`}</div>
+  <div class="cn">~${d.v}%</div></div>`}).join("");
+}
+function playCharts(){$$("#cropChart .cfill").forEach(f=>{f.style.width=f.dataset.w+"%"})}
+
+/* ═════════ CROPPING SEASONS INTERACTIVE SVG ═════════ */
+function drawCropSvg(){
+ const svg=$("#cropSvg"),surf=cssv("--surface2"),ink=cssv("--ink"),soft=cssv("--ink-soft");
+ let g=`<rect width="680" height="420" fill="${surf}"/>`;
+ SEASON_TIERS.forEach(p=>{
+  const on=p.id===curSeas,strokeCol=on?"#ffc44d":ink;
+  const lbl=lang==="te"?p.n.te.split(" (")[0]:p.n.en.split(" (")[0];
+  g+=`<g class="izone" data-ss="${p.id}" tabindex="0" role="button" aria-label="${p.n.en}">
+   <rect x="65" y="${p.y}" width="550" height="${p.h}" rx="7" fill="${p.col}" opacity="${on?1:.84}" stroke="${strokeCol}" stroke-width="${on?3.5:1.2}"/>
+   <text x="84" y="${p.y+p.h/2+4}" font-size="14" font-weight="900" fill="#fff">${p.id}</text>
+   <text x="355" y="${p.y+p.h/2+4}" text-anchor="middle" font-size="12" font-weight="800" fill="#fff">${lbl}</text></g>`;
+ });
+ g+=`<text x="65" y="25" font-size="12" font-weight="900" fill="${ink}">${tbi("INDIA'S AGRICULTURAL SEASONS (CLICK TIER)","భారత పంట కాలావధులు (క్లిక్ చేయండి)")}</text>`;
+ g+=`<line x1="65" y1="344" x2="615" y2="344" stroke="${soft}" stroke-width="1.2" stroke-dasharray="4 4"/>`;
+ g+=`<text x="340" y="368" text-anchor="middle" font-size="11.5" font-weight="800" fill="${ink}">${tbi("KHARIF (MONSOON) → RABI (WINTER) → ZAID (SUMMER) → PERENNIAL ESTATES","ఖరీఫ్ (వర్షాకాలం) → రబీ (శీతాకాలం) → జైద్ (వేసవి) → తోటపంటలు")}</text>`;
+ g+=`<text x="340" y="392" text-anchor="middle" font-size="10.5" font-weight="700" fill="${soft}">${tbi("Cropping Intensity = (Gross Cropped Area ÷ Net Sown Area) × 100 ≈ 145–150%","పంటల తీవ్రత = (మొత్తం సాగు ÷ నికర సాగు) × 100 ≈ 145–150%")}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>${g}`;
+ svg.querySelectorAll(".izone").forEach(el=>{const go=()=>selSeas(el.dataset.ss);el.addEventListener("click",go);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})});
+}
+function selSeas(id){
+ const p=SEASON_TIERS.find(x=>x.id===id)||SEASON_TIERS[0];curSeas=p.id;
+ const el=$("#cropInfo");el.style.setProperty("--ec",`var(${p.c})`);
+ el.innerHTML=`<span class="ev-tag">${p.tag}</span><h3>${bi(p.n)}</h3><p>${bi(p.d)}</p>
+  <div class="ec" style="margin-top:12px"><h4>🌾 Representative Indian Crops · ముఖ్య పంటలు</h4><p>${bi(p.key)}</p></div>`;
+ drawCropSvg();
+}
+
+/* ═════════ LIVE EVERGREEN FARMING, SOIL HEALTH & CROP RESILIENCE STUDIO ═════════ */
+const S={preset:"evergreen_smart",int:45,div:70,dsr:true,mkt:true,grid:true};
+const A_PRESETS={
+ evergreen_smart:{int:45,div:70,dsr:true,mkt:true},
+ punjab_mono:{int:85,div:20,dsr:false,mkt:true},
+ natural_div:{int:25,div:80,dsr:true,mkt:true},
+ dryland_risk:{int:30,div:40,dsr:false,mkt:false}
+};
+let cv=null,ctx=null,CW=0,CH=0;
+function resizeCanvas(){
+ if(!cv)return;
+ const r=cv.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,Math.round(r.width));CH=Math.max(200,Math.round(CW*10/16));
+ cv.width=CW*dpr;cv.height=CH*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ drawStudio();
+}
+function computeAgri(){
+ const yieldScore=Math.max(25,Math.min(100,Math.round(S.int*0.42+S.div*0.42+(S.dsr?12:0)+(S.mkt?10:0))));
+ const soilWater=Math.max(12,Math.min(100,Math.round((100-S.int)*0.48+S.div*0.36+(S.dsr?20:0))));
+ const riskShield=Math.max(15,Math.min(100,Math.round(S.div*0.42+(S.mkt?38:10)+(S.dsr?16:0))));
+ const everScore=Math.max(15,Math.min(100,Math.round(yieldScore*0.30+soilWater*0.40+riskShield*0.30)));
+ let cls="good",soilEn=soilWater>=65?"Healthy Soil/GW":"Moderate Stress",soilTe=soilWater>=65?"ఆరోగ్యకర నేల/నీరు":"మధ్యస్థ ఒత్తిడి",riskEn=riskShield>=65?"Shielded":"Vulnerable",riskTe=riskShield>=65?"సురక్షిత ఆదాయం":"నష్ట ప్రమాదం",verEn="Evergreen Ready",verTe="సతతహరిత సిద్ధం",noteEn,noteTe;
+ if(S.int>=70&&S.div<35){
+  cls="warn";soilEn="Aquifer/Salinity Risk";soilTe="భూగర్భజల క్షీణత";verEn="Monoculture Trap";verTe="ఏకపంట ప్రమాదం";
+  noteEn=`⚠️ <b>Monoculture Overdraw (${soilWater}/100 Soil–Water):</b> Intensive water &amp; urea (${S.int}%) on low crop diversity (${S.div}%) depletes aquifers &amp; skews N:P:K beyond 4:2:1. Switch to DSR + Pulses/Millets rotation!`;
+  noteTe=`⚠️ <b>ఏకపంటల ప్రమాదం (${soilWater}/100 నేల–నీరు):</b> అధిక రసాయనాలు &amp; నీటి తోడివేత వల్ల భూగర్భజలం తగ్గి నేల సారం దెబ్బతింటోంది; DSR &amp; పంట మార్పిడి అవసరం.`;
+ }else if(!S.mkt&&S.div<50){
+  cls="warn";riskEn="Distress Risk";riskTe="ధర–వర్ష నష్టం";verEn="Needs Policy Shield";verTe="రక్షణ అవసరం";
+  noteEn=`⚠️ <b>Uninsured Weather &amp; Price Shock (${riskShield}/100 Risk Shield):</b> Without PMFBY (2%/1.5%/5%) &amp; e-NAM / FPO aggregation, smallholders (~1.08 ha) face harvest price crashes &amp; drought loss!`;
+  noteTe=`⚠️ <b>మార్కెట్ &amp; వాతావరణ నష్టం:</b> PMFBY పంట బీమా &amp; e-NAM లేకపోతే చిన్న రైతులు (~1.08 ha) ధరల పతనానికి గురవుతారు.`;
+ }else if(everScore>=70){
+  noteEn=`✅ <b>Swaminathan Evergreen Balance (${everScore}/100):</b> High diversification (${S.div}%)${S.dsr?" + DSR/Drip (-30% water)":""}${S.mkt?" + PMFBY/e-NAM":""} delivers steady nutritional yields without harming soil or aquifers!`;
+  noteTe=`✅ <b>సతతహరిత సమతుల్యత (${everScore}/100):</b> పంట వైవిధ్యం, DSR నీటి పొదుపు &amp; బీమా రక్షణతో రైతు ఆదాయం మరియు నేల ఆరోగ్యం రెండూ సురక్షితంగా ఉన్నాయి.`;
+ }else{
+  noteEn=`ℹ️ <b>Transitional Farming (${everScore}/100):</b> Moderate soil–water (${soilWater}%) &amp; risk cover (${riskShield}%). Boost Pulses/Millets diversity + DSR + FPO market access to reach Evergreen status.`;
+  noteTe=`ℹ️ <b>మధ్యస్థ సాగు (${everScore}/100):</b> పప్పుధాన్యాలు–చిరుధాన్యాల వైవిధ్యం &amp; DSR పెంచితే సతతహరిత స్థాయి సాధ్యమవుతుంది.`;
+ }
+ return{yieldScore,soilWater,riskShield,everScore,cls,soilEn,soilTe,riskEn,riskTe,verEn,verTe,noteEn,noteTe};
+}
+function drawStudio(){
+ if(!ctx)return;
+ const m=computeAgri(),sc=CH/500;
+ ctx.fillStyle="#0e1b15";ctx.fillRect(0,0,CW,CH);
+ const bg=ctx.createLinearGradient(0,0,CW,CH);
+ bg.addColorStop(0,"rgba(26,107,67,.22)");bg.addColorStop(.5,"rgba(196,122,18,.12)");bg.addColorStop(1,"rgba(26,82,138,.16)");
+ ctx.fillStyle=bg;ctx.fillRect(0,0,CW,CH);
+ const baseY=CH*.84,maxH=CH*.54,bw=CW*.13,gap=CW*.07,startX=CW*.12;
+ const bars=[
+  {lbl:"Yield & Output",val:m.yieldScore,col:"#ffc44d"},
+  {lbl:"Soil & Aquifer",val:m.soilWater,col:m.soilWater>=60?"#56d690":"#ff8266"},
+  {lbl:"Risk & Income",val:m.riskShield,col:"#6aaef9"},
+  {lbl:"Evergreen Score",val:m.everScore,col:m.everScore>=70?"#4ed8d2":"#ff8266"}
+ ];
+ if(S.grid){
+  const capY=baseY-maxH*.70;
+  ctx.save();ctx.strokeStyle="#ffc44d";ctx.lineWidth=1.4;ctx.setLineDash([6,5]);
+  ctx.beginPath();ctx.moveTo(CW*.08,capY);ctx.lineTo(CW*.92,capY);ctx.stroke();ctx.restore();
+  ctx.fillStyle="#ffc44d";ctx.font=`800 ${Math.max(8.5,10*sc).toFixed(1)}px Manrope,sans-serif`;
+  ctx.fillText("Evergreen Sustainability Benchmark (70%+)",CW*.08,capY-6*sc);
+ }
+ bars.forEach((b,i)=>{
+  const x=startX+i*(bw+gap),h=(b.val/100)*maxH;
+  ctx.fillStyle="rgba(255,255,255,.08)";ctx.fillRect(x,baseY-maxH,bw,maxH);
+  ctx.fillStyle=b.col;ctx.fillRect(x,baseY-h,bw,h);
+  ctx.fillStyle="#fff";ctx.font=`900 ${Math.max(9.5,11.5*sc).toFixed(1)}px Manrope,sans-serif`;ctx.textAlign="center";
+  ctx.fillText(b.val+"%",x+bw/2,baseY-h-7*sc);
+  ctx.fillStyle="#b4c1ba";ctx.font=`700 ${Math.max(8,9.5*sc).toFixed(1)}px Manrope,sans-serif`;
+  ctx.fillText(b.lbl,x+bw/2,baseY+16*sc);
+ });
+ ctx.textAlign="left";
+ ctx.fillStyle="#fff";ctx.font=`800 ${Math.max(9.5,11.5*sc).toFixed(1)}px Manrope,sans-serif`;
+ ctx.fillText(`🌾 Evergreen Index: ${m.everScore}/100 · Yield: ${m.yieldScore} · Soil/GW: ${m.soilWater}`,CW*.04,CH*.10);
+ ctx.fillStyle=m.cls==="good"?"#56d690":"#ff8266";ctx.font=`800 ${Math.max(9,10.5*sc).toFixed(1)}px Manrope,sans-serif`;
+ ctx.fillText(`${m.verEn} · ${S.dsr?"DSR + Drip ON":"Flood Irrigation"} · ${S.mkt?"PMFBY + e-NAM ON":"Uninsured"}`,CW*.04,CH*.18);
+}
+function updateStudioUI(){
+ const m=computeAgri();
+ $("#vInt").textContent=`${S.int}% (${S.int>65?"Heavy":S.int<40?"Light":"Bal"})`;
+ $("#vDiv").textContent=`${S.div}% (${S.div>=60?"High":S.div<35?"Mono":"Mod"})`;
+ $("#roYield").textContent=`${m.yieldScore}/100 Yield`;
+ $("#roSoil").textContent=lang==="te"?m.soilTe:m.soilEn;
+ $("#roRisk").textContent=lang==="te"?m.riskTe:m.riskEn;
+ $("#roVerdict").textContent=lang==="te"?m.verTe:m.verEn;
+ const note=$("#studioNote");note.className="verdict "+m.cls;note.innerHTML=bi({en:m.noteEn,te:m.noteTe});
+ $("#studioLegend").innerHTML=[`Intensity ${S.int}%`,`Diversity ${S.div}%`,S.dsr?"DSR + Drip":"Flood/Stubble",S.mkt?"PMFBY + e-NAM":"No Market Shield"].map(x=>`<span class="lg">${x}</span>`).join("");
+}
+function studioSync(){
+ $("#aPreset").value=S.preset;$("#aInt").value=S.int;$("#aDiv").value=S.div;
+ $("#tgDsr").setAttribute("aria-pressed",S.dsr);$("#tgMkt").setAttribute("aria-pressed",S.mkt);$("#tgGrid").setAttribute("aria-pressed",S.grid);
+ updateStudioUI();drawStudio();
+}
+function initStudio(){
+ cv=$("#agriCanvas");ctx=cv.getContext("2d",{alpha:false});
+ resizeCanvas();studioSync();
+ if("ResizeObserver" in window)new ResizeObserver(()=>resizeCanvas()).observe(cv.parentElement);else window.addEventListener("resize",resizeCanvas);
+}
+
+/* ═════════ MIND MAPS ═════════ */
+const MAPS={
+master:{center:{en:"SEASONS & CROPS",te:"పంటలు & రకాలు"},sub:"Kharif · Rabi · Zaid · 357.7 MMT",c1:"--emerald",c2:"--gold",nodes:[
+ {t:{en:"Farming Typologies",te:"వ్యవసాయ రకాలు"},s:{en:"Subsistence · Commercial · Mixed",te:"మిశ్రమ vs బహుళ పంటలు"},tgt:"t1",c:"--c-1"},
+ {t:{en:"Shifting & Dryland",te:"పోడు & మెట్ట సాగు"},s:{en:"Jhum/Podu · CRIDA ~50% NSA",te:"ఝూమ్, పోడు, కుమారి, బేవర్"},tgt:"t2",c:"--c-4"},
+ {t:{en:"3 Crop Seasons",te:"3 పంట కాలావధులు"},s:{en:"Kharif · Rabi · Zaid Calendar",te:"ఆస్–అమన్–బోరో & వెదజల్లు"},tgt:"cropSvg",c:"--c-3"},
+ {t:{en:"Foodgrains 357.7M",te:"ఆహార ధాన్యాలు"},s:{en:"UP Rice/Wheat · MP Pulses · RJ",te:"శ్రీ అన్న చిరుధాన్యాలు & పప్పులు"},tgt:"t4",c:"--c-2"},
+ {t:{en:"Cash & Oilseeds",te:"వాణిజ్య & నూనెగింజలు"},s:{en:"MH Cotton/Soy · UP Cane · GJ Gnut",te:"WB జనపనార · RJ ఆవాలు · AP పొగాకు"},tgt:"stateCropTable",c:"--c-7"},
+ {t:{en:"Plantation Crops",te:"తోటపంటలు"},s:{en:"Assam Tea · KA Coffee · KL Rubber",te:"TN కొబ్బరి · కర్ణాటక వక్క"},tgt:"t7",c:"--c-8"},
+ {t:{en:"Horti & Spices",te:"ఉద్యాన & సుగంధాలు"},s:{en:"Golden >355M · AP Chilli · KL Pepper",te:"కాశ్మీర్ కుంకుమపువ్వు & కోల్డ్ చైన్"},tgt:"t8",c:"--c-5"},
+ {t:{en:"Cropping Intensity",te:"పంటల తీవ్రత"},s:{en:"GCA÷NSA×100 (~148%) · Rotation",te:"ప్రాంతీయ దిగుబడి అసమానతలు"},tgt:"cropChart",c:"--c-6"}]},
+south:{center:{en:"ZONES & POLICY",te:"మండలాలు & విధానం"},sub:"15 ACZ · Revolutions · MSP · NMNF",c1:"--cobalt",c2:"--rust",nodes:[
+ {t:{en:"15 ACZ vs 20 AER",te:"15 ACZ vs 20 AER"},s:{en:"Planning Comm. vs NBSS&LUP",te:"జోన్-6 ట్రాన్స్-గంగా పంట ప్రణాళిక"},tgt:"t9",c:"--c-3"},
+ {t:{en:"Green → Evergreen",te:"హరిత → సతతహరిత"},s:{en:"Swaminathan · Borlaug · BGREI",te:"పర్యావరణ నష్టం లేని శాశ్వత దిగుబడి"},tgt:"t10",c:"--c-1"},
+ {t:{en:"Rainbow Revolutions",te:"విప్లవాల పట్టిక"},s:{en:"White · Blue · Yellow · Golden",te:"కురియన్, పిట్రోడా, హీరాలాల్"},tgt:"revTable",c:"--c-5"},
+ {t:{en:"SMAM & Drones",te:"యాంత్రీకరణ & డ్రోన్"},s:{en:"CHCs · Happy Seeder · 12-Soil Card",te:"నానో-యూరియా & పంట వ్యర్థ పరిష్కారం"},tgt:"t12",c:"--c-7"},
+ {t:{en:"~1.08 ha Holdings",te:"భూకమతాలు (~1.08 ha)"},s:{en:"86% Small/Marginal · 10k FPOs",te:"జమీందారీ రద్దు · చక్‌బందీ · భూదానం"},tgt:"t13",c:"--c-4"},
+ {t:{en:"MSP 22 + FRP & e-NAM",te:"MSP 22 + e-NAM"},s:{en:"CACP 1.5× · 1,389 Mandis · e-NWR",te:"చెరకు FRP & గిడ్డంగి నిల్వ రుణాలు"},tgt:"policyTable",c:"--c-2"},
+ {t:{en:"PMFBY & PM-KISAN",te:"బీమా & క్రెడిట్"},s:{en:"2% Kharif / 1.5% Rabi / 5% Comm",te:"NABARD '82 · KCC 4% · ₹6,000/yr"},tgt:"t15",c:"--c-8"},
+ {t:{en:"NMNF & NFSA 2013",te:"సహజ సాగు & భద్రత"},s:{en:"Sikkim Organic · Jeevamrit · DSR",te:"ICAR-NICRA & 81 కోట్ల ఆహార రక్షణ"},tgt:"t16",c:"--c-6"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=386,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=206,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10.2" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="11" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="14" font-weight="700" fill="#ffe6c4">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="11" font-weight="700" fill="#ffe6c4">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="142" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--emerald)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("south");if(mapsPlayed)playLinks();
+ drawCropSvg();selSeas(curSeas);renderCropChart();if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.15});
+ co.observe($("#cropChart"));
+ const ids=["maps","pillars","sector","conflicts","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"unit13-seasons-crops":"unit13-zones-policy")+".svg")));
+ // studio controls
+ $("#aPreset").addEventListener("change",e=>{S.preset=e.target.value;const pr=A_PRESETS[S.preset];S.int=pr.int;S.div=pr.div;S.dsr=pr.dsr;S.mkt=pr.mkt;studioSync()});
+ $("#aInt").addEventListener("input",e=>{S.int=+e.target.value;studioSync()});
+ $("#aDiv").addEventListener("input",e=>{S.div=+e.target.value;studioSync()});
+ $("#tgDsr").addEventListener("click",()=>{S.dsr=!S.dsr;studioSync()});
+ $("#tgMkt").addEventListener("click",()=>{S.mkt=!S.mkt;studioSync()});
+ $("#tgGrid").addEventListener("click",()=>{S.grid=!S.grid;studioSync()});
+ $("#btnEver").addEventListener("click",()=>{S.preset="evergreen_smart";S.int=45;S.div=75;S.dsr=true;S.mkt=true;studioSync();toast("🌿 Evergreen Balance Achieved!")});
+ $("#btnMono").addEventListener("click",()=>{S.preset="punjab_mono";S.int=85;S.div=20;S.dsr=false;S.mkt=true;studioSync();toast("⚠️ Aquifer & Urea Overuse Alert!")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`india-agriculture-${S.preset}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>

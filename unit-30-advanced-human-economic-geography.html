@@ -1,0 +1,1553 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Mānava-Ārthika — Unit 30: Advanced Human &amp; Economic Geography (UPSC Optional) | ఉన్నత మానవ &amp; ఆర్థిక భూగోళశాస్త్రం</title>
+<meta name="description" content="Bilingual English-Telugu UPSC Geography Optional atlas for Unit 30 Advanced Human and Economic Geography: Determinism/Possibilism/Neo-Determinism, Malthus/Boserup/DTM, Ravenstein/Lee/Zelinsky Migration, Burgess/Hoyt/Harris-Ullman & Zipf/Primate City, Von Thunen Rings, Weber Material Index & Losch, Zimmermann Resources, Christaller K=3/4/7, Perroux/Boudeville Growth Pole, Myrdal Backwash/Spread, Rostow/Friedmann, Kansky Alpha/Beta/Gamma Network Analysis, Trade Patterns, Regional Inequalities & Brundtland/SDG/Doughnut Sustainability.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — Industrial copper gold, Urban indigo, Agrarian sage olive, Corridor terracotta, Sustainable teal ═════════ */
+:root{
+  --bg:#f8f6f2; --bg2:#eae5dc; --surface:#ffffff; --surface2:#f2eee6; --overlay:rgba(255,255,255,.93);
+  --ink:#1a1c22; --ink-soft:#4a4f5e; --ink-faint:#767c8e; --line:rgba(26,28,34,.15);
+  --gold:#c2720b; --brick:#b43d27; --indigo:#22488a; --teal:#0d786a; --olive:#4f6d24; --slate:#535d6e;
+  --success:#0d786a; --warn:#c2720b; --danger:#b43d27; --info:#22488a;
+  --c-1:#22488a; --c-2:#c2720b; --c-3:#0d786a; --c-4:#b43d27;
+  --c-5:#4f6d24; --c-6:#643a8c; --c-7:#7a4e26; --c-8:#535d6e;
+  --shadow:0 10px 28px rgba(26,28,34,.10); --shadow-lg:0 26px 62px rgba(26,28,34,.17);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#131b30 0%,#22488a 30%,#643a8c 55%,#c2720b 80%,#b43d27 100%);
+  --grad-fire:linear-gradient(120deg,#22488a,#0d786a);
+  --grad-cool:linear-gradient(120deg,#c2720b,#b43d27);
+  --grad-dawn:linear-gradient(120deg,#643a8c,#22488a 54%,#0d786a);
+  --grain:.05;
+}
+[data-theme="night"]{
+  --bg:#0b0e14; --bg2:#05070b; --surface:#141923; --surface2:#0f141d; --overlay:rgba(20,25,35,.94);
+  --ink:#eff1f6; --ink-soft:#b4bccb; --ink-faint:#757f94; --line:rgba(239,241,246,.16);
+  --gold:#ffbf4d; --brick:#ff826c; --indigo:#7eb2ff; --teal:#4de0cb; --olive:#a2cc5e; --slate:#9db1c7;
+  --success:#4de0cb; --warn:#ffbf4d; --danger:#ff826c; --info:#7eb2ff;
+  --c-1:#7eb2ff; --c-2:#ffbf4d; --c-3:#4de0cb; --c-4:#ff826c;
+  --c-5:#a2cc5e; --c-6:#ce9bf4; --c-7:#dfa972; --c-8:#9db1c7;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#080e1c 0%,#15346b 30%,#442363 55%,#7a4706 80%,#782419 100%);
+  --grain:.08;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--indigo)}
+a{color:var(--indigo)}
+::selection{background:var(--gold);color:#1a1c22}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--indigo),var(--teal),var(--gold));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--indigo) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.26;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--indigo),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--teal),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--gold),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--brick),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold),var(--brick),var(--olive));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-fire)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--indigo);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--indigo);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-fire);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--indigo);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-cool);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border:1px solid color-mix(in srgb,var(--indigo) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--indigo),var(--teal) 36%,var(--gold) 68%,var(--brick));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--indigo);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--indigo) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--gold) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--indigo);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--indigo) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--gold) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--indigo);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--teal);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--brick);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--gold);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-fire)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.cool i{background:var(--grad-cool)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--indigo);color:var(--indigo)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--gold);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-fire))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--gold),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-fire));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--gold);color:var(--gold)}
+.tstar[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"◆";position:absolute;left:2px;top:8px;font-size:.64rem;color:var(--indigo)}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--gold) 15%,transparent);border:1px dashed color-mix(in srgb,var(--gold) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--indigo)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--indigo);color:var(--ink)}
+.chip.active{background:var(--grad-fire);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--indigo));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--indigo));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--gold);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--indigo));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--indigo));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (VON THUNEN, WEBER MI, CHRISTALLER K & KANSKY GRAPH LAB) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--indigo);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--indigo);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--indigo)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.01rem;line-height:1.25;color:var(--indigo)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#0b1320;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.verdict.warn{border-left-color:var(--warn)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:206px 1fr 84px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0;overflow:hidden}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.85rem;color:var(--cc);text-align:right;white-space:nowrap}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--indigo);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--gold)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-fire)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--indigo)}
+.fcd.cur{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-fire);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--gold) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--gold) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--indigo);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-fire);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--indigo)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:120px 1fr 74px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Manava-Arthika — home">
+      <span class="bmark">🏭</span>
+      <span><b>Mānava-Ārthika</b><small>Unit 30 · Human &amp; Economic</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#pillars" data-spy="pillars">Pop &amp; Cities</a>
+      <a href="#sector" data-spy="sector">Agri, Ind &amp; CPT</a>
+      <a href="#conflicts" data-spy="conflicts">Growth &amp; SDGs</a>
+      <a href="#studio" data-spy="studio">Spatial Lab</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain"><span class="si">🔍</span><input type="search" id="sMain" placeholder="Search Christaller, Weber…" aria-label="Search syllabus"><button class="sc" id="cMain" aria-label="Clear search">✕</button><span class="scount" id="nMain"></span></div>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <div class="lseg" role="group" aria-label="Language mode">
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false">తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-label="Toggle sound" aria-pressed="true">🔔</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle daylight or night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+
+<div class="srow" id="sRow"><div class="sbox" id="sbMob"><span class="si">🔍</span><input type="search" id="sMob" placeholder="Search Von Thunen, K=3/4/7…"><button class="sc" id="cMob" aria-label="Clear">✕</button><span class="scount" id="nMob"></span></div></div>
+<div class="mpanel" id="mPanel"><nav aria-label="Mobile menu"><a href="#maps">Mind Maps · మ్యాప్‌లు</a><a href="#pillars">Man–Env, Pop &amp; Urban · జనాభా–నగరాలు</a><a href="#sector">Location &amp; Growth · వ్యవసాయ–పారిశ్రామిక–CPT</a><a href="#conflicts">Trade, Planning &amp; SDGs · వాణిజ్యం–సుస్థిరాభివృద్ధి</a><a href="#studio">Spatial Lab · సిమ్యులేటర్</a><a href="#practice">Quiz · క్విజ్ (18)</a><a href="#cards">Flashcards · ఫ్లాష్‌కార్డ్‌లు</a><a href="#revision">Revision · పునశ్చరణ</a></nav></div>
+
+<!-- ═════════ HERO ═════════ -->
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 9 · UPSC Geography Optional · Unit 30: Advanced Human &amp; Economic Geography (14 Topics)</span>
+        <h1 class="rv" style="--d:.07s">Human &amp; <span class="gr">Economic Space</span></h1>
+        <p class="tl te-font rv" style="--d:.13s">నిర్ణయవాదం–సాధ్యతావాదం, మాల్థస్–DTM, వాన్ థూనెన్–వెబర్–క్రిస్టాలర్ (K=3/4/7), పెర్రూ గ్రోత్ పోల్, మిర్డాల్ &amp; కన్స్కీ నెట్‌వర్క్</p>
+        <p class="lede rv" style="--d:.19s">
+          <span class="en">Built for <b>UPSC Geography Optional Paper-I Perspectives &amp; Models + Paper-II Regional Planning</b>: master all <b>14 topics</b> — <b>Human–Env Dualism</b>, <b>Malthus vs Boserup &amp; 5-Stage DTM</b>, <b>Ravenstein/Lee/Zelinsky Migration</b>, <b>Burgess/Hoyt/Harris-Ullman &amp; Zipf Rank-Size</b>, <b>Von Thünen 6 Rings (1826)</b>, <b>Weber Material Index &amp; Lösch (1909/1940)</b>, <b>Zimmermann Functional Resources</b>, <b>Christaller Central Place (K=3/4/7)</b>, <b>Perroux/Boudeville Growth Poles &amp; Myrdal Cumulative Causation</b>, <b>Rostow/Friedmann Regional Models</b>, <b>Kansky Alpha/Beta/Gamma Network Indices</b>, <b>Global Trade</b>, and <b>Brundtland/SDGs/Doughnut Sustainability</b>.</span>
+          <span class="te"><b>UPSC భూగోళశాస్త్రం ఆప్షనల్ పేపర్-1 &amp; 2</b> కోసం మొత్తం <b>14 అంశాలు</b>: మానవ–పర్యావరణ సంబంధాలు, <b>మాల్థస్–బోసెరప్–DTM</b>, రావెన్‌స్టైన్–లీ–జెలిన్స్కీ వలసలు, బర్గెస్–హోయ్ట్–జిఫ్ నగర నమూనాలు, <b>వాన్ థూనెన్ 6 వలయాలు</b>, <b>వెబర్ మెటీరియల్ ఇండెక్స్–లోష్</b>, జిమ్మెర్మాన్ వనరులు, <b>క్రిస్టాలర్ (K=3/4/7)</b>, పెర్రూ గ్రోత్ పోల్–మిర్డాల్, రోస్టోవ్–ఫ్రీడ్‌మాన్, <b>కన్స్కీ ఆల్ఫా–బీటా–గామా</b> &amp; UN 17 SDGలు.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">📐 Spatial Economics Lab <span class="te">ప్రాదేశిక ఆర్థిక ల్యాబ్</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>14 Topics</b>Human + Economic</span>
+          <span class="chip-s"><b>6 Rings</b>Von Thünen 1826</span>
+          <span class="chip-s"><b>K = 3 · 4 · 7</b>Christaller 1933</span>
+          <span class="chip-s"><b>MI = RM / P</b>Weber 1909</span>
+          <span class="chip-s"><b>α · β · γ</b>Kansky Graph 1963</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Unit 30 Spatial Economics Pentagon linking Man-Env & Population, Urban Morphology & Trade, Von Thunen & Weber Location, Christaller & Kansky Networks, and Growth Poles & SDGs">
+            <text x="150" y="22" text-anchor="middle" font-size="9.9" font-weight="900" fill="var(--indigo)" letter-spacing=".8">SPATIAL ECONOMY · ఆర్థిక భూగోళం</text>
+            <circle cx="150" cy="152" r="95" fill="none" stroke="var(--indigo)" stroke-width="2" stroke-dasharray="5 4"/>
+            <circle cx="150" cy="60" r="25" fill="#22488a"/><text x="150" y="59" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">POP-MIG</text><text x="150" y="70" text-anchor="middle" font-size="6.1" fill="#ffe6c4">DTM · Lee</text>
+            <circle cx="240" cy="122" r="25" fill="#c2720b"/><text x="240" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">LOCATE</text><text x="240" y="132" text-anchor="middle" font-size="6.1" fill="#ffe6c4">Thünen · Weber</text>
+            <circle cx="206" cy="226" r="25" fill="#643a8c"/><text x="206" y="225" text-anchor="middle" font-size="6.6" font-weight="900" fill="#fff">CENTERS</text><text x="206" y="236" text-anchor="middle" font-size="6.1" fill="#ffe6c4">CPT K=3/4/7</text>
+            <circle cx="94" cy="226" r="25" fill="#0d786a"/><text x="94" y="225" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">POLES</text><text x="94" y="236" text-anchor="middle" font-size="6.1" fill="#ffe6c4">Perroux · Myrdal</text>
+            <circle cx="60" cy="122" r="25" fill="#b43d27"/><text x="60" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">NET-SDG</text><text x="60" y="132" text-anchor="middle" font-size="6.1" fill="#ffe6c4">α β γ · 17 SDGs</text>
+            <circle cx="150" cy="152" r="36" fill="#4f6d24" stroke="#fff" stroke-width="2"/>
+            <text x="150" y="149" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">SPATIAL</text>
+            <text x="150" y="162" text-anchor="middle" font-size="6.4" font-weight="700" fill="#ffe6c4">EQUILIBRIUM</text>
+            <text x="150" y="286" text-anchor="middle" font-size="7.5" font-weight="800" fill="var(--ink-soft)">VON THÜNEN · WEBER · CHRISTALLER · PERROUX · KANSKY</text>
+          </svg>
+        </div>
+        <span class="ftag f1">6 Agri Rings · MI</span>
+        <span class="ftag f2">CPT K = 3 · 4 · 7</span>
+        <span class="ftag f3">Backwash vs Spread</span>
+        <span class="ftag f4">Kansky α · β · γ</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22488a"/><stop offset="1" stop-color="#0d786a"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 16</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--gold),var(--brick))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Human Geography, Population, Migration &amp; Spatial Location (Topics 1–8) — Determinism vs Possibilism, Malthus/Boserup/DTM, Ravenstein/Lee/Zelinsky, Urban Morphology, Von Thünen Rings, Weber/Lösch, Zimmermann Resources, and Christaller K=3/4/7. Right: Growth Poles, Networks, Trade &amp; Sustainability (Topics 9–14) — Perroux/Boudeville, Myrdal/Rostow/Friedmann, Kansky α/β/γ Indices, Trade Blocs, Regional Planning, and Brundtland/SDG/Doughnut Economics.</span>
+      <span class="te">ఎడమ: మానవ–జనాభా–నగర–స్థాన సిద్ధాంతాలు (1–8) — నిర్ణయవాదం–సాధ్యతావాదం, మాల్థస్–DTM, రావెన్‌స్టైన్–లీ–జెలిన్స్కీ, వాన్ థూనెన్, వెబర్, జిమ్మెర్మాన్ &amp; క్రిస్టాలర్ (K=3/4/7). కుడి: అభివృద్ధి, నెట్‌వర్క్, వాణిజ్యం &amp; సుస్థిరత (9–14) — పెర్రూ గ్రోత్ పోల్, మిర్డాల్–ఫ్రీడ్‌మాన్, కన్స్కీ, అంతర్జాతీయ వాణిజ్యం &amp; SDGలు.</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Human, Urban &amp; Classical Location Models (1–8) <span class="te">మానవ, జనాభా, నగర &amp; స్థాన సిద్ధాంతాలు</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Human geography, population demographic transition, migration, urban morphology, Von Thunen agricultural rings, Weber industrial location, Zimmermann resources and Christaller Central Place mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card / explorer · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Growth Poles, Networks, Trade &amp; SDGs (9–14) <span class="te">గ్రోత్ పోల్, కన్స్కీ నెట్‌వర్క్, వాణిజ్యం &amp; SDGలు</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Growth pole theory, regional development models, Kansky transport network analysis, international trade, regional planning and sustainable development mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → table / chart · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 1–5: HUMAN-ENV, POP, MIGRATION, CITIES & VON THUNEN ═════════ -->
+<section id="pillars">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 34%,transparent)">Topics 1–5 · మానవ–పర్యావరణం, జనాభా, వలసలు, నగర స్వరూపం & వాన్ థూనెన్</span>
+      <h2>Man–Environment, Demography, Migration, Cities &amp; Agri Rent <span class="te">మానవ–ప్రకృతి, జనాభా, వలసలు, నగరాలు &amp; వ్యవసాయ అద్దె</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any pillar of the 4-Tier Spatial Organization Stack (<b>MAN_ENV_POP</b> Man–Env, DTM &amp; Migration → <b>URBAN_LOCATION</b> Urban Morphology, Von Thünen &amp; Weber → <b>CENTERS_POLES</b> Christaller CPT, Perroux Poles &amp; Regional Models → <b>NET_TRADE_SDG</b> Kansky Graph, Trade &amp; SDGs) to inspect exact mechanisms.</span>
+      <span class="te">క్రింది 4-స్థాయి ప్రాదేశిక వ్యవస్థపై (<b>MAN_ENV_POP, URBAN_LOCATION, CENTERS_POLES, NET_TRADE_SDG</b>) క్లిక్ చేసి వివరాలు చూడండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="mapSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive 4-tier Spatial Economics Stack: Man-Env & Population, Urban & Classical Location, Central Places & Growth Poles, and Networks, Trade & Sustainability"></svg></div>
+      <div class="expinfo rv" id="mapInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">📊 Kansky Gamma (&gamma;) Connectivity Benchmark Across 6-Node Networks (%) <span class="te">6-నోడ్ నెట్‌వర్క్‌లలో కన్స్కీ గామా (&gamma;) కనెక్టివిటీ శాతం (%)</span></h2></div>
+    <div class="chart rv" id="locChart"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 16 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridPillars"></div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 6–10: WEBER, RESOURCES, CHRISTALLER, GROWTH POLES & REGIONAL MODELS ═════════ -->
+<section id="sector">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent);border-color:color-mix(in srgb,var(--gold) 40%,transparent)">Topics 6–10 · వెబర్, వనరులు, క్రిస్టాలర్ CPT, గ్రోత్ పోల్ & ప్రాంతీయ నమూనాలు</span>
+      <h2>Industrial Location, Resources, Central Places &amp; Growth Poles <span class="te">పారిశ్రామిక స్థానం, వనరులు, క్రిస్టాలర్ &amp; అభివృద్ధి నమూనాలు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="rRail" role="tablist" aria-label="8 advanced human and economic geography panels"></div>
+    <div class="rdetail rv" id="rDetail" style="--d:.06s"></div>
+
+    <div class="tgrid" id="gridSector" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🏭 Classical Location &amp; Urban Structure Matrix <span class="te">ప్రాచీన స్థాన &amp; నగర నిర్మాణ సిద్ధాంతాల పట్టిక</span></h2></div>
+    <div class="tw rv"><table id="physTable"><thead><tr><th>Theorist &amp; Year · సిద్ధాంతకర్త</th><th>Core Formula / Rule · ప్రధాన సూత్రం</th><th>Key Spatial Geometry · ప్రాదేశిక ఆకృతి</th><th>Limitation / Indian Relevance · భారత అనువర్తనం</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">📈 Growth Pole, Polarization &amp; Regional Development Models <span class="te">గ్రోత్ పోల్ &amp; ప్రాంతీయ అభివృద్ధి నమూనాల పోలిక పట్టిక</span></h2></div>
+    <div class="tw rv"><table id="infraTable"><thead><tr><th>Model &amp; Author · నమూనా</th><th>Space / Mechanism · ప్రక్రియ</th><th>Key Divergence Driver · వ్యత్యాస కారకం</th><th>Policy Remedy / Indian Case · భారత ప్రణాళిక</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 11–16: TRANSPORT NETWORKS, TRADE, INEQUALITIES & SUSTAINABILITY ═════════ -->
+<section id="conflicts">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,transparent);border-color:color-mix(in srgb,var(--teal) 34%,transparent)">Topics 11–14 + Synthesis · కన్స్కీ నెట్‌వర్క్, వాణిజ్యం, అసమానతలు & సుస్థిర అభివృద్ధి</span>
+      <h2>Transport Graph Theory, World Trade, Inequalities &amp; SDGs <span class="te">రవాణా గ్రాఫ్ సిద్ధాంతం, అంతర్జాతీయ వాణిజ్యం &amp; సుస్థిరాభివృద్ధి</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="flow rv" id="planFlow"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🔑 High-Yield Spatial Economics Contrast Pairs <span class="te">కీలక మానవ–ఆర్థిక భూగోళ వ్యత్యాసాలు</span></h2></div>
+    <div class="termgrid rv" id="propGrid"></div>
+
+    <div class="tgrid" id="gridConflicts" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🧮 Kansky Network Formulas, Christaller K-System &amp; Sustainability Indices <span class="te">కన్స్కీ సూత్రాలు, క్రిస్టాలర్ K-విలువలు &amp; సుస్థిరాభివృద్ధి సూచికలు</span></h2></div>
+    <div class="tw rv"><table id="borderTable"><thead><tr><th>Index / Framework · సూచిక</th><th>Mathematical Formula / Year · సూత్రం</th><th>Interpretation Range · విశ్లేషణ</th><th>Applied Geography Example · ఉదాహరణ</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ INTERACTIVE SPATIAL ECONOMICS LAB ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Interactive Spatial Economics Studio · ప్రాదేశిక ఆర్థిక ప్రయోగశాల</span>
+      <h2>Von Thünen Rings, Weber MI, Christaller K &amp; Kansky Lab <span class="te">వాన్ థూనెన్, వెబర్ మెటీరియల్ ఇండెక్స్, క్రిస్టాలర్ K &amp; కన్స్కీ సిమ్యులేటర్</span></h2>
+      <p><span class="en">Explore 4 interactive spatial economic models live: <b>Von Thünen Locational Rent &amp; 6 Rings</b>, <b>Weber Material Index &amp; Critical Isodapane</b>, <b>Christaller Hexagonal Nesting (K=3, K=4, K=7)</b>, and <b>Kansky Transport Graph Connectivity (&mu;, &alpha;, &beta;, &gamma;)</b>!</span>
+      <span class="te">వాన్ థూనెన్ అద్దె వక్రం, వెబర్ మెటీరియల్ ఇండెక్స్ త్రిభుజం, క్రిస్టాలర్ షడ్భుజి K=3/4/7 నమూనాలు మరియు కన్స్కీ గ్రాఫ్ కనెక్టివిటీని ప్రత్యక్షంగా పరిశీలించండి.</span></p>
+    </div>
+
+    <div class="lab rv">
+      <div class="lab-ctrl">
+        <h3>🎛️ Spatial Economy Controls <span class="te">నమూనా నియంత్రణలు</span></h3>
+        <p>Switch models and tune transport rates, Material Index, Christaller K-value, or network edge density.</p>
+        <div class="ctrl">
+          <label for="uPreset">Economic Model · ఆర్థిక నమూనా</label>
+          <select id="uPreset">
+            <option value="von_thunen">Von Thünen Agricultural Rent &amp; 6 Rings (1826)</option>
+            <option value="weber_mi">Weber Material Index &amp; Locational Triangle (1909)</option>
+            <option value="christaller">Christaller Central Place Nesting (K=3, K=4, K=7)</option>
+            <option value="kansky_net">Kansky Graph Connectivity (μ, α, β, γ · v=6 Nodes)</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="uStage"><span id="lblStage">Transport Rate Gradient (t)</span> <span class="val" id="vStage">1.0×</span></label><input type="range" id="uStage" min="0" max="100" step="1" value="50"></div>
+        <div class="ctrl"><label for="uForce"><span id="lblForce">Market Price / Labor Pull Factor</span> <span class="val" id="vForce">1.0×</span></label><input type="range" id="uForce" min="0.5" max="2.0" step="0.1" value="1.0"></div>
+        <div class="toggles">
+          <button class="tg" id="tgGrid" aria-pressed="true"><span>Show Coordinate Grid &amp; Isolines · గ్రిడ్ &amp; సమరేఖలు</span><span class="sw"></span></button>
+          <button class="tg" id="tgLabs" aria-pressed="true"><span>Show Rings, Vectors &amp; Labels · పేర్లు &amp; సూత్రాలు</span><span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b1" id="btnWeber">🏭 Weber Weight-Losing (MI &gt; 1)</button>
+          <button class="btn b3" id="btnKansky">🕸️ Dense Mesh (γ &gt; 80%)</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+
+      <div class="lab-view">
+        <div class="readouts">
+          <div class="ro"><b id="roMode">Von Thünen</b><span>Active Model · నమూనా</span></div>
+          <div class="ro"><b id="roParam">1.0× Rate</b><span>Primary Lever · కారకం</span></div>
+          <div class="ro"><b id="roMetric">—</b><span>Spatial Output · ఫలితం</span></div>
+          <div class="ro"><b id="roKey">—</b><span>Rule / Law · సూత్రం</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="econCanvas" aria-label="Interactive spatial economics canvas rendering Von Thunen rings, Weber triangle, Christaller hexagons, and Kansky transport graphs"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Exam Practice · పరీక్షా సాధన (18 Questions)</span>
+      <h2>18 Bilingual Human &amp; Economic Geography MCQs <span class="te">18 ద్విభాషా మానవ &amp; ఆర్థిక భూగోళ పరీక్షా ప్రశ్నలు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="qshell rv">
+      <div class="qmain">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts"><button class="btn b1" id="qNext" style="display:none">Next →</button><button class="btn b3" id="qRestart">↺ Restart</button></div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT"></h3><p class="te" id="qrTt"></p><p id="qrS"></p>
+          <div class="qrbar"><i id="qrBar"></i></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">Try again · మళ్లీ</button><button class="btn b2" id="qShuf">🔀 Shuffle</button></div>
+          <div class="qrev" id="qrRev"></div>
+        </div>
+      </div>
+      <aside class="qside">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18</small></div>
+        <div class="qinfo">🏅 <b>Best score:</b> <span id="qBest">—</span><p style="margin-top:8px">Covers Determinism/Possibilism/Taylor, Malthus vs Boserup, DTM, Ravenstein/Lee/Zelinsky, Burgess/Hoyt/Harris-Ullman, Zipf/Jefferson, Von Thünen 6 rings, Weber MI &amp; Isodapane, Lösch profit, Zimmermann resources, Christaller K=3/4/7, Perroux/Boudeville, Myrdal Backwash/Spread, Rostow/Friedmann, Kansky α/β/γ &amp; Brundtland/SDG/Doughnut.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Active Recall · ఫ్లాష్‌కార్డ్‌లు</span>
+      <h2>18 Human &amp; Economic Flashcards <span class="te">18 రివిజన్ ఫ్లాష్‌కార్డ్‌లు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="fcshell rv">
+      <div class="fcstage">
+        <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click or press Space to flip">
+          <span class="fcknown">KNOWN ✓</span>
+          <div class="fcf fcfront"><span class="fcl">Front · ప్రశ్న (click / Space to flip)</span><div class="fct" id="fcF"></div></div>
+          <div class="fcf fcback"><span class="fcl">Back · సమాధానం</span><div class="fct" id="fcB"></div></div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">↻ Flip</button><button class="btn b3" id="fcNext">Next →</button>
+          <button class="btn b2" id="fcKnow">✓ I know this</button><button class="btn b3" id="fcShuf">🔀 Shuffle</button>
+          <span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <aside class="fcside">
+        <h3>Card Navigator · కార్డులు</h3>
+        <div class="fcdots" id="fcDots"></div>
+        <p class="fchint">Shortcuts: <kbd>←</kbd> <kbd>→</kbd> navigate, <kbd>Space</kbd> flip.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION + MNEMONICS ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Final 15-Minute Sheet · తుది పునశ్చరణ</span>
+      <h2>Master Concept Table &amp; 15 Memory Mnemonics <span class="te">మాస్టర్ పట్టిక &amp; 15 మెమరీ ట్రిక్స్</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Unit 30 Theme · అంశం</th><th>Optional Bullseye · పరీక్షా సారాంశం</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv">
+      <h3>🏆 UPSC Geography Optional Paper-I &amp; II Spatial Economics Strategy <span class="te">మానవ &amp; ఆర్థిక భూగోళశాస్త్రంలో పూర్తి మార్కుల వ్యూహం</span></h3>
+      <ol>
+        <li><b>Draw the Classic Geometries Accurately:</b> Sketch <b>Von Thünen's 6 rings + river distortion</b>, <b>Weber's Locational Triangle &amp; Critical Isodapane</b>, and <b>Christaller's K=3/K=4/K=7 hexagons</b> clearly — examiners award immediate diagram marks. <span class="te">వాన్ థూనెన్ 6 వలయాలు, వెబర్ త్రిభుజం &amp; క్రిస్టాలర్ షడ్భుజి పటాలను తప్పక గీయండి.</span></li>
+        <li><b>Distinguish Least-Cost vs Profit-Maximization Models:</b> Explicitly contrast <b>Weber (1909 least-cost)</b> with <b>August Lösch (1940 demand cones &amp; profit maximization)</b> and <b>D.M. Smith's spatial margin curves</b>. <span class="te">వెబర్ కనిష్ట వ్యయ నమూనాను ఆగస్ట్ లోష్ లాభ గరిష్టీకరణతో పోల్చండి.</span></li>
+        <li><b>Translate European Theories into Indian Realities:</b> Pair <b>Perroux/Boudeville</b> with Bhilai/Rourkela steel poles, <b>Myrdal's Backwash</b> with backward eastern India out-migration, and <b>Zipf's Rank-Size</b> deviation across India's 4-mega-city polycentric top. <span class="te">భిలాయ్–రూర్కెలా గ్రోత్ పోల్స్ &amp; తూర్పు భారత్ బ్యాక్‌వాష్ ప్రభావంతో జతచేయండి.</span></li>
+        <li><b>Use Exact Graph Equations in Transport Answers:</b> Write out Kansky's Cyclomatic <b>&mu; = e - v + p</b>, Alpha <b>&alpha; = (e-v+1)/(2v-5)</b>, Beta <b>&beta; = e/v</b>, and Gamma <b>&gamma; = e / [3(v-2)]</b> applied to PM Gati Shakti corridors. <span class="te">కన్స్కీ ఆల్ఫా, బీటా, గామా సూత్రాలను PM గతి శక్తి కారిడార్లకు వర్తింపజేయండి.</span></li>
+        <li><b>Bridge Population &amp; Mobility Transitions Dynamically:</b> Link <b>Malthus vs Boserup</b> directly with <b>Thompson–Notestein 5-Stage DTM</b> and <b>Wilbur Zelinsky's (1971) Mobility Transition</b> explaining rural-urban vs suburban shifts. <span class="te">మాల్థస్–బోసెరప్‌లను DTM &amp; జెలిన్స్కీ చలనశీలత సిద్ధాంతంతో అనుసంధానించండి.</span></li>
+        <li><b>Anchor Resource &amp; Planning Answers in Sustainability:</b> Begin resources with <b>Zimmermann ("become")</b> and close planning answers with <b>Brundtland (1987)</b>, <b>17 UN SDGs</b>, and <b>Raworth's Doughnut Economics</b>. <span class="te">జిమ్మెర్మాన్ వనరుల సూత్రం, బ్రుండ్ట్‌ల్యాండ్ (1987) &amp; 17 UN SDGలతో సమాధానాన్ని ముగించండి.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><span class="fbrand">Mānava-Ārthika · Indian Geography Syllabus Atlas (Unit 30)</span><p>Part 9 Advanced Human &amp; Economic Geography (UPSC Optional) · Self-contained, offline-ready, print-friendly.</p></div>
+    <p><kbd>←</kbd> <kbd>→</kbd> flip deck · <kbd>Esc</kbd> clear search · <a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+<button class="fab" id="fab" aria-label="Scroll to top">↑</button>
+<div class="twrap" id="twrap" aria-live="polite"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const PFX="geoU30_";
+const store={get:(k,d)=>{try{const v=localStorage.getItem(PFX+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(PFX+k,JSON.stringify(v))}catch(e){}},arr:(k)=>{const v=store.get(k,[]);return Array.isArray(v)?v.filter(x=>typeof x==="string"||typeof x==="number"):[]},en:(k,a,d)=>{const v=store.get(k,d);return a.includes(v)?v:d},num:(k,d)=>{const v=store.get(k,d);return typeof v==="number"&&Number.isFinite(v)?v:d},bool:(k,d)=>{const v=store.get(k,d);return typeof v==="boolean"?v:d}};
+function cssv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function bi(x){if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`}
+function tbi(e,t){return lang==="te"?t:e}
+function toast(msg){const el=document.createElement("div");el.className="toast";el.textContent=msg;$("#twrap").appendChild(el);setTimeout(()=>{el.classList.add("out");setTimeout(()=>el.remove(),320)},2600)}
+function dlSvg(svg,name){try{const b=new Blob([new XMLSerializer().serializeToString(svg)],{type:"image/svg+xml"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);toast("⬇ SVG downloaded")}catch(e){toast("Export failed")}}
+
+let lang=store.en("lang",["both","en","te"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=store.bool("sound",true);
+let filter="all",term="",marks=new Set(store.arr("marks")),done=new Set(store.arr("done")),known=new Set(store.arr("known")),best=store.num("best",null);
+let mapsPlayed=false,chartPlayed=false,cardsInView=false,curTier="MAN_ENV_POP";
+const S={preset:"von_thunen",stage:50,force:1.0,grid:true,labs:true};
+
+/* ═════════ TOPIC DATA (16 CARDS · UNIT 30 TOPICS 1–14 + PARADIGMS & SYNTHESIS) ═════════ */
+const TOPICS=[
+{id:"t1",sec:"pillars",n:"01",c:"--c-1",cat:"Man–Env",
+ t:{en:"Human–Environment Relationships (Topic 1)",te:"మానవ–పర్యావరణ సంబంధాలు (నిర్ణయవాదం–సాధ్యతావాదం)"},
+ f:[{en:"<b>Environmental Determinism:</b> Physical environment dictates human physique, culture &amp; history (Hippocrates, Humboldt, Ritter, <b>Friedrich Ratzel</b> <i>Anthropogeographie</i> &amp; <b>Ellen Churchill Semple</b>).",te:"<b>పర్యావరణ నిర్ణయవాదం:</b> ప్రకృతే మానవ జీవితాన్ని శాసిస్తుందని రాట్జెల్ &amp; ఎలెన్ సెంపిల్ ప్రతిపాదించారు."},
+    {en:"<b>Possibilism (French School):</b> Environment sets mere constraints and offers possibilities; human culture &amp; choice are decisive (<b>Vidal de la Blache</b> <i>genres de vie</i>, Lucien Febvre — <i>'No necessities, everywhere possibilities'</i>).",te:"<b>సాధ్యతావాదం:</b> ప్రకృతి అవకాశాలను మాత్రమే ఇస్తుందని, మానవ సాంస్కృతిక ఎంపికే కీలకమని విడాల్ డి లా బ్లాష్ &amp; ఫెబ్రే చెప్పారు."},
+    {en:"<b>Neo-Determinism ('Stop-and-Go' Traffic Police) &amp; Cultural Ecology:</b> <b>Griffith Taylor</b> argued humans can alter the <i>pace</i> of development like a traffic controller but cannot reverse nature's ultimate direction without ecological peril; Carl Sauer mapped cultural landscapes.",te:"<b>నవ-నిర్ణయవాదం (గ్రిఫిత్ టేలర్):</b> ట్రాఫిక్ పోలీసులా మానవుడు వేగాన్ని నియంత్రించగలడు కానీ ప్రకృతి దిశను మార్చలేడు."}],
+ tip:{en:"Always trace the dialectical synthesis: Determinism (Thesis) → Possibilism (Antithesis) → Griffith Taylor's Stop-and-Go Neo-Determinism (Synthesis).",te:"నిర్ణయవాదం → సాధ్యతావాదం → గ్రిఫిత్ టేలర్ 'స్టాప్ అండ్ గో' నవ-నిర్ణయవాద క్రమాన్ని రాయండి."},
+ mn:{code:"Ra-Det · Vi-Pos · Tay-Traffic",te:"రాట్జెల్-నిర్ణయ · విడాల్-సాధ్యత · టేలర్-ట్రాఫిక్",en:"Ratzel = Determinism; Vidal = Possibilism; Griffith Taylor = Stop-and-Go Neo-determinism."}},
+
+{id:"t2",sec:"pillars",n:"02",c:"--c-2",cat:"Population",
+ t:{en:"Population Theories & Demographic Transition (Topic 2)",te:"జనాభా సిద్ధాంతాలు: మాల్థస్, బోసెరప్ & జనాభా పరివర్తన"},
+ f:[{en:"<b>Malthus (1798) vs Ester Boserup (1965):</b> <b>Thomas Malthus</b> warned geometric population growth (1,2,4,8…) outpaces arithmetic food supply (1,2,3,4…), triggering famine/war <b>positive checks</b> unless checked preventively; <b>Boserup</b> countered that population pressure induces agricultural innovation &amp; intensification (<i>necessity is the mother of invention</i>).",te:"<b>మాల్థస్ vs బోసెరప్:</b> మాల్థస్ జనాభా పెరుగుదల కరువులకు దారితీస్తుందనగా, బోసెరప్ జనాభా ఒత్తిడి వ్యవసాయ ఆవిష్కరణలను పెంచుతుందన్నారు."},
+    {en:"<b>Marxian Surplus Population &amp; Optimum Theory:</b> Karl Marx blamed capitalist distribution—not biology—for poverty; Cannan/Carr-Saunders defined <b>Optimum Population</b> maximizing per-capita real income.",te:"<b>మార్క్స్ &amp; శ్రేష్ఠ జనాభా:</b> పేదరికానికి ఆహార కొరత కాదు, అసమాన పంపిణీయే కారణమని మార్క్స్ పేర్కొన్నారు."},
+    {en:"<b>Demographic Transition Model (Thompson 1929 / Notestein 1945):</b> 5 Stages from High Stationary (high BR/DR) → Early Expanding (falling DR, population explosion) → Late Expanding (falling BR, e.g., India now at TFR ~2.0) → Low Stationary → Sub-replacement Contraction.",te:"<b>జనాభా పరివర్తన (DTM):</b> థాంప్సన్ (1929) &amp; నోటెస్టైన్ (1945) 5 దశలు; భారత్ ప్రస్తుతం 3వ–4వ దశ మధ్య (TFR ~2.0) ఉంది."}],
+ tip:{en:"Contrast Malthusian pessimism with Boserupian technological optimism, using India's Green Revolution vs post-2020 demographic dividend!",te:"మాల్థస్‌కు ప్రతిగా బోసెరప్ వాదనను భారత హరిత విప్లవం & జనాభా డివిడెండ్‌తో పోల్చండి."},
+ mn:{code:"Ma-1798 · Bo-1965 · Th/No DTM",te:"మాల్థస్-కొరత · బోసెరప్-ఆవిష్కరణ · DTM",en:"Malthus (1798) = resource trap; Boserup (1965) = innovation boost; Thompson/Notestein = 5-stage DTM."}},
+
+{id:"t3",sec:"pillars",n:"03",c:"--c-3",cat:"Migration",
+ t:{en:"Migration Theories: Ravenstein, Lee & Zelinsky (Topic 3)",te:"వలస సిద్ధాంతాలు: రావెన్‌స్టైన్, ఎవరెట్ లీ & జెలిన్స్కీ"},
+ f:[{en:"<b>E.G. Ravenstein (1885 Laws):</b> Most migrants travel short distances in incremental <b>steps</b> toward major commerce hubs; every stream generates a <b>counter-stream</b>; females dominate short internal moves while males lead long international journeys.",te:"<b>రావెన్‌స్టైన్ నియమాలు (1885):</b> ఎక్కువ వలసలు దగ్గరి దూరాలకు అంచెలంచెలుగా జరుగుతాయి; ప్రతి ప్రవాహానికి ఒక ప్రతి-ప్రవాహం ఉంటుంది."},
+    {en:"<b>Everett S. Lee (1966 Push–Pull Model):</b> Evaluates (+) &amp; (-) factors at both Origin and Destination separated by <b>Intervening Obstacles</b> (distance, borders, cost, visas) filtered by personal age/skill factors.",te:"<b>ఎవరెట్ లీ (1966):</b> మూల ప్రాంత పుష్ అంశాలు, గమ్యస్థాన పుల్ అంశాలు &amp; మధ్యస్థ అడ్డంకులు వలసలను నిర్ణయిస్తాయి."},
+    {en:"<b>Wilbur Zelinsky (1971 Mobility Transition) &amp; Gravity Model:</b> Couples Ravenstein/Lee directly to the 5-stage DTM: Stage 2 triggers huge rural→urban &amp; international outflows, Stage 4/5 shifts to inter-urban circulation &amp; brain gain; spatial Gravity scales as <i>M</i><sub>ij</sub> = <i>kP</i><sub>i</sub><i>P</i><sub>j</sub> / <i>d</i><sub>ij</sub><sup>b</sup>.",te:"<b>జెలిన్స్కీ (1971) &amp; గ్రావిటీ:</b> DTM దశలతో వలస రకాలు మారతాయని జెలిన్స్కీ చూపారు; దూరం పెరిగితే వలసలు తగ్గుతాయి."}],
+ tip:{en:"Always link Zelinsky's Mobility Transition directly to DTM stages when analyzing India's internal inter-state & Gulf circular migrations!",te:"జెలిన్స్కీ చలనశీలత దశలను భారత అంతర్-రాష్ట్ర & గల్ఫ్ వలసలతో అనుసంధానించండి."},
+ mn:{code:"Rav-Step · Lee-Push · Zel-DTM",te:"రావెన్‌స్టైన్-స్టెప్ · లీ-అడ్డంకులు · జెలిన్స్కీ-DTM",en:"Ravenstein = step/counter-stream; Lee = push-pull + obstacles; Zelinsky = mobility paired to DTM."}},
+
+{id:"t4",sec:"pillars",n:"04",c:"--c-6",cat:"Urban Morphology",
+ t:{en:"Settlement Theories & Urban Morphology (Topic 4)",te:"ఆవాస సిద్ధాంతాలు & నగర స్వరూప నమూనాలు"},
+ f:[{en:"<b>Three Classical Urban Morphology Models:</b> (1) <b>E.W. Burgess (1925)</b> Concentric Zone (Chicago ecological competition around CBD), (2) <b>Homer Hoyt (1939)</b> Sector Model (radial wedges expanding along transport axes), (3) <b>Harris &amp; Ullman (1945)</b> Multiple Nuclei (ports, universities, tech parks spawn distinct sub-centers).",te:"<b>3 నగర నమూనాలు:</b> బర్గెస్ ఏకకేంద్ర వలయాలు (1925), హోయ్ట్ సెక్టార్ వాడాలు (1939), హారిస్–ఉల్మాన్ బహుళ కేంద్రాల నమూనా (1945)."},
+    {en:"<b>Urban Systems &amp; Hierarchies:</b> <b>Mark Jefferson (1939)</b> Law of the Primate City (&ge;2× second city, e.g., Bangkok, Paris, London) vs <b>George Zipf (1949)</b> Rank-Size Rule (<i>P</i><sub>r</sub> = <i>P</i><sub>1</sub> / <i>r</i>) describing balanced urban hierarchies.",te:"<b>ప్రైమేట్ సిటీ vs ర్యాంక్-సైజ్:</b> మార్క్ జెఫర్సన్ ప్రైమేట్ సిటీ (1939) vs జిఫ్ ర్యాంక్-సైజ్ నియమం (<i>P</i><sub>r</sub> = <i>P</i><sub>1</sub>/<i>r</i>)."},
+    {en:"<b>Indian &amp; Peri-Urban Morphology:</b> Indian megacities show colonial dualism (Civil Lines/Cantonment + Old Bazaar core) evolving into multi-nucleated polycentric regions (e.g., Delhi-NCR, Hyderabad HITEC) lacking a single Western Primate City nationally.",te:"<b>భారత నగరాలు:</b> వలసవాద ద్వంద్వత్వం (కంటోన్మెంట్ + పాత నగరం) నుండి ఢిల్లీ-NCR, హైదరాబాద్ వంటి బహుళ కేంద్ర మెగాపాలిస్‌లుగా ఎదిగాయి."}],
+ tip:{en:"Note that India lacks a national Primate City (Mumbai, Delhi, Kolkata, Bengaluru are comparable) though Kolkata/Chennai dominate East/South macro-regions.",te:"భారతదేశంలో జాతీయ ప్రైమేట్ సిటీ లేదు (ముంబై, ఢిల్లీ, కోల్‌కతా సమాన స్థాయిలో ఉంటాయి), కానీ ప్రాంతీయ ప్రైమసీ కనిపిస్తుంది."},
+ mn:{code:"Bu-25 · Ho-39 · HU-45 · Z-49",te:"బర్గెస్-25 · హోయ్ట్-39 · HU-45 · జిఫ్-49",en:"Burgess (1925 Rings), Hoyt (1939 Sectors), Harris–Ullman (1945 Multiple Nuclei), Zipf (1949 Rank-Size)."}},
+
+{id:"t5",sec:"pillars",n:"05",c:"--c-5",cat:"Agri Location",
+ t:{en:"Agricultural Location: Von Thünen (1826) Model (Topic 5)",te:"వ్యవసాయ స్థాన సిద్ధాంతం: వాన్ థూనెన్ (1826) 6 వలయాలు"},
+ f:[{en:"<b>Isotropic Assumptions &amp; Locational Rent:</b> In <i>Der isolierte Staat</i> (1826), <b>J.H. von Thünen</b> assumed one central market on a uniform flat plain with proportional wagon freight; farmers maximize Locational Rent: <b><i>R</i> = <i>Y</i>(<i>P</i> &minus; <i>C</i>) &minus; <i>Yrt</i></b>.",te:"<b>స్థాన అద్దె సూత్రం:</b> సమతల మైదానంలో రైతులు <b><i>R</i> = <i>Y</i>(<i>P</i> &minus; <i>C</i>) &minus; <i>Yrt</i></b> ప్రకారం నికర లాభాన్ని గరిష్టం చేసుకుంటారు."},
+    {en:"<b>Six Concentric Land-Use Rings:</b> (1) <b>Market Gardening &amp; Dairy</b> (perishable, daily carting), (2) <b>Forestry / Timber</b> (heavy fuelwood transport cost), (3) <b>Intensive Crop Rotation</b> (no fallow), (4) <b>Improved 4-Field Grain</b> (with fallow), (5) <b>3-Field Extensive</b>, (6) <b>Livestock Grazing</b> ('walks to market' on the hoof).",te:"<b>6 వలయాలు:</b> 1. పాలు/కూరగాయలు → 2. కలప/అడవి → 3. నిరంతర పంట మార్పిడి → 4. 4-క్షేత్ర ధాన్యం → 5. 3-క్షేత్ర సాగు → 6. పశుపోషణ."},
+    {en:"<b>Modifications &amp; Relevance:</b> Navigable rivers/highways stretch rings into corridors; refrigeration &amp; air freight turn global developing regions into peri-urban 'Von Thünen belts' supplying world cities.",te:"<b>ఆధునిక మార్పులు:</b> నదులు, రహదారులు &amp; శీతల గిడ్డంగులు ఈ వలయాలను జాతీయ/అంతర్జాతీయ పంట కారిడార్లుగా మార్చాయి."}],
+ tip:{en:"Always justify Ring 2 (Forestry) right after Dairy — in 1826 firewood was the chief urban energy source with extreme weight-to-value freight cost!",te:"1826లో కలప నగర ప్రధాన ఇంధనం &amp; రవాణా భారం ఎక్కువ కావడంతో 2వ వలయంలో అడవులు ఉన్నాయని తప్పక రాయండి."},
+ mn:{code:"Da-Fo-In-4F-3F-Li (1826)",te:"పాలు–కలప–నిరంతర–4F–3F–పశువులు",en:"1.Dairy, 2.Forestry, 3.Intensive grains, 4.4-Field, 5.3-Field, 6.Livestock; R = Y(P-C) - Yrt."}},
+
+{id:"t6",sec:"sector",n:"06",c:"--c-4",cat:"Industrial Location",
+ t:{en:"Industrial Location: Weber, Lösch & Spatial Margins (Topic 6)",te:"పారిశ్రామిక స్థాన సిద్ధాంతాలు: వెబర్ (1909) & లోష్ (1940)"},
+ f:[{en:"<b>Alfred Weber (1909 Least-Cost Theory):</b> Minimizes transport + labor + agglomeration costs via <b>Material Index (MI) = Localized Raw Weight / Product Weight</b>: <b>MI &gt; 1</b> (weight-losing, e.g., steel/sugar) anchors near raw materials; <b>MI &lt; 1</b> (weight-gaining beverages) locates near markets.",te:"<b>ఆల్ఫ్రెడ్ వెబర్ (1909):</b> <b>మెటీరియల్ ఇండెక్స్ (MI)</b> &gt; 1 అయితే ముడిసరుకు దగ్గర (ఇనుము–ఉక్కు); MI &lt; 1 అయితే మార్కెట్ దగ్గర పరిశ్రమలు పెడతారు."},
+    {en:"<b>Isotims &amp; Critical Isodapane:</b> <b>Isotims</b> connect equal freight-cost contours for one item; <b>Isodapanes</b> sum total transport costs around the locational triangle; a cheaper labor site wins ONLY if located inside the <b>Critical Isodapane</b> (labor savings &gt; extra freight).",te:"<b>ఐసోటిమ్ &amp; ఐసోడాపేన్:</b> సమాన మొత్తం రవాణా వ్యయ రేఖను <b>ఐసోడాపేన్</b> అంటారు; చౌక శ్రమ క్రిటికల్ ఐసోడాపేన్ లోపల ఉంటేనే పరిశ్రమ తరలుతుంది."},
+    {en:"<b>August Lösch (1940) &amp; D.M. Smith:</b> Lösch rejected pure cost-minimization for <b>Profit Maximization</b> using conical spatial demand curves and hexagonal markets; D.M. Smith integrated both into spatial cost–revenue profitability margins.",te:"<b>ఆగస్ట్ లోష్ (1940):</b> కనిష్ట వ్యయం కంటే గరిష్ట లాభం &amp; డిమాండ్ కోన్ల ఆధారంగా షడ్భుజి మార్కెట్లను రూపొందించారు."}],
+ tip:{en:"Iron & Steel (Chota Nagpur / Jamshedpur) exemplifies Weber MI > 1 raw-material pull, whereas modern footloose IT clusters follow agglomeration.",te:"జంషెడ్‌పూర్/భిలాయ్ ఉక్కు కర్మాగారాలు వెబర్ MI > 1 నమూనాకు; హైదరాబాద్/బెంగళూరు IT పరిశ్రమలు సముదాయ ప్రయోజనాలకు ఉదాహరణలు."},
+ mn:{code:"MI>1 Raw · MI<1 Mkt · Krit-Iso",te:"MI>1 ముడిసరుకు · MI<1 మార్కెట్",en:"Weber (1909): MI > 1 weight-losing raw; MI < 1 market; Critical Isodapane weighs labor vs freight."}},
+
+{id:"t7",sec:"sector",n:"07",c:"--c-7",cat:"Resources",
+ t:{en:"Resource Distribution, Functional Theory & Conservation (Topic 7)",te:"వనరుల పంపిణీ: జిమ్మెర్మాన్ క్రియాత్మక సిద్ధాంతం & వినియోగం"},
+ f:[{en:"<b>Erich Zimmermann (1933 Functional Theory):</b> <i>'Resources are not, they become'</i> — physical matter is mere <b>neutral stuff</b> until human knowledge, technology &amp; institutional appraisal transform it into utility while overcoming <b>resistances</b> (cost, toxicity, remoteness).",te:"<b>జిమ్మెర్మాన్ క్రియాత్మక సిద్ధాంతం (1933):</b> ప్రకృతి పదార్థాలు ముందు తటస్థంగా ఉంటాయి; మానవ జ్ఞానం, సాంకేతికత వాటిని వనరులుగా మారుస్తాయి."},
+    {en:"<b>Spatial Concentration &amp; Energy Pivot:</b> Uneven global endowments — oil/gas in West Asia, iron/coal in shields/Gondwana troughs, lithium in ABC Triangle &amp; J&amp;K/Rajasthan, Rare Earths (~China dominant processing) — drive geopolitics &amp; transition toward solar/green hydrogen.",te:"<b>వనరుల అసమానత:</b> ఖనిజ–ఇంధన అసమానత భూరాజకీయాలను &amp; హరిత హైడ్రోజన్/సౌర శక్తి వైపు పరివర్తనను నడిపిస్తుంది."},
+    {en:"<b>Resource Curse vs Stewardship:</b> Resource-rich lagging belts (e.g., mineral-rich Odisha/Jharkhand pockets) require value-addition, circular recycling &amp; District Mineral Foundation reinvestment.",te:"<b>వనరుల శాపం నుండి సంక్షేమం:</b> ఖనిజ సమృద్ధ ప్రాంతాల్లో స్థానిక విలువ ఆధారిత పరిశ్రమలు &amp; రీసైక్లింగ్ అవసరం."}],
+ tip:{en:"Opening any resource question with Zimmermann's 'Neutral Stuff → Appraisal → Resource' elevates general GK into Geography Optional theory.",te:"ప్రతి వనరుల సమాధానాన్ని జిమ్మెర్మాన్ 'తటస్థ పదార్థం → వనరు' సూత్రంతో ప్రారంభించండి."},
+ mn:{code:"Zim-33: Become, Not Are",te:"జిమ్మెర్మాన్: వనరులు అవుతాయి",en:"Zimmermann (1933): Neutral stuff becomes a resource only via human knowledge & tech appraisal."}},
+
+{id:"t8",sec:"sector",n:"08",c:"--c-6",cat:"Central Place",
+ t:{en:"Central Place Theory: Walter Christaller (1933) (Topic 8)",te:"సెంట్రల్ ప్లేస్ సిద్ధాంతం: వాల్టర్ క్రిస్టాలర్ (K=3, K=4, K=7)"},
+ f:[{en:"<b>Threshold &amp; Range Concepts:</b> Formulated in Southern Germany (1933); <b>Threshold</b> = minimum population/demand needed to sustain a good; <b>Range</b> = maximum distance consumers travel. Overlapping circles resolve into seamless <b>hexagonal lattices</b>.",te:"<b>క్రిస్టాలర్ (1933):</b> <b>థ్రెషోల్డ్</b> (కనీస జనాభా) &amp; <b>రేంజ్</b> (గరిష్ట ప్రయాణ దూరం) ఆధారంగా వరుస షడ్భుజి (Hexagon) సేవా మండలాలు ఏర్పడతాయి."},
+    {en:"<b>Three Nesting K-Principles:</b> (1) <b>K = 3 Marketing</b> (1 + 6&times;1/3, satellites at hexagon vertices maximizing commercial access), (2) <b>K = 4 Transport/Traffic</b> (1 + 6&times;1/2, satellites bisect edges minimizing road length), (3) <b>K = 7 Administrative</b> (1 + 6&times;1, whole nested jurisdiction).",te:"<b>3 K-సూత్రాలు:</b> K=3 మార్కెట్ (1, 3, 9, 27), K=4 రవాణా (1, 4, 16), K=7 పరిపాలన (1, 7, 49)."},
+    {en:"<b>Critique &amp; Indian Context:</b> Ignores non-isotropic terrain, industrial clusters &amp; specialization (Lösch broadened K); useful in India for planning rural service centers, mandis &amp; panchayat-block-district hierarchies.",te:"<b>విమర్శ &amp; భారత అనువర్తనం:</b> పారిశ్రామిక–భూస్వరూప తేడాలను విస్మరిస్తుంది; భారత్‌లో మండలాలు, మార్కెట్ యార్డుల ప్రణాళికకు ఉపయోగపడుతుంది."}],
+ tip:{en:"Draw all 3 hexagons cleanly showing vertex dots for K=3, edge-midpoint dots for K=4, and interior enclosed dots for K=7!",te:"K=3 (మూలలు), K=4 (అంచుల మధ్య), K=7 (లోపల పూర్తిగా) షడ్భుజి పటాలను స్పష్టంగా గీయండి."},
+ mn:{code:"K3-Mkt · K4-Trans · K7-Adm",te:"K3-మార్కెట్ · K4-రవాణా · K7-పరిపాలన",en:"Christaller (1933): Threshold + Range → Hexagons: K=3 (1+2), K=4 (1+3), K=7 (1+6)."}},
+
+{id:"t9",sec:"sector",n:"09",c:"--c-3",cat:"Growth Poles",
+ t:{en:"Growth Pole Theory & Cumulative Causation (Topic 9)",te:"గ్రోత్ పోల్ సిద్ధాంతం & సంచిత కారణత్వం (పెర్రూ–మిర్డాల్)"},
+ f:[{en:"<b>François Perroux (1955) &amp; Boudeville (1966):</b> Perroux formulated Growth Poles in <b>abstract economic space</b> — dynamic <b>propulsive industries</b> generate high multiplier effects via forward/backward linkages. <b>Jacques Boudeville (1966)</b> anchored poles into concrete <b>geographic/urban centers</b>.",te:"<b>పెర్రూ (1955) &amp; బౌడెవిల్లే (1966):</b> పెర్రూ ఆర్థిక స్థలంలో ప్రోత్సాహక పరిశ్రమల లింకేజీలను చూపగా, బౌడెవిల్లే దీనిని భౌగోళిక నగర కేంద్రాలకు అన్వయించారు."},
+    {en:"<b>Gunnar Myrdal (1957) Backwash vs Spread Effects:</b> Unchecked market growth triggers <b>Circular &amp; Cumulative Causation</b>: skilled labor &amp; capital drain outward from hinterland (<b>Backwash Effects</b>) overwhelming weak regional demand spillovers (<b>Spread Effects</b>).",te:"<b>గున్నార్ మిర్డాల్ (1957):</b> <b>బ్యాక్‌వాష్ ప్రభావం</b> (పరిధుల నుండి వనరులు కేంద్రానికి వెళ్లడం) <b>స్ప్రెడ్ ప్రభావాన్ని</b> మించిపోయి ప్రాంతీయ అసమానతలను పెంచుతుంది."},
+    {en:"<b>Hirschman &amp; Misra Adaptation:</b> Albert Hirschman paired <i>Polarization</i> vs <i>Trickle-down</i>; in India, <b>R.P. Misra</b> integrated Central Place &amp; Growth Pole into a multi-tier Growth Foci system (Service Centres → Growth Points → Growth Centres → Growth Poles).",te:"<b>ఆర్.పి. మిశ్రా (భారత్):</b> క్రిస్టాలర్ &amp; పెర్రూలను కలిపి బహుళ-స్థాయి గ్రోత్ ఫోసి (సేవా కేంద్రాలు → గ్రోత్ పోల్స్) ను రూపొందించారు."}],
+ tip:{en:"Always emphasize Perroux (abstract economic space) vs Boudeville (physical geographic space) — a classic UPSC optional distinction!",te:"పెర్రూ (అమూర్త ఆర్థిక స్థలం) vs బౌడెవిల్లే (భౌతిక భౌగోళిక స్థలం) భేదాన్ని తప్పక రాయండి."},
+ mn:{code:"Per-Abst · Bou-Geo · Myr-Back",te:"పెర్రూ-ఆర్థిక · బౌడెవిల్లే-భౌగోళిక · మిర్డాల్-బ్యాక్‌వాష్",en:"Perroux = abstract linkages; Boudeville = geographic urban pole; Myrdal = Backwash > Spread."}},
+
+{id:"t10",sec:"sector",n:"10",c:"--c-8",cat:"Regional Models",
+ t:{en:"Regional Development Models: Rostow & Friedmann (Topic 10)",te:"ప్రాదేశిక అభివృద్ధి నమూనాలు: రోస్టోవ్ & ఫ్రీడ్‌మాన్"},
+ f:[{en:"<b>W.W. Rostow (1960 Five Stages):</b> Linear progression from (1) Traditional Society → (2) Preconditions for Take-off → (3) <b>The Take-off</b> (investment &gt;10% GDP, leading sectors) → (4) Drive to Maturity → (5) Age of High Mass-Consumption.",te:"<b>రోస్టోవ్ 5 దశలు (1960):</b> సాంప్రదాయ సమాజం → పూర్వ-పరిస్థితులు → టేక్-ఆఫ్ → పరిపక్వత → అధిక వినియోగ యుగం."},
+    {en:"<b>John Friedmann (1966 Core–Periphery Model):</b> Evolves through 4 spatial stages: (1) Pre-industrial independent enclaves → (2) Single dominant <b>Core–Periphery</b> industrial polarization → (3) Emergence of sub-cores → (4) Spatially integrated interdependent urban hierarchy.",te:"<b>జాన్ ఫ్రీడ్‌మాన్ (1966):</b> 1. స్వతంత్ర కేంద్రాలు → 2. కోర్–పెరిఫెరీ కేంద్రీకరణ → 3. ఉప-కేంద్రాలు → 4. సమగ్ర జాతీయ వ్యవస్థ."},
+    {en:"<b>Dependency &amp; Structural Critique:</b> Andre Gunder Frank &amp; Wallerstein's World-Systems Theory (Core–Semi-Periphery–Periphery) argue historical exploitation locks lagging regions into unequal terms of trade unless broken by state capability.",te:"<b>ఆధారపడటం &amp; ప్రపంచ వ్యవస్థ:</b> చారిత్రక దోపిడీ &amp; అసమాన వాణిజ్యం వల్ల వెనుకబడిన ప్రాంతాలు పెరిఫెరీగానే మిగిలిపోతాయని ఫ్రాంక్–వాలర్‌స్టెయిన్ విమర్శించారు."}],
+ tip:{en:"Pair Friedmann's 4 spatial stages with Williamson's inverted-U inequality curve: disparities rise during Take-off before converging at Stage 4!",te:"టేక్-ఆఫ్ దశలో అసమానతలు పెరిగి, పూర్తి ఏకీకరణ దశలో తగ్గుతాయని ఫ్రీడ్‌మాన్–విలియమ్సన్ వక్రంతో చూపండి."},
+ mn:{code:"Ros-5Stg · Fri-4Core · Wal-3Sys",te:"రోస్టోవ్-5 దశలు · ఫ్రీడ్‌మాన్-4 కోర్",en:"Rostow 1960 (5 temporal stages); Friedmann 1966 (4 Core-Periphery stages); Wallerstein (Core-Semi-Periph)."}},
+
+{id:"t11",sec:"conflicts",n:"11",c:"--c-1",cat:"Transport Graph",
+ t:{en:"Transport Network Analysis: Kansky & Graph Indices (Topic 11)",te:"రవాణా నెట్‌వర్క్ విశ్లేషణ: కన్స్కీ ఆల్ఫా, బీటా, గామా సూచికలు"},
+ f:[{en:"<b>K.J. Kansky (1963) Graph Reduction:</b> Abstracts transport networks into Vertices/Nodes (<i>v</i>), Edges/Links (<i>e</i>), &amp; Sub-graphs (<i>p</i>); Cyclomatic Number <b>&mu; = <i>e</i> &minus; <i>v</i> + <i>p</i></b> counts independent closed loops/circuits.",te:"<b>కన్స్కీ గ్రాఫ్ సిద్ధాంతం (1963):</b> రహదారులను నోడ్‌లు (<i>v</i>), లింకులు (<i>e</i>)గా మార్చి <b>&mu; = <i>e</i> &minus; <i>v</i> + <i>p</i></b> ద్వారా వలయాలను లెక్కిస్తారు."},
+    {en:"<b>Three Core Connectivity Indices (Planar):</b> <b>Beta (&beta;) = <i>e</i> / <i>v</i></b> (&lt;1 branching tree, =1 single loop, &gt;1 complex multiconnected); <b>Alpha (&alpha;) = (<i>e</i> &minus; <i>v</i> + <i>p</i>) / (2<i>v</i> &minus; 5)</b> (circuit redundancy 0–1); <b>Gamma (&gamma;) = <i>e</i> / [3(<i>v</i> &minus; 2)]</b> (observed/max links 0–1).",te:"<b>3 సూచికలు:</b> <b>బీటా (&beta; = e/v)</b>, <b>ఆల్ఫా (&alpha;)</b> వలయ నిష్పత్తి, <b>గామా (&gamma;)</b> కనెక్టివిటీ శాతం."},
+    {en:"<b>Spatial Interaction (Ullman 1956):</b> Trade/transport flows arise from three spatial bases — <b>Complementarity</b> (surplus–deficit), absence of <b>Intervening Opportunity</b>, &amp; economic <b>Transferability</b> (freight cost threshold).",te:"<b>ఉల్మాన్ 3 కారకాలు:</b> పూరకత్వం (Complementarity), మధ్యస్థ అవకాశాలు లేకపోవడం &amp; బదిలీ సామర్థ్యం (Transferability)."}],
+ tip:{en:"Memorize Beta = e/v and Gamma = e / 3(v-2) for 2-mark/10-mark calculations and apply to India's Bharatmala & Dedicated Freight Corridors!",te:"భారత భారత్‌మాల & DFC లకు బీటా (e/v) & గామా సూత్రాలను వర్తింపజేసి గణన ఉదాహరణ రాయండి."},
+ mn:{code:"μ=e-v+p · β=e/v · γ=e/3(v-2)",te:"μ=e-v+p · β=e/v · γ=e/3(v-2)",en:"Beta <1 Tree, =1 Loop, >1 Grid; Gamma & Alpha range 0 to 1 (0–100% planar connectivity)."}},
+
+{id:"t12",sec:"conflicts",n:"12",c:"--c-2",cat:"World Trade",
+ t:{en:"International Trade Patterns & Spatial Models (Topic 12)",te:"అంతర్జాతీయ వాణిజ్య నమూనాలు & గ్లోబల్ వాల్యూ చైన్స్"},
+ f:[{en:"<b>Classical to Modern Trade Theory:</b> Adam Smith (Absolute) &amp; Ricardo (<b>Comparative Advantage</b>) → Heckscher–Ohlin (<b>Factor Proportions</b>) → Raymond Vernon (<b>Product Life Cycle</b>: innovation in Core → standardized export to Periphery).",te:"<b>వాణిజ్య సిద్ధాంతాలు:</b> రికార్డో తులనాత్మక ప్రయోజనం → హెక్‌షర్–ఓహ్లిన్ కారక నిష్పత్తి → వెర్నాన్ ప్రొడక్ట్ లైఫ్ సైకిల్."},
+    {en:"<b>Paul Krugman (New Economic Geography):</b> Explains intra-industry trade among similar developed economies via <b>Increasing Returns to Scale</b>, transport costs, &amp; industrial clustering (Silicon Valley, Shenzhen).",te:"<b>క్రుగ్మాన్ న్యూ ఎకనామిక్ జియోగ్రఫీ:</b> భారీ ఉత్పత్తి ప్రయోజనాలు &amp; రవాణా వ్యయాల ద్వారా పారిశ్రామిక కేంద్రీకరణను వివరిస్తుంది."},
+    {en:"<b>Contemporary Global Trade Shifts:</b> Fragmented Global Value Chains (GVCs), rise of East/South-East Asia &amp; India services/electronics exports, maritime chokepoints (Malacca, Suez, Bab-el-Mandeb), &amp; regional RTAs/friend-shoring.",te:"<b>ఆధునిక ధోరణులు:</b> GVCలు, ఆసియా ఉత్పాదక కేంద్రాల పెరుగుదల, భారత సేవల ఎగుమతులు &amp; మలక్కా/సూయజ్ వంటి సముద్ర మార్గాల కీలకత్వం."}],
+ tip:{en:"Always link Krugman's Increasing Returns with Vernon's Product Life Cycle to explain why high-tech R&D stays clustered while assembly disperses!",te:"R&D కేంద్రాలు ఒక్కచోట కేంద్రీకృతమై, అసెంబ్లింగ్ వెర్నాన్ చక్రంలో అభివృద్ధి చెందుతున్న దేశాలకు ఎలా మారుతుందో చూపండి."},
+ mn:{code:"Ric-Comp · HO-Fac · Kru-Scale",te:"రికార్డో · హెక్‌షర్–ఓహ్లిన్ · క్రుగ్మాన్",en:"Ricardo (Comparative) → Heckscher–Ohlin (Factors) → Vernon (Cycle) → Krugman (Increasing Returns)."}},
+
+{id:"t13",sec:"conflicts",n:"13",c:"--c-4",cat:"Inequality & Planning",
+ t:{en:"Regional Inequalities & Spatial Planning (Topic 13)",te:"ప్రాదేశిక అసమానతలు & సమగ్ర ప్రణాళిక"},
+ f:[{en:"<b>Measuring Regional Disparity:</b> Measured via per-capita GSDP ratios, Spatial Gini, Location Quotient, &amp; Williamson's inverted-U curve; roots lie in historical colonial port-enclave bias, physical ruggedness, &amp; agglomeration lock-in.",te:"<b>అసమానతల కొలత:</b> తలసరి GSDP, స్పేషియల్ జిని, లొకేషన్ కోషెంట్ &amp; వలసవాద ఓడరేవు ఆధారిత అసమానతలు."},
+    {en:"<b>Evolution of Indian Regional Planning:</b> River-valley basins (DVC 1948) → Area-based compensatory programs (<b>DPAP, Hill Area, Tribal Sub-Plan</b>) → 73rd/74th Amendment decentralized district planning → targeted convergence (<b>Aspirational Districts Programme</b>).",te:"<b>భారత ప్రణాళికలు:</b> DVC నుండి కరువు పీడిత (DPAP), కొండ/గిరిజన ప్రాంతాల అభివృద్ధి, 73/74 రాజ్యాంగ సవరణలు &amp; ఆస్పిరేషనల్ జిల్లాల వరకు."},
+    {en:"<b>Infrastructure &amp; Corridor Integration:</b> Multimodal logistics under <b>PM Gati Shakti</b>, Industrial Corridors (DMIC, CBIC, VCIC) &amp; coastal sagarmala seek to turn Myrdalian Backwash into balanced Spread effects.",te:"<b>కనెక్టివిటీ ప్రణాళిక:</b> PM గతి శక్తి, పారిశ్రామిక కారిడార్లు బ్యాక్‌వాష్‌ను స్ప్రెడ్ ప్రభావంగా మార్చడానికి కృషి చేస్తున్నాయి."}],
+ tip:{en:"Always mention Location Quotient (LQ > 1 shows regional specialization) alongside concrete Indian tools like DPAP & Aspirational Districts.",te:"లొకేషన్ కోషెంట్ (LQ > 1) తో పాటు భారత DPAP, గిరిజన ప్రణాళిక & ఆస్పిరేషనల్ జిల్లాలను ఉదహరించండి."},
+ mn:{code:"LQ>1 Spec · DVC→DPAP→Aspir",te:"LQ>1 ప్రత్యేకత · DVC→DPAP→ఆస్పిరేషనల్",en:"Location Quotient measures concentration; Indian planning evolved River Basin → Area Target → Decentralized → Aspirational."}},
+
+{id:"t14",sec:"conflicts",n:"14",c:"--c-3",cat:"Sustainability",
+ t:{en:"Sustainable Development Models & SDGs (Topic 14)",te:"సుస్థిరాభివృద్ధి నమూనాలు, బ్రుండ్ట్‌ల్యాండ్ & 17 UN SDGలు"},
+ f:[{en:"<b>Brundtland Landmark (1987) &amp; Limits to Growth (1972):</b> Meadows <i>Limits to Growth</i> warned exponential resource depletion; <b>Our Common Future (1987)</b> defined Sustainable Development: <i>'meeting present needs without compromising future generations'</i> across Social, Economic &amp; Ecological Triple Bottom Line.",te:"<b>బ్రుండ్ట్‌ల్యాండ్ నివేదిక (1987):</b> భావి తరాల అవసరాలకు భంగం కలగకుండా ప్రస్తుత అవసరాలను తీర్చడం సుస్థిరాభివృద్ధి."},
+    {en:"<b>UN 17 SDGs (2015–2030) &amp; Ecological Economics:</b> Universal framework balancing poverty (SDG 1), cities (SDG 11), responsible production (SDG 12), &amp; climate (SDG 13). <b>Herman Daly's Steady-State</b> &amp; <b>Kate Raworth's Doughnut Economics</b> constrain economy between a <i>Social Foundation</i> &amp; <i>Planetary Ecological Ceiling</i>.",te:"<b>17 SDGలు &amp; డోనట్ ఆర్థికం:</b> కేట్ రావర్త్ 'డోనట్ ఎకనామిక్స్' సామాజిక పునాది &amp; గ్రహ పర్యావరణ పరిమితి మధ్య సమతుల్యతను కోరుతుంది."},
+    {en:"<b>Circular Economy &amp; India's LiFE:</b> Shifts from linear 'take–make–dispose' to closed-loop recycling, regenerative urban green infrastructure, net-zero targets (India Panchamrit 2070) &amp; Mission LiFE.",te:"<b>సర్క్యులర్ ఎకానమీ &amp; భారత్:</b> రీసైక్లింగ్, 2070 నెట్-జీరో &amp; మిషన్ LiFE ద్వారా స్థిర అభివృద్ధి."}],
+ tip:{en:"Sketch Kate Raworth's concentric Doughnut diagram (Inner Social shortfall vs Outer Ecological overshoot) — stands out brilliantly in Mains!",te:"కేట్ రావర్త్ 'డోనట్' వలయ రేఖాచిత్రం (సామాజిక లోపం vs పర్యావరణ అతిక్రమణ) వేయడం చాలా ప్రభావవంతంగా ఉంటుంది."},
+ mn:{code:"LtG-72 · Br-87 · 17-SDG · Dough",te:"72-పరిమితి · 87-బ్రుండ్ట్‌ల్యాండ్ · 17-SDG",en:"Limits to Growth (1972) → Brundtland (1987) → 17 SDGs (2015–30) → Raworth Doughnut & Circular Model."}},
+
+{id:"t15",sec:"conflicts",n:"15",c:"--c-6",cat:"Geographic Thought",
+ t:{en:"Behavioral, Welfare & Radical Spatial Paradigms (Cross-Cutting)",te:"ప్రవర్తనావాద, సంక్షేమ & రాడికల్ భూగోళ దృక్పథాలు"},
+ f:[{en:"<b>Behavioral Revolution (Allan Pred 1967):</b> Critiqued hyper-rational 'Economic Man' in Von Thünen/Weber; Pred's Behavioral Matrix shows real farmers/firms act with bounded information &amp; varying decision ability.",te:"<b>ప్రవర్తనావాదం (అలాన్ ప్రెడ్ 1967):</b> మనుషులు సంపూర్ణ సమాచారంతో కాదు, పరిమిత జ్ఞానం &amp; అవగాహనతో స్థాన నిర్ణయాలు తీసుకుంటారన్నారు."},
+    {en:"<b>Welfare Geography (D.M. Smith 1977):</b> Shifts focus from profit maximization to equity — <i>'Who gets what, where, and how?'</i> — mapping spatial justice, healthcare, &amp; poverty.",te:"<b>సంక్షేమ భూగోళం (డి.ఎం. స్మిత్):</b> ఎవరికి, ఎక్కడ, ఎలా వనరులు లభిస్తున్నాయనే సామాజిక న్యాయంపై దృష్టి సారిస్తుంది."},
+    {en:"<b>Radical / Marxist Geography (David Harvey):</b> Explains urban gentrification, uneven development &amp; capital accumulation crises through capitalism's spatial restructuring (<i>Spatial Fix</i>).",te:"<b>రాడికల్ భూగోళం (డేవిడ్ హార్వే):</b> పెట్టుబడిదారీ సంక్షోభాలు అసమాన పట్టణ పునర్నిర్మాణాన్ని ఎలా సృష్టిస్తాయో వివరిస్తుంది."}],
+ tip:{en:"Inserting Allan Pred's Behavioral Matrix as a critique inside Weber or Von Thünen answers proves deep conceptual command!",te:"వెబర్ లేదా వాన్ థూనెన్ విమర్శలో అలాన్ ప్రెడ్ ప్రవర్తనా మాత్రికను తప్పక చేర్చండి."},
+ mn:{code:"Pred-Beh · Smith-Wel · Har-Rad",te:"ప్రెడ్-ప్రవర్తన · స్మిత్-సంక్షేమం · హార్వే-రాడికల్",en:"Allan Pred (Behavioral Matrix), D.M. Smith (Welfare 'Who gets what where'), David Harvey (Marxist Spatial Fix)."}},
+
+{id:"t16",sec:"conflicts",n:"16",c:"--c-5",cat:"Exam Synthesis",
+ t:{en:"UPSC Optional Paper-I & II Spatial Economics Synthesis",te:"UPSC ఆప్షనల్ సమన్వయ వ్యూహం: నమూనాలు–భారత ప్రణాళిక"},
+ f:[{en:"<b>Unified Normative-to-Sustainable Arc:</b> Classical Isotropic Models (Von Thünen → Weber → Christaller) + Dynamic Polarization (Perroux → Myrdal → Friedmann) + Behavioral/Welfare Corrections + Kansky Network &amp; SDG Integration.",te:"<b>సమగ్ర వృత్తాంతం:</b> ప్రాచీన స్థాన సిద్ధాంతాలు → వృద్ధి కేంద్రాలు → ప్రవర్తనా/సంక్షేమ సవరణలు → కన్స్కీ &amp; సుస్థిరాభివృద్ధి."},
+    {en:"<b>Quick Indian Evidence Toolkit:</b> Chota Nagpur steel (Weber MI&gt;1), Delhi-Mumbai corridor vs Aspirational Districts (Myrdal vs Spread), Bhilai/Rourkela Growth Poles, PM Gati Shakti (Kansky &gamma;), &amp; Mission LiFE.",te:"<b>భారత ఉదాహరణలు:</b> ఛోటానాగ్‌పూర్ ఉక్కు, భిలాయ్ గ్రోత్ పోల్, ఆస్పిరేషనల్ జిల్లాలు, PM గతి శక్తి &amp; మిషన్ LiFE."},
+    {en:"<b>Formula Discipline:</b> Quote <i>R=Y(P-C)-Yrt</i>, <i>MI=RM/P</i>, <i>P<sub>r</sub>=P<sub>1</sub>/r</i>, <i>K=3/4/7</i>, and <i>&beta;=e/v, &gamma;=e/3(v-2)</i> seamlessly.",te:"<b>సూత్రాల స్పష్టత:</b> వాన్ థూనెన్ R, వెబర్ MI, జిఫ్ P<sub>r</sub>, క్రిస్టాలర్ K &amp; కన్స్కీ బీటా/గామా సూత్రాలు స్పష్టంగా రాయండి."}],
+ tip:{en:"Every spatial model answer earns max score with 3 blocks: Assumptions → Geometric Diagram → Behavioral Critique + Indian Case!",te:"ప్రతి నమూనా సమాధానంలో: ఊహలు → రేఖాచిత్రం → ప్రవర్తనా విమర్శ + భారత ఉదాహరణ అనే 3 భాగాలు ఉంచండి."},
+ mn:{code:"Assump → Geom → Crit → India",te:"ఊహ → చిత్రం → విమర్శ → భారత్",en:"State Assumptions → Sketch Geometry → Critique with Pred/Harvey → Ground in Indian Case."}}
+];
+
+const KEYS={
+ t1:{en:"Determinism (Ratzel/Semple) → Possibilism (Vidal) → Stop-and-Go Neo-Determinism (Taylor)",te:"రాట్జెల్ నిర్ణయవాదం → విడాల్ సాధ్యతావాదం → టేలర్ నవ-నిర్ణయవాదం"},
+ t2:{en:"Malthus (1798 Trap) vs Boserup (1965 Innovation); Thompson/Notestein 5-Stage DTM",te:"మాల్థస్ vs బోసెరప్; థాంప్సన్/నోటెస్టైన్ 5 దశల DTM"},
+ t3:{en:"Ravenstein (Steps/Counter-stream), Lee (1966 Push-Pull), Zelinsky (1971 DTM Mobility)",te:"రావెన్‌స్టైన్, ఎవరెట్ లీ పుష్–పుల్, జెలిన్స్కీ చలనశీలత"},
+ t4:{en:"Burgess (1925 Rings), Hoyt (1939 Sectors), Harris–Ullman (1945); Jefferson vs Zipf (1949)",te:"బర్గెస్, హోయ్ట్, హారిస్–ఉల్మాన్; జెఫర్సన్ ప్రైమేట్ vs జిఫ్ ర్యాంక్-సైజ్"},
+ t5:{en:"Von Thünen (1826): R = Y(P-C) - Yrt; 6 Rings (Dairy→Forest→Intensive→4F→3F→Grazing)",te:"వాన్ థూనెన్ R=Y(P-C)-Yrt; పాలు→అడవి→పంటలు→పశుపోషణ"},
+ t6:{en:"Weber (1909 MI = RM/P, Isotim, Critical Isodapane) vs Lösch (1940 Profit Maximization)",te:"వెబర్ (MI, ఐసోడాపేన్) vs లోష్ (1940 లాభ గరిష్టీకరణ)"},
+ t7:{en:"Zimmermann (1933 Functional Theory: 'Resources are not, they become'); Appraisal vs Resistance",te:"జిమ్మెర్మాన్ (1933): వనరులు తయారుకావు, మారుతాయి"},
+ t8:{en:"Christaller (1933 Hexagons): Threshold & Range; K=3 Marketing, K=4 Transport, K=7 Admin",te:"క్రిస్టాలర్ (1933 షడ్భుజి): K=3, K=4, K=7 సూత్రాలు"},
+ t9:{en:"Perroux (1955 Economic) → Boudeville (1966 Urban); Myrdal (1957 Backwash vs Spread)",te:"పెర్రూ (ఆర్థిక) → బౌడెవిల్లే (భౌగోళిక); మిర్డాల్ బ్యాక్‌వాష్ vs స్ప్రెడ్"},
+ t10:{en:"Rostow (1960 5 Stages: Take-off), Friedmann (1966 Core–Periphery), Wallerstein Systems",te:"రోస్టోవ్ 5 దశలు, ఫ్రీడ్‌మాన్ కోర్–పెరిఫెరీ, వాలర్‌స్టెయిన్"},
+ t11:{en:"Kansky (1963): μ=e-v+p, α=(e-v+p)/(2v-5), β=e/v, γ=e/3(v-2); Ullman Interaction",te:"కన్స్కీ: μ, α, β=e/v, γ=e/3(v-2); ఉల్మాన్ రవాణా కారకాలు"},
+ t12:{en:"Ricardo, Heckscher–Ohlin, Vernon Life Cycle, Krugman Increasing Returns & GVCs",te:"రికార్డో, హెక్‌షర్–ఓహ్లిన్, వెర్నాన్, క్రుగ్మాన్ & GVCలు"},
+ t13:{en:"Williamson inverted-U, Spatial Gini/LQ; India: DVC→DPAP→Aspirational Districts/Gati Shakti",te:"విలియమ్సన్, LQ; భారత్: DVC, DPAP, ఆస్పిరేషనల్ & PM గతి శక్తి"},
+ t14:{en:"Limits (1972) → Brundtland (1987) → 17 UN SDGs → Daly/Raworth Doughnut & Circularity",te:"బ్రుండ్ట్‌ల్యాండ్ (1987) → 17 SDGలు → రావర్త్ డోనట్ నమూనా"},
+ t15:{en:"Allan Pred (Behavioral Matrix), D.M. Smith (Welfare Justice), David Harvey (Spatial Fix)",te:"ప్రెడ్ ప్రవర్తనా మాత్రిక, స్మిత్ సంక్షేమ భూగోళం, హార్వే రాడికల్"},
+ t16:{en:"Diagram-driven optional blend: Normative Geometry + Behavioral Critique + Indian Reality",te:"రేఖాచిత్రం + ప్రవర్తనా విమర్శ + భారత ప్రణాళికల సమన్వయం"}
+};
+
+/* ═════════ 4-TIER ARCHITECTURE EXPLORER ═════════ */
+const TIER_DATA={
+ MAN_ENV_POP:{c:"--indigo",tag:"Topics 1–3 · Man–Environment, Malthus/Boserup DTM & Migration",t:{en:"Man–Environment, Population & Migration",te:"మానవ–పర్యావరణం, జనాభా & వలసలు"},
+  b:{en:"<b>Paradigms:</b> Determinism (Ratzel/Semple) → Possibilism (Vidal) → Stop-and-Go Neo-Determinism (Griffith Taylor). <b>Demography:</b> Malthus (1798 Trap) vs Boserup (1965 Innovation) &amp; 5-Stage DTM (Thompson/Notestein). <b>Migration:</b> Ravenstein Laws, Lee (1966 Push–Pull + Intervening Obstacles), &amp; Zelinsky (1971 Mobility Transition).",
+     te:"<b>సిద్ధాంతాలు:</b> నిర్ణయవాదం → సాధ్యతావాదం → టేలర్ నవ-నిర్ణయవాదం; మాల్థస్ vs బోసెరప్ &amp; 5 దశల DTM; రావెన్‌స్టైన్, ఎవరెట్ లీ పుష్–పుల్ &amp; జెలిన్స్కీ వలస నమూనా."}},
+ URBAN_LOCATION:{c:"--gold",tag:"Topics 4–6 · Urban Morphology, Von Thünen Rings & Weber/Lösch",t:{en:"Urban Structure, Agri Rent & Industrial Location",te:"నగర స్వరూపం, వ్యవసాయ–పారిశ్రామిక స్థానాలు"},
+  b:{en:"<b>Cities:</b> Burgess (1925 Rings), Hoyt (1939 Sectors), Harris–Ullman (1945 Nuclei); Jefferson Primate City vs Zipf Rank-Size (<i>P</i><sub>r</sub>=<i>P</i><sub>1</sub>/<i>r</i>). <b>Agri:</b> Von Thünen (1826) 6 rings via <i>R</i>=<i>Y</i>(<i>P</i>&minus;<i>C</i>)&minus;<i>Yrt</i>. <b>Industry:</b> Weber (1909) MI &amp; Critical Isodapane vs Lösch (1940) Profit Maximization.",
+     te:"<b>నగరాలు &amp; స్థానాలు:</b> బర్గెస్–హోయ్ట్–హారిస్ ఉల్మాన్ &amp; జిఫ్; వాన్ థూనెన్ 6 వలయాలు; వెబర్ మెటీరియల్ ఇండెక్స్–క్రిటికల్ ఐసోడాపేన్ vs ఆగస్ట్ లోష్ లాభ నమూనా."}},
+ CENTERS_POLES:{c:"--c-6",tag:"Topics 7–10 · Zimmermann, Christaller CPT, Perroux & Regional Models",t:{en:"Resources, Central Places, Growth Poles & Regions",te:"వనరులు, క్రిస్టాలర్ CPT, గ్రోత్ పోల్స్ & ప్రాంతీయ నమూనాలు"},
+  b:{en:"<b>Resources:</b> Zimmermann (1933) <i>'Resources become'</i>. <b>Central Places:</b> Christaller (1933) Threshold/Range hexagons — <b>K=3 Marketing, K=4 Transport, K=7 Admin</b>. <b>Growth &amp; Regions:</b> Perroux (1955 abstract) → Boudeville (1966 urban pole), Myrdal (1957 Backwash vs Spread), Rostow (1960 5-stage) &amp; Friedmann (1966 Core–Periphery).",
+     te:"<b>కేంద్రాలు &amp; వృద్ధి:</b> జిమ్మెర్మాన్ వనరులు; క్రిస్టాలర్ K=3/4/7; పెర్రూ–బౌడెవిల్లే గ్రోత్ పోల్స్, మిర్డాల్ బ్యాక్‌వాష్/స్ప్రెడ్, రోస్టోవ్ &amp; ఫ్రీడ్‌మాన్ కోర్–పెరిఫెరీ."}},
+ NET_TRADE_SDG:{c:"--teal",tag:"Topics 11–14 · Kansky Graph Theory, Trade, Inequalities & SDGs",t:{en:"Transport Networks, Trade, Planning & Sustainability",te:"కన్స్కీ నెట్‌వర్క్, వాణిజ్యం, ప్రణాళిక & సుస్థిరాభివృద్ధి"},
+  b:{en:"<b>Graph Theory (Kansky 1963):</b> &mu;=<i>e</i>&minus;<i>v</i>+<i>p</i>, Alpha &alpha;=(<i>e</i>&minus;<i>v</i>+<i>p</i>)/(2<i>v</i>&minus;5), Beta &beta;=<i>e</i>/<i>v</i>, Gamma &gamma;=<i>e</i>/3(<i>v</i>&minus;2). <b>Trade &amp; Equity:</b> Ricardo/HO/Vernon/Krugman GVCs; India's DVC/DPAP/Aspirational Districts &amp; PM Gati Shakti. <b>Sustainability:</b> Brundtland (1987), <b>17 UN SDGs</b>, &amp; Raworth Doughnut.",
+     te:"<b>నెట్‌వర్క్ &amp; స్థిరత్వం:</b> కన్స్కీ &mu;, &alpha;, &beta;, &gamma; సూచికలు; వాణిజ్య సిద్ధాంతాలు; భారత ప్రాంతీయ ప్రణాళికలు; బ్రుండ్ట్‌ల్యాండ్ (1987), 17 SDGలు &amp; డోనట్ ఆర్థికం."}}
+};
+
+function drawMapSvg(){
+ const svg=$("#mapSvg"),surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const layers=[
+  {k:"MAN_ENV_POP",y:38,h:78,c:cssv("--indigo"),t:"PARADIGMS & POP · మానవ–జనాభా–వలసలు (Topics 1–3)",d:"Determinism/Possibilism/Taylor · Malthus vs Boserup · 5-Stage DTM · Ravenstein, Lee & Zelinsky"},
+  {k:"URBAN_LOCATION",y:128,h:78,c:cssv("--gold"),t:"URBAN & LOCATION · నగర–వ్యవసాయ–పారిశ్రామిక స్థానాలు (Topics 4–6)",d:"Burgess/Hoyt/Nuclei · Zipf · Von Thünen 6 Rings · Weber MI/Isodapane vs Lösch Profit"},
+  {k:"CENTERS_POLES",y:218,h:78,c:cssv("--c-6"),t:"CPT & GROWTH POLES · క్రిస్టాలర్, గ్రోత్ పోల్స్ (Topics 7–10)",d:"Zimmermann Resources · Christaller K=3/4/7 · Perroux/Boudeville · Myrdal · Rostow/Friedmann"},
+  {k:"NET_TRADE_SDG",y:308,h:78,c:cssv("--teal"),t:"NETWORKS, TRADE & SDG · నెట్‌వర్క్, వాణిజ్యం & SDG (Topics 11–14)",d:"Kansky α β γ Indices · Krugman/Vernon Trade · DPAP/Gati Shakti · Brundtland/17 SDGs"}
+ ];
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style><rect width="680" height="420" rx="16" fill="${surf}"/><text x="340" y="25" text-anchor="middle" font-size="11.5" font-weight="900" fill="${soft}" letter-spacing="1.2">CLICK ANY SPATIAL SYSTEM TIER · స్థాయిని ఎంచుకోండి</text>`+
+  layers.map(l=>{const act=curTier===l.k;return`<g class="izone" data-tier="${l.k}" tabindex="0" role="button" aria-label="${l.t}">
+   <rect x="28" y="${l.y}" width="624" height="${l.h}" rx="14" fill="${act?l.c:surf}" fill-opacity="${act?".14":"1"}" stroke="${act?l.c:line}" stroke-width="${act?"3":"1.5"}"/>
+   <rect x="28" y="${l.y}" width="10" height="${l.h}" rx="5" fill="${l.c}"/>
+   <text x="52" y="${l.y+30}" font-size="13.8" font-weight="900" fill="${act?l.c:ink}">${l.t}</text>
+   <text x="52" y="${l.y+54}" font-size="11.1" font-weight="700" fill="${soft}">${l.d}</text></g>`}).join("")+
+  `<text x="340" y="407" text-anchor="middle" font-size="10.2" font-weight="800" fill="${ink}">SPATIAL ECONOMICS &amp; HUMAN GEOGRAPHY STACK (UNIT 30: TOPICS 1–14)</text>`;
+ svg.querySelectorAll(".izone").forEach(z=>{
+  const pick=()=>selTier(z.dataset.tier);
+  z.addEventListener("click",pick);z.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick()}});
+ });
+}
+function selTier(k){
+ curTier=k;const d=TIER_DATA[k],el=$("#mapInfo");el.style.setProperty("--ec",cssv(d.c));
+ el.innerHTML=`<span class="ev-tag">${d.tag}</span><h3>${bi(d.t)}</h3><p>${bi(d.b)}</p>`;
+ drawMapSvg();
+}
+
+/* ═════════ BAR CHART (VERIFIED KANSKY GAMMA CONNECTIVITY FOR v=6 PLANAR GRAPH) ═════════ */
+const BARS=[
+ {t:{en:"Full Planar Mesh (e = 12, β = 2.00)",te:"సంపూర్ణ ప్లానార్ నెట్‌వర్క్ (e=12)"},v:100.0,max:100,u:"%",c:"--c-3",r:"γ = 12/12 · Maximum planar connectivity"},
+ {t:{en:"Multi-Circuit Grid (e = 10, β = 1.67)",te:"బహుళ వలయ గ్రిడ్ (e=10)"},v:83.3,max:100,u:"%",c:"--c-1",r:"γ = 10/12 · Redundant freight corridors"},
+ {t:{en:"Corridor Lattice (e = 8, β = 1.33)",te:"కారిడార్ జాలకం (e=8)"},v:66.7,max:100,u:"%",c:"--c-6",r:"γ = 8/12 · 3 fundamental loops (μ = 3)"},
+ {t:{en:"Single Circuit Ring (e = 6, β = 1.00)",te:"ఏక వలయ రహదారి (e=6)"},v:50.0,max:100,u:"%",c:"--c-2",r:"γ = 6/12 · Loop boundary threshold (β = 1)"},
+ {t:{en:"Minimal Spanning Tree (e = 5, β = 0.83)",te:"కనీస శాఖా వృక్షం (e=5)"},v:41.7,max:100,u:"%",c:"--c-4",r:"γ = 5/12 · Zero circuits (μ = 0, β < 1)"}
+];
+function renderLocChart(){
+ $("#locChart").innerHTML=BARS.map((b,i)=>{const w=(b.v/b.max*100).toFixed(1),inside=b.v>=55;return`<div class="cbar"><div class="cl">${bi(b.t)}</div><div class="ctrack"><div class="cfill" data-w="${w}%" style="--cc:var(${b.c});--cd:${(i*.08).toFixed(2)}s">${inside?`<span>${b.r}</span>`:""}</div>${inside?"":`<span class="crole-out">${b.r}</span>`}</div><div class="cn" style="--cc:var(${b.c})">${b.v}${b.u}</div></div>`}).join("");
+}
+function playCharts(){$$(".cfill").forEach(f=>f.style.width=f.dataset.w)}
+
+/* ═════════ TOPIC CARDS + EXPLORER RAIL + TABLES + FLOW + CONTRASTS ═════════ */
+function renderTopics(){
+ const card=t=>`<article class="tc rv" id="${t.id}" data-cat="${esc(t.cat)}" style="--acc:var(${t.c})">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div><div class="tacts"><button class="tstar" data-m="${t.id}" aria-pressed="${marks.has(t.id)}" aria-label="Bookmark">★</button><button class="tchk" data-d="${t.id}" aria-pressed="${done.has(t.id)}" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${t.f.map(x=>`<li>${bi(x)}</li>`).join("")}</ul>
+  <div class="tip"><b>🎯 Exam Bullseye · పరీక్షా లక్ష్యం</b>${bi(t.tip)}</div>
+  <div class="mn"><b>💡 Shortcut · జ్ఞాపక సూత్రం</b><span class="code">${t.mn.code}</span> — ${bi(t.mn)}</div></article>`;
+ ["pillars","sector","conflicts"].forEach(s=>{
+  const el=$(s==="pillars"?"#gridPillars":s==="sector"?"#gridSector":"#gridConflicts");
+  el.innerHTML=TOPICS.filter(t=>t.sec===s).map(card).join("");
+ });
+ $("#gridConflicts").insertAdjacentHTML("beforeend",`<div class="empty" id="emptyMsg">No cards match your filter/search. <button class="lbtn" id="clearEmpty">Reset filter</button></div>`);
+ $$("[data-m]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.m;marks.has(id)?marks.delete(id):marks.add(id);store.set("marks",[...marks]);syncCards();applyFilter();dash();toast(marks.has(id)?"★ Bookmarked · బుక్‌మార్క్":"☆ Removed")}));
+ $$("[data-d]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.d;done.has(id)?done.delete(id):done.add(id);store.set("done",[...done]);syncCards();applyFilter();dash();if(done.has(id)){toast("✓ Revised! · పునశ్చరణ!");chime()}}));
+ $("#clearEmpty").addEventListener("click",()=>{filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()});
+ syncCards();
+}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.id;c.classList.toggle("done",done.has(id));c.querySelector("[data-m]").setAttribute("aria-pressed",marks.has(id));c.querySelector("[data-d]").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let vis=0;
+ $$(".tc").forEach(c=>{const id=c.id,okF=filter==="all"?true:filter==="marked"?marks.has(id):filter==="done"?done.has(id):!done.has(id);
+  const okS=!term||c.textContent.toLowerCase().includes(term);const show=okF&&okS;c.style.display=show?"":"none";if(show)vis++});
+ $("#emptyMsg").classList.toggle("show",vis===0);
+ $("#tCount").textContent=`Showing ${vis} / ${TOPICS.length} · (${done.size} revised)`;
+ ["Main","Mob"].forEach(w=>{const sb=$("#sb"+w),nm=$("#n"+w);if(sb){sb.classList.toggle("has",!!term);if(nm)nm.textContent=term?`${vis} hit${vis===1?"":"s"}`:""}});
+}
+
+const RAIL=[
+ {i:"🌍",c:"--c-1",t:{en:"1–2. Man–Env & Pop",te:"1–2. మానవ–పర్యావరణం & జనాభా"},sub:"Taylor · Malthus · DTM",
+  k1:{en:"Man–Environment Dialectic",te:"మానవ–ప్రకృతి వాదాలు"},v1:{en:"Determinism (Ratzel/Semple) vs Possibilism (Vidal) synthesized by Griffith Taylor's Stop-and-Go Neo-determinism.",te:"నిర్ణయవాదం vs సాధ్యతావాదం సమన్వయంగా టేలర్ 'స్టాప్ అండ్ గో' సిద్ధాంతం."},
+  k2:{en:"Malthus vs Boserup",te:"మాల్థస్ vs బోసెరప్"},v2:{en:"Malthus (1798) warns geometric pop outstrips food; Boserup (1965) argues scarcity spurs agricultural intensification.",te:"మాల్థస్ కరువును హెచ్చరిస్తే, బోసెరప్ జనాభా ఒత్తిడి సాంకేతిక ఆవిష్కరణలకు దారితీస్తుందన్నారు."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Thompson (1929) & Notestein (1945) 5-stage DTM mirrors India's transition to TFR ~2.0 demographic dividend.",te:"భారత జనాభా పరివర్తన (TFR ~2.0) DTM దశలకు ప్రత్యక్ష ఉదాహరణ."}},
+ {i:"🚶",c:"--c-3",t:{en:"3–4. Migration & Cities",te:"3–4. వలసలు & నగర స్వరూపం"},sub:"Lee · Burgess · Zipf",
+  k1:{en:"Migration Laws",te:"వలస సిద్ధాంతాలు"},v1:{en:"Ravenstein (1885 steps/counter-stream) → Lee (1966 push-pull + obstacles) → Zelinsky (1971 mobility coupled to DTM).",te:"రావెన్‌స్టైన్ అంచెలు → లీ పుష్–పుల్ → జెలిన్స్కీ DTM ఆధారిత చలనశీలత."},
+  k2:{en:"Internal Urban Form",te:"నగర అంతర్గత ఆకృతి"},v2:{en:"Burgess (1925 concentric rings), Hoyt (1939 transport sectors), Harris & Ullman (1945 multi-nuclei nodes).",te:"బర్గెస్ వలయాలు (1925), హోయ్ట్ సెక్టార్లు (1939), హారిస్–ఉల్మాన్ బహుళ కేంద్రాలు (1945)."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Jefferson's Primate City (dominant mega-hub) contrasts with Zipf's balanced Rank-Size hierarchy Pr = P1 / r.",te:"జెఫర్సన్ ప్రైమేట్ సిటీ ఒక నగర ఆధిపత్యాన్ని, జిఫ్ ర్యాంక్-సైజ్ సమతుల్య నగరాలను చూపుతుంది."}},
+ {i:"🌾",c:"--c-5",t:{en:"5. Von Thünen Model",te:"5. వాన్ థూనెన్ నమూనా"},sub:"1826 · 6 Rings · Rent",
+  k1:{en:"Locational Rent Formula",te:"స్థాన అద్దె సూత్రం"},v1:{en:"R = Y(P - C) - Yrt maximizes profit on an isotropic plain; steeper rent decay pushes perishables nearest the market.",te:"R = Y(P - C) - Yrt సూత్రం ప్రకారం రవాణా ఖర్చు పెరిగే కొద్దీ అద్దె తగ్గుతుంది."},
+  k2:{en:"6 Concentric Zones",te:"6 ఏకకేంద్ర వలయాలు"},v2:{en:"1.Dairy/veg → 2.Timber/fuel → 3.Intensive grains → 4.4-field fallow → 5.3-field → 6.Extensive livestock grazing.",te:"1.పాలు/కూరగాయలు → 2.కలప → 3.నిరంతర సాగు → 4.4-క్షేత్ర → 5.3-క్షేత్ర → 6.పశుపోషణ."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Navigable rivers, highways & cold chains elongate concentric rings into corridors and global peri-urban belts.",te:"రహదారులు & శీతల రవాణా వల్ల వలయాలు కారిడార్లుగా విస్తరిస్తాయి."}},
+ {i:"🏭",c:"--c-4",t:{en:"6–7. Weber & Resources",te:"6–7. వెబర్, లోష్ & వనరులు"},sub:"MI · Isodapane · Become",
+  k1:{en:"Weber Material Index",te:"వెబర్ మెటీరియల్ ఇండెక్స్"},v1:{en:"MI = Localized Raw Weight / Product Weight; >1 pulls to mines (steel), <1 pulls to market (beverages).",te:"MI > 1 అయితే ముడిసరుకు దగ్గర (ఉక్కు), MI < 1 అయితే మార్కెట్ దగ్గర పరిశ్రమలు ఉంటాయి."},
+  k2:{en:"Isodapane vs Lösch",te:"ఐసోడాపేన్ vs లోష్"},v2:{en:"Cheaper labor wins only inside Weber's Critical Isodapane; Lösch (1940) replaced least-cost with Profit Maximization.",te:"చౌక శ్రమ క్రిటికల్ ఐసోడాపేన్ లోపల ఉండాలి; లోష్ లాభ గరిష్టీకరణను ప్రతిపాదించారు."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Zimmermann (1933): 'Resources are not, they become' via technology turning neutral stuff into appraised utility.",te:"జిమ్మెర్మాన్ (1933): సాంకేతికత ద్వారానే ప్రకృతి పదార్థాలు వనరులుగా మారుతాయి."}},
+ {i:"⬡",c:"--c-6",t:{en:"8. Christaller CPT",te:"8. క్రిస్టాలర్ సెంట్రల్ ప్లేస్"},sub:"K=3 · K=4 · K=7",
+  k1:{en:"Threshold & Range",te:"థ్రెషోల్డ్ & రేంజ్"},v1:{en:"Minimum market demand (Threshold) and max travel distance (Range) yield gap-free hexagonal hinterlands.",te:"కనీస జనాభా (థ్రెషోల్డ్) & గరిష్ట దూరం (రేంజ్) షడ్భుజి సేవా ప్రాంతాలను ఏర్పరుస్తాయి."},
+  k2:{en:"K = 3, 4 & 7 Ratios",te:"K = 3, 4 & 7 విలువలు"},v2:{en:"K=3 Marketing (vertices 1/3), K=4 Transport (edge midpoints 1/2), K=7 Administrative (fully enclosed satellites).",te:"K=3 మార్కెట్ (మూలలు), K=4 రవాణా (అంచులు), K=7 పరిపాలన (పూర్తి వలయం)."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Applied widely to rural service-center hierarchies, market mandis & decentralized district planning in India.",te:"భారత్‌లో గ్రామీణ సేవా కేంద్రాలు & మార్కెట్ యార్డుల ప్రణాళికలో ఉపయోగిస్తారు."}},
+ {i:"📈",c:"--c-2",t:{en:"9–10. Poles & Regions",te:"9–10. గ్రోత్ పోల్స్ & ప్రాంతీయ"},sub:"Perroux · Myrdal · Rostow",
+  k1:{en:"Perroux vs Boudeville",te:"పెర్రూ vs బౌడెవిల్లే"},v1:{en:"Perroux (1955) modeled propulsive firms in abstract economic space; Boudeville (1966) mapped them into urban regions.",te:"పెర్రూ ఆర్థిక స్థలంలో, బౌడెవిల్లే భౌగోళిక నగరాల్లో గ్రోత్ పోల్స్‌ను చూపారు."},
+  k2:{en:"Myrdal vs Friedmann",te:"మిర్డాల్ vs ఫ్రీడ్‌మాన్"},v2:{en:"Myrdal (1957) showed Backwash drains periphery; Friedmann (1966) traced 4-stage Core–Periphery evolution.",te:"మిర్డాల్ బ్యాక్‌వాష్ ప్రభావం అసమానతలను పెంచితే, ఫ్రీడ్‌మాన్ 4 దశల కోర్–పెరిఫెరీని చూపారు."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"R.P. Misra fused Christaller & Growth Poles into India's 4-tier Growth Foci planning ladder.",te:"భారత్‌లో ఆర్.పి. మిశ్రా క్రిస్టాలర్ & గ్రోత్ పోల్‌లను కలిపి గ్రోత్ ఫోసి నమూనాను ఇచ్చారు."}},
+ {i:"🕸️",c:"--c-7",t:{en:"11–12. Graph & Trade",te:"11–12. రవాణా గ్రాఫ్ & వాణిజ్యం"},sub:"α β γ · Krugman · GVC",
+  k1:{en:"Kansky Indices (1963)",te:"కన్స్కీ సూచికలు (1963)"},v1:{en:"μ = e - v + p; Alpha = (e-v+p)/(2v-5); Beta = e/v (>1 complex); Gamma = e / 3(v-2) planar ratio.",te:"బీటా e/v (<1 చెట్టు, >1 గ్రిడ్); గామా e/3(v-2) కనెక్టివిటీ శాతం కొలుస్తుంది."},
+  k2:{en:"Trade Paradigm Arc",te:"వాణిజ్య సిద్ధాంతాలు"},v2:{en:"Ricardo comparative advantage → Heckscher–Ohlin factors → Vernon product cycle → Krugman increasing returns.",te:"రికార్డో → హెక్‌షర్–ఓహ్లిన్ → వెర్నాన్ → క్రుగ్మాన్ భారీ ఉత్పత్తి ప్రయోజనాలు."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Ullman's Complementarity + Intervening Opportunity + Transferability explains Bharatmala & GVC shipping corridors.",te:"ఉల్మాన్ 3 అంశాలు భారత్‌మాల & అంతర్జాతీయ వాణిజ్య కారిడార్లను వివరిస్తాయి."}},
+ {i:"🌱",c:"--c-8",t:{en:"13–14. Equity & SDGs",te:"13–14. ప్రణాళిక & సుస్థిరత"},sub:"DPAP · Brundtland · Doughnut",
+  k1:{en:"Regional Planning in India",te:"భారత ప్రాంతీయ ప్రణాళికలు"},v1:{en:"DVC basins → DPAP/Hill/Tribal area plans → 73rd/74th District plans → Aspirational Districts & PM Gati Shakti.",te:"DVC → DPAP/గిరిజన ప్రణాళిక → 73/74 సవరణ → ఆస్పిరేషనల్ జిల్లాలు."},
+  k2:{en:"Sustainability Models",te:"సుస్థిరాభివృద్ధి నమూనాలు"},v2:{en:"Limits to Growth (1972) → Brundtland (1987) → 17 UN SDGs (2015–30) → Raworth Doughnut & Circular Economy.",te:"1972 పరిమితి → 1987 బ్రుండ్ట్‌ల్యాండ్ → 17 SDGలు → రావర్త్ డోనట్ నమూనా."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Allan Pred's Behavioral Matrix & D.M. Smith's Welfare Justice humanize pure economic optimization models.",te:"అలాన్ ప్రెడ్ ప్రవర్తనా మాత్రిక & స్మిత్ సంక్షేమ దృక్పథం ఆర్థిక నమూనాలకు మానవీయ కోణాన్ని ఇస్తాయి."}}
+];
+function renderExplorers(){
+ $("#rRail").innerHTML=RAIL.map((r,i)=>`<button class="rbtn${i===0?" active":""}" data-ri="${i}" role="tab" aria-selected="${i===0}" style="--rc:var(${r.c})"><span class="ri">${r.i}</span><b>${bi(r.t)}</b><small>${r.sub}</small></button>`).join("");
+ const showR=i=>{const r=RAIL[i];$$(".rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+  $("#rDetail").style.setProperty("--rc",cssv(r.c));
+  $("#rDetail").innerHTML=`<span class="rd-d">${r.sub}</span><h3>${r.i} ${bi(r.t)}</h3><div class="rd-cols"><div class="ec"><h4>${bi(r.k1)}</h4><p>${bi(r.v1)}</p></div><div class="ec"><h4>${bi(r.k2)}</h4><p>${bi(r.v2)}</p></div><div class="ec"><h4>${bi(r.k3)}</h4><p>${bi(r.v3)}</p></div></div>`;};
+ $$(".rbtn").forEach(b=>b.addEventListener("click",()=>showR(+b.dataset.ri)));showR(0);
+
+ const PHYS_ROWS=[
+  [{en:"J.H. von Thünen (1826)",te:"జె.హెచ్. వాన్ థూనెన్ (1826)"},{en:"Locational Rent: R = Y(P - C) - Yrt",te:"R = Y(P - C) - Yrt"},{en:"6 concentric land-use rings around 1 central city",te:"1 నగరం చుట్టూ 6 ఏకకేంద్ర వ్యవసాయ వలయాలు"},{en:"Modified by rivers, railways & cold chains globally",te:"నదులు, రైల్వేలు & శీతల రవాణా వల్ల వలయాలు సాగుతాయి"}],
+  [{en:"Alfred Weber (1909)",te:"ఆల్ఫ్రెడ్ వెబర్ (1909)"},{en:"Material Index (MI) = Localized Raw / Product Wt",te:"MI = ముడిసరుకు బరువు / ఉత్పత్తి బరువు"},{en:"Locational Triangle + Isotims & Critical Isodapane",te:"స్థాన త్రిభుజం, ఐసోటిమ్స్ & క్రిటికల్ ఐసోడాపేన్"},{en:"Chota Nagpur steel (MI>1) vs soft-drink bottling (MI<1)",te:"భిలాయ్/జంషెడ్‌పూర్ ఉక్కు (MI>1) vs పానీయాలు (MI<1)"}],
+  [{en:"Walter Christaller (1933)",te:"వాల్టర్ క్రిస్టాలర్ (1933)"},{en:"Threshold, Range & K = 3 (Mkt), 4 (Trans), 7 (Adm)",te:"థ్రెషోల్డ్, రేంజ్ & K = 3, 4, 7"},{en:"Gap-free nested hexagonal service hierarchies",te:"షడ్భుజి ఆకార సేవా కేంద్రాల శ్రేణి"},{en:"Guides Indian rural service centers & market mandis",te:"భారత గ్రామీణ సేవా కేంద్రాలు & మండీల ప్రణాళికకు ఆధారం"}],
+  [{en:"August Lösch (1940)",te:"ఆగస్ట్ లోష్ (1940)"},{en:"Maximize Profit (Revenue - Cost) via demand cones",te:"డిమాండ్ కోన్లతో గరిష్ట లాభం (ఆదాయం - వ్యయం)"},{en:"Flexible overlapping hexagonal market lattices",te:"సౌలభ్యకరమైన షడ్భుజి మార్కెట్ వలయాలు"},{en:"Shifts focus from transport cost alone to market demand",te:"రవాణా ఖర్చు కంటే వినియోగదారుల డిమాండ్‌కు ప్రాధాన్యం"}],
+  [{en:"Burgess, Hoyt & Harris–Ullman",te:"బర్గెస్, హోయ్ట్ & హారిస్–ఉల్మాన్"},{en:"Bid-rent & ecological competition (1925 / 1939 / 1945)",te:"బిడ్-రెంట్ & నగర పోటీ (1925–1945)"},{en:"Concentric rings → Transport wedges → Multiple Nuclei",te:"వలయాలు → సెక్టార్లు → బహుళ కేంద్రాలు"},{en:"Delhi-NCR & Hyderabad exemplify polycentric Multiple Nuclei",te:"ఢిల్లీ-NCR & హైదరాబాద్ బహుళ కేంద్ర నగరాలకు ఉదాహరణ"}]
+ ];
+ $("#physTable tbody").innerHTML=PHYS_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const INFRA_ROWS=[
+  [{en:"François Perroux (1955)",te:"ఫ్రాంకోయిస్ పెర్రూ (1955)"},{en:"Abstract Economic Space · Propulsive industries",te:"అమూర్త ఆర్థిక స్థలం · ప్రోత్సాహక పరిశ్రమలు"},{en:"Inter-industry forward & backward linkages concentrate growth",te:"పరిశ్రమల మధ్య లింకేజీలు వృద్ధిని కేంద్రీకరిస్తాయి"},{en:"Inspired heavy steel & PSU industrial hubs worldwide",te:"భారీ ఉక్కు & ప్రభుత్వ రంగ కేంద్రాలకు ప్రేరణ"}],
+  [{en:"Jacques Boudeville (1966)",te:"జాక్వెస్ బౌడెవిల్లే (1966)"},{en:"Geographic/Urban Space · Regional Growth Centres",te:"భౌగోళిక పట్టణ స్థలం · ప్రాంతీయ కేంద్రాలు"},{en:"Localized urban clusters radiate growth into hinterlands",te:"పట్టణ పారిశ్రామిక కేంద్రాలు పరిసరాలను అభివృద్ధి చేస్తాయి"},{en:"Applied in India via Bhilai, Rourkela & R.P. Misra Growth Foci",te:"భిలాయ్, రూర్కెలా & ఆర్.పి. మిశ్రా గ్రోత్ ఫోసి నమూనా"}],
+  [{en:"Gunnar Myrdal (1957)",te:"గున్నార్ మిర్డాల్ (1957)"},{en:"Circular & Cumulative Causation",te:"వృత్తాకార & సంచిత కారణత్వం"},{en:"Backwash Effects (brain/capital drain) outweigh Spread Effects",te:"బ్యాక్‌వాష్ ప్రభావం స్ప్రెడ్ ప్రభావాన్ని మించిపోతుంది"},{en:"Explains interstate gaps; countered via Aspirational Districts",te:"అంతర్-రాష్ట్ర అసమానతలు; ఆస్పిరేషనల్ జిల్లాలతో నివారణ"}],
+  [{en:"W.W. Rostow (1960)",te:"డబ్ల్యు.డబ్ల్యు. రోస్టోవ్ (1960)"},{en:"5 Linear Historical Stages (Take-off >10% investment)",te:"5 దశల వృద్ధి (టేక్-ఆఫ్ దశ కీలకం)"},{en:"Sectoral modernization drives structural take-off",te:"రంగాల ఆధునికీకరణ ఆర్థిక టేక్-ఆఫ్‌ను తెస్తుంది"},{en:"Critiqued for assuming one Western linear path fits all",te:"అన్ని దేశాలకు ఒకే మార్గాన్ని సూచించడంపై విమర్శ"}],
+  [{en:"John Friedmann (1966)",te:"జాన్ ఫ్రీడ్‌మాన్ (1966)"},{en:"4-Stage Core–Periphery Spatial Model",te:"4-దశల కోర్–పెరిఫెరీ నమూనా"},{en:"Political/economic innovation locks periphery in dependency",te:"కోర్ ఆవిష్కరణలు పెరిఫెరీపై ఆధిపత్యాన్ని పెంచుతాయి"},{en:"Corrected by multi-nodal urban hierarchy & corridor links",te:"బహుళ-నోడల్ నగరాలు & కారిడార్లతో సమతుల్యత సాధిస్తారు"}]
+ ];
+ $("#infraTable tbody").innerHTML=INFRA_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const LAW_ROWS=[
+  [{en:"Kansky Alpha Index (&alpha;)",te:"కన్స్కీ ఆల్ఫా సూచిక (&alpha;)"},{en:"&alpha; = (e &minus; v + p) / (2v &minus; 5)  [1963]",te:"&alpha; = (e - v + p) / (2v - 5)"},{en:"0 (no loops) to 1 (100% circuit redundancy)",te:"0 (వలయాలు లేవు) నుండి 1 (గరిష్ట వలయాలు)"},{en:"Highways with ring roads & alternate bypasses",te:"రింగ్ రోడ్లు & ప్రత్యామ్నాయ బైపాస్ రహదారులు"}],
+  [{en:"Kansky Beta (&beta;) &amp; Gamma (&gamma;)",te:"బీటా (&beta;) &amp; గామా (&gamma;)"},{en:"&beta; = e / v  |  &gamma; = e / [3(v &minus; 2)]",te:"&beta; = e/v  |  &gamma; = e / [3(v - 2)]"},{en:"&beta;&lt;1 Tree, =1 Loop, &gt;1 Grid; &gamma; runs 0–1",te:"&beta;&lt;1 వృక్షం, =1 వలయం, &gt;1 గ్రిడ్"},{en:"Measures India's PM Gati Shakti rail-road density",te:"భారత PM గతి శక్తి రవాణా కనెక్టివిటీ కొలత"}],
+  [{en:"Zipf Rank-Size vs Location Quotient",te:"జిఫ్ ర్యాంక్-సైజ్ vs LQ"},{en:"P<sub>r</sub> = P<sub>1</sub> / r  |  LQ = (e<sub>i</sub>/e) / (E<sub>i</sub>/E)",te:"P<sub>r</sub> = P<sub>1</sub> / r  |  LQ"},{en:"Zipf tracks urban balance; LQ &gt; 1 marks specialization",te:"జిఫ్ నగర సమతుల్యత; LQ &gt; 1 ప్రత్యేకత"},{en:"India polycentric megacities; Surat diamond LQ",te:"భారత మెగా నగరాలు; సూరత్ వజ్రాల LQ"}],
+  [{en:"Brundtland, SDGs &amp; Doughnut",te:"బ్రుండ్ట్‌ల్యాండ్ &amp; 17 SDGలు"},{en:"1987 Brundtland · 2015–2030 (17 SDGs)",te:"1987 నివేదిక · 2015–2030 (17 SDGలు)"},{en:"Balances Social Foundation inside Ecological Ceiling",te:"సామాజిక పునాది &amp; పర్యావరణ పరిమితి మధ్య సమతుల్యత"},{en:"India Mission LiFE, 2070 Net-Zero &amp; Circular Cities",te:"భారత మిషన్ LiFE &amp; 2070 నెట్-జీరో లక్ష్యాలు"}]
+ ];
+ $("#borderTable tbody").innerHTML=LAW_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const STEPS=[
+  {c:"--c-1",t:{en:"1. Anchor Man–Env & DTM",te:"1. మానవ–ప్రకృతి & జనాభా"},p:{en:"Contrast Determinism/Possibilism/Taylor &amp; Malthus/Boserup/DTM before diving into space.",te:"నిర్ణయ–సాధ్యతా–నవనిర్ణయవాదాలు &amp; మాల్థస్–బోసెరప్–DTM లతో ప్రారంభించండి."},k:"Step 1"},
+  {c:"--c-2",t:{en:"2. State Assumptions & Math",te:"2. ఊహలు & సూత్రాలు"},p:{en:"Quote Von Thünen's <i>R=Y(P-C)-Yrt</i>, Weber's <i>MI</i>, or Christaller's <i>K=3/4/7</i> cleanly.",te:"వాన్ థూనెన్ R, వెబర్ MI, లేదా క్రిస్టాలర్ K=3/4/7 సూత్రాలు రాయండి."},k:"Step 2"},
+  {c:"--c-6",t:{en:"3. Draw Clean Geometries",te:"3. రేఖాచిత్రాలు గీయండి"},p:{en:"Sketch 6 rings, Isodapane triangles, hexagonal nests, or Kansky v/e planar networks.",te:"6 వలయాలు, ఐసోడాపేన్ త్రిభుజం, షడ్భుజి లేదా కన్స్కీ గ్రాఫ్ గీయండి."},k:"Step 3"},
+  {c:"--c-3",t:{en:"4. Pair Polarization & Critique",te:"4. విమర్శ & అసమానతలు"},p:{en:"Contrast Perroux/Myrdal Backwash &amp; Pred's Behavioral Matrix against perfect equilibrium.",te:"మిర్డాల్ బ్యాక్‌వాష్ &amp; ప్రెడ్ ప్రవర్తనా మాత్రికతో విమర్శనాత్మకంగా విశ్లేషించండి."},k:"Step 4"},
+  {c:"--c-5",t:{en:"5. Ground in India & SDGs",te:"5. భారత్ & SDG అనువర్తనం"},p:{en:"Conclude with Bhilai/DMIC, Aspirational Districts, PM Gati Shakti &amp; Raworth Doughnut.",te:"భిలాయ్, DMIC, ఆస్పిరేషనల్ జిల్లాలు, గతి శక్తి &amp; SDGలతో ముగించండి."},k:"Step 5"}
+ ];
+ $("#planFlow").innerHTML=STEPS.map((s,i)=>`<div class="fstep" style="--fc:var(${s.c})"><b>${bi(s.t)}</b><p>${bi(s.p)}</p><span class="fk">${s.k}</span></div>${i<STEPS.length-1?'<span class="farrow" aria-hidden="true">→</span>':""}`).join("");
+
+ const PROPS=[
+  {c:"--c-1",t:{en:"Malthus (1798) vs Boserup (1965)",te:"మాల్థస్ vs బోసెరప్"},p:{en:"<b>Malthus</b> treats food ceiling as fixed, predicting famine crises; <b>Boserup</b> argues rising population density triggers agricultural innovation &amp; multi-cropping.",te:"మాల్థస్ ఆహార కొరతను హెచ్చరిస్తే, బోసెరప్ జనాభా పెరుగుదల వ్యవసాయ ఆవిష్కరణకు దారితీస్తుందన్నారు."}},
+  {c:"--c-2",t:{en:"Weber (1909) vs Lösch (1940)",te:"వెబర్ vs ఆగస్ట్ లోష్"},p:{en:"<b>Weber</b> seeks least total cost (transport + labor + agglomeration via MI); <b>Lösch</b> seeks maximum profit (Revenue &minus; Cost) over spatial demand cones.",te:"వెబర్ కనిష్ట వ్యయం (MI) కోరుకుంటే, లోష్ డిమాండ్ ఆధారంగా గరిష్ట లాభాన్ని కోరుకుంటారు."}},
+  {c:"--c-3",t:{en:"Perroux (1955) vs Boudeville (1966)",te:"పెర్రూ vs బౌడెవిల్లే"},p:{en:"<b>Perroux</b> conceptualized propulsive industry linkages in <b>abstract economic space</b>; <b>Boudeville</b> localized Growth Poles inside <b>physical urban geography</b>.",te:"పెర్రూ అమూర్త ఆర్థిక స్థలంలో, బౌడెవిల్లే భౌతిక నగర ప్రాంతాల్లో గ్రోత్ పోల్స్‌ను చూపారు."}},
+  {c:"--c-4",t:{en:"Backwash vs Spread Effects (Myrdal)",te:"బ్యాక్‌వాష్ vs స్ప్రెడ్ (మిర్డాల్)"},p:{en:"<b>Backwash</b> drains skilled youth &amp; capital from periphery to booming cores; <b>Spread</b> diffuses technology, markets &amp; subcontracting outward.",te:"బ్యాక్‌వాష్ పరిధుల నుండి వనరులను లాక్కుంటే, స్ప్రెడ్ అభివృద్ధిని బయటకు విస్తరిస్తుంది."}},
+  {c:"--c-5",t:{en:"Primate City vs Rank-Size Rule",te:"ప్రైమేట్ సిటీ vs ర్యాంక్-సైజ్"},p:{en:"<b>Jefferson's Primate City</b> shows extreme single-city dominance (&ge;2× #2 city); <b>Zipf's Rank-Size</b> (<i>P</i><sub>r</sub> = <i>P</i><sub>1</sub>/<i>r</i>) indicates integrated balanced urban tiers.",te:"ప్రైమేట్ సిటీ ఒక నగర ఆధిపత్యాన్ని, ర్యాంక్-సైజ్ సమతుల్య నగర శ్రేణిని చూపుతాయి."}},
+  {c:"--c-6",t:{en:"K=3 vs K=4 vs K=7 (Christaller)",te:"క్రిస్టాలర్ K=3, 4, 7 భేదం"},p:{en:"<b>K=3</b> puts lower centers on hexagon vertices (Marketing); <b>K=4</b> puts them on edge midpoints (Transport efficiency); <b>K=7</b> encloses all 6 completely (Admin control).",te:"K=3 (మూలలు-మార్కెట్), K=4 (అంచులు-రవాణా), K=7 (లోపల-పరిపాలన)."}}
+ ];
+ $("#propGrid").innerHTML=PROPS.map(p=>`<div class="term" style="--tc:var(${p.c})"><b>${bi(p.t)}</b><p>${bi(p.p)}</p></div>`).join("");
+}
+
+/* ═════════ INTERACTIVE SPATIAL ECONOMICS STUDIO ═════════ */
+let cv=null,ctx=null,CW=0,CH=0;
+function resizeCanvas(){
+ if(!cv)return;
+ const r=cv.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,Math.round(r.width));CH=Math.max(200,Math.round(CW*10/16));
+ cv.width=CW*dpr;cv.height=CH*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ drawStudio();
+}
+function computeEcon(){
+ const u=S.stage/100,f=S.force;
+ if(S.preset==="von_thunen"){
+  const tRate=(0.5+u*1.0).toFixed(2);
+  const ring1Km=Math.max(4,Math.round(14*f/(+tRate)));
+  const noteEn=`🌾 <b>Von Thünen Bid-Rent (t = ${tRate}× · Price ${f.toFixed(1)}×):</b> Ring 1 (Market Gardening/Dairy) spans ~<b>${ring1Km} km</b> before steep transport decay shifts profit first to <b>Forestry</b>, then intensive/fallow grains, and finally self-walking <b>Livestock</b>.`;
+  const noteTe=`🌾 <b>వాన్ థూనెన్ అద్దె వక్రం (రవాణా రేటు ${tRate}×):</b> 1వ వలయం (పాలు/కూరగాయలు) ~<b>${ring1Km} కి.మీ</b> వరకు లాభదాయకంగా ఉండి, ఆపై అడవి, ధాన్యం &amp; పశుపోషణకు మారుతుంది.`;
+  return{mode:"Von Thünen",param:`t = ${tRate}×`,metric:`Dairy ≤ ${ring1Km} km`,key:"R=Y(P-C)-Yrt",noteEn,noteTe,cls:"good",tRate:+tRate,ring1Km};
+ }
+ if(S.preset==="weber_mi"){
+  const mi=(0.4+u*1.8).toFixed(2);
+  const bias=mi>1.05?"Raw-Material Pull (Mines)":(mi<0.95?"Market Pull (Consumer)":"Footloose / Balanced");
+  const laborWin=f>1.3?"Labor inside Critical Isodapane!":"Transport triangle governs";
+  const noteEn=`🏭 <b>Weber Material Index (MI = ${mi} · Labor Gain ${f.toFixed(1)}×):</b> ${+mi>1?"<b>Weight-losing (MI &gt; 1):</b> Localized ore loses weight in smelting → optimal site pulls toward <b>Raw Material M1/M2</b>!":(+mi<1?"<b>Weight-gaining (MI &lt; 1):</b> Product incorporates ubiquitous inputs (water) → pulls directly to <b>Market</b>!":"<b>MI ≈ 1:</b> Balanced freight.")} ${f>1.3?"High labor savings place cheap-wage city INSIDE the <b>Critical Isodapane</b>, diverting plant location!":""}`;
+  const noteTe=`🏭 <b>వెబర్ MI = ${mi}:</b> ${+mi>1?"MI &gt; 1 కావడంతో పరిశ్రమ <b>ముడిసరుకు దగ్గర</b> (ఉక్కు కర్మాగారంలా) ఏర్పడుతుంది.":(+mi<1?"MI &lt; 1 కావడంతో <b>మార్కెట్ దగ్గర</b> ఏర్పడుతుంది.":"సమాన సమతుల్యత.")}`;
+  return{mode:"Weber Location",param:`MI = ${mi}`,metric:bias.split(" ")[0],key:laborWin,noteEn,noteTe,cls:+mi>1?"warn":"good",mi:+mi};
+ }
+ if(S.preset==="christaller"){
+  const kVal=u<0.34?3:(u<0.67?4:7);
+  const kName=kVal===3?"Marketing (1+6×1/3)":(kVal===4?"Transport (1+6×1/2)":"Admin (1+6×1)");
+  const noteEn=`⬡ <b>Christaller Nesting (K = ${kVal} — ${kName}):</b> Hierarchy multiplies by <b>${kVal}</b> per tier (1 : ${kVal} : ${kVal*kVal} : ${kVal*kVal*kVal}). ${kVal===3?"Lower centers sit on hexagon corners for max market coverage.":(kVal===4?"Satellites bisect edges along straight transport roads.":"All 6 lower towns sit cleanly inside one admin hexagon.")}`;
+  const noteTe=`⬡ <b>క్రిస్టాలర్ K = ${kVal}:</b> సేవా స్థాయులు <b>1 : ${kVal} : ${kVal*kVal}</b> నిష్పత్తిలో విస్తరిస్తాయి (${kVal===3?"మార్కెట్ మూలలు":(kVal===4?"రవాణా అంచులు":"పరిపాలన పూర్తి వలయం")}).`;
+  return{mode:"Christaller CPT",param:`K = ${kVal}`,metric:`1 : ${kVal} : ${kVal*kVal}`,key:kName.split(" ")[0],noteEn,noteTe,cls:"good",kVal,kName};
+ }
+ const edges=Math.round(5+u*7),v=6,p=1;
+ const mu=edges-v+p;
+ const alpha=((mu)/(2*v-5)).toFixed(2);
+ const beta=(edges/v).toFixed(2);
+ const gamma=(edges/(3*(v-2))).toFixed(2);
+ const noteEn=`🕸️ <b>Kansky 6-Node Planar Graph (v = 6, e = ${edges}):</b> Cyclomatic <b>&mu; = ${mu}</b> circuits · Beta <b>&beta; = ${beta}</b> (${+beta<1?"Branching Tree":(+beta===1?"Single Loop":"Multi-Circuit Grid")}) · Alpha <b>&alpha; = ${alpha}</b> · Gamma <b>&gamma; = ${gamma} (${Math.round(+gamma*100)}%)</b>.`;
+ const noteTe=`🕸️ <b>కన్స్కీ గ్రాఫ్ (v=6, e=${edges}):</b> వలయాలు <b>&mu;=${mu}</b> · బీటా <b>&beta;=${beta}</b> · ఆల్ఫా <b>&alpha;=${alpha}</b> · గామా <b>&gamma;=${Math.round(+gamma*100)}%</b>.`;
+ return{mode:"Kansky Graph",param:`e = ${edges} (v=6)`,metric:`β=${beta} · γ=${Math.round(+gamma*100)}%`,key:`μ = ${mu} · α = ${alpha}`,noteEn,noteTe,cls:+beta>=1?"good":"warn",edges,mu,alpha,beta,gamma};
+}
+function drawStudio(){
+ if(!ctx)return;
+ const c=computeEcon(),sc=CH/500;
+ ctx.fillStyle="#0b1320";ctx.fillRect(0,0,CW,CH);
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,255,255,.07)";ctx.lineWidth=1;
+  for(let i=1;i<8;i++){const x=CW*i/8;ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,CH);ctx.stroke()}
+  for(let j=1;j<6;j++){const y=CH*j/6;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(CW,y);ctx.stroke()}
+ }
+ if(S.preset==="von_thunen"){
+  // Left half: concentric 6 rings; Right half: Bid-Rent curves
+  const cx=CW*.28,cy=CH*.54,maxR=Math.min(CW*.21,CH*.37);
+  const rings=[{f:.18,col:"#ff826c",l:"1.Dairy"},{f:.34,col:"#4f6d24",l:"2.Forest"},{f:.52,col:"#ffbf4d",l:"3.Intensive"},{f:.69,col:"#ce9bf4",l:"4.4-Field"},{f:.84,col:"#7eb2ff",l:"5.3-Field"},{f:1.0,col:"#4de0cb",l:"6.Livestock"}];
+  for(let i=rings.length-1;i>=0;i--){
+   const rad=maxR*rings[i].f*Math.min(1.12,Math.max(.55,S.force/c.tRate));
+   ctx.beginPath();ctx.arc(cx,cy,rad,0,Math.PI*2);ctx.fillStyle=rings[i].col+"33";ctx.fill();ctx.strokeStyle=rings[i].col;ctx.lineWidth=2;ctx.stroke();
+  }
+  ctx.beginPath();ctx.arc(cx,cy,6*sc,0,Math.PI*2);ctx.fillStyle="#fff";ctx.fill();
+  // Bid-Rent graph right side
+  const gx=CW*.56,gy=CH*.80,gw=CW*.36,gh=CH*.55;
+  ctx.strokeStyle="#7eb2ff";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(gx,gy-gh);ctx.lineTo(gx,gy);ctx.lineTo(gx+gw,gy);ctx.stroke();
+  [[.95,.22,"#ff826c"],[.72,.45,"#4f6d24"],[.48,.74,"#ffbf4d"],[.26,.98,"#4de0cb"]].forEach(([y0,x1,col])=>{
+   ctx.strokeStyle=col;ctx.lineWidth=2.8;ctx.beginPath();ctx.moveTo(gx,gy-gh*y0);ctx.lineTo(gx+gw*Math.min(1,x1/c.tRate*S.force),gy);ctx.stroke();
+  });
+  if(S.labs){
+   ctx.fillStyle="#fff";ctx.font=`800 ${Math.max(9.5,11*sc)}px Manrope,sans-serif`;ctx.textAlign="center";
+   ctx.fillText("CBD Market",cx,cy-10*sc);ctx.fillText("6 Von Thünen Rings",cx,cy+maxR+22*sc);
+   ctx.textAlign="left";ctx.fillStyle="#ffbf4d";ctx.fillText("Locational Rent R vs Distance r",gx,gy-gh-10*sc);
+  }
+ }else if(S.preset==="weber_mi"){
+  const m1={x:CW*.24,y:CH*.28},m2={x:CW*.24,y:CH*.76},mkt={x:CW*.76,y:CH*.52};
+  ctx.strokeStyle="rgba(126,178,255,.55)";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(m1.x,m1.y);ctx.lineTo(m2.x,m2.y);ctx.lineTo(mkt.x,mkt.y);ctx.closePath();ctx.stroke();
+  // Optimal point P shifts toward M1/M2 centroid when MI>1, toward mkt when MI<1
+  const pull=Math.max(.08,Math.min(.92,(c.mi-0.3)/2.0));
+  const rawMid={x:(m1.x+m2.x)/2,y:(m1.y+m2.y)/2};
+  const px=mkt.x+(rawMid.x-mkt.x)*pull,py=mkt.y+(rawMid.y-mkt.y)*pull;
+  // Critical Isodapane circle
+  const isoR=CW*(0.06+0.08*(S.force-0.4));
+  ctx.beginPath();ctx.arc(px,py,isoR,0,Math.PI*2);ctx.strokeStyle="#4de0cb";ctx.setLineDash([6,4]);ctx.lineWidth=2;ctx.stroke();ctx.setLineDash([]);
+  // Plant lines
+  ctx.strokeStyle="#ffbf4d";ctx.lineWidth=2.5;[[m1,px,py],[m2,px,py],[mkt,px,py]].forEach(([pt])=>{ctx.beginPath();ctx.moveTo(pt.x,pt.y);ctx.lineTo(px,py);ctx.stroke()});
+  [[m1,"M1 Raw","#ff826c"],[m2,"M2 Fuel","#ff826c"],[mkt,"Market","#7eb2ff"],[{x:px,y:py},"Plant P","#ffbf4d"]].forEach(([pt,lb,col])=>{
+   ctx.beginPath();ctx.arc(pt.x,pt.y,7*sc,0,Math.PI*2);ctx.fillStyle=col;ctx.fill();
+   if(S.labs){ctx.fillStyle="#fff";ctx.font=`800 ${Math.max(9.5,11*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(lb,pt.x,pt.y-12*sc)}
+  });
+  if(S.labs){ctx.fillStyle="#4de0cb";ctx.font=`800 ${Math.max(9.5,11*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText("Critical Isodapane",px,py+isoR+16*sc)}
+ }else if(S.preset==="christaller"){
+  const cx=CW*.50,cy=CH*.53,R=Math.min(CW,CH)*.27;
+  const hex=(x,y,r,col,lw)=>{ctx.beginPath();for(let i=0;i<6;i++){const a=Math.PI/3*i;const vx=x+r*Math.cos(a),vy=y+r*Math.sin(a);if(i===0)ctx.moveTo(vx,vy);else ctx.lineTo(vx,vy)}ctx.closePath();ctx.strokeStyle=col;ctx.lineWidth=lw;ctx.stroke()};
+  hex(cx,cy,R,"#ffbf4d",3);
+  const sats=[];
+  for(let i=0;i<6;i++){
+   const ang=c.kVal===3?Math.PI/3*i:(c.kVal===4?Math.PI/3*i+Math.PI/6:Math.PI/3*i+Math.PI/6);
+   const dist=c.kVal===3?R:(c.kVal===4?R*Math.cos(Math.PI/6):R*0.64);
+   sats.push({x:cx+dist*Math.cos(ang),y:cy+dist*Math.sin(ang)});
+  }
+  sats.forEach(s=>{hex(s.x,s.y,R*0.36,"rgba(77,224,203,.55)",1.5);ctx.beginPath();ctx.arc(s.x,s.y,5*sc,0,Math.PI*2);ctx.fillStyle="#4de0cb";ctx.fill()});
+  ctx.beginPath();ctx.arc(cx,cy,8*sc,0,Math.PI*2);ctx.fillStyle="#ff826c";ctx.fill();
+  if(S.labs){ctx.fillStyle="#fff";ctx.font=`800 ${Math.max(10,12*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(`Higher-Order Center (K = ${c.kVal} · ${c.kName})`,cx,cy+R+24*sc)}
+ }else{
+  const cx=CW*.50,cy=CH*.53,R=Math.min(CW,CH)*.30;
+  const pts=[];for(let i=0;i<6;i++){const a=-Math.PI/2+i*Math.PI/3;pts.push({x:cx+R*Math.cos(a),y:cy+R*Math.sin(a)})}
+  const allPairs=[[0,1],[1,2],[2,3],[3,4],[4,5],[5,0],[0,3],[1,4],[2,5],[0,2],[2,4],[4,0]];
+  ctx.strokeStyle="#4de0cb";ctx.lineWidth=3;
+  for(let k=0;k<c.edges;k++){const[a,b]=allPairs[k];ctx.beginPath();ctx.moveTo(pts[a].x,pts[a].y);ctx.lineTo(pts[b].x,pts[b].y);ctx.stroke()}
+  pts.forEach((p,idx)=>{ctx.beginPath();ctx.arc(p.x,p.y,8*sc,0,Math.PI*2);ctx.fillStyle="#ffbf4d";ctx.fill();if(S.labs){ctx.fillStyle="#0b1320";ctx.font=`900 ${Math.max(8,10*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(`V${idx+1}`,p.x,p.y+3.5*sc)}});
+  if(S.labs){ctx.fillStyle="#7eb2ff";ctx.font=`800 ${Math.max(10,12*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(`v = 6 · e = ${c.edges} · β = ${c.beta} · γ = ${Math.round(+c.gamma*100)}%`,cx,cy+R+28*sc)}
+ }
+ ctx.fillStyle="rgba(255,255,255,.94)";ctx.font=`900 ${Math.max(12,14*sc)}px Fraunces,sans-serif`;ctx.textAlign="left";
+ ctx.fillText(tbi(`UNIT 30 LAB · ${c.mode.toUpperCase()}`,"యూనిట్ 30 ల్యాబ్ · ప్రాదేశిక ఆర్థిక సిమ్యులేటర్"),CW*.04,CH*.07);
+}
+function updateStudioUI(){
+ const c=computeEcon();
+ const lblS=S.preset==="von_thunen"?"Transport Cost Gradient (t)":(S.preset==="weber_mi"?"Material Index (MI = RM / Product)":(S.preset==="christaller"?"Christaller Nesting Mode (K = 3, 4, 7)":"Network Edges e (v = 6 Nodes)"));
+ $("#lblStage").textContent=lblS;
+ $("#lblForce").textContent=S.preset==="von_thunen"?"Market Crop Price Index":(S.preset==="weber_mi"?"Cheap Labor Savings Factor":"Scale / Secondary Multiplier");
+ $("#vStage").textContent=c.param;$("#vForce").textContent=S.force.toFixed(1)+"×";
+ $("#roMode").textContent=c.mode;$("#roParam").textContent=c.param;
+ $("#roMetric").textContent=c.metric;$("#roKey").textContent=c.key;
+ const note=$("#studioNote");note.className="verdict "+c.cls;note.innerHTML=lang==="te"?c.noteTe:c.noteEn;
+ $("#studioLegend").innerHTML=`<span class="lg">📐 ${c.mode}</span><span class="lg">📊 ${c.metric}</span><span class="lg">📘 ${c.key}</span>`;
+}
+function studioSync(){$("#uPreset").value=S.preset;$("#uStage").value=S.stage;$("#uForce").value=S.force;$("#tgGrid").setAttribute("aria-pressed",S.grid);$("#tgLabs").setAttribute("aria-pressed",S.labs);updateStudioUI();drawStudio()}
+function initStudio(){cv=$("#econCanvas");ctx=cv.getContext("2d");resizeCanvas();window.addEventListener("resize",resizeCanvas);studioSync()}
+
+/* ═════════ MIND MAPS (NODE TITLE <= 21 EN CHARS) ═════════ */
+const MAPS={
+master:{center:{en:"HUMAN & LOCATE (1–8)",te:"మానవ & స్థాన మోడళ్లు (1–8)"},sub:"Taylor · DTM · Thünen · Weber · K=3/4/7",c1:"--indigo",c2:"--gold",nodes:[
+ {t:{en:"Man–Env & Neo-Determ.",te:"మానవ–ప్రకృతి వాదాలు"},s:{en:"Ratzel · Vidal · Taylor Traffic",te:"నిర్ణయ–సాధ్యత–నవనిర్ణయవాదం"},tgt:"t1",c:"--c-1"},
+ {t:{en:"Malthus, Boserup/DTM",te:"మాల్థస్, బోసెరప్ & DTM"},s:{en:"1798 Trap vs 1965 Innovation",te:"5 దశల జనాభా పరివర్తన"},tgt:"t2",c:"--c-2"},
+ {t:{en:"Migration: Rav & Lee",te:"రావెన్‌స్టైన్, లీ & జెలిన్స్కీ"},s:{en:"Push–Pull · DTM Mobility",te:"అంచెల వలసలు & గ్రావిటీ"},tgt:"t3",c:"--c-3"},
+ {t:{en:"Urban Form & Zipf",te:"నగర ఆకృతి & జిఫ్ నియమం"},s:{en:"Burgess · Hoyt · Multi-Nuclei",te:"ప్రైమేట్ vs Pᵣ = P₁ / r"},tgt:"t4",c:"--c-6"},
+ {t:{en:"Von Thünen 6 Rings",te:"వాన్ థూనెన్ 6 వలయాలు"},s:{en:"1826 · R = Y(P-C) - Yrt",te:"పాలు → కలప → ధాన్యం → పశువులు"},tgt:"t5",c:"--c-5"},
+ {t:{en:"Weber MI & Lösch",te:"వెబర్ MI & లోష్ లాభం"},s:{en:"MI>1 Mines · Critical Isodapane",te:"ఐసోడాపేన్ vs డిమాండ్ కోన్"},tgt:"t6",c:"--c-4"},
+ {t:{en:"Zimmermann Resources",te:"జిమ్మెర్మాన్ వనరులు"},s:{en:"'Resources are not, become'",te:"తటస్థ పదార్థం నుండి వనరుగా"},tgt:"t7",c:"--c-7"},
+ {t:{en:"Christaller K = 3/4/7",te:"క్రిస్టాలర్ K = 3/4/7"},s:{en:"Threshold · Range · Hexagons",te:"మార్కెట్, రవాణా & పరిపాలన"},tgt:"t8",c:"--c-8"}]},
+south:{center:{en:"GROWTH & SDGs (9–14)",te:"వృద్ధి & సుస్థిరత (9–14)"},sub:"Perroux · Myrdal · Kansky α β γ · 17 SDGs",c1:"--teal",c2:"--brick",nodes:[
+ {t:{en:"Growth Poles & Myrdal",te:"గ్రోత్ పోల్ & మిర్డాల్"},s:{en:"Perroux/Boudeville · Backwash",te:"ఆర్థిక vs భౌగోళిక; బ్యాక్‌వాష్"},tgt:"t9",c:"--c-3"},
+ {t:{en:"Rostow & Core–Periph.",te:"రోస్టోవ్ & కోర్–పెరిఫెరీ"},s:{en:"5 Growth Stages · Friedmann 4",te:"టేక్-ఆఫ్ & ప్రపంచ వ్యవస్థ"},tgt:"t10",c:"--c-8"},
+ {t:{en:"Kansky α, β & γ Graph",te:"కన్స్కీ α, β & γ గ్రాఫ్"},s:{en:"μ=e-v+p · β=e/v · γ=e/3(v-2)",te:"నెట్‌వర్క్ కనెక్టివిటీ & ఉల్మాన్"},tgt:"t11",c:"--c-1"},
+ {t:{en:"Trade & Krugman NEG",te:"వాణిజ్యం & క్రుగ్మాన్ NEG"},s:{en:"Ricardo · HO · Vernon · GVCs",te:"తులనాత్మక లాభం & GVCలు"},tgt:"t12",c:"--c-2"},
+ {t:{en:"India Regional Plan",te:"భారత ప్రాంతీయ ప్రణాళికలు"},s:{en:"DVC → DPAP → Aspirational",te:"LQ & PM గతి శక్తి కారిడార్లు"},tgt:"t13",c:"--c-4"},
+ {t:{en:"Brundtland & 17 SDGs",te:"బ్రుండ్ట్‌ల్యాండ్ & 17 SDGలు"},s:{en:"1987 · Raworth Doughnut Model",te:"డోనట్ ఆర్థికం & సర్క్యులర్ మోడల్"},tgt:"t14",c:"--c-5"},
+ {t:{en:"Pred, Smith & Harvey",te:"ప్రెడ్, స్మిత్ & హార్వే"},s:{en:"Behavioral · Welfare · Spatial Fix",te:"ప్రవర్తనా & సంక్షేమ భూగోళం"},tgt:"t15",c:"--c-6"},
+ {t:{en:"Gamma Chart & Stack",te:"గామా చార్ట్ & వ్యవస్థ"},s:{en:"6-Node Connectivity % Ladder",te:"క్లిక్ చేసి కన్స్కీ చార్ట్ చూడండి"},tgt:"locChart",c:"--c-7"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=380,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=228,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="14" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="14.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="10.8" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="16" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="13" font-weight="700" fill="#ffe6c4">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="16" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe6c4">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="150" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ QUIZ (18 QUESTIONS · BALANCED A=5, B=5, C=4, D=4) ═════════ */
+const QUIZ=[
+ {q:{en:"1. How did Griffith Taylor's 'Stop-and-Go' Neo-determinism resolve Environmental Determinism vs Possibilism?",te:"1. గ్రిఫిత్ టేలర్ 'స్టాప్ అండ్ గో' నవ-నిర్ణయవాదం పర్యావరణ నిర్ణయవాదం–సాధ్యతావాద వివాదాన్ని ఎలా పరిష్కరించింది?"},
+  o:[{en:"Human culture destroys nature regardless of geography",te:"మానవుడు ప్రకృతిని పూర్తిగా జయించగలడు"},{en:"Environment sets absolute limits on every technology",te:"ప్రకృతి ప్రతి సాంకేతికతను అడ్డుకుంటుంది"},{en:"Humans operate like a traffic controller altering speed/pace without reversing nature's ultimate ecological plan",te:"మానవుడు ట్రాఫిక్ పోలీసులా వేగాన్ని మార్చగలడు కానీ ప్రకృతి దిశను మార్చలేడు"},{en:"Economic rent solely fixes physical climate",te:"ఆర్థిక అద్దె మాత్రమే వాతావరణాన్ని మారుస్తుంది"}],a:2,
+  e:{en:"Griffith Taylor (1920s) compared humans to a traffic controller who can accelerate or pause development without altering nature's fundamental direction.",te:"గ్రిఫిత్ టేలర్ ప్రకారం మానవుడు ప్రకృతి వేగాన్ని మాత్రమే నియంత్రించగలడు కానీ మూల దిశను కాదు."}},
+ {q:{en:"2. How does Ester Boserup (1965) fundamentally challenge Thomas Malthus's (1798) population-resource model?",te:"2. ఎస్తర్ బోసెరప్ (1965) థామస్ మాల్థస్ (1798) జనాభా సిద్ధాంతాన్ని ఏ విధంగా సవాలు చేశారు?"},
+  o:[{en:"Rising population density stimulates agricultural intensification and technological innovation rather than inevitable famine",te:"పెరుగుతున్న జనాభా ఒత్తిడి కరువుకు కాదు, వ్యవసాయ ఆవిష్కరణలకు &amp; సాంద్రత పెరుగుదలకు దారితీస్తుంది"},{en:"Food production always grows geometrically faster than births",te:"ఆహారం ఎప్పుడూ జనాభా కంటే వేగంగా పెరుగుతుంది"},{en:"Only positive checks sustain agricultural output",te:"అంటువ్యాధులే వ్యవసాయాన్ని కాపాడతాయి"},{en:"Technology lowers soil fertility to zero",te:"సాంకేతికత నేల సారాన్ని నాశనం చేస్తుంది"}],a:0,
+  e:{en:"Unlike Malthus (fixed food constraint), Boserup argued population pressure induces multi-cropping, irrigation, and intensification ('necessity breeds invention').",te:"జనాభా పెరుగుదలే కొత్త వ్యవసాయ పద్ధతులకు ప్రేరణ అని బోసెరప్ నిరూపించారు."}},
+ {q:{en:"3. What did Wilbur Zelinsky's (1971) Mobility Transition Hypothesis integrate into migration geography?",te:"3. 1971లో విల్బర్ జెలిన్స్కీ 'మొబిలిటీ ట్రాన్సిషన్' సిద్ధాంతం వలస భూగోళశాస్త్రంలో దేనిని అనుసంధానించింది?"},
+  o:[{en:"Industrial Material Index ratios",te:"పారిశ్రామిక మెటీరియల్ ఇండెక్స్"},{en:"Agricultural ring rents in 1826 Germany",te:"వాన్ థూనెన్ వ్యవసాయ అద్దెలు"},{en:"Hexagonal service range thresholds",te:"షడ్భుజి సేవా పరిధులు"},{en:"Predictable shifts in migration type & volume mapped directly to the 5 stages of the Demographic Transition Model (DTM)",te:"DTM లోని 5 దశలకు అనుగుణంగా వలసల రకాలు &amp; పరిమాణం మారుతాయని జెలిన్స్కీ చూపారు"}],a:3,
+  e:{en:"Zelinsky paired Stage 2–3 demographic explosions with rural-urban/emigration waves and Stage 4–5 with intra-urban circulation and skilled immigration.",te:"జనాభా పరివర్తన (DTM) దశలతో పాటు వలసల స్వరూపం కూడా మారుతుందని జెలిన్స్కీ వివరించారు."}},
+ {q:{en:"4. Which classical urban morphology model argues cities expand radially in wedges along transportation corridors rather than concentric circles?",te:"4. నగరాలు ఏకకేంద్ర వలయాలలో కాకుండా రవాణా మార్గాల వెంబడి 'వెడ్జ్/సెక్టార్' ఆకారాల్లో విస్తరిస్తాయని ఏ నమూనా చెబుతుంది?"},
+  o:[{en:"Ernest Burgess Concentric Zone Model (1925)",te:"బర్గెస్ ఏకకేంద్ర వలయ నమూనా"},{en:"Homer Hoyt Sector Model (1939)",te:"హోమర్ హోయ్ట్ సెక్టార్ నమూనా (1939)"},{en:"George Zipf Rank-Size Rule (1949)",te:"జిఫ్ ర్యాంక్-సైజ్ నియమం"},{en:"Walter Christaller K=7 Model (1933)",te:"క్రిస్టాలర్ K=7 నమూనా"}],a:1,
+  e:{en:"Homer Hoyt (1939) analyzed US housing rents and showed high-income corridors and industrial axes wedge outward along rail and highway arteries.",te:"హోమర్ హోయ్ట్ (1939) రవాణా మార్గాల వెంబడి నగరం సెక్టార్లుగా విస్తరిస్తుందని చూపారు."}},
+ {q:{en:"5. In J.H. von Thünen's 1826 Isolated State, why is Ring 2 (Forestry / Timber) located closer to the city than extensive grain farming?",te:"5. వాన్ థూనెన్ (1826) నమూనాలో ధాన్యం సాగు కంటే 2వ వలయం (అడవి/కలప) నగరానికి దగ్గరగా ఎందుకు ఉంచబడింది?"},
+  o:[{en:"Firewood and timber were bulky/heavy to haul in 1826 wagons, causing freight cost per unit to surge rapidly with distance",te:"1826లో కలప ప్రధాన ఇంధనం కావడం &amp; బరువు ఎక్కువగా ఉండి రవాణా వ్యయం వేగంగా పెరగడం వల్ల నగరానికి దగ్గరగా ఉంటుంది"},{en:"Trees grow fastest only beside dairy cattle",te:"పశువుల దగ్గర మాత్రమే చెట్లు పెరుగుతాయి"},{en:"Grains require mountain elevations",te:"ధాన్యాలకు పర్వత ఎత్తు అవసరం"},{en:"Livestock cannot walk to urban markets",te:"పశువులు నగరాలకు నడిచి రాలేవు"}],a:0,
+  e:{en:"Before coal/railways, bulky timber for heating and building carried high transport overheads per ton-km, giving Forestry steep locational rent near the market.",te:"బరువైన కలప రవాణా ఖర్చు ఎక్కువ కాబట్టి పాలు/కూరగాయల తర్వాత అడవి వలయం ఉంటుంది."}},
+ {q:{en:"6. Under Alfred Weber's (1909) Industrial Location Theory, where will an industry with Material Index (MI) > 1 tend to locate?",te:"6. ఆల్ఫ్రెడ్ వెబర్ (1909) సిద్ధాంతం ప్రకారం, మెటీరియల్ ఇండెక్స్ (MI) &gt; 1 ఉన్న పరిశ్రమ సాధారణంగా ఎక్కడ ఏర్పడుతుంది?"},
+  o:[{en:"Strictly at the consumer market center",te:"వినియోగదారు మార్కెట్ వద్ద"},{en:"Near localized raw material sources, because weight is lost during manufacturing (e.g., iron smelting)",te:"స్థానిక ముడిసరుకు వనరుల వద్ద, ఎందుకంటే తయారీలో బరువు తగ్గుతుంది (ఉదా: ఉక్కు)"},{en:"Halfway along a coastline regardless of ore",te:"తీరం మధ్యలో"},{en:"Only inside rural livestock grazing rings",te:"పశుపోషణ వలయంలో మాత్రమే"}],a:1,
+  e:{en:"MI = Weight of localized raw materials / Weight of finished product. When MI > 1 (weight-losing), it is cheaper to process near mines than ship waste.",te:"ముడిసరుకు బరువు ఎక్కువగా ఉన్నప్పుడు (MI &gt; 1) గనుల దగ్గర పరిశ్రమ పెట్టడం వల్ల రవాణా వ్యయం తగ్గుతుంది."}},
+ {q:{en:"7. What is the function of the 'Critical Isodapane' in Weber's spatial industrial model?",te:"7. వెబర్ పారిశ్రామిక స్థాన నమూనాలో 'క్రిటికల్ ఐసోడాపేన్' దేనిని నిర్ణయిస్తుంది?"},
+  o:[{en:"The minimum crop rotation fallow cycle",te:"పంట మార్పిడి చక్రం"},{en:"Maximum daily commuter travel distance",te:"ప్రయాణికుల గరిష్ట దూరం"},{en:"Population needed for a primate city",te:"ప్రైమేట్ నగర జనాభా"},{en:"The threshold total-transport-cost contour inside which a cheaper labor site still yields net savings over the least-transport point",te:"కనిష్ట రవాణా స్థానం కంటే తక్కువ వేతన ఖర్చు ఆదా అయ్యే సరిహద్దు రవాణా వ్యయ రేఖ"}],a:3,
+  e:{en:"An industry shifts from the transport minimum to a cheap-labor hub only if that labor hub lies inside the Critical Isodapane (where wage savings > extra freight).",te:"చౌక శ్రమ వల్ల కలిగే ఆదా, అదనపు రవాణా ఖర్చు కంటే ఎక్కువగా ఉండే సరిహద్దును క్రిటికల్ ఐసోడాపేన్ అంటారు."}},
+ {q:{en:"8. Contrast August Lösch (1940) against Alfred Weber (1909) in spatial industrial economics:",te:"8. ప్రాదేశిక ఆర్థికశాస్త్రంలో ఆల్ఫ్రెడ్ వెబర్ (1909) కంటే ఆగస్ట్ లోష్ (1940) సిద్ధాంతం ఏ విధంగా భిన్నమైనది?"},
+  o:[{en:"Lösch replaced cost-minimization with Profit Maximization (Revenue minus Cost) driven by spatial demand cones and flexible market areas",te:"లోష్ కనిష్ట వ్యయానికి బదులుగా డిమాండ్ కోన్ల ఆధారంగా గరిష్ట లాభం (ఆదాయం - వ్యయం) నమూనాను ప్రతిపాదించారు"},{en:"Lösch eliminated transport distance completely",te:"లోష్ రవాణా దూరాన్ని పూర్తిగా తొలగించారు"},{en:"Weber invented hexagonal demand cones",te:"వెబర్ డిమాండ్ కోన్లను కనుగొన్నారు"},{en:"Both ignored manufacturing factories",te:"ఇద్దరూ కర్మాగారాలను విస్మరించారు"}],a:0,
+  e:{en:"Weber held demand constant and minimized cost; Lösch (1940) incorporated price elasticity and demand cones to maximize total spatial profit.",te:"వెబర్ వ్యయాన్ని తగ్గించడంపై దృష్టి పెడితే, లోష్ మార్కెట్ డిమాండ్‌తో లాభ గరిష్టీకరణను చూపారు."}},
+ {q:{en:"9. How does Walter Christaller's (1933) K = 4 Transport Principle differ geometrically from K = 3 Marketing?",te:"9. వాల్టర్ క్రిస్టాలర్ (1933) నమూనాలో K=3 మార్కెట్ సూత్రం నుండి K=4 రవాణా సూత్రం జ్యామితీయంగా ఎలా భిన్నంగా ఉంటుంది?"},
+  o:[{en:"K = 4 puts no lower centers anywhere near roads",te:"K=4 లో రహదారులపై కేంద్రాలు ఉండవు"},{en:"K = 4 eliminates central places altogether",te:"K=4 కేంద్ర స్థానాలను తొలగిస్తుంది"},{en:"Lower-order settlements sit at the midpoints of hexagon edges (sharing 1/2 across two higher centers: 1 + 6×1/2 = 4) along straight transport routes",te:"కింది స్థాయి కేంద్రాలు షడ్భుజి అంచుల మధ్య భాగంలో తిన్నని రవాణా మార్గాలపై ఉంటాయి (1 + 6×1/2 = 4)"},{en:"K = 4 encloses all 6 satellites wholly inside one boundary",te:"K=4 మొత్తం 6 ఉప-కేంద్రాలను పూర్తిగా లోపలే ఉంచుతుంది"}],a:2,
+  e:{en:"K=3 places satellites on hexagon corners (1 + 6×1/3); K=4 aligns satellites on edge midpoints along straight traffic routes (1 + 6×1/2 = 4).",te:"K=4 లో ఉప-కేంద్రాలు షడ్భుజి అంచుల మధ్యలో ఉండి రవాణా మార్గాలను సులభతరం చేస్తాయి."}},
+ {q:{en:"10. Which famous functional principle did resource economist Erich Zimmermann formulate in 1933?",te:"10. 1933లో వనరుల ఆర్థికవేత్త ఎరిచ్ జిమ్మెర్మాన్ ప్రతిపాదించిన ప్రసిద్ధ సూత్రం ఏది?"},
+  o:[{en:"Resources are permanently fixed geological stocks",te:"వనరులు శాశ్వతంగా స్థిరమైన నిల్వలు"},{en:"'Resources are not, they become' — human knowledge and technology transform neutral stuff into resources",te:"'వనరులు సిద్ధంగా ఉండవు, అవి అవుతాయి' — మానవ జ్ఞానం &amp; సాంకేతికతే తటస్థ పదార్థాన్ని వనరుగా మారుస్తుంది"},{en:"Only metallic ores count as economic resources",te:"లోహ ఖనిజాలు మాత్రమే వనరులు"},{en:"Resources vanish whenever cities grow",te:"నగరాలు పెరిగితే వనరులు అదృశ్యమవుతాయి"}],a:1,
+  e:{en:"Zimmermann's Functional Theory stresses that natural matter is 'neutral stuff' until human culture, science, and economic appraisal create utility.",te:"జిమ్మెర్మాన్ ప్రకారం ప్రకృతిలోని తటస్థ పదార్థం మానవ జ్ఞానంతోనే వనరుగా మారుతుంది."}},
+ {q:{en:"11. How did Jacques Boudeville (1966) modify François Perroux's (1955) Growth Pole Theory?",te:"11. ఫ్రాంకోయిస్ పెర్రూ (1955) గ్రోత్ పోల్ సిద్ధాంతాన్ని జాక్వెస్ బౌడెవిల్లే (1966) ఏ విధంగా మార్చారు?"},
+  o:[{en:"He shifted it strictly into medieval agriculture",te:"మధ్యయుగ వ్యవసాయానికి మార్చారు"},{en:"He eliminated all propulsive industries",te:"ప్రోత్సాహక పరిశ్రమలను తొలగించారు"},{en:"He reduced it to household income",te:"కుటుంబ ఆదాయానికి పరిమితం చేశారు"},{en:"He translated Perroux's abstract economic space of industrial linkages into concrete geographic urban-regional space",te:"పెర్రూ అమూర్త ఆర్థిక స్థలంలోని గ్రోత్ పోల్స్‌ను భౌతిక నగర–ప్రాంతీయ స్థలానికి అన్వయించారు"}],a:3,
+  e:{en:"Perroux conceived growth poles in abstract economic space (propulsive firms & linkages), whereas Boudeville anchored them in physical cities and regional plans.",te:"పెర్రూ ఆర్థిక సంబంధాలపై ఆధారపడగా, బౌడెవిల్లే దీనిని భౌగోళిక పట్టణ కేంద్రాలకు అన్వయించారు."}},
+ {q:{en:"12. In Gunnar Myrdal's (1957) Cumulative Causation theory, what happens when 'Backwash Effects' exceed 'Spread Effects'?",te:"12. గున్నార్ మిర్డాల్ (1957) సిద్ధాంతంలో 'స్ప్రెడ్' ప్రభావం కంటే 'బ్యాక్‌వాష్' ప్రభావం ఎక్కువైనప్పుడు ఏం జరుగుతుంది?"},
+  o:[{en:"Skilled labor, capital & resources drain from lagging peripheries into rich cores, widening regional inequality",te:"వెనుకబడిన ప్రాంతాల నుండి నైపుణ్యం–మూలధనం కేంద్రానికి వెళ్లి ప్రాంతీయ అసమానతలు మరింత పెరుగుతాయి"},{en:"Peripheries instantly overtake the metropolis",te:"పరిధి ప్రాంతాలు వెంటనే నగరాన్ని దాటుతాయి"},{en:"Inter-regional migration drops to zero",te:"వలసలు పూర్తిగా ఆగిపోతాయి"},{en:"Market forces automatically equalize wages",te:"మార్కెట్ శక్తులు జీతాలను సమానం చేస్తాయి"}],a:0,
+  e:{en:"Myrdal demonstrated that unchecked market forces intensify spatial polarization via Backwash drainage unless active state policy counters it.",te:"బ్యాక్‌వాష్ ప్రభావం వల్ల సంపన్న కేంద్రాలు మరింత బలపడి వెనుకబడిన ప్రాంతాలు నష్టపోతాయి."}},
+ {q:{en:"13. According to K.J. Kansky (1963), what does a Beta Index (β = e / v) greater than 1 signify for a transport network?",te:"13. కె.జె. కన్స్కీ (1963) ప్రకారం, రవాణా నెట్‌వర్క్ లో బీటా సూచిక (β = e / v) 1 కంటే ఎక్కువ ఉంటే దాని అర్థం ఏమిటి?"},
+  o:[{en:"A fragmented network with isolated disconnected towns",te:"అసంపూర్ణ వృక్ష నెట్‌వర్క్"},{en:"A complex, highly interconnected multi-circuit network offering multiple alternate routes",te:"బహుళ వలయాలు &amp; ప్రత్యామ్నాయ మార్గాలతో కూడిన అభివృద్ధి చెందిన సంక్లిష్ట నెట్‌వర్క్"},{en:"Zero edges exist between any two cities",te:"ఏ రెండు నగరాల మధ్య రోడ్లు లేవు"},{en:"A single simple closed ring only",te:"కేవలం ఒక్క వృత్తాకార మార్గం మాత్రమే"}],a:1,
+  e:{en:"Beta < 1 denotes a branching tree or disconnected graph; Beta = 1 marks a single loop; Beta > 1 proves multiple circuits and high network development.",te:"బీటా < 1 చెట్టు ఆకారం; బీటా = 1 ఒక్క వలయం; బీటా > 1 సంక్లిష్ట బహుళ-వలయ నెట్‌వర్క్."}},
+ {q:{en:"14. Calculate Kansky's Gamma Index (γ = e / [3(v - 2)]) for a planar transport graph with 6 cities (v = 6) connected by 9 roads (e = 9):",te:"14. 6 నగరాలు (v = 6) మరియు 9 రహదారులతో (e = 9) ఉన్న ప్లానార్ నెట్‌వర్క్‌కు కన్స్కీ గామా సూచిక (γ) ఎంత?"},
+  o:[{en:"0.25 (25%)",te:"0.25 (25%)"},{en:"0.50 (50%)",te:"0.50 (50%)"},{en:"0.75 (75%)",te:"0.75 (75%)"},{en:"1.00 (100%)",te:"1.00 (100%)"}],a:2,
+  e:{en:"Max planar edges = 3(v - 2) = 3(6 - 2) = 12. Therefore γ = 9 / 12 = 0.75 (75% connectivity).",te:"గరిష్ట ప్లానార్ లింకులు = 3(6-2) = 12. గామా = 9 / 12 = 0.75 (75%)."}},
+ {q:{en:"15. Which concept explains why Allan Pred (1967) added a 'Behavioral Matrix' to classical industrial/agricultural location models?",te:"15. 1967లో అలాన్ ప్రెడ్ ప్రాచీన స్థాన సిద్ధాంతాలకు 'ప్రవర్తనా మాత్రిక' (Behavioral Matrix) ను ఎందుకు జోడించారు?"},
+  o:[{en:"Real decision-makers have bounded information and uneven decision ability, deviating from idealized 'Economic Man'",te:"నిజ జీవితంలో నిర్ణయాధికారులకు పరిమిత సమాచారం &amp; వేర్వేరు సామర్థ్యాలు ఉండి ఆదర్శ ఆర్థిక మానవునిలా ప్రవర్తించరు"},{en:"Railroads move only vertically",te:"రైళ్లు నిలువుగా మాత్రమే వెళ్తాయి"},{en:"All farmers possess perfect satellite data",te:"రైతులందరికీ సంపూర్ణ సమాచారం ఉంటుంది"},{en:"Location has zero effect on firms",te:"సంస్థలకు స్థానంతో సంబంధం లేదు"}],a:0,
+  e:{en:"Pred challenged the omniscient 'Homo economicus' assumption, plotting actors by information quality vs. ability to use it.",te:"సంపూర్ణ జ్ఞానం కలిగిన 'ఆర్థిక మానవుడు' అనే ఊహ వాస్తవికం కాదని ప్రెడ్ చూపారు."}},
+ {q:{en:"16. What core concept defines Kate Raworth's 'Doughnut Economics' model in sustainable spatial development?",te:"16. సుస్థిరాభివృద్ధిలో కేట్ రావర్త్ ప్రతిపాదించిన 'డోనట్ ఎకనామిక్స్' నమూనా ప్రధాన ఉద్దేశ్యం ఏమిటి?"},
+  o:[{en:"Maximizing fossil fuel extraction indefinitely",te:"శిలాజ ఇంధనాలను అపరిమితంగా వాడటం"},{en:"Building circular highways around CBD cores",te:"నగరాల చుట్టూ వృత్తాకార రహదారులు నిర్మించడం"},{en:"Eliminating all international trade barriers",te:"అంతర్జాతీయ వాణిజ్యాన్ని రద్దు చేయడం"},{en:"Meeting an inner Social Foundation for every human while staying safely inside Earth's outer Ecological Ceiling",te:"భూమి పర్యావరణ పరిమితిని దాటకుండా ప్రతి మనిషికి కనీస సామాజిక అవసరాల పునాదిని అందించడం"}],a:3,
+  e:{en:"Doughnut Economics targets the safe, just space above social deprivation (SDG basics) and below planetary boundary overshoot.",te:"సామాజిక లోపం కంటే పైన, పర్యావరణ పరిమితి కంటే లోపల ఉన్న సురక్షిత వలయాన్ని డోనట్ నమూనా సూచిస్తుంది."}},
+ {q:{en:"17. What does Edward Ullman's triad — Complementarity, Intervening Opportunity & Transferability — explain?",te:"17. ఎడ్వర్డ్ ఉల్మాన్ త్రయం — పూరకత్వం, మధ్యస్థ అవకాశం & బదిలీ సామర్థ్యం — దేనిని వివరిస్తాయి?"},
+  o:[{en:"Soil profile horizons in tropical rainforests",te:"నేల పొరల నిర్మాణం"},{en:"The fundamental spatial conditions determining whether freight & trade actually flow between two regions",te:"రెండు ప్రాంతాల మధ్య వాణిజ్య &amp; రవాణా ప్రవాహాలు జరగడానికి గల 3 ప్రాదేశిక పరిస్థితులు"},{en:"Ozone formation in the stratosphere",te:"ఓజోన్ పొర నిర్మాణం"},{en:"Tidal amplitude variations",te:"పోటుపాట్ల ఎత్తు తేడాలు"}],a:1,
+  e:{en:"Ullman (1956) established that spatial interaction requires surplus-deficit Complementarity, no cheaper Intervening Opportunity, and affordable Transferability.",te:"రవాణా &amp; వాణిజ్యం జరగడానికి పూరకత్వం, ప్రత్యామ్నాయ అవరోధం లేకపోవడం &amp; బదిలీ ఖర్చు సాధ్యత ఉండాలి."}},
+ {q:{en:"18. According to George Zipf's Rank-Size Rule (Pr = P1 / r), if the largest city has 8 million residents, what is the expected 4th-largest city size?",te:"18. జార్జ్ జిఫ్ ర్యాంక్-సైజ్ నియమం (Pr = P1 / r) ప్రకారం, అతిపెద్ద నగరం జనాభా 80 లక్షలు అయితే 4వ నగరం ఆశించిన జనాభా ఎంత?"},
+  o:[{en:"4 million",te:"40 లక్షలు"},{en:"6 million",te:"60 లక్షలు"},{en:"2 million (8 million / 4)",te:"20 లక్షలు (80 లక్షలు / 4)"},{en:"1 million",te:"10 లక్షలు"}],a:2,
+  e:{en:"Under <i>P</i><sub>r</sub> = <i>P</i><sub>1</sub> / <i>r</i>, the 4th ranked city holds 1/4 of the #1 city: 8,000,000 / 4 = 2,000,000 (2 million).",te:"<i>P</i><sub>4</sub> = <i>P</i><sub>1</sub> / 4 కాబట్టి 80 లక్షలు / 4 = 20 లక్షలు."}}
+];
+
+/* ═════════ 18 FLASHCARDS ═════════ */
+const FC=[
+ {f:{en:"Determinism vs Possibilism vs Griffith Taylor's Neo-determinism?",te:"నిర్ణయవాదం, సాధ్యతావాదం & నవ-నిర్ణయవాదం భేదం?"},b:{en:"Determinism (Ratzel/Semple): nature dictates. Possibilism (Vidal): human choice leads. Taylor ('Stop-and-Go'): humans act like traffic police changing pace, not nature's direction.",te:"రాట్జెల్ (ప్రకృతి ఆధిపత్యం), విడాల్ (మానవ ఎంపిక), టేలర్ (ట్రాఫిక్ పోలీసులా వేగ నియంత్రణ)."}},
+ {f:{en:"Malthus (1798) vs Ester Boserup (1965)?",te:"మాల్థస్ (1798) vs ఎస్తర్ బోసెరప్ (1965)?"},b:{en:"Malthus: geometric population outpaces arithmetic food → positive checks. Boserup: rising density triggers multi-cropping & technological agricultural intensification.",te:"మాల్థస్ కరువును హెచ్చరిస్తే, బోసెరప్ జనాభా ఒత్తిడి వ్యవసాయ ఆవిష్కరణలను తెస్తుందన్నారు."}},
+ {f:{en:"5 Stages of Demographic Transition (Thompson 1929 / Notestein 1945)?",te:"జనాభా పరివర్తన (DTM) లోని 5 దశలు?"},b:{en:"1.High stationary (BR/DR high) → 2.Early expanding (DR plunges) → 3.Late expanding (BR falls; India ~TFR 2.0) → 4.Low stationary → 5.Sub-replacement ageing.",te:"1.అధిక స్థిర → 2.ప్రారంభ విస్తరణ → 3.ఆలస్య విస్తరణ (భారత్) → 4.తక్కువ స్థిర → 5.క్షీణత."}},
+ {f:{en:"Ravenstein (1885), Everett Lee (1966) & Wilbur Zelinsky (1971)?",te:"రావెన్‌స్టైన్, ఎవరెట్ లీ & విల్బర్ జెలిన్స్కీ వలస సిద్ధాంతాలు?"},b:{en:"Ravenstein: short-distance step moves + counter-stream. Lee: origin Push vs destination Pull + Intervening Obstacles. Zelinsky: links mobility shifts directly to 5 DTM stages.",te:"రావెన్‌స్టైన్ అంచెలు, లీ పుష్–పుల్ & అడ్డంకులు, జెలిన్స్కీ DTM ఆధారిత వలసలు."}},
+ {f:{en:"Burgess (1925), Hoyt (1939) & Harris–Ullman (1945) urban models?",te:"బర్గెస్, హోయ్ట్ & హారిస్–ఉల్మాన్ నగర నమూనాలు?"},b:{en:"Burgess = Concentric rings around CBD; Hoyt = Radial sectors along rail/highways; Harris & Ullman = Multiple Nuclei around ports, universities & tech hubs.",te:"బర్గెస్ ఏకకేంద్ర వలయాలు, హోయ్ట్ సెక్టార్లు, హారిస్–ఉల్మాన్ బహుళ కేంద్రాలు."}},
+ {f:{en:"Mark Jefferson (1939) Primate City vs Zipf (1949) Rank-Size Rule?",te:"ప్రైమేట్ సిటీ vs జిఫ్ ర్యాంక్-సైజ్ నియమం?"},b:{en:"Primate City dominates national culture/economy (>=2× #2 city, e.g., Bangkok/Paris). Rank-Size P_r = P_1 / r marks balanced urban tiers (India polycentric top).",te:"ఒక నగర ఆధిపత్యం = ప్రైమేట్ సిటీ; P_r = P_1 / r సమతుల్య నగరాలు = ర్యాంక్-సైజ్."}},
+ {f:{en:"Von Thünen (1826) equation & 6 concentric agricultural rings?",te:"వాన్ థూనెన్ (1826) సూత్రం & 6 వ్యవసాయ వలయాలు?"},b:{en:"R = Y(P - C) - Yrt. Rings: 1.Dairy/Veg → 2.Forestry (heavy timber) → 3.Intensive no-fallow → 4.4-field fallow → 5.3-field → 6.Livestock ('walks to market').",te:"R = Y(P-C)-Yrt. 1.పాలు/కూరగాయలు → 2.కలప → 3.నిరంతర సాగు → 4.4F → 5.3F → 6.పశుపోషణ."}},
+ {f:{en:"Weber (1909) Material Index (MI), Isotim & Critical Isodapane?",te:"వెబర్ (1909) మెటీరియల్ ఇండెక్స్ & క్రిటికల్ ఐసోడాపేన్?"},b:{en:"MI = Localized Raw Wt / Product Wt (>1 raw-material pulled, <1 market pulled). Isotim = equal cost of 1 item; Critical Isodapane = boundary where cheap labor offsets extra freight.",te:"MI>1 ముడిసరుకు దగ్గర, MI<1 మార్కెట్ దగ్గర; చౌక శ్రమ క్రిటికల్ ఐసోడాపేన్ లోపల ఉంటే తరలుతుంది."}},
+ {f:{en:"How did August Lösch (1940) & D.M. Smith advance industrial location?",te:"ఆగస్ట్ లోష్ (1940) & డి.ఎం. స్మిత్ పారిశ్రామిక స్థానాన్ని ఎలా అభివృద్ధి చేశారు?"},b:{en:"Lösch replaced least-cost minimization with Profit Maximization using conical demand curves & hexagonal market lattices; Smith combined cost & revenue curves into spatial profitability margins.",te:"లోష్ డిమాండ్ కోన్లతో గరిష్ట లాభాన్ని, స్మిత్ వ్యయ–ఆదాయ మార్జిన్లను చూపారు."}},
+ {f:{en:"Erich Zimmermann (1933) Functional Theory of Resources?",te:"ఎరిచ్ జిమ్మెర్మాన్ (1933) వనరుల క్రియాత్మక సిద్ధాంతం?"},b:{en:"'Resources are not, they become': neutral natural stuff is transformed into resources via human knowledge, technology & cultural needs overcoming resistances.",te:"మానవ జ్ఞానం & సాంకేతికత తటస్థ పదార్థాన్ని వనరుగా మారుస్తాయని జిమ్మెర్మాన్ తెలిపారు."}},
+ {f:{en:"Christaller (1933) Central Place K=3, K=4 & K=7 principles?",te:"క్రిస్టాలర్ (1933) K=3, K=4, K=7 సూత్రాలు?"},b:{en:"Threshold + Range → Hexagons: K=3 Marketing (1 + 6×1/3, corner vertices), K=4 Transport (1 + 6×1/2, edge midpoints), K=7 Administrative (1 + 6×1, fully enclosed).",te:"K=3 మార్కెట్ (మూలలు), K=4 రవాణా (అంచులు), K=7 పరిపాలన (పూర్తి వలయం)."}},
+ {f:{en:"Perroux (1955) vs Boudeville (1966) Growth Pole + R.P. Misra?",te:"పెర్రూ vs బౌడెవిల్లే గ్రోత్ పోల్ & ఆర్.పి. మిశ్రా?"},b:{en:"Perroux formulated propulsive industry linkages in abstract economic space; Boudeville grounded them in geographic urban poles; Misra built India's 4-tier Growth Foci.",te:"పెర్రూ ఆర్థిక స్థలం; బౌడెవిల్లే భౌగోళిక స్థలం; ఆర్.పి. మిశ్రా భారత గ్రోత్ ఫోసి."}},
+ {f:{en:"Gunnar Myrdal (1957) Backwash vs Spread + Friedmann Core–Periphery?",te:"మిర్డాల్ బ్యాక్‌వాష్ vs స్ప్రెడ్ & ఫ్రీడ్‌మాన్ కోర్–పెరిఫెరీ?"},b:{en:"Myrdal's Cumulative Causation: Backwash drains lagging areas of capital/talent faster than Spread trickle-down; Friedmann's 4 stages track Core dominance to integration.",te:"బ్యాక్‌వాష్ పరిధుల నుండి వనరులను లాక్కుంటుంది; ఫ్రీడ్‌మాన్ కోర్–పెరిఫెరీ 4 దశలను వివరించారు."}},
+ {f:{en:"W.W. Rostow's (1960) 5 linear Stages of Economic Growth?",te:"రోస్టోవ్ (1960) ఆర్థిక వృద్ధి 5 దశలు?"},b:{en:"1.Traditional Society → 2.Preconditions for Take-off → 3.The Take-off (>10% investment) → 4.Drive to Maturity → 5.Age of High Mass-Consumption.",te:"సాంప్రదాయ → పూర్వ-పరిస్థితులు → టేక్-ఆఫ్ → పరిపక్వత → అధిక వినియోగ యుగం."}},
+ {f:{en:"Kansky (1963) Cyclomatic (μ), Alpha (α), Beta (β) & Gamma (γ) formulas?",te:"కన్స్కీ రవాణా గ్రాఫ్ సూచికల సూత్రాలు?"},b:{en:"μ = e - v + p; Alpha α = (e - v + p)/(2v - 5); Beta β = e/v (<1 tree, =1 loop, >1 grid); Gamma γ = e / [3(v - 2)] (0 to 1 connectivity).",te:"μ = e-v+p; β = e/v; α = (e-v+p)/(2v-5); γ = e/[3(v-2)]."}},
+ {f:{en:"Ullman's 3 Bases of Spatial Interaction & Krugman's New Economic Geography?",te:"ఉల్మాన్ 3 కారకాలు & క్రుగ్మాన్ న్యూ ఎకనామిక్ జియోగ్రఫీ?"},b:{en:"Ullman: Complementarity, Intervening Opportunity, Transferability. Krugman: intra-industry trade & industrial clustering arise from Increasing Returns + transport costs.",te:"ఉల్మాన్: పూరకత్వం, మధ్యస్థ అవకాశం, బదిలీ; క్రుగ్మాన్: భారీ ఉత్పత్తి ప్రయోజనాలు & రవాణా."}},
+ {f:{en:"Brundtland Report (1987), 17 UN SDGs & Kate Raworth's Doughnut?",te:"బ్రుండ్ట్‌ల్యాండ్ (1987), 17 SDGలు & కేట్ రావర్త్ డోనట్?"},b:{en:"Brundtland defined inter-generational sustainability; 17 SDGs span 2015–2030; Doughnut Economics places society between a Social Foundation and Planetary Ecological Ceiling.",te:"బ్రుండ్ట్‌ల్యాండ్ నివేదిక, 17 UN SDGలు & సామాజిక–పర్యావరణ పరిమితుల మధ్య డోనట్ నమూనా."}},
+ {f:{en:"Allan Pred (Behavioral Matrix) vs D.M. Smith (Welfare) vs David Harvey?",te:"అలాన్ ప్రెడ్, డి.ఎం. స్మిత్ & డేవిడ్ హార్వే దృక్పథాలు?"},b:{en:"Pred (1967): bounded info/ability explains sub-optimal decisions; Smith: 'Who gets what, where & how' spatial justice; Harvey: Marxist Spatial Fix & uneven urban capital.",te:"ప్రెడ్ (ప్రవర్తన), స్మిత్ (సంక్షేమ న్యాయం), హార్వే (మార్క్సిస్ట్ స్పేషియల్ ఫిక్స్)."}}
+];
+
+/* ═════════ 15 MNEMONICS ═════════ */
+const MN=[
+ {code:"Ra-Det · Vi-Pos · Tay-Stop",t:{en:"1. Man–Env Thinkers",te:"1. మానవ–ప్రకృతి చింతకులు"},p:{en:"Ratzel = Determinism; Vidal de la Blache = Possibilism; Griffith Taylor = Stop-and-Go Neo-determinism.",te:"రాట్జెల్ = నిర్ణయవాదం; విడాల్ = సాధ్యతావాదం; టేలర్ = స్టాప్ అండ్ గో."}},
+ {code:"Ma-1798 · Bo-1965 · DTM-5",t:{en:"2. Population Models",te:"2. జనాభా సిద్ధాంతాలు"},p:{en:"Malthus (1798 food trap) vs Boserup (1965 agri innovation); Thompson/Notestein = 5-Stage DTM.",te:"మాల్థస్ కొరత vs బోసెరప్ ఆవిష్కరణ; 5 దశల DTM."}},
+ {code:"Rav-Step · Lee-Obs · Zel-Mob",t:{en:"3. Migration Pioneers",te:"3. వలస సిద్ధాంతాలు"},p:{en:"Ravenstein (steps & counter-stream), Lee (push-pull + intervening obstacles), Zelinsky (DTM Mobility Transition).",te:"రావెన్‌స్టైన్ అంచెలు, లీ పుష్–పుల్, జెలిన్స్కీ చలనశీలత."}},
+ {code:"Bu-25 · Ho-39 · HU-45 · Zip-49",t:{en:"4. Urban Hierarchy Dates",te:"4. నగర నమూనా సంవత్సరాలు"},p:{en:"Burgess 1925 Rings → Hoyt 1939 Sectors → Harris-Ullman 1945 Nuclei → Zipf 1949 Rank-Size.",te:"బర్గెస్ 1925 → హోయ్ట్ 1939 → హారిస్-ఉల్మాన్ 1945 → జిఫ్ 1949."}},
+ {code:"Da-Fo-In-4F-3F-Li",t:{en:"5. Von Thünen 6 Rings (1826)",te:"5. వాన్ థూనెన్ 6 వలయాలు"},p:{en:"1.Dairy/Veg, 2.Forestry (fuel), 3.Intensive grains, 4.4-Field fallow, 5.3-Field, 6.Livestock ('walks').",te:"పాలు → కలప → నిరంతర → 4F → 3F → పశుపోషణ."}},
+ {code:"MI>1 Raw · MI<1 Mkt · Iso",t:{en:"6. Weber Material Index (1909)",te:"6. వెబర్ మెటీరియల్ ఇండెక్స్"},p:{en:"MI > 1 pulls to weight-losing raw mines (steel); MI < 1 pulls to market; Critical Isodapane tests labor pull.",te:"MI>1 ముడిసరుకు దగ్గర; MI<1 మార్కెట్ దగ్గర; క్రిటికల్ ఐసోడాపేన్."}},
+ {code:"Lösch-40 = Max Profit",t:{en:"7. Weber vs August Lösch",te:"7. వెబర్ vs లోష్"},p:{en:"Weber minimizes freight/labor cost; August Lösch (1940) maximizes Revenue - Cost via conical demand.",te:"వెబర్ = కనిష్ట వ్యయం; లోష్ (1940) = గరిష్ట లాభం."}},
+ {code:"Zim-33: Become, Not Are",t:{en:"8. Zimmermann Resource Law",te:"8. జిమ్మెర్మాన్ వనరుల సూత్రం"},p:{en:"'Resources are not, they become' — science & cultural appraisal convert neutral stuff into value.",te:"మానవ జ్ఞానం ద్వారానే ప్రకృతి పదార్థం వనరుగా మారుతుంది."}},
+ {code:"K3-V · K4-E · K7-Inside",t:{en:"9. Christaller K-Lattice (1933)",te:"9. క్రిస్టాలర్ K విలువలు"},p:{en:"K=3 (Vertices, Market), K=4 (Edge midpoints, Transport), K=7 (Enclosed Inside, Admin).",te:"K=3 మూలలు (మార్కెట్), K=4 అంచులు (రవాణా), K=7 లోపల (పరిపాలన)."}},
+ {code:"Per-Eco · Bou-Geo · Myr-Back",t:{en:"10. Growth Pole Contrast",te:"10. గ్రోత్ పోల్ & మిర్డాల్"},p:{en:"Perroux (1955 abstract economic), Boudeville (1966 urban geography), Myrdal (1957 Backwash > Spread).",te:"పెర్రూ (ఆర్థిక), బౌడెవిల్లే (భౌగోళిక), మిర్డాల్ (బ్యాక్‌వాష్)."}},
+ {code:"Ros-5 · Fri-4 · Misra-India",t:{en:"11. Development Ladders",te:"11. అభివృద్ధి నమూనాలు"},p:{en:"Rostow 1960 (5 temporal stages), Friedmann 1966 (4 Core–Periphery stages), R.P. Misra (Indian Growth Foci).",te:"రోస్టోవ్ 5 దశలు, ఫ్రీడ్‌మాన్ 4 దశలు, ఆర్.పి. మిశ్రా భారత్."}},
+ {code:"β=e/v · γ=e/3(v-2)",t:{en:"12. Kansky Network Math (1963)",te:"12. కన్స్కీ గ్రాఫ్ సూత్రాలు"},p:{en:"μ=e-v+p; Beta <1 Tree, =1 Loop, >1 Grid; Alpha=(e-v+p)/(2v-5); Gamma=e/3(v-2) max planar ratio.",te:"β=e/v (<1 చెట్టు, >1 గ్రిడ్), γ=e/3(v-2) కనెక్టివిటీ."}},
+ {code:"Ric-HO-Ver-Krug",t:{en:"13. International Trade Arc",te:"13. అంతర్జాతీయ వాణిజ్యం"},p:{en:"Ricardo Comparative → Heckscher–Ohlin Factors → Vernon Product Cycle → Krugman Increasing Returns.",te:"రికార్డో → హెక్‌షర్–ఓహ్లిన్ → వెర్నాన్ → క్రుగ్మాన్."}},
+ {code:"Br-87 · SDG-17 · Raw-Dough",t:{en:"14. Sustainability Landmarks",te:"14. సుస్థిరాభివృద్ధి సూచికలు"},p:{en:"Brundtland 1987 ('Our Common Future') → 17 UN SDGs (2015–30) → Raworth Doughnut & Circular Economy.",te:"బ్రుండ్ట్‌ల్యాండ్ (1987) → 17 UN SDGలు → రావర్త్ డోనట్ నమూనా."}},
+ {code:"Pred-Beh · Smith-Wel · Har-Fix",t:{en:"15. Behavioral & Welfare Critique",te:"15. ప్రవర్తనా & సంక్షేమ విమర్శ"},p:{en:"Always add Pred (bounded info), D.M. Smith ('Who gets what where'), & Harvey (Spatial Fix) to classical models.",te:"ప్రెడ్, డి.ఎం. స్మిత్ & డేవిడ్ హార్వే విమర్శలతో సమాధానం రాయండి."}}
+];
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--indigo)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("south");if(mapsPlayed)playLinks();
+ drawMapSvg();selTier(curTier);renderLocChart();if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.15});
+ co.observe($("#locChart"));
+ const ids=["maps","pillars","sector","conflicts","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"unit30-human-location":"unit30-growth-sdgs")+".svg")));
+ // studio controls
+ $("#uPreset").addEventListener("change",e=>{S.preset=e.target.value;studioSync()});
+ $("#uStage").addEventListener("input",e=>{S.stage=+e.target.value;studioSync()});
+ $("#uForce").addEventListener("input",e=>{S.force=+e.target.value;studioSync()});
+ $("#tgGrid").addEventListener("click",()=>{S.grid=!S.grid;studioSync()});
+ $("#tgLabs").addEventListener("click",()=>{S.labs=!S.labs;studioSync()});
+ $("#btnWeber").addEventListener("click",()=>{S.preset="weber_mi";S.stage=75;studioSync();toast("🏭 Weber MI > 1 — Pulls Toward Raw Mines!")});
+ $("#btnKansky").addEventListener("click",()=>{S.preset="kansky_net";S.stage=72;studioSync();toast("🕸️ High Planar Mesh Connectivity (γ > 80%)!")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`unit30-${S.preset}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>

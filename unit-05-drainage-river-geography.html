@@ -1,0 +1,1563 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Gaṅgā &amp; Godāvarī — Unit 5: Drainage System &amp; River Geography of India | భారతదేశ నదీ వ్యవస్థ</title>
+<meta name="description" content="Bilingual English-Telugu study atlas for Indian Geography Unit 5: Drainage patterns, Himalayan vs Peninsular rivers, Indus & IWT, Ganga & Panch Prayag, Brahmaputra, East/West flowing rivers, inland drainage, dams, disputes, interlinking, groundwater, pollution & lakes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — river cerulean, ganga teal, silt ochre, godavari terracotta, glacial indigo ═════════ */
+:root{
+  --bg:#f2f5f7; --bg2:#e3eaef; --surface:#fcfefe; --surface2:#eaf1f5; --overlay:rgba(252,254,254,.93);
+  --ink:#16242b; --ink-soft:#4a5e68; --ink-faint:#7b8e97; --line:rgba(22,36,43,.15);
+  --river:#0e6e8c; --teal:#12786a; --ochre:#c27816; --deccan:#b0472a; --indigo:#2b4b7e; --rose:#b6385b;
+  --success:#157a5a; --warn:#b87012; --danger:#bd3d26; --info:#0e6e8c;
+  --c-1:#0e6e8c; --c-2:#12786a; --c-3:#b0472a; --c-4:#c27816;
+  --c-5:#2b4b7e; --c-6:#b6385b; --c-7:#6c5a3e; --c-8:#4f6873;
+  --shadow:0 10px 28px rgba(22,36,43,.10); --shadow-lg:0 26px 62px rgba(22,36,43,.17);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#10263b 0%,#2b4b7e 26%,#0e6e8c 54%,#12786a 78%,#c27816 100%);
+  --grad-fire:linear-gradient(120deg,#b0472a,#c27816);
+  --grad-cool:linear-gradient(120deg,#0e6e8c,#12786a);
+  --grad-dawn:linear-gradient(120deg,#2b4b7e,#0e6e8c 60%,#12786a);
+  --grain:.04;
+}
+[data-theme="night"]{
+  --bg:#09131a; --bg2:#050b10; --surface:#11202b; --surface2:#0c1821; --overlay:rgba(17,32,43,.94);
+  --ink:#ebf3f7; --ink-soft:#9fb5c2; --ink-faint:#708794; --line:rgba(235,243,247,.16);
+  --river:#4dc4ea; --teal:#4cd6b5; --ochre:#ffc24f; --deccan:#ff8661; --indigo:#86a9f0; --rose:#ff7899;
+  --success:#4cd6b5; --warn:#ffc24f; --danger:#ff8661; --info:#4dc4ea;
+  --c-1:#4dc4ea; --c-2:#4cd6b5; --c-3:#ff8661; --c-4:#ffc24f;
+  --c-5:#86a9f0; --c-6:#ff7899; --c-7:#d1ad75; --c-8:#98b2bd;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#060f17 0%,#183052 28%,#0a4f66 56%,#0d584e 80%,#87540f 100%);
+  --grain:.07;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--river)}
+a{color:var(--river)}
+::selection{background:var(--ochre);color:#16242b}
+:focus-visible{outline:3px solid var(--ochre);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--indigo),var(--river),var(--teal));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--river) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.27;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--river),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--indigo),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--teal),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--ochre),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--indigo),var(--river),var(--teal),var(--ochre),var(--deccan));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-cool)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--river);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--river);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-cool);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--river);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-fire);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--river);background:color-mix(in srgb,var(--river) 12%,transparent);border:1px solid color-mix(in srgb,var(--river) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--indigo),var(--river) 38%,var(--teal) 68%,var(--ochre));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--river);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--river) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--deccan) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--river);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--river) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--teal) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--indigo);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--teal);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--deccan);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--river);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-cool)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.fire i{background:var(--grad-fire)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--river);color:var(--river)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--ochre);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-cool))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--ochre),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-cool));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--ochre);color:var(--ochre)}
+.tstar[aria-pressed="true"]{background:var(--ochre);border-color:var(--ochre);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"🌊";position:absolute;left:0;top:8px;font-size:.60rem}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--ochre) 15%,transparent);border:1px dashed color-mix(in srgb,var(--ochre) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--deccan)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--river);color:var(--ink)}
+.chip.active{background:var(--grad-cool);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--river));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--river));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.rd-cols.two{grid-template-columns:1fr 1fr}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--ochre);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--river));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--river));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (DRAINAGE PATTERN & BASIN CANVAS) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--river);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--indigo),var(--river),var(--teal),var(--ochre));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--river);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--river)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.05rem;line-height:1.25;color:var(--river)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#091926;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:160px 1fr 82px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.88rem;color:var(--cc);text-align:right}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--indigo),var(--river),var(--teal));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--river);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--ochre)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--river),var(--teal),var(--success));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-cool)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--river)}
+.fcd.cur{background:var(--river);color:#fff;border-color:var(--river)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-cool);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--ochre) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--ochre) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--deccan);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-cool);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--river)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:108px 1fr 68px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Ganga and Godavari — home">
+      <span class="bmark">🌊</span>
+      <span><b>Gaṅgā &amp; Godāvarī</b><small>Unit 5 · River Geography</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#patterns" data-spy="patterns">Patterns</a>
+      <a href="#himalayan" data-spy="himalayan">Himalayan</a>
+      <a href="#peninsular" data-spy="peninsular">Peninsular</a>
+      <a href="#management" data-spy="management">Dams &amp; Lakes</a>
+      <a href="#studio" data-spy="studio">River Studio</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain">
+        <span class="si">🔍</span>
+        <input id="sMain" type="search" placeholder="Search 18 cards…" aria-label="Search topics">
+        <button class="sc" id="cMain" aria-label="Clear search">✕</button>
+        <span class="scount" id="nMain"></span>
+      </div>
+      <div class="lseg" role="group" aria-label="Language">
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false" class="te-font">తె</button>
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-pressed="true" aria-label="Mute or unmute chime" title="Sound on/off">🔔</button>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle day / night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+<div class="srow" id="sRow">
+  <div class="sbox" id="sbMob">
+    <span class="si">🔍</span>
+    <input id="sMob" type="search" placeholder="Search 18 cards…" aria-label="Search topics">
+    <button class="sc" id="cMob" aria-label="Clear search">✕</button>
+    <span class="scount" id="nMob"></span>
+  </div>
+</div>
+<div class="mpanel" id="mPanel">
+  <nav aria-label="Mobile">
+    <a href="#maps">🧠 Mind Maps · మైండ్ మ్యాప్‌లు</a>
+    <a href="#patterns">🕸️ Drainage Patterns · నీటిపారుదల నమూనాలు</a>
+    <a href="#himalayan">❄️ Indus, Ganga &amp; Brahmaputra · హిమాలయ నదులు</a>
+    <a href="#peninsular">⛰️ East &amp; West Peninsular Rivers · ద్వీపకల్ప నదులు</a>
+    <a href="#management">🏗️ Dams, Disputes, Interlinking &amp; Lakes · ప్రాజెక్టులు &amp; సరస్సులు</a>
+    <a href="#studio">🌊 Live Drainage &amp; River Profile Studio · నదీ ప్రయోగశాల</a>
+    <a href="#practice">📝 Quiz · క్విజ్</a>
+    <a href="#cards">🃏 Flashcards · ఫ్లాష్‌కార్డ్‌లు</a>
+    <a href="#revision">⚡ Revision · పునశ్చరణ</a>
+  </nav>
+</div>
+
+<main id="top">
+<!-- ═════════ HERO ═════════ -->
+<div class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 2 · Physical Geography · Unit 05 · Drainage System</span>
+        <h1 class="rv" style="--d:.08s"><span class="gr">Drainage System</span> &amp; River Geography</h1>
+        <div class="tl te rv" style="--d:.14s">యూనిట్ 5: భారతదేశ నీటిపారుదల వ్యవస్థ &amp; నదీ భూగోళశాస్త్రం · సింధు · గంగా · బ్రహ్మపుత్ర · ద్వీపకల్ప నదులు · సరస్సులు</div>
+        <p class="lede rv" style="--d:.2s">
+          <span class="en">Complete coverage of all 20 syllabus sub-topics: drainage patterns, Himalayan vs Peninsular rivers, Indus (&amp; IWT 1960), Ganga (&amp; Panch Prayag), Brahmaputra, East-flowing (Mahanadi, Godavari, Krishna, Kaveri, Pennar, Subarnarekha), West-flowing (Narmada, Tapi, Mahi, Sabarmati, Periyar, Mandovi–Zuari), inland drainage, disputes (Art. 262), dams, interlinking, groundwater, floods &amp; lakes.</span>
+          <span class="te">సిలబస్‌లోని మొత్తం 20 ఉప-అంశాలు: నీటిపారుదల నమూనాలు, హిమాలయ vs ద్వీపకల్ప నదులు, సింధు జల ఒప్పందం, పంచప్రయాగ, గంగా-బ్రహ్మపుత్ర, తూర్పు-పశ్చిమ ప్రవాహ నదులు, అంతర్గత ప్రవాహం, జలవివాదాలు, ఆనకట్టలు, నదుల అనుసంధానం, భూగర్భ జలం, వరదలు, మరియు సరస్సులు.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">🌊 Open River Studio <span class="te">నదీ ప్రయోగశాల</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>20</b>Syllabus Topics</span>
+          <span class="chip-s"><b>2,525 km</b>Ganga River</span>
+          <span class="chip-s"><b>1,465 km</b>Godavari</span>
+          <span class="chip-s"><b>5</b>Panch Prayags</span>
+          <span class="chip-s"><b>18</b>Cards + Quiz</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Stylized watershed and river basin of India showing Himalayan headwaters, Peninsular rivers, and deltas">
+            <text x="150" y="24" text-anchor="middle" font-size="11" font-weight="900" fill="#0e6e8c" letter-spacing="1.4">INDIAN RIVER BASINS · నదీ పరీవాహకం</text>
+            <!-- Mountain divide -->
+            <polygon points="34,92 78,42 122,92" fill="#2b4b7e"/>
+            <polygon points="104,92 152,38 202,92" fill="#1e3c68"/>
+            <polygon points="180,92 224,48 266,92" fill="#2b4b7e"/>
+            <polygon points="78,42 66,62 90,62" fill="#fff"/>
+            <polygon points="152,38 140,58 164,58" fill="#fff"/>
+            <!-- Indus, Ganga, Brahmaputra -->
+            <path d="M74,64 Q42,102 36,154" fill="none" stroke="#4dc4ea" stroke-width="4" stroke-linecap="round"/>
+            <path d="M150,58 Q154,108 188,136 T244,164" fill="none" stroke="#0e6e8c" stroke-width="4.5" stroke-linecap="round"/>
+            <path d="M224,62 Q262,88 256,122 Q242,146 244,164" fill="none" stroke="#12786a" stroke-width="4" stroke-linecap="round"/>
+            <!-- Vindhya Divide & Rift -->
+            <line x1="60" y1="176" x2="225" y2="176" stroke="#c27816" stroke-width="3" stroke-dasharray="5 4"/>
+            <path d="M168,186 Q104,188 46,192" fill="none" stroke="#b0472a" stroke-width="3.6" stroke-linecap="round"/>
+            <!-- Godavari & Krishna & Kaveri -->
+            <path d="M74,210 Q154,212 226,226" fill="none" stroke="#0e6e8c" stroke-width="3.8" stroke-linecap="round"/>
+            <path d="M80,236 Q152,238 220,248" fill="none" stroke="#12786a" stroke-width="3.4" stroke-linecap="round"/>
+            <path d="M96,260 Q155,264 205,272" fill="none" stroke="#2b4b7e" stroke-width="3" stroke-linecap="round"/>
+            <text x="52" y="136" font-size="8.5" font-weight="800" fill="#0e6e8c">INDUS</text>
+            <text x="155" y="122" font-size="8.5" font-weight="800" fill="#0e6e8c">GANGA</text>
+            <text x="206" y="198" font-size="8" font-weight="800" fill="#b0472a">NARMADA ←</text>
+            <text x="150" y="218" font-size="8.2" font-weight="800" fill="#0e6e8c">GODAVARI →</text>
+            <text x="150" y="290" text-anchor="middle" font-size="9" font-weight="800" fill="#4a5e68">PERENNIAL HIMALAYAN · SEASONAL PENINSULAR</text>
+          </svg>
+        </div>
+        <span class="ftag f1">Indus · Ganga · Brahmaputra</span>
+        <span class="ftag f2">Panch Prayag Confluences</span>
+        <span class="ftag f3">Godavari · Krishna · Kaveri</span>
+        <span class="ftag f4">Narmada &amp; Tapi Rift</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0e6e8c"/><stop offset="1" stop-color="#12786a"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 18</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--indigo),var(--river))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Drainage Patterns, Himalayan Systems (Indus, Ganga, Brahmaputra), Dams &amp; Water Disputes. Right: Peninsular East/West Rivers, Inland Drainage, Interlinking, Groundwater &amp; Lakes. Click any node to jump.</span>
+      <span class="te">ఎడమ: నీటిపారుదల నమూనాలు, హిమాలయ నదులు, ఆనకట్టలు &amp; వివాదాలు. కుడి: ద్వీపకల్ప తూర్పు/పశ్చిమ నదులు, అనుసంధానం, సరస్సులు. నోడ్ క్లిక్ చేసి వెళ్లండి.</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Patterns &amp; Himalayan Rivers <span class="te">నమూనాలు &amp; హిమాలయ నదులు</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Drainage patterns and Himalayan rivers mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Peninsular Rivers, Lakes &amp; Governance <span class="te">ద్వీపకల్ప నదులు &amp; సరస్సులు</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Peninsular rivers and water governance mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → explorer / topic · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ DRAINAGE PATTERNS & FUNDAMENTALS ═════════ -->
+<section id="patterns">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 34%,transparent)">Concepts 1–4 &amp; 10 · అంశాలు 1–4 &amp; 10</span>
+      <h2>Drainage Patterns, Divides &amp; Himalayan vs. Peninsular Contrast <span class="te">నీటిపారుదల నమూనాలు &amp; హిమాలయ vs ద్వీపకల్ప పోలిక</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="shead rv" style="margin-bottom:12px"><h2 style="font-size:1.26rem">🕸️ Six Core Drainage Patterns + Antecedent vs Superimposed <span class="te">6 ప్రధాన నీటిపారుదల నమూనాలు</span></h2></div>
+    <div class="termgrid rv" id="patternGrid"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 18 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridPatterns"></div>
+  </div>
+</section>
+
+<!-- ═════════ HIMALAYAN RIVER SYSTEMS ═════════ -->
+<section id="himalayan">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--river);background:color-mix(in srgb,var(--river) 12%,transparent);border-color:color-mix(in srgb,var(--river) 34%,transparent)">Systems 5–7 · సింధు, గంగా &amp; బ్రహ్మపుత్ర</span>
+      <h2>The Himalayan Rivers: Indus, Ganga &amp; Brahmaputra <span class="te">హిమాలయ జీవనదుల వ్యవస్థ</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="rRail" role="tablist" aria-label="Major river systems"></div>
+    <div class="rdetail rv" id="rDetail" style="--d:.06s"></div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">🙏 Flowchart: Panch Prayag of the Ganga Headwaters (North → South) <span class="te">గంగా పంచ ప్రయాగలు (ఉత్తరం → దక్షిణం)</span></h2></div>
+    <div class="flow rv" id="prayagFlow"></div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">📏 Lengths of Major Indian Rivers (km) <span class="te">భారతదేశ ప్రధాన నదుల పొడవు</span></h2></div>
+    <div class="chart rv" id="lenChart"></div>
+
+    <div class="tgrid" id="gridHimalayan" style="margin-top:24px"></div>
+  </div>
+</section>
+
+<!-- ═════════ PENINSULAR RIVERS (EAST & WEST FLOWING) ═════════ -->
+<section id="peninsular">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--deccan);background:color-mix(in srgb,var(--deccan) 12%,transparent);border-color:color-mix(in srgb,var(--deccan) 34%,transparent)">Systems 8 &amp; 9 · తూర్పు &amp; పశ్చిమ ప్రవాహ నదులు</span>
+      <h2>Peninsular Rivers: East-Flowing Deltas &amp; West-Flowing Rifts <span class="te">ద్వీపకల్ప నదులు: తూర్పు డెల్టాలు &amp; పశ్చిమ ఎశ్చువరీలు</span></h2>
+      <div class="rule fire" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any river node on the schematic map to inspect its origin, length, tributaries, waterfalls &amp; major projects.</span>
+      <span class="te">పటంపై ఏ నదినైనా క్లిక్ చేసి దాని పుట్టుక, పొడవు, ఉపనదులు, జలపాతాలు &amp; ప్రాజెక్టులను చూడండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="penSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive Peninsular rivers schematic map"></svg></div>
+      <div class="expinfo rv" id="penInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="tgrid" id="gridPeninsular" style="margin-top:24px"></div>
+  </div>
+</section>
+
+<!-- ═════════ WATER GOVERNANCE, DAMS, DISPUTES, INTERLINKING & LAKES ═════════ -->
+<section id="management">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,transparent);border-color:color-mix(in srgb,var(--teal) 34%,transparent)">Topics 11–20 · ఆనకట్టలు, వివాదాలు, అనుసంధానం &amp; సరస్సులు</span>
+      <h2>Dams, Water Disputes, Interlinking, Groundwater, Floods &amp; Lakes <span class="te">ఆనకట్టలు, జల వివాదాలు, నదుల అనుసంధానం, భూగర్భజలం &amp; సరస్సులు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="tgrid" id="gridManagement"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🏞️ Major Lakes &amp; Wetlands of India (Freshwater, Brackish &amp; Saltwater) <span class="te">భారతదేశ ప్రధాన సరస్సులు &amp; చిత్తడి నేలలు</span></h2></div>
+    <div class="tw rv"><table id="lakeTable"><thead><tr><th>Lake · సరస్సు</th><th>State / UT · రాష్ట్రం</th><th>Type &amp; Origin · రకం &amp; మూలం</th><th>Exam Key · పరీక్ష కీ</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">⚖️ Major Inter-State River Water Dispute Tribunals (Art. 262) <span class="te">రాష్ట్రాల మధ్య నదీ జల వివాద ట్రిబ్యునళ్ళు</span></h2></div>
+    <div class="tw rv"><table id="disputeTable"><thead><tr><th>Tribunal · ట్రిబ్యునల్</th><th>Year · సంవత్సరం</th><th>Sharing States · రాష్ట్రాలు</th><th>Award / Key Status · స్థితి</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🏗️ Major Multipurpose Dams &amp; Reservoirs <span class="te">ప్రధాన బహుళార్థసాధక ప్రాజెక్టులు &amp; ఆనకట్టలు</span></h2></div>
+    <div class="tw rv"><table id="damTable"><thead><tr><th>Project / Dam · ప్రాజెక్టు</th><th>River &amp; State · నది &amp; రాష్ట్రం</th><th>Signature Distinction · ప్రత్యేకత</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ LIVE DRAINAGE & RIVER PROFILE STUDIO ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Interactive Lab · ప్రత్యక్ష ప్రయోగశాల</span>
+      <h2>🌊 Live Drainage Pattern &amp; River Course Simulator <span class="te">నీటిపారుదల నమూనా &amp; నదీ ప్రవాహ శాల</span></h2>
+      <p><span class="en">Explore how rock structure controls <b>Dendritic, Trellis &amp; Radial</b> drainage patterns — or switch to <b>River Course Profile</b> to track gradient, sediment load, oxbow lakes, and deltas from Glacial Source to Sea!</span>
+      <span class="te">శిలా నిర్మాణం <b>వృక్షాకార, జాలక, అరేయ</b> నమూనాలను ఎలా నిర్ణయిస్తుందో చూడండి — లేదా <b>నదీ ప్రవాహ మార్గం</b>లో హిమానీనదం నుండి డెల్టా వరకు వాలు, మెలికలు, ఒండ్రు మారడాన్ని పరిశీలించండి!</span></p>
+    </div>
+    <div class="lab">
+      <div class="lab-ctrl rv">
+        <h3>Simulator controls · నియంత్రణలు</h3>
+        <p><span class="en">Adjust rock control &amp; monsoon discharge</span><span class="te">శిలా వాలు &amp; వర్షపు ప్రవాహం మార్చండి</span></p>
+        <div class="ctrl"><label for="dMode">Simulation mode · విధానం</label>
+          <select id="dMode">
+            <option value="dendritic">Dendritic Pattern (Uniform Rock / Ganga)</option>
+            <option value="trellis">Trellis Pattern (Folded Ridges / Himalayas)</option>
+            <option value="radial">Radial Pattern (Amarkantak Dome)</option>
+            <option value="course">River Course: Youthful → Mature → Delta</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="dFlow">Monsoon Discharge / Runoff <span class="val" id="vFlow">70%</span></label><input type="range" id="dFlow" min="20" max="100" step="2" value="70"></div>
+        <div class="ctrl"><label for="dStage">Position / Relief Energy <span class="val" id="vStage">55%</span></label><input type="range" id="dStage" min="5" max="95" step="1" value="55"></div>
+        <div class="toggles">
+          <button class="tg" id="tgTrib" aria-pressed="true">Show Tributaries / Oxbow Lakes <span class="sw"></span></button>
+          <button class="tg" id="tgDam" aria-pressed="false">Place Multipurpose Dam / Reservoir <span class="sw"></span></button>
+          <button class="tg" id="tgLbl" aria-pressed="true">Show Labels &amp; Indian Examples <span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b1" id="btnGorge">⛰️ Youthful Gorge</button>
+          <button class="btn b2" id="btnMeander">🌀 Mature Oxbow</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+      <div class="lab-view rv" style="--d:.08s">
+        <div class="readouts">
+          <div class="ro"><b id="roPat">Dendritic</b><span>Pattern / Stage</span></div>
+          <div class="ro"><b id="roVel">Moderate</b><span>Flow Velocity · వేగం</span></div>
+          <div class="ro"><b id="roLoad">Fine Silt</b><span>Erosion / Load</span></div>
+          <div class="ro"><b id="roEx">Ganga / Godavari</b><span>Indian Example</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="riverCanvas" aria-label="Interactive river drainage pattern and course simulator" role="img"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,transparent);border-color:color-mix(in srgb,var(--danger) 34%,transparent)">Self Test · స్వీయ పరీక్ష</span>
+      <h2>Unit 5 Practice Quiz <span class="te">యూనిట్ 5 అభ్యాస క్విజ్</span></h2>
+      <p><span class="en">18 exam-standard MCQs covering patterns, Panch Prayag, Indus treaty, tributaries, Peninsular deltas/rifts, Luni, disputes, dams, interlinking &amp; lakes.</span>
+      <span class="te">నమూనాలు, పంచప్రయాగ, సింధు ఒప్పందం, ఉపనదులు, డెల్టాలు, ఆనకట్టలు, జలవివాదాలు &amp; సరస్సులపై 18 ప్రశ్నలు.</span></p>
+    </div>
+    <div class="qshell">
+      <div class="qmain rv">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts">
+            <button class="btn b1" id="qNext" style="display:none">Next → <span class="te">తదుపరి</span></button>
+            <button class="btn b3" id="qRestart">↺ Restart</button>
+          </div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT">Quiz complete!</h3><div class="te" id="qrTt">క్విజ్ పూర్తయింది!</div>
+          <div class="qrbar"><i id="qrBar"></i></div><p id="qrS" style="font-weight:800"></p>
+          <div class="qrev" id="qrRev"></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">↺ Retry</button><button class="btn b2" id="qShuf">🔀 Shuffle &amp; Retry</button></div>
+        </div>
+      </div>
+      <div class="qside rv" style="--d:.1s">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18 correct</small></div>
+        <div class="qinfo">🏅 Best on this device: <b id="qBest">—</b><br><span class="te">ఈ పరికరంలో ఉత్తమ స్కోరు</span></div>
+        <div class="qinfo">💡 <span class="en">Loop: answer → read explanation → mark card ✓ above → re-attempt. Target 16+/18.</span><span class="te">చక్రం: జవాబు → వివరణ → కార్డ్ ✓ → మళ్లీ ప్రయత్నం. లక్ష్యం 16+/18.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--ochre);background:color-mix(in srgb,var(--ochre) 15%,transparent);border-color:color-mix(in srgb,var(--ochre) 42%,transparent)">Active Recall · చురుకైన జ్ఞాపకం</span>
+      <h2>Flashcard Deck <span class="te">ఫ్లాష్‌కార్డ్ డెక్</span></h2>
+      <p><span class="en">Click to flip. Mark what you know; shuffle to break order-memory. Keyboard: <kbd>←</kbd> <kbd>→</kbd> <kbd>Space</kbd>.</span>
+      <span class="te">తిప్పడానికి క్లిక్ చేయండి. తెలిసినవి గుర్తించండి; క్రమ-జ్ఞాపకం పోగొట్టేందుకు షఫుల్. కీబోర్డ్: <kbd>←</kbd> <kbd>→</kbd> <kbd>Space</kbd>.</span></p>
+    </div>
+    <div class="fcshell">
+      <div class="rv">
+        <div class="fcstage">
+          <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click to flip">
+            <div class="fcf fcfront"><span class="fcknown">✓ KNOWN</span><div class="fcl">Question · ప్రశ్న</div><div class="fct" id="fcF"></div></div>
+            <div class="fcf fcback"><div class="fcl">Answer · జవాబు</div><div class="fct" id="fcB"></div></div>
+          </div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">🔄 Flip</button>
+          <button class="btn b3" id="fcNext">Next →</button><button class="btn b2" id="fcKnow">✓ I know this</button>
+          <button class="btn b3" id="fcShuf">🔀 Shuffle</button><span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <div class="fcside rv" style="--d:.1s">
+        <h3>Deck map · డెక్ పటం</h3><div class="fcdots" id="fcDots"></div>
+        <p class="fchint"><span class="en">Green = known. Click a number to jump. Known cards persist on this device.</span><span class="te">ఆకుపచ్చ = తెలిసినవి. సంఖ్య నొక్కి వెళ్లండి. తెలిసిన కార్డ్‌లు ఈ పరికరంలో నిలుస్తాయి.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv"><span class="kick">Final Sweep · తుది పునశ్చరణ</span>
+      <h2>Master Revision &amp; Mnemonic Bank <span class="te">మాస్టర్ పునశ్చరణ &amp; మెమొరిక్ బ్యాంక్</span></h2></div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Topic · అంశం</th><th>One-line exam key · ఒక్క ముక్క పరీక్ష కీ</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv">
+      <h3>🎯 5-Step Exam Loop · 5-దశల పరీక్షా చక్రం</h3>
+      <ol>
+        <li><span class="en"><b>Indus &amp; Panch Prayag (3 min):</b> IWT Eastern (Ravi–Beas–Sutlej = India) vs Western (Indus–Jhelum–Chenab = Pakistan); Prayags N→S: Vi-Na-Ka-Ru-De on Alaknanda.</span><span class="te"><b>సింధు &amp; పంచప్రయాగలు (3 నిమి.):</b> తూర్పు నదులు భారత్; పశ్చిమ నదులు పాక్. ప్రయాగలు: వి-న-క-రు-దే.</span></li>
+        <li><span class="en"><b>Ganga &amp; Brahmaputra Tributaries (3 min):</b> Ganga Left (Ram-Gom-Gha-Gan-Ko-Ma) &amp; Right (Yamuna, Son); Brahmaputra Left (Dibang, Lohit, Dhansiri) vs Right (Subansiri, Manas, Teesta).</span><span class="te"><b>గంగా &amp; బ్రహ్మపుత్ర ఉపనదులు (3 నిమి.):</b> ఎడమ vs కుడి ఉపనదుల క్రమం.</span></li>
+        <li><span class="en"><b>Peninsular East vs West (4 min):</b> Mahanadi–Godavari–Krishna–Kaveri–Pennar–Subarnarekha (Deltas); Narmada–Tapi (Rifts), Mahi (2× Cancer), Luni (Inland).</span><span class="te"><b>ద్వీపకల్ప తూర్పు vs పశ్చిమ (4 నిమి.):</b> డెల్టా నదులు vs పగులు లోయ నదులు; మహి (కర్కట రేఖ 2×).</span></li>
+        <li><span class="en"><b>Dams, Art. 262 &amp; Lakes (3 min):</b> Tehri (highest), Hirakud (longest), DVC (1st multipurpose); Ken–Betwa link; Wular (fresh), Chilika (brackish), Sambhar (salt), Lonar (crater).</span><span class="te"><b>ఆనకట్టలు, వివాదాలు &amp; సరస్సులు (3 నిమి.):</b> తెహ్రీ, హీరాకుడ్; కెన్–బెత్వా; ఉలార్, చిలికా, సాంబార్, లోనార్.</span></li>
+        <li><span class="en"><b>Test &amp; Seal (10 min):</b> score 16+/18 on quiz, flip all 18 flashcards, mark cards ✓, print for revision.</span><span class="te"><b>పరీక్ష &amp; ముద్ర (10 నిమి.):</b> క్విజ్‌లో 16+/18, 18 కార్డ్‌లు తిప్పండి, కార్డ్‌లు ✓, ప్రింట్.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><div class="fbrand">Gaṅgā &amp; Godāvarī · గంగా &amp; గోదావరి</div>
+      <p><span class="en">Bilingual exam atlas · Indian Geography · Unit 5: Drainage System &amp; River Geography · Compiled from NCERT Class 9 &amp; 11 (Drainage), CWC/CGWB &amp; Ministry of Jal Shakti open sources.</span>
+      <span class="te">ద్విభాషా పరీక్షా అట్లాస్ · భారత భూగోళశాస్త్రం · యూనిట్ 5: భారతదేశ నదీ వ్యవస్థ · NCERT క్లాస్ 9 &amp; 11 సంకలనం.</span></p></div>
+    <p>🌊 20 Sub-topics · 5 Prayags · 6 Indus Rivers · Godavari 1,465 km</p>
+  </div>
+</footer>
+
+<button class="fab" id="fab" aria-label="Back to top">↑</button>
+<div class="twrap" id="toasts" aria-live="polite"></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k,f){try{const v=localStorage.getItem("geo5_"+k);return v==null?f:JSON.parse(v)}catch(e){return f}},set(k,v){try{localStorage.setItem("geo5_"+k,JSON.stringify(v))}catch(e){}},
+ arr(k){const v=this.get(k,[]);return Array.isArray(v)?v.filter(x=>typeof x==="string"||typeof x==="number"):[]},
+ en(k,opts,f){const v=this.get(k,f);return opts.includes(v)?v:f}};
+const bi=x=>{if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`};
+const tbi=(en,te)=>lang==="en"?en:(lang==="te"?te:`${en} · ${te}`);
+function toast(m){const t=document.createElement("div");t.className="toast";t.textContent=m;$("#toasts").appendChild(t);setTimeout(()=>{t.classList.add("out");setTimeout(()=>t.remove(),320)},2500)}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function dlSvg(el,name){const c=el.cloneNode(true);c.setAttribute("xmlns","http://www.w3.org/2000/svg");
+ const b=new Blob([new XMLSerializer().serializeToString(c)],{type:"image/svg+xml"});const u=URL.createObjectURL(b),a=document.createElement("a");
+ a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);toast("⬇ SVG exported · ఎగుమతి అయింది")}
+
+/* ═════════ 18 COMPREHENSIVE CARDS COVERING ALL 20 UNIT 5 TOPICS ═════════ */
+const TOPICS=[
+{id:"t1",n:1,g:"patterns",acc:"linear-gradient(120deg,var(--indigo),var(--river))",t:{en:"1. Drainage Systems, Basins & Water Divides",te:"1. నీటిపారుదల వ్యవస్థ, పరీవాహకం & జల విభాజకం"},f:[
+ {en:"<b>Drainage vs Drainage System:</b> Flow of water through well-defined channels = <b>drainage</b>; network of channels = <b>drainage system</b>; area drained by a river and its tributaries = <b>drainage basin</b>.",te:"<b>పరీవాహక ప్రాంతం:</b> ఒక ప్రధాన నది మరియు దాని ఉపనదులు పారే మొత్తం ప్రాంతం (పెద్ద నదులకు <i>నదీ పరీవాహకం</i>, చిన్న వాటికి <i>వాటర్‌షెడ్</i>)."},
+ {en:"<b>Water Divide (Watershed):</b> Elevated upland separating two drainage basins — e.g., <b>Ambala Water Divide</b> separates Indus from Ganga; <b>Western Ghats</b> separate Arabian Sea vs Bay of Bengal drainage (~77% of India drains into Bay of Bengal, ~23% into Arabian Sea).",te:"<b>జల విభాజకం:</b> రెండు పరీవాహకాలను వేరుచేసే ఎత్తైన ప్రాంతం — <b>అంబాలా</b> (సింధు–గంగా), <b>పశ్చిమ కనుమలు</b> (బంగాళాఖాతం 77% vs అరేబియా 23%)."}],
+ m:{code:"77% East · 23% West",en:"77% of India's drainage area goes to Bay of Bengal; 23% to Arabian Sea",te:"77% నీరు బంగాళాఖాతం వైపు, 23% అరేబియా వైపు"}},
+
+{id:"t2",n:2,g:"patterns",acc:"linear-gradient(120deg,var(--river),var(--teal))",t:{en:"2. Drainage Patterns (Accordant & Discordant)",te:"2. నీటిపారుదల నమూనాలు"},f:[
+ {en:"<b>Concordant Patterns:</b> <b>Dendritic</b> (tree-like on uniform plains — Ganga, Godavari); <b>Trellis</b> (parallel valleys/ridges, right-angle tributaries — Himalayas); <b>Radial</b> (outward from dome — Amarkantak: Narmada, Son, Johilla); <b>Centripetal</b> (inward to lake — Loktak, Sambhar).",te:"<b>నమూనాలు:</b> <b>వృక్షాకార (Dendritic)</b> — గంగా, గోదావరి; <b>జాలక (Trellis)</b>; <b>అరేయ (Radial)</b> — అమర్‌కంటక్; <b>కేంద్రాభిముఖ (Centripetal)</b> — సాంబార్, లోక్‌తక్."},
+ {en:"<b>Discordant Patterns:</b> <b>Antecedent</b> = rivers older than Himalayas that cut deep gorges as mountains rose (<b>Indus, Sutlej, Brahmaputra, Kosi</b>). <b>Superimposed</b> = river keeps original course after cutting cover onto older rock (<b>Chambal, Damodar, Subarnarekha</b>).",te:"<b>పూర్వగామి (Antecedent):</b> హిమాలయాల కంటే పాత నదులు (సింధు, సట్లజ్, బ్రహ్మపుత్ర). <b>అధ్యారోపిత (Superimposed):</b> చంబల్, దామోదర్, సువర్ణరేఖ."}],
+ tip:{en:"Amarkantak Plateau is the textbook Indian example of Radial Drainage (Narmada flows West, Son flows North/East, Johilla/Mahanadi system nearby).",te:"అమర్‌కంటక్ (నర్మద, సోన్) అరేయ (Radial) నమూనాకు ప్రధాన ఉదాహరణ."}},
+
+{id:"t3",n:3,g:"patterns",acc:"linear-gradient(120deg,var(--teal),var(--indigo))",t:{en:"3. Himalayan vs. Peninsular River Systems",te:"3. హిమాలయ vs ద్వీపకల్ప నదుల తేడాలు"},f:[
+ {en:"<b>Himalayan Rivers:</b> Perennial (snowmelt + monsoon), antecedent/consequent, long courses, deep V-shaped gorges in mountains, active meanders/oxbow lakes/braided channels in plains, huge deltas, high shifting/flood risk (Kosi, Brahmaputra).",te:"<b>హిమాలయ నదులు:</b> జీవనదులు (మంచు + వర్షం), పొడవైనవి, V-లోయలు, మెలికలు/ఆక్స్‌బో సరస్సులు, పెద్ద డెల్టాలు, అధిక వరదలు."},
+ {en:"<b>Peninsular Rivers:</b> Mostly seasonal (rain-fed), superposed/rejuvenated, older broad graded valleys, fixed courses without heavy meandering, smaller basins (except Godavari), East-flowing form deltas while West-flowing form estuaries.",te:"<b>ద్వీపకల్ప నదులు:</b> వర్షాధార (కాలానుగుణ) నదులు, పురాతన సమతల లోయలు, స్థిర మార్గాలు, పశ్చిమ నదులు ఎశ్చువరీలు."}],
+ m:{code:"H = Snow + Meander · P = Rain + Fixed",en:"Himalayan rivers wander & never dry; Peninsular follow fixed old beds",te:"హిమాలయ = జీవనదులు, మెలికలు · ద్వీపకల్ప = వర్షాధార, స్థిర మార్గం"}},
+
+{id:"t4",n:4,g:"patterns",acc:"linear-gradient(120deg,var(--ochre),var(--deccan))",t:{en:"4. Inland Drainage & River Basin Classification",te:"4. అంతర్గత ప్రవాహ వ్యవస్థ & నదీ పరీవాహకాలు"},f:[
+ {en:"<b>Inland (Endorheic) Drainage:</b> Rivers never reach the sea; dry in arid deserts or empty into saline lakes. Key examples: <b>Luni</b> (Aravalli near Ajmer → vanishes in Rann of Kutch), <b>Ghaggar–Hakra</b>, <b>Sambhar</b> feeders (Mendha, Rupangarh), and Ladakh salt lakes (Pangong).",te:"<b>అంతర్గత ప్రవాహం:</b> సముద్రానికి చేరని నదులు — <b>లూనీ</b> (అజ్మీర్ నుండి కచ్ రణ్‌లో అదృశ్యం), <b>ఘగ్గర్</b>, సాంబార్ సరస్సు నదులు."},
+ {en:"<b>CWC Basin Classification &amp; Watershed Mgmt:</b> India has <b>20 river basins</b> (12 Major >20,000 sq km — Ganga largest ~8.61 lakh sq km in India; Medium &amp; Minor). Watershed management conserves soil + moisture (e.g., <i>Haryali, Neeranchal, Ralegan Siddhi</i>).",te:"<b>నదీ పరీవాహకాలు:</b> భారత్‌లో 20 పరీవాహకాలు (12 పెద్దవి — గంగా అతిపెద్దది). వాటర్‌షెడ్ నిర్వహణ ద్వారా నేల-నీటి సంరక్షణ."}],
+ tip:{en:"Luni is salty downstream of Balotra (Rajasthan) due to saline desert soils, though fresh near its origin in Nag Pahar (Aravalli) near Ajmer.",te:"లూనీ నది బాలోత్రా దాటాక ఎడారి ఉప్పు నేలల వల్ల ఉప్పుగా మారుతుంది (అజ్మీర్ వద్ద నాగ్ పహాడ్‌లో పుడుతుంది)."}},
+
+{id:"t5",n:5,g:"himalayan",acc:"linear-gradient(120deg,var(--indigo),var(--river))",t:{en:"5. Indus River System & Indus Waters Treaty (1960)",te:"5. సింధు నదీ వ్యవస్థ & సింధు జల ఒప్పందం (1960)"},f:[
+ {en:"<b>Course (2,880 km total; 1,114 km in India):</b> Rises from <b>Bokhar Chu</b> glacier near Kailash (Tibet, called <i>Singi Khamban</i>). Enters Ladakh, flows between <b>Ladakh &amp; Zanskar</b>, cuts 5,200 m gorge near Bunji, turns south into Pakistan (joins Panjnad at Mithankot).",te:"<b>సింధు (2,880 కి.మీ):</b> కైలాష్ వద్ద బొఖర్ చు హిమానీనదం (టిబెట్‌లో <i>సింగి ఖంబన్</i>). లడఖ్–జాస్కర్ మధ్య ప్రవహించి పాక్‌లోని మిథన్‌కోట్‌లో పంచనాద్‌తో కలుస్తుంది."},
+ {en:"<b>5 Left-Bank Tributaries (N→S):</b> <b>Jhelum</b> (Verinag, Wular Lake), <b>Chenab</b> (largest Indus tributary; Chandra+Bhaga at Bara Lacha La), <b>Ravi</b> (Rohtang), <b>Beas</b> (Beas Kund — flows <i>wholly inside India</i>!), <b>Sutlej</b> (Rakas Lake, Shipki La, Bhakra Dam).",te:"<b>5 ఉపనదులు (ఉ→ద):</b> <b>జీలం</b> (వెరినాగ్, ఉలార్), <b>చీనాబ్</b> (అతిపెద్ద ఉపనది), <b>రావి</b>, <b>బియాస్</b> (పూర్తిగా భారత్‌లో), <b>సట్లజ్</b> (రాకాస్ సరస్సు, షిప్కి లా)."},
+ {en:"<b>Indus Waters Treaty (19 Sep 1960, Karachi, World Bank):</b> <b>Eastern Rivers (Ravi, Beas, Sutlej)</b> → India (exclusive consumptive rights); <b>Western Rivers (Indus, Jhelum, Chenab)</b> → Pakistan (India permitted run-of-the-river hydro &amp; limited irrigation).",te:"<b>సింధు జల ఒప్పందం (1960):</b> తూర్పు నదులు (రావి, బియాస్, సట్లజ్) భారత్‌కు; పశ్చిమ నదులు (సింధు, జీలం, చీనాబ్) పాకిస్తాన్‌కు."}],
+ m:{code:"E = R-B-S (India) · W = I-J-C (Pak)",en:"Beas is the ONLY Indus Panjnad tributary entirely inside India!",te:"బియాస్ పూర్తిగా భారత్‌లోనే సట్లజ్‌లో కలుస్తుంది!"}},
+
+{id:"t6",n:6,g:"himalayan",acc:"linear-gradient(120deg,var(--river),var(--teal))",t:{en:"6. Ganga Origin & The Panch Prayag Confluences",te:"6. గంగా పుట్టుక & పంచ ప్రయాగలు"},f:[
+ {en:"<b>Headwaters:</b> <b>Bhagirathi</b> (rises at Gangotri/Gaumukh) meets <b>Alaknanda</b> (rises at Satopanth glacier above Badrinath) at <b>Devprayag</b> — downstream of Devprayag the river is called the <b>Ganga</b> (2,525 km total; enters plains at Haridwar).",te:"<b>మూలం:</b> <b>భాగీరథి</b> (గంగోత్రి) + <b>అలకనంద</b> (సతోపంత్) <b>దేవప్రయాగ</b> వద్ద కలిసి <b>గంగా</b> (2,525 కి.మీ) గా మారతాయి; హరిద్వార్ వద్ద మైదానంలోకి ప్రవేశిస్తుంది."},
+ {en:"<b>Panch Prayag (N→S along Alaknanda):</b> (1) <b>Vishnuprayag</b> (+ Dhauliganga), (2) <b>Nandaprayag</b> (+ Nandakini), (3) <b>Karnaprayag</b> (+ Pindar), (4) <b>Rudraprayag</b> (+ Mandakini from Kedarnath), (5) <b>Devprayag</b> (+ Bhagirathi).",te:"<b>పంచ ప్రయాగలు (ఉ→ద):</b> విష్ణుప్రయాగ (ధౌలిగంగ) → నందప్రయాగ (నందాకిని) → కర్ణప్రయాగ (పిండార్) → రుద్రప్రయాగ (మందాకిని) → దేవప్రయాగ (భాగీరథి)."}],
+ m:{code:"Vi-Na-Ka-Ru-De · Dha-Na-Pi-Ma-Bha",en:"Vishnu(Dhauli) → Nanda(Nandakini) → Karna(Pindar) → Rudra(Mandakini) → Dev(Bhagirathi)",te:"విష్ణు(ధౌలి) → నంద(నందాకిని) → కర్ణ(పిండార్) → రుద్ర(మందాకిని) → దేవ(భాగీరథి)"}},
+
+{id:"t7",n:7,g:"himalayan",acc:"linear-gradient(120deg,var(--teal),var(--indigo))",t:{en:"7. Ganga Tributaries & Basin Geography",te:"7. గంగా ఉపనదులు & పరీవాహక భూగోళం"},f:[
+ {en:"<b>Left-Bank Tributaries (W→E):</b> <b>Ramganga</b>, <b>Gomti</b> (originates in <i>Gomat Taal plains</i> near Pilibhit — NOT Himalayas!), <b>Ghaghara</b> (Sharda/Saryu), <b>Gandak</b>, <b>Kosi</b> ('Sorrow of Bihar' — shifts course rapidly), <b>Mahananda</b> (last left-bank in Bengal).",te:"<b>ఎడమవైపు ఉపనదులు:</b> రామ్‌గంగ, <b>గోమతి</b> (మైదాన పుట్టుక!), ఘాఘరా, గండక్, <b>కోసి</b> (బీహార్ దుఃఖదాయిని), మహానంద."},
+ {en:"<b>Right-Bank Tributaries:</b> <b>Yamuna</b> (1,376 km, longest tributary; from Yamunotri; receives Chambal, Sindh, Betwa, Ken from Peninsular Vindhyas; joins at Prayagraj), <b>Son</b> (Amarkantak), Punpun &amp; Damodar ('Sorrow of Bengal', joins Hugli).",te:"<b>కుడివైపు ఉపనదులు:</b> <b>యమునా</b> (అతి పొడవైనది — చంబల్, సింధ్, బెత్వా, కెన్ ఉపనదులు; ప్రయాగ్‌రాజ్‌లో సంగమం), <b>సోన్</b>, దామోదర్."},
+ {en:"<b>Basin &amp; Bifurcation:</b> Covers ~8.61 lakh sq km (~26% of India). Bifurcates at Farakka into <b>Bhagirathi–Hugli</b> (West Bengal) and <b>Padma</b> (Bangladesh) → joins Jamuna/Meghna → <b>Sundarbans</b> delta.",te:"<b>పరీవాహకం:</b> దేశంలో ~26% వాటా. ఫరక్కా వద్ద <b>హుగ్లీ</b> (WB) మరియు <b>పద్మా</b> (బంగ్లాదేశ్)గా చీలి <b>సుందర్బన్స్ డెల్టా</b> ఏర్పడుతుంది."}],
+ tip:{en:"Exam favourite: Gomti is the ONLY major left-bank Himalayan-side tributary of the Ganga that originates in the alluvial plains (not mountains)!",te:"గంగా ఎడమ ఉపనదుల్లో మైదానంలో పుట్టే ఏకైక పెద్ద నది గోమతి!"}},
+
+{id:"t8",n:8,g:"himalayan",acc:"linear-gradient(120deg,var(--river),var(--ochre))",t:{en:"8. Brahmaputra River System & Assam Floods",te:"8. బ్రహ్మపుత్ర నదీ వ్యవస్థ & అస్సాం వరదలు"},f:[
+ {en:"<b>Origin &amp; Names (~2,900 km):</b> Chemayungdung / Angsi glacier near Mansarovar → <b>Yarlung Tsangpo</b> (Tibet) → U-turn around <b>Namcha Barwa</b> → enters Arunachal as <b>Dihang/Siang</b> → becomes <b>Brahmaputra</b> in Assam → enters Bangladesh as <b>Jamuna</b> (near Dhubri) → joins Padma → Meghna.",te:"<b>పుట్టుక &amp; పేర్లు (~2,900 కి.మీ):</b> చెమాయుంగ్‌డుంగ్ హిమానీనదం → టిబెట్‌లో <b>త్సాంగ్‌పో</b> → నామ్చా బర్వా వద్ద వంపు → అరుణాచల్‌లో <b>దిహాంగ్</b> → అస్సాంలో <b>బ్రహ్మపుత్ర</b> → బంగ్లాదేశ్‌లో <b>జమున</b>."},
+ {en:"<b>Tributaries:</b> Left = <b>Dibang, Lohit, Dhansiri, Kopili</b>; Right = <b>Subansiri</b> (largest tributary), <b>Kameng, Manas, Sankosh, Teesta</b> (joined in Bangladesh).",te:"<b>ఉపనదులు:</b> ఎడమ = దిబాంగ్, లోహిత్, ధన్‌సిరి; కుడి = <b>సుబన్సిరి</b> (అతిపెద్దది), కామెంగ్, మానస్, సంకోష్, తీస్తా."},
+ {en:"<b>Floods &amp; Braided Morphology:</b> Sudden gradient drop from steep gorges onto flat Assam Valley causes intense sediment siltation, shifting braided channels, <b>Majuli</b> (largest river island), and catastrophic annual monsoon floods.",te:"<b>వరదలు &amp; మజులి:</b> నిటారు కొండల నుండి మైదానంలోకి ఒక్కసారిగా దిగడం వల్ల ఒండ్రు పేరుకుపోయి <b>మజులి</b> నదీ ద్వీపం మరియు తీవ్ర వరదలు సంభవిస్తాయి."}],
+ m:{code:"Tsangpo → Dihang → Brahmaputra → Jamuna",en:"4 names across Tibet → Arunachal → Assam → Bangladesh",te:"టిబెట్(త్సాంగ్‌పో) → అరుణాచల్(దిహాంగ్) → అస్సాం → బంగ్లాదేశ్(జమున)"}},
+
+{id:"t9",n:9,g:"peninsular",acc:"linear-gradient(120deg,var(--deccan),var(--ochre))",t:{en:"9. East-Flowing Rivers I: Godavari & Mahanadi",te:"9. తూర్పు ప్రవాహ నదులు I: గోదావరి & మహానది"},f:[
+ {en:"<b>Godavari (1,465 km — 'Dakshin Ganga / Vridha Ganga'):</b> Largest Peninsular river (~3.13 lakh sq km basin, nearly 50% in Maharashtra; spans MH, TG, AP, CG, OD). Rises at <b>Trimbakeshwar</b> (Nashik, MH). Left tributaries: Purna, <b>Pranhita</b> (Wardha+Wainganga+Penganga), <b>Indravati</b>, Sabari; Right: <b>Manjira</b>, Pravara.",te:"<b>గోదావరి (1,465 కి.మీ — 'దక్షిణ గంగ'):</b> అతిపెద్ద ద్వీపకల్ప నది. త్రయంబకేశ్వర్ (MH)లో పుడుతుంది. ఉపనదులు: పూర్ణ, <b>ప్రాణహిత</b>, <b>ఇంద్రావతి</b>, శబరి (ఎడమ); <b>మంజీర</b> (కుడి). రాజమండ్రి వద్ద డెల్టా."},
+ {en:"<b>Mahanadi (~851 km):</b> Rises in <b>Sihawa Hills</b> (Dhamtari, Chhattisgarh); flows through Chhattisgarh bowl &amp; Odisha (Satkosia gorge) to Paradip/Bay of Bengal. Tributaries: Seonath, Hasdeo, Mand, Ib (left); Ong, Jonk, Tel (right). Hosts <b>Hirakud Dam</b> (world's longest earthen mainstream dam).",te:"<b>మహానది (~851 కి.మీ):</b> సిహావా కొండలు (ఛత్తీస్‌గఢ్) లో పుట్టి ఒడిశా గుండా ప్రవహిస్తుంది. ఉపనదులు: సియోనాథ్, హస్డియో, టెల్; <b>హీరాకుడ్ ఆనకట్ట</b>."}],
+ tip:{en:"NCERT calls Godavari 'Dakshin Ganga' by size/length (~1,465 km), whereas some sources call Kaveri 'Ganga of the South' for perennial sacredness — watch exact wording!",te:"పరిమాణంలో 'దక్షిణ గంగ' = గోదావరి; పవిత్రత/నిత్య ప్రవాహంలో కావేరిని కూడా కొన్నిసార్లు పిలుస్తారు — ప్రశ్న గమనించండి."}},
+
+{id:"t10",n:10,g:"peninsular",acc:"linear-gradient(120deg,var(--river),var(--indigo))",t:{en:"10. East-Flowing Rivers II: Krishna & Kaveri",te:"10. తూర్పు ప్రవాహ నదులు II: కృష్ణ & కావేరి"},f:[
+ {en:"<b>Krishna (1,400 km — 2nd largest Peninsular):</b> Rises near <b>Mahabaleshwar</b> (Satara, MH); flows through MH, KA, TG, AP to Hamsaladeevi/Diviseema delta. Tributaries: <b>Bhima, Musi</b> (Hyderabad), Munneru (left); <b>Koyna, Ghatprabha (Gokak Falls), Malprabha, Tungabhadra</b> (Tunga+Bhadra — largest tributary) (right).",te:"<b>కృష్ణ (1,400 కి.మీ):</b> మహాబలేశ్వర్ (MH)లో పుడుతుంది. ఉపనదులు: <b>భీమా, మూసి</b> (ఎడమ); <b>కోయనా, ఘటప్రభ, మలప్రభ, తుంగభద్ర</b> (అతిపెద్ద ఉపనది — కుడి)."},
+ {en:"<b>Kaveri (~805 km):</b> Rises at <b>Talakaveri</b> (Brahmagiri Hills, Kodagu, KA); enters TN across <b>Sivasamudram Falls</b> (island + early hydro 1902) &amp; Hogenakkal Falls; forms fertile Thanjavur delta. Unique: <b>perennial</b> because upper basin gets SW monsoon and lower TN basin gets NE winter monsoon! Tributaries: Hemavati, Shimsha, Arkavathy (left); Kabini, Bhavani, Noyyal, Amaravati (right).",te:"<b>కావేరి (~805 కి.మీ):</b> తలకావేరి (బ్రహ్మగిరి, కర్ణాటక). శివసముద్రం, హోగెనక్కల్ జలపాతాలు. ప్రత్యేకత: ఎగువన నైరుతి + దిగువన ఈశాన్య రుతుపవనాల వల్ల <b>ఏడాదంతా నీరు</b>! ఉపనదులు: హేమావతి, కబిని, భవాని, అమరావతి."}],
+ m:{code:"Krishna: Bhi-Mu / Tun-Koy · Kaveri: 2 Monsoons",en:"Kaveri stays nearly perennial year-round unlike other Peninsular rivers",te:"కావేరి రెండు రుతుపవనాలతో సంవత్సరమంతా ప్రవహిస్తుంది"}},
+
+{id:"t11",n:11,g:"peninsular",acc:"linear-gradient(120deg,var(--teal),var(--ochre))",t:{en:"11. Pennar, Subarnarekha & East Coast Rivers",te:"11. పెన్నా, సువర్ణరేఖ & ఇతర తూర్పు నదులు"},f:[
+ {en:"<b>Pennar (Penna, ~597 km):</b> Rises in <b>Nandi Hills</b> (Chikkaballapur, Karnataka); flows through Anantapur, Kadapa (carves <b>Gandikota</b> 'Grand Canyon of India'), Nellore → Bay of Bengal. Tributaries: Jayamangali, Kunderu, Sagileru, Chitravati, Papagni, Cheyyeru.",te:"<b>పెన్నా నది (~597 కి.మీ):</b> నంది కొండలు (కర్ణాటక)లో పుట్టి అనంతపురం, కడప (<b>గండికోట</b> లోయ), నెల్లూరు గుండా ప్రవహిస్తుంది. ఉపనదులు: చిత్రావతి, పాపాఘ్ని, చెయ్యేరు."},
+ {en:"<b>Subarnarekha (~395 km) &amp; Others:</b> Rises near Ranchi (Chota Nagpur), flows through JH–WB–OD forming an estuary/minor delta (hosts <b>Hundru Falls</b>). Other east-flowing rivers: <b>Brahmani</b> (Sankh+Koel), <b>Baitarani</b>, <b>Vamsadhara</b>, <b>Nagavali</b>, <b>Vaigai</b>.",te:"<b>సువర్ణరేఖ (~395 కి.మీ):</b> రాంచీ వద్ద పుట్టి <b>హుండ్రు జలపాతం</b> ఏర్పరుస్తుంది. బ్రాహ్మణి, బైతరణి, వంశధార, నాగావళి, వైగై ఇతర తూర్పు నదులు."}],
+ tip:{en:"Notice Godavari & Krishna deltas nearly touch around Kolleru Lake (freshwater depression trapped between both deltas in Andhra Pradesh)!",te:"గోదావరి–కృష్ణా డెల్టాల మధ్యే ఆంధ్రప్రదేశ్‌లో కొల్లేరు మంచినీటి సరస్సు ఏర్పడింది!"}},
+
+{id:"t12",n:12,g:"peninsular",acc:"linear-gradient(120deg,var(--deccan),var(--rose))",t:{en:"12. West-Flowing Rift Rivers: Narmada & Tapi",te:"12. పగులు లోయ పశ్చిమ నదులు: నర్మద & తపి"},f:[
+ {en:"<b>Why flow West without Deltas?</b> Flow through tectonic <b>rift valleys</b> dipping toward Arabian Sea; hard rocky beds carry little silt and steep continental slope + strong tides create <b>estuaries</b> (Gulf of Khambhat).",te:"<b>పశ్చిమ ప్రవాహం &amp; ఎశ్చువరీలు:</b> పగులు లోయల వెంట కఠిన శిలలపై తక్కువ ఒండ్రుతో వేగంగా ప్రవహించి ఖంభాత్ అఖాతంలో <b>ఎశ్చువరీలు</b> ఏర్పరుస్తాయి."},
+ {en:"<b>Narmada (1,312 km — largest west-flowing Peninsular):</b> Rises at <b>Amarkantak</b> (MP) → flows between <b>Vindhya (N) &amp; Satpura (S)</b> → <b>Dhuandhar Falls</b> (Bhedaghat marble rocks) → Sardar Sarovar Dam → estuary near Bharuch. Tributaries: Tawa (longest), Hiran, Banjar.",te:"<b>నర్మద (1,312 కి.మీ):</b> అమర్‌కంటక్ → వింధ్య–సాత్పురా మధ్య పగులు లోయ → <b>ధూంధార్ జలపాతం</b> → సర్దార్ సరోవర్ ఆనకట్ట; ఉపనది: తవా."},
+ {en:"<b>Tapi / Tapti (724 km):</b> 'Twin/Handmaid of Narmada'; rises at <b>Multai</b> (Betul, Satpura, MP) → flows between <b>Satpura (N) &amp; Ajanta/Satmala (S)</b> → Ukai &amp; Kakrapar dams → Surat estuary. Tributaries: Purna, Girna, Panjhra.",te:"<b>తపి (724 కి.మీ):</b> ముల్తాయ్ (MP) → సాత్పురా–అజంతా మధ్య → ఉకాయ్ ఆనకట్ట → సూరత్ వద్ద అరేబియాలో కలుస్తుంది; ఉపనదులు: పూర్ణ, గిర్నా."}],
+ m:{code:"V — N — S — T — A",en:"N→S alternation: Vindhya → Narmada → Satpura → Tapi → Ajanta",te:"ఉ→ద: వింధ్య → నర్మద → సాత్పురా → తపి → అజంతా"}},
+
+{id:"t13",n:13,g:"peninsular",acc:"linear-gradient(120deg,var(--ochre),var(--river))",t:{en:"13. Mahi, Sabarmati, Periyar, Mandovi & Zuari",te:"13. మహి, సబర్మతి, పెరియార్, మాండోవి & జువారి"},f:[
+ {en:"<b>Mahi (~583 km):</b> Rises in Vindhyas (MP), loops into Rajasthan and Gujarat → Gulf of Khambhat. Famous exam fact: <b>crosses the Tropic of Cancer TWICE</b>!",te:"<b>మహి నది (~583 కి.మీ):</b> కర్కట రేఖను <b>రెండుసార్లు దాటే</b> భారతదేశపు ఏకైక నది!"},
+ {en:"<b>Sabarmati (~371 km):</b> Rises in Aravalli hills (Udaipur, RJ), passes Gandhinagar &amp; Ahmedabad → Gulf of Khambhat.",te:"<b>సబర్మతి (~371 కి.మీ):</b> ఆరావళి (ఉదయపూర్)లో పుట్టి అహ్మదాబాద్ మీదుగా ప్రవహిస్తుంది."},
+ {en:"<b>Small Fast Coastal Streams:</b> <b>Periyar</b> (244 km — Kerala's longest/lifeline, rises Sivagiri/Cardamom Hills, Idukki &amp; Mullaperiyar dams), <b>Bharathapuzha</b> (Ponnani, Kerala), <b>Sharavati</b> (Karnataka — <b>Jog/Gersoppa Falls</b>), <b>Mandovi (Mahadayi) &amp; Zuari</b> (Goa's lifelines; <b>Dudhsagar Falls</b> on Mandovi).",te:"<b>చిన్న తీర నదులు:</b> <b>పెరియార్</b> (కేరళ జీవనాడి, ఇడుక్కి), <b>శరావతి</b> (జోగ్ జలపాతం, కర్ణాటక), <b>మాండోవి &amp; జువారి</b> (గోవా — దూధ్‌సాగర్ జలపాతం)."}],
+ tip:{en:"Global parallel: Congo crosses the Equator twice, Limpopo crosses Tropic of Capricorn twice, and India's Mahi crosses Tropic of Cancer twice!",te:"కాంగో భూమధ్యరేఖను 2×, లింపోపో మకరరేఖను 2×, మన మహి కర్కటరేఖను 2× దాటుతాయి!"}},
+
+{id:"t14",n:14,g:"management",acc:"linear-gradient(120deg,var(--indigo),var(--teal))",t:{en:"14. Multipurpose River Valley Projects & Major Dams",te:"14. బహుళార్థసాధక ప్రాజెక్టులు & ఆనకట్టలు"},f:[
+ {en:"<b>Concept &amp; Landmarks:</b> Called <i>'Temples of Modern India'</i> by Nehru — integrate irrigation, hydropower, flood control, navigation &amp; drinking water. India's first multipurpose body: <b>Damodar Valley Corporation (DVC, 1948)</b> modeled on US Tennessee Valley Authority (TVA).",te:"<b>బహుళార్థసాధక ప్రాజెక్టులు:</b> నీటిపారుదల, జలవిద్యుత్, వరద నియంత్రణ. దేశ తొలి ప్రాజెక్టు: <b>దామోదర్ వ్యాలీ కార్పొరేషన్ (DVC, 1948)</b>."},
+ {en:"<b>Record Dams &amp; Reservoirs:</b> <b>Tehri Dam</b> (260.5 m, Bhagirathi, UK — <b>tallest dam</b> in India); <b>Bhakra-Nangal</b> (226 m gravity dam, Sutlej, HP/PB → <b>Gobind Sagar</b>); <b>Hirakud</b> (4.8 km main/25.8 km total, Mahanadi, OD — <b>longest</b>); <b>Nagarjuna Sagar</b> (Krishna, TG/AP); <b>Sardar Sarovar</b> (Narmada, GJ); <b>Rihand</b> → <b>Gobind Ballabh Pant Sagar</b> (largest artificial reservoir by volume); <b>Idukki</b> (Periyar, arch dam).",te:"<b>ప్రధాన ఆనకట్టలు:</b> <b>తెహ్రీ</b> (అత్యంత ఎత్తైనది), <b>హీరాకుడ్</b> (అతి పొడవైనది), <b>భాక్రా నంగల్</b> (గోవింద్ సాగర్), <b>నాగార్జున సాగర్</b>, <b>సర్దార్ సరోవర్</b>, రిహాండ్ (పెద్ద మానవనిర్మిత జలాశయం)."}],
+ m:{code:"Tehri (Tallest) · Hirakud (Longest) · DVC (1st)",en:"Match Tehri=Bhagirathi, Bhakra=Sutlej, Hirakud=Mahanadi, Nagarjuna=Krishna",te:"తెహ్రీ(భాగీరథి), భాక్రా(సట్లజ్), హీరాకుడ్(మహానది), నాగార్జున(కృష్ణ)"}},
+
+{id:"t15",n:15,g:"management",acc:"linear-gradient(120deg,var(--deccan),var(--ochre))",t:{en:"15. Inter-State River Water Disputes (Article 262)",te:"15. అంతర్-రాష్ట్ర నదీ జల వివాదాలు (అధికరణ 262)"},f:[
+ {en:"<b>Constitutional Basis:</b> <b>Water</b> is in <b>State List (Entry 17)</b>, while regulation of inter-state rivers is in <b>Union List (Entry 56)</b>. <b>Article 262</b> empowers Parliament to adjudicate inter-state water disputes AND bar Supreme Court/other court jurisdiction via law.",te:"<b>రాజ్యాంగం:</b> నీరు రాష్ట్ర జాబితా (17), అంతర్-రాష్ట్ర నదులు కేంద్ర జాబితా (56). <b>ఆర్టికల్ 262</b> ప్రకారం సుప్రీంకోర్టు పరిధిని మినహాయించి ట్రిబ్యునళ్ళను ఏర్పాటు చేయవచ్చు."},
+ {en:"<b>ISRWD Act 1956 &amp; Key Tribunals:</b> <b>Cauvery</b> (KA–TN–KL–PY; 1990 tribunal, 2018 SC judgment + CWMA), <b>Krishna I &amp; II</b> (MH–KA–AP–TG), <b>Godavari</b> (1969, settled 1980), <b>Narmada</b> (MP–GJ–MH–RJ), <b>Ravi–Beas</b> (PB–HR–RJ, SYL dispute), <b>Mahadayi/Mandovi</b> (Goa–KA–MH), <b>Mahanadi</b> (OD–CG), <b>Vansadhara</b> (OD–AP).",te:"<b>ట్రిబ్యునళ్ళు (1956 చట్టం):</b> కావేరి, కృష్ణ I &amp; II, గోదావరి, నర్మద, రావి–బియాస్ (SYL), మహాదాయి, మహానది, వంశధార."}],
+ tip:{en:"Note the nuance: Article 262 lets Parliament exclude SC appellate jurisdiction over water awards, yet SC still hears Special Leave Petitions (Art. 136) in practice (as in Cauvery 2018)!",te:"ఆర్టికల్ 262 SC పరిధిని నివారించినా, ఆర్టికల్ 136 (SLP) ద్వారా సుప్రీంకోర్టు విచారణలు జరుపుతోంది."}},
+
+{id:"t16",n:16,g:"management",acc:"linear-gradient(120deg,var(--river),var(--indigo))",t:{en:"16. River Interlinking & River Pollution Conservation",te:"16. నదుల అనుసంధానం & నదీ కాలుష్య నివారణ"},f:[
+ {en:"<b>National Perspective Plan (NPP, NWDA):</b> Proposes <b>30 links</b> (<b>14 Himalayan + 16 Peninsular</b>) transferring 'surplus' flood basin water to 'deficit' drought basins. First national link under implementation: <b>Ken–Betwa Link Project</b> (MP–UP for Bundelkhand; Daudhan Dam + 221 km canal, impacts Panna Tiger Reserve). State link example: <b>Pattiseema</b> (Godavari–Krishna in AP).",te:"<b>నదుల అనుసంధానం:</b> 30 లింకులు (14 హిమాలయ + 16 ద్వీపకల్ప). తొలి జాతీయ ప్రాజెక్టు: <b>కెన్–బెత్వా</b> (దౌధన్ డ్యామ్, పన్నా పులుల అభయారణ్యం). రాష్ట్ర లింకు: పట్టిసీమ (గోదావరి–కృష్ణ)."},
+ {en:"<b>River Pollution &amp; Conservation:</b> Driven by untreated domestic sewage (~75%+), industrial effluents (tanneries, textiles), agricultural runoff &amp; low e-flows. Key metrics: low <b>Dissolved Oxygen (DO)</b> &amp; high <b>BOD / Fecal Coliform</b>. Flagship: <b>Ganga Action Plan (1985)</b> → <b>Namami Gange Programme (2014)</b> &amp; National River Conservation Plan (NRCP).",te:"<b>కాలుష్యం &amp; సంరక్షణ:</b> మురుగునీరు, పారిశ్రామిక వ్యర్థాలు (తక్కువ DO, అధిక BOD). పథకాలు: గంగా కార్యాచరణ (1985), <b>నమామి గంగే (2014)</b>, NRCP."}],
+ m:{code:"14 Him + 16 Pen = 30 Links · Ken-Betwa 1st",en:"Ken → Betwa transfers surplus MP Ken water to drought-prone Bundelkhand",te:"14 హిమాలయ + 16 ద్వీపకల్ప = 30 లింకులు; కెన్–బెత్వా మొదటిది"}},
+
+{id:"t17",n:17,g:"management",acc:"linear-gradient(120deg,var(--ochre),var(--rose))",t:{en:"17. Groundwater, Aquifers, Floods & Droughts",te:"17. భూగర్భ జలాలు, వరదలు, కరువు & కోత"},f:[
+ {en:"<b>Groundwater &amp; Aquifers (CGWB):</b> Indo-Gangetic alluvial aquifers hold India's deepest/richest groundwater, while Peninsular hard-rock basalt/granite holds fracture aquifers with low storage. India is the <b>world's largest groundwater extractor</b> (~60% overall extraction stage; severe over-exploitation >100% in <b>Punjab, Haryana, Rajasthan, Delhi</b>); geogenic <b>Arsenic</b> affects Ganga–Brahmaputra delta, <b>Fluoride</b> affects hard-rock dry belts.",te:"<b>భూగర్భజలం:</b> గంగా మైదానంలో సమృద్ధి; పంజాబ్–హర్యానా–రాజస్థాన్‌లో అధిక తోడివేత (>100%). గంగా–బ్రహ్మపుత్రలో ఆర్సెనిక్, పొడి ప్రాంతాల్లో ఫ్లోరైడ్ సమస్య; <i>అటల్ భూజల్ యోజన</i>."},
+ {en:"<b>Floods, Erosion &amp; Droughts:</b> ~40 million hectares flood-prone (Assam, Bihar, UP, WB — cloudbursts, glacial lake outbursts/GLOFs, embankment breaches, river-bank erosion). ~68% cultivable area drought-prone (Marathwada, Vidarbha, Rayalaseema, Telangana interior, Bundelkhand, Marusthali).",te:"<b>వరదలు &amp; కరువులు:</b> ~4 కోట్ల హెక్టార్లు వరద ప్రాంతాలు (అస్సాం, బీహార్); GLOFలు, నదీ తీర కోత. ~68% సాగు భూమి కరువు ప్రభావిత అవకాశం (రాయలసీమ, మరాఠ్వాడా)."}],
+ tip:{en:"Exam contrast: Alluvial Plains = porous high-yield aquifers (over-pumped + Arsenic); Peninsular Shield = shallow fractured aquifers (Fluoride + seasonal drying).",te:"మైదానాలు = లోతైన ఒండ్రు జలాశయాలు (ఆర్సెనిక్); ద్వీపకల్పం = రాతి పగుళ్ల జలాలు (ఫ్లోరైడ్)."}},
+
+{id:"t18",n:18,g:"management",acc:"linear-gradient(120deg,var(--teal),var(--river))",t:{en:"18. Lakes & Wetlands of India: Origins & Water Types",te:"18. భారతదేశ సరస్సులు & చిత్తడి నేలలు: రకాలు & మూలం"},f:[
+ {en:"<b>Freshwater Lakes:</b> <b>Wular</b> (J&amp;K — <b>largest freshwater lake</b> in India, <b>tectonic</b> origin fed by Jhelum), <b>Dal</b> (Srinagar), <b>Loktak</b> (Manipur — NE's largest, floating biomass <i>phumdis</i> &amp; Keibul Lamjao National Park), <b>Kolleru</b> (AP — freshwater depression between Godavari &amp; Krishna deltas), Bhimtal/Nainital.",te:"<b>మంచినీటి సరస్సులు:</b> <b>ఉలార్</b> (J&amp;K, అతిపెద్ద మంచినీటి టెక్టానిక్ సరస్సు), డాల్, <b>లోక్‌తక్</b> (మణిపూర్ — ఫుమ్డీలు), <b>కొల్లేరు</b> (AP)."},
+ {en:"<b>Brackish &amp; Saltwater Lakes:</b> Brackish Coastal Lagoons = <b>Chilika</b> (Odisha — <b>largest lagoon</b>, 1st Ramsar site 1981), <b>Pulicat</b> (AP–TN border behind Sriharikota barrier island), <b>Vembanad</b> (Kerala — <b>longest lake</b> in India, ~96 km). Inland Salt/Crater = <b>Sambhar</b> (Rajasthan — <b>largest inland salt lake</b>), <b>Pangong Tso &amp; Tso Moriri</b> (Ladakh), <b>Lonar</b> (MH — <b>meteorite impact crater</b> in Deccan basalt!).",te:"<b>ఉప్పు &amp; మిశ్రమ సరస్సులు:</b> <b>చిలికా</b> (అతిపెద్ద తీర లాగూన్), <b>పులికాట్</b> (శ్రీహరికోట), <b>వెంబనాడ్</b> (అతి పొడవైనది); <b>సాంబార్</b> (అతిపెద్ద అంతర్గత ఉప్పు సరస్సు), పాంగాంగ్ త్సో, <b>లోనార్</b> (ఉల్కాపాత బిలం సరస్సు)."}],
+ m:{code:"Wular(Fresh) · Chilika(Lagoon) · Vembanad(Long) · Sambhar(Salt) · Lonar(Crater)",en:"5 lake superlatives asked in almost every PSC/SSC paper",te:"ఉలార్(మంచినీరు), చిలికా(లాగూన్), వెంబనాడ్(పొడవు), సాంబార్(ఉప్పు), లోనార్(ఉల్క)"}}
+];
+
+const KEYS={
+t1:{en:"Drainage basin, Ambala/W.Ghat divides; 77% Bay of Bengal vs 23% Arabian Sea",te:"పరీవాహకం, అంబాలా విభాజకం; 77% తూర్పు vs 23% పశ్చిమ"},
+t2:{en:"Dendritic, Trellis, Radial (Amarkantak), Centripetal; Antecedent vs Superimposed",te:"వృక్షాకార, జాలక, అరేయ; పూర్వగామి vs అధ్యారోపిత నదులు"},
+t3:{en:"Himalayan (Perennial, snow, meanders) vs Peninsular (Seasonal, fixed, old)",te:"హిమాలయ (జీవనదులు) vs ద్వీపకల్ప (వర్షాధార)"},
+t4:{en:"Inland drainage: Luni, Ghaggar, Sambhar; 20 CWC river basins & watersheds",te:"అంతర్గత ప్రవాహం: లూనీ, ఘగ్గర్; 20 నదీ పరీవాహకాలు"},
+t5:{en:"Indus (2880 km), 5 tribs (Beas wholly in India), IWT 1960 (E=India, W=Pak)",te:"సింధు (2880 కి.మీ), 5 ఉపనదులు, 1960 ఒప్పందం"},
+t6:{en:"Gangotri(Bhagirathi) + Satopanth(Alaknanda) = Devprayag; 5 Panch Prayags",te:"పంచ ప్రయాగలు: విష్ణు → నంద → కర్ణ → రుద్ర → దేవప్రయాగ"},
+t7:{en:"Ganga (2525 km), Left (Gomti plain origin, Kosi), Right (Yamuna, Son); Sundarbans",te:"గంగా (2525 కి.మీ), గోమతి, కోసి, యమునా, సోన్"},
+t8:{en:"Tsangpo → Namcha Barwa → Dihang → Brahmaputra → Jamuna; Subansiri, Majuli",te:"త్సాంగ్‌పో → దిహాంగ్ → బ్రహ్మపుత్ర → జమున; మజులి"},
+t9:{en:"Godavari (1465 km, Trimbakeshwar, Dakshin Ganga) & Mahanadi (851 km, Hirakud)",te:"గోదావరి (1465 కి.మీ, దక్షిణ గంగ) & మహానది (హీరాకుడ్)"},
+t10:{en:"Krishna (1400 km, Mahabaleshwar, Tungabhadra) & Kaveri (805 km, 2 monsoons)",te:"కృష్ణ (1400 కి.మీ) & కావేరి (805 కి.మీ, రెండు రుతుపవనాలు)"},
+t11:{en:"Pennar (Nandi Hills, Gandikota) & Subarnarekha (Hundru Falls); Kolleru between deltas",te:"పెన్నా (గండికోట) & సువర్ణరేఖ (హుండ్రు); కొల్లేరు"},
+t12:{en:"Narmada (1312 km, Vindhya–Satpura) & Tapi (724 km) = West-flowing rifts/estuaries",te:"నర్మద (1312 కి.మీ) & తపి (724 కి.మీ) పగులు లోయ ఎశ్చువరీలు"},
+t13:{en:"Mahi (2× Tropic of Cancer), Sabarmati, Periyar, Sharavati (Jog), Mandovi–Zuari",te:"మహి (కర్కట రేఖ 2×), పెరియార్, మాండోవి–జువారి"},
+t14:{en:"DVC 1st (1948); Tehri (tallest), Bhakra, Hirakud (longest), Nagarjuna Sagar",te:"DVC తొలిది; తెహ్రీ (ఎత్తు), హీరాకుడ్ (పొడవు), నాగార్జున సాగర్"},
+t15:{en:"Art. 262 + ISRWD Act 1956; Cauvery, Krishna, Godavari, Narmada, Ravi–Beas tribunals",te:"ఆర్టికల్ 262 + ట్రిబ్యునళ్ళు (కావేరి, కృష్ణ, గోదావరి, నర్మద)"},
+t16:{en:"30 Links (14+16), Ken–Betwa 1st link; Ganga Action Plan / Namami Gange (BOD/DO)",te:"30 లింకులు, కెన్–బెత్వా తొలి లింకు; నమామి గంగే"},
+t17:{en:"CGWB (>100% PB/HR/RJ), Arsenic (Ganga) vs Fluoride; Floods (40M ha) & Droughts",te:"భూగర్భజలం (ఆర్సెనిక్ vs ఫ్లోరైడ్); వరదలు & కరువులు"},
+t18:{en:"Wular (fresh), Loktak (phumdis), Chilika/Pulicat/Vembanad (brackish), Sambhar/Lonar",te:"ఉలార్, లోక్‌తక్, చిలికా, వెంబనాడ్, సాంబార్, లోనార్"}
+};
+
+/* ═════════ EXPLORER & GRID DATA ═════════ */
+const PATTERNS=[
+{w:"1. Dendritic (Tree-like)",t:"వృక్షాకార నమూనా",c:"--c-1",m:{en:"Irregular tree-branching over uniform flat/gently sloping rocks (e.g., <b>Ganga, Godavari</b>).",te:"సమాన శిలా నిర్మాణంపై చెట్టు కొమ్మల్లా విస్తరిస్తుంది (గంగా, గోదావరి)."}},
+{w:"2. Radial (Centrifugal)",t:"అరేయ / కేంద్ర వికేంద్రీకరణ",c:"--c-3",m:{en:"Rivers radiate outward from a central dome or peak (<b>Amarkantak</b>: Narmada, Son, Johilla).",te:"ఒక ఎత్తైన శిఖరం నుండి నలువైపులా పారుతాయి (అమర్‌కంటక్)."}},
+{w:"3. Trellis",t:"జాలక నమూనా",c:"--c-5",m:{en:"Primary rivers flow parallel along valleys; short tributaries join at <b>right angles</b> (Folded Himalayas).",te:"సమాంతర లోయల్లో ప్రధాన నదులను ఉపనదులు లంబకోణంలో కలుస్తాయి."}},
+{w:"4. Centripetal",t:"కేంద్రాభిముఖ నమూనా",c:"--c-2",m:{en:"Streams converge from all directions into a central basin/lake (<b>Loktak Lake, Sambhar, Ladakh basins</b>).",te:"చుట్టుపక్కల నుండి నదులు ఒక మధ్య సరస్సులోకి ప్రవహిస్తాయి (లోక్‌తక్, సాంబార్)."}},
+{w:"5. Antecedent (Discordant)",t:"పూర్వగామి ప్రవాహం",c:"--c-4",m:{en:"Rivers older than mountain uplift cut deep gorges as ranges rose (<b>Indus, Sutlej, Brahmaputra, Kosi</b>).",te:"పర్వతాల కంటే పాతవైన నదులు కొండలను కోసి గార్జ్‌లు ఏర్పరుస్తాయి."}},
+{w:"6. Superimposed",t:"అధ్యారోపిత ప్రవాహం",c:"--c-6",m:{en:"River inherits course on top stratum and cuts downward onto older buried rock (<b>Chambal, Damodar, Subarnarekha</b>).",te:"పై పొర కోత తర్వాత పాత కఠిన శిలలపైనా అదే మార్గంలో ప్రవహిస్తాయి (చంబల్, దామోదర్)."}}
+];
+
+const R_TABS=[
+{id:"indus",ico:"❄️",c:"--c-5",t:{en:"Indus System",te:"సింధు వ్యవస్థ"},who:{en:"2,880 km · Bokhar Chu Glacier · IWT 1960",te:"2,880 కి.మీ · కైలాష్ · 1960 ఒప్పందం"},
+ claim:{en:"Flows NW through Ladakh between Ladakh &amp; Zanskar ranges; 5 Panjnad rivers join at Mithankot (Pakistan).",te:"లడఖ్–జాస్కర్ మధ్య ప్రవహించి పాక్‌లోని మిథన్‌కోట్‌లో 5 ఉపనదులతో కలుస్తుంది."},
+ ev:{en:"<b>Tributaries:</b> Jhelum, Chenab (largest), Ravi, Beas (<i>wholly in India</i>), Sutlej; Ladakh tributaries Shyok, Gilgit, Zanskar.",te:"<b>ఉపనదులు:</b> జీలం, చీనాబ్ (పెద్దది), రావి, బియాస్ (పూర్తిగా భారత్‌లో), సట్లజ్."},
+ prob:{en:"Indus Waters Treaty (1960): India gets Eastern (Ravi, Beas, Sutlej); Pakistan gets Western (Indus, Jhelum, Chenab).",te:"తూర్పు నదులు భారత్; పశ్చిమ నదులు పాకిస్తాన్."}},
+{id:"ganga",ico:"🌊",c:"--c-1",t:{en:"Ganga System",te:"గంగా వ్యవస్థ"},who:{en:"2,525 km · Devprayag · ~26% of India",te:"2,525 కి.మీ · దేవప్రయాగ · 26%"},
+ claim:{en:"Formed at Devprayag (Bhagirathi + Alaknanda); largest basin in India (~8.61 lakh sq km); hosts NW-1 &amp; Sundarbans.",te:"దేవప్రయాగ వద్ద ఏర్పడి దేశంలో అతిపెద్ద పరీవాహకంగా విస్తరించింది."},
+ ev:{en:"<b>Left:</b> Ramganga, Gomti (plains origin), Ghaghara, Gandak, Kosi, Mahananda. <b>Right:</b> Yamuna (1,376 km), Son, Damodar.",te:"<b>ఎడమ:</b> గోమతి, ఘాఘరా, గండక్, కోసి; <b>కుడి:</b> యమునా, సోన్, దామోదర్."},
+ prob:{en:"At Farakka splits into Bhagirathi–Hugli (WB) &amp; Padma (Bangladesh).",te:"ఫరక్కా వద్ద హుగ్లీ మరియు పద్మాగా చీలుతుంది."}},
+{id:"brahma",ico:"🌀",c:"--c-2",t:{en:"Brahmaputra System",te:"బ్రహ్మపుత్ర వ్యవస్థ"},who:{en:"2,900 km · Chemayungdung · Majuli",te:"2,900 కి.మీ · త్సాంగ్‌పో · మజులి"},
+ claim:{en:"Travels east as Tsangpo (Tibet), bends sharply at Namcha Barwa (Dihang gorge), braids across Assam Valley.",te:"టిబెట్‌లో త్సాంగ్‌పోగా ప్రవహించి నామ్చా బర్వా వద్ద భారత్‌లో ప్రవేశిస్తుంది."},
+ ev:{en:"<b>Left:</b> Dibang, Lohit, Dhansiri, Kopili. <b>Right:</b> Subansiri (largest), Kameng, Manas, Sankosh, Teesta.",te:"<b>ఉపనదులు:</b> సుబన్సిరి (పెద్దది), దిబాంగ్, లోహిత్, మానస్, తీస్తా."},
+ prob:{en:"Intense monsoon sediment load creates Majuli river island &amp; severe Assam floods.",te:"భారీ ఒండ్రు వల్ల మజులి దీవి &amp; వార్షిక వరదలు సంభవిస్తాయి."}},
+{id:"godavari",ico:"🌾",c:"--c-3",t:{en:"Godavari System",te:"గోదావరి వ్యవస్థ"},who:{en:"1,465 km · Trimbakeshwar · Dakshin Ganga",te:"1,465 కి.మీ · త్రయంబకేశ్వర్"},
+ claim:{en:"Largest Peninsular river (~3.13 lakh sq km basin); flows SE across Maharashtra, Telangana &amp; Andhra Pradesh.",te:"అతిపెద్ద ద్వీపకల్ప నది; మహారాష్ట్ర, తెలంగాణ, ఆంధ్రప్రదేశ్ మీదుగా ప్రవహిస్తుంది."},
+ ev:{en:"<b>Left:</b> Purna, Pranhita (Wardha+Wainganga+Penganga), Indravati, Sabari. <b>Right:</b> Pravara, Manjira.",te:"<b>ఉపనదులు:</b> ప్రాణహిత, ఇంద్రావతి, శబరి, మంజీర."},
+ prob:{en:"Projects: Jayakwadi, Sriramsagar, Kaleshwaram, Polavaram; Rajahmundry delta.",te:"ప్రాజెక్టులు: శ్రీరాంసాగర్, కాళేశ్వరం, పోలవరం."}},
+{id:"krishkav",ico:"💧",c:"--c-6",t:{en:"Krishna & Kaveri",te:"కృష్ణ & కావేరి"},who:{en:"1,400 km (KR) · 805 km (KA)",te:"కృష్ణ 1,400 · కావేరి 805 కి.మీ"},
+ claim:{en:"Both rise in Western Ghats (Mahabaleshwar &amp; Talakaveri) and flow SE to fertile Bay of Bengal deltas.",te:"రెండూ పశ్చిమ కనుమల్లో పుట్టి బంగాళాఖాతంలో డెల్టాలు ఏర్పరుస్తాయి."},
+ ev:{en:"<b>Krishna:</b> Tungabhadra, Bhima, Koyna, Musi. <b>Kaveri:</b> Kabini, Hemavati, Bhavani, Amaravati; Sivasamudram Falls.",te:"<b>కృష్ణ:</b> తుంగభద్ర, భీమా, మూసి; <b>కావేరి:</b> కబిని, హేమావతి, భవాని."},
+ prob:{en:"Kaveri receives SW + NE monsoon rain (perennial flow); major Art. 262 water tribunals.",te:"కావేరి రెండు రుతుపవనాలతో ప్రవహించే జీవనది; ప్రధాన జలవివాదాలు."}},
+{id:"narmada",ico:"🏜️",c:"--c-4",t:{en:"Narmada & Tapi Rifts",te:"నర్మద & తపి పగులు లోయలు"},who:{en:"1,312 km (NR) · 724 km (TP) · West-Flowing",te:"నర్మద 1,312 · తపి 724 కి.మీ"},
+ claim:{en:"Flow westward through tectonic grabens/rift valleys; steep gradients and tidal mouths create estuaries (NO deltas).",te:"పగులు లోయల వెంట పడమరగా ప్రవహించి ఖంభాత్ అఖాతంలో ఎశ్చువరీలు ఏర్పరుస్తాయి."},
+ ev:{en:"<b>Narmada:</b> Vindhya–Satpura rift; Dhuandhar Falls; Tawa tributary; Sardar Sarovar. <b>Tapi:</b> Multai, Satpura–Ajanta rift, Ukai.",te:"<b>నర్మద:</b> ధూంధార్ జలపాతం, సర్దార్ సరోవర్; <b>తపి:</b> ముల్తాయ్, ఉకాయ్."},
+ prob:{en:"Mahi (north of Narmada) crosses the Tropic of Cancer twice!",te:"సమీపంలోని మహి నది కర్కటరేఖను రెండుసార్లు దాటుతుంది!"}}
+];
+
+const PRAYAGS=[
+{c:"var(--c-5)",t:{en:"1. Vishnuprayag",te:"1. విష్ణుప్రయాగ"},p:{en:"Alaknanda + <b>Dhauliganga</b> (highest/northernmost).",te:"అలకనంద + <b>ధౌలిగంగ</b>."},k:{en:"Dhauliganga",te:"ధౌలిగంగ"}},
+{c:"var(--c-1)",t:{en:"2. Nandaprayag",te:"2. నందప్రయాగ"},p:{en:"Alaknanda + <b>Nandakini</b> River.",te:"అలకనంద + <b>నందాకిని</b>."},k:{en:"Nandakini",te:"నందాకిని"}},
+{c:"var(--c-2)",t:{en:"3. Karnaprayag",te:"3. కర్ణప్రయాగ"},p:{en:"Alaknanda + <b>Pindar</b> (Pindarganga).",te:"అలకనంద + <b>పిండార్</b>."},k:{en:"Pindar",te:"పిండార్"}},
+{c:"var(--c-4)",t:{en:"4. Rudraprayag",te:"4. రుద్రప్రయాగ"},p:{en:"Alaknanda + <b>Mandakini</b> (from Kedarnath).",te:"అలకనంద + <b>మందాకిని</b>."},k:{en:"Mandakini",te:"మందాకిని"}},
+{c:"var(--c-3)",t:{en:"5. Devprayag",te:"5. దేవప్రయాగ"},p:{en:"Alaknanda + <b>Bhagirathi</b> → officially called <b>Ganga</b>!",te:"అలకనంద + <b>భాగీరథి</b> → ఇక్కడ నుండి <b>గంగా</b>!"},k:{en:"Ganga Born",te:"గంగా ఆవిర్భావం"}}
+];
+
+const LEN_CHART=[
+{n:{en:"Brahmaputra (Total)",te:"బ్రహ్మపుత్ర (మొత్తం)"},v:2900,max:3100,col:"--c-2",r:{en:"~916 km in India (Largest volume)",te:"భారత్‌లో ~916 కి.మీ"}},
+{n:{en:"Indus (Total)",te:"సింధు (మొత్తం)"},v:2880,max:3100,col:"--c-5",r:{en:"1,114 km inside India",te:"భారత్‌లో 1,114 కి.మీ"}},
+{n:{en:"Ganga",te:"గంగా"},v:2525,max:3100,col:"--c-1",r:{en:"Longest river within India",te:"భారత్‌లో అతి పొడవైన నది"}},
+{n:{en:"Godavari",te:"గోదావరి"},v:1465,max:3100,col:"--c-3",r:{en:"Longest in Peninsular India",te:"ద్వీపకల్పంలో అతి పొడవైనది"}},
+{n:{en:"Krishna",te:"కృష్ణ"},v:1400,max:3100,col:"--c-6",r:{en:"2nd longest Peninsular river",te:"ద్వీపకల్పంలో 2వ పొడవైనది"}},
+{n:{en:"Yamuna",te:"యమునా"},v:1376,max:3100,col:"--c-8",r:{en:"Longest tributary in India",te:"భారత్‌లో అతి పొడవైన ఉపనది"}},
+{n:{en:"Narmada",te:"నర్మద"},v:1312,max:3100,col:"--c-4",r:{en:"Longest west-flowing Peninsular",te:"పడమర ప్రవహించే వాటిలో పెద్దది"}},
+{n:{en:"Mahanadi",te:"మహానది"},v:851,max:3100,col:"--c-7",r:{en:"Hirakud Dam · CG & Odisha",te:"హీరాకుడ్ ఆనకట్ట"}},
+{n:{en:"Kaveri",te:"కావేరి"},v:805,max:3100,col:"--c-2",r:{en:"Perennial South Indian river",te:"దక్షిణ జీవనది"}},
+{n:{en:"Tapi (Tapti)",te:"తపి"},v:724,max:3100,col:"--c-3",r:{en:"Parallel Satpura rift valley",te:"సాత్పురా పగులు లోయ"}}
+];
+
+const PEN_RIVERS=[
+{id:"mahi",n:{en:"Mahi & Sabarmati",te:"మహి & సబర్మతి"},tag:"West-Flowing · Gulf of Khambhat",c:"--c-4",x:155,y:105,
+ d:{en:"<b>Mahi (583 km):</b> Vindhyas → RJ → GJ; only river crossing <b>Tropic of Cancer twice</b>. <b>Sabarmati (371 km):</b> Aravallis → Ahmedabad → Gulf of Khambhat.",te:"<b>మహి:</b> కర్కటరేఖను రెండుసార్లు దాటుతుంది. <b>సబర్మతి:</b> అహ్మదాబాద్."},
+ key:{en:"Inland neighbour <b>Luni</b> vanishes in the Rann of Kutch nearby.",te:"పక్కనే ఉన్న లూనీ నది కచ్ రణ్‌లో అంతమవుతుంది."}},
+{id:"narmada",n:{en:"Narmada River (1,312 km)",te:"నర్మదా నది (1,312 కి.మీ)"},tag:"Amarkantak → Vindhya–Satpura Rift",c:"--c-3",x:305,y:126,
+ d:{en:"Flows due west through a tectonic rift between Vindhyas and Satpuras; cuts Marble Rocks gorge at Jabalpur (<b>Dhuandhar Falls</b>); forms estuary near Bharuch.",te:"అమర్‌కంటక్ వద్ద పుట్టి వింధ్య–సాత్పురా పగులు లోయలో పడమరగా ప్రవహిస్తుంది (ధూంధార్ జలపాతం)."},
+ key:{en:"<b>Sardar Sarovar, Indira Sagar</b> dams; longest tributary = Tawa.",te:"సర్దార్ సరోవర్ ఆనకట్ట; ముఖ్య ఉపనది: తవా."}},
+{id:"tapi",n:{en:"Tapi / Tapti River (724 km)",te:"తపి నది (724 కి.మీ)"},tag:"Multai → Satpura–Ajanta Rift",c:"--c-7",x:228,y:182,
+ d:{en:"Rises at Multai (Betul, MP), flows parallel south of Satpura range through Maharashtra &amp; Gujarat into Surat estuary.",te:"ముల్తాయ్ (MP) వద్ద పుట్టి సాత్పురా–అజంతా మధ్య పడమరగా సూరత్ వద్ద కలుస్తుంది."},
+ key:{en:"Main tributary: <b>Purna</b>; hosts <b>Ukai &amp; Kakrapar</b> dams.",te:"ముఖ్య ఉపనది: పూర్ణ; ఉకాయ్ &amp; కాక్రపార్ ఆనకట్టలు."}},
+{id:"mahanadi",n:{en:"Mahanadi & Subarnarekha",te:"మహానది & సువర్ణరేఖ"},tag:"East-Flowing · Chhattisgarh & Odisha",c:"--c-1",x:475,y:145,
+ d:{en:"<b>Mahanadi (851 km):</b> Sihawa Hills (CG) → Satkosia Gorge → Cuttack–Paradip Delta. <b>Subarnarekha (395 km):</b> Ranchi → Hundru Falls.",te:"<b>మహానది (851 కి.మీ):</b> సిహావా కొండలు → ఒడిశా డెల్టా. <b>సువర్ణరేఖ:</b> హుండ్రు జలపాతం."},
+ key:{en:"Mahanadi hosts <b>Hirakud Dam</b>, world's longest earthen dam.",te:"మహానదిపై ప్రపంచంలోనే పొడవైన హీరాకుడ్ ఆనకట్ట ఉంది."}},
+{id:"godavari",n:{en:"Godavari River (1,465 km)",te:"గోదావరి నది (1,465 కి.మీ)"},tag:"Trimbakeshwar → Bay of Bengal · 'Dakshin Ganga'",c:"--c-2",x:335,y:225,
+ d:{en:"Largest Peninsular river (~3.13 lakh sq km basin). Rises near Nashik (MH), crosses Telangana &amp; AP (Papi Hills gorge) → large Rajahmundry delta.",te:"ద్వీపకల్పంలో అతిపెద్ద నది; నాసిక్ వద్ద పుట్టి తెలంగాణ &amp; AP మీదుగా రాజమండ్రి వద్ద డెల్టా ఏర్పరుస్తుంది."},
+ key:{en:"<b>Pranhita, Indravati, Sabari, Manjira</b> tributaries; Kaleshwaram &amp; Polavaram.",te:"ప్రాణహిత, ఇంద్రావతి, శబరి, మంజీర ఉపనదులు."}},
+{id:"krishna",n:{en:"Krishna & Pennar",te:"కృష్ణ & పెన్నా"},tag:"Mahabaleshwar (1,400 km) & Nandi Hills",c:"--c-6",x:320,y:285,
+ d:{en:"<b>Krishna (1,400 km):</b> Mahabaleshwar → Vijayawada delta; tributaries <b>Tungabhadra, Bhima, Koyna, Musi</b>. <b>Pennar (597 km):</b> Nandi Hills → Gandikota canyon → Nellore.",te:"<b>కృష్ణ:</b> మహాబలేశ్వర్ → విజయవాడ డెల్టా (తుంగభద్ర, భీమా, మూసి). <b>పెన్నా:</b> నంది కొండలు → గండికోట."},
+ key:{en:"Krishna dams: <b>Almatti, Srisailam, Nagarjuna Sagar</b>. Kolleru Lake sits between Godavari–Krishna deltas.",te:"ఆల్మట్టి, శ్రీశైలం, నాగార్జున సాగర్; డెల్టాల మధ్య కొల్లేరు సరస్సు."}},
+{id:"kaveri",n:{en:"Kaveri (Cauvery, 805 km)",te:"కావేరి నది (805 కి.మీ)"},tag:"Talakaveri (KA) → Thanjavur Delta (TN)",c:"--c-5",x:285,y:355,
+ d:{en:"Rises in Brahmagiri Hills; forms <b>Sivasamudram &amp; Hogenakkal Falls</b>. Year-round flow due to dual SW + NE monsoons.",te:"బ్రహ్మగిరి కొండల్లో పుట్టి శివసముద్రం, హోగెనక్కల్ జలపాతాలు ఏర్పరుస్తుంది. రెండు రుతుపవనాలతో నిత్య ప్రవాహం."},
+ key:{en:"Dams: <b>Krishna Raja Sagara (KRS)</b> &amp; <b>Mettur Dam</b>.",te:"KRS మరియు మెట్టూర్ ఆనకట్టలు."}},
+{id:"periyar",n:{en:"Periyar, Mandovi & Zuari",te:"పెరియార్, మాండోవి & జువారి"},tag:"West Coast · Kerala, Karnataka & Goa",c:"--c-2",x:195,y:335,
+ d:{en:"<b>Periyar (244 km):</b> Kerala's longest river (Idukki Dam). <b>Sharavati (KA):</b> Jog Falls. <b>Mandovi &amp; Zuari:</b> Goa's tidal lifelines (Dudhsagar Falls on Mandovi).",te:"<b>పెరియార్:</b> కేరళ జీవనాడి (ఇడుక్కి). <b>శరావతి:</b> జోగ్ జలపాతం. <b>మాండోవి–జువారి:</b> గోవా నదులు (దూధ్‌సాగర్)."},
+ key:{en:"Short steep mountain streams ideal for hydroelectricity; end in Vembanad/coast.",te:"జలవిద్యుత్ ఉత్పత్తికి అనువైన వేగవంతమైన పశ్చిమ నదులు."}}
+];
+
+const LAKE_ROWS=[
+[{en:"Wular Lake",te:"ఉలార్ సరస్సు"},{en:"Jammu &amp; Kashmir",te:"జమ్మూ &amp; కాశ్మీర్"},{en:"<b>Freshwater</b> · Tectonic (Jhelum-fed)",te:"<b>మంచినీరు</b> · టెక్టానిక్"},{en:"<b>Largest freshwater lake</b> in India",te:"భారత్‌లో అతిపెద్ద మంచినీటి సరస్సు"}],
+[{en:"Loktak Lake",te:"లోక్‌తక్ సరస్సు"},{en:"Manipur",te:"మణిపూర్"},{en:"<b>Freshwater</b> · Tectonic depression",te:"<b>మంచినీరు</b> · టెక్టానిక్"},{en:"Floating <i>phumdis</i> &amp; Keibul Lamjao (world's only floating NP)",te:"తేలియాడే ఫుమ్డీలు &amp; కేబుల్ లాంజావ్ NP"}],
+[{en:"Kolleru Lake",te:"కొల్లేరు సరస్సు"},{en:"Andhra Pradesh",te:"ఆంధ్రప్రదేశ్"},{en:"<b>Freshwater</b> · Inter-deltaic",te:"<b>మంచినీరు</b> · డెల్టా మధ్యస్థం"},{en:"Between Godavari &amp; Krishna deltas; Ramsar site",te:"గోదావరి–కృష్ణా డెల్టాల మధ్య రాంసర్ సైట్"}],
+[{en:"Chilika Lake",te:"చిలికా సరస్సు"},{en:"Odisha",te:"ఒడిశా"},{en:"<b>Brackish</b> · Coastal Lagoon",te:"<b>మిశ్రమ ఉప్పు</b> · తీర లాగూన్"},{en:"<b>Largest lagoon</b> in India; 1st Ramsar site (1981)",te:"అతిపెద్ద లాగూన్; దేశంలో తొలి రాంసర్ సైట్"}],
+[{en:"Pulicat Lake",te:"పులికాట్ సరస్సు"},{en:"AP &amp; Tamil Nadu border",te:"AP &amp; తమిళనాడు సరిహద్దు"},{en:"<b>Brackish</b> · Coastal Lagoon",te:"<b>మిశ్రమ ఉప్పు</b> · తీర లాగూన్"},{en:"2nd largest lagoon; barrier island <b>Sriharikota</b> (ISRO)",te:"శ్రీహరికోట ద్వీపం ద్వారా వేరుచేయబడింది"}],
+[{en:"Vembanad Lake",te:"వెంబనాడ్ సరస్సు"},{en:"Kerala",te:"కేరళ"},{en:"<b>Brackish</b> · Backwater Kayal",te:"<b>మిశ్రమ ఉప్పు</b> · కాయల్"},{en:"<b>Longest lake</b> in India (~96 km); Nehru Boat Race",te:"భారత్‌లో అతి పొడవైన సరస్సు (~96 కి.మీ)"}],
+[{en:"Sambhar Lake",te:"సాంబార్ సరస్సు"},{en:"Rajasthan",te:"రాజస్థాన్"},{en:"<b>Saltwater</b> · Inland Playa",te:"<b>ఉప్పునీరు</b> · అంతర్గత ప్లాయా"},{en:"<b>Largest inland saltwater lake</b> in India",te:"అతిపెద్ద అంతర్గత ఉప్పు సరస్సు"}],
+[{en:"Pangong Tso",te:"పాంగాంగ్ త్సో"},{en:"Ladakh",te:"లడఖ్"},{en:"<b>Saltwater</b> · Endorheic Glacial",te:"<b>ఉప్పునీరు</b> · ఎండోర్హీక్"},{en:"Trans-Himalayan high-altitude (~4,350 m) lake",te:"లడఖ్ ఎత్తైన సరిహద్దు సరస్సు"}],
+[{en:"Lonar Lake",te:"లోనార్ సరస్సు"},{en:"Buldhana, Maharashtra",te:"మహారాష్ట్ర"},{en:"<b>Saline/Alkaline</b> · Meteorite Crater",te:"<b>క్షార/ఉప్పు</b> · ఉల్కాపాత బిలం"},{en:"Formed by meteorite impact in Deccan basalt",te:"బసాల్ట్ శిలపై ఉల్కాపాతంతో ఏర్పడిన క్రేటర్ సరస్సు"}]
+];
+
+const DISPUTE_ROWS=[
+[{en:"Godavari Tribunal (GWDT)",te:"గోదావరి ట్రిబ్యునల్"},{en:"1969 (Award 1980)",te:"1969"},{en:"MH, AP/TG, KA, MP, OD",te:"MH, AP/TG, KA, MP, OD"},{en:"Smoothly implemented historic award",te:"విజయవంతంగా అమలైన తీర్పు"}],
+[{en:"Krishna Tribunals (KWDT-I &amp; II)",te:"కృష్ణ ట్రిబ్యునళ్ళు I &amp; II"},{en:"1969 &amp; 2004",te:"1969 &amp; 2004"},{en:"MH, KA, AP, TG",te:"MH, KA, AP, TG"},{en:"KWDT-II extended for AP–Telangana allocation",te:"AP–తెలంగాణ విభజన తర్వాత పునర్విభజన"}],
+[{en:"Narmada Tribunal (NWDT)",te:"నర్మదా ట్రిబ్యునల్"},{en:"1969 (Award 1979)",te:"1969"},{en:"MP, GJ, MH, RJ",te:"MP, GJ, MH, RJ"},{en:"Fixed Sardar Sarovar height &amp; Rajasthan desert share",te:"సర్దార్ సరోవర్ ఎత్తు &amp; వాటాల నిర్ణయం"}],
+[{en:"Ravi–Beas Tribunal",te:"రావి–బియాస్ ట్రిబ్యునల్"},{en:"1986",te:"1986"},{en:"PB, HR, RJ",te:"పంజాబ్, హర్యానా, రాజస్థాన్"},{en:"Sutlej–Yamuna Link (SYL) Canal still contentious",te:"SYL కాలువ వివాదం ఇంకా పెండింగ్"}],
+[{en:"Cauvery Tribunal (CWDT)",te:"కావేరి ట్రిబ్యునల్"},{en:"1990 (SC 2018)",te:"1990 (SC 2018)"},{en:"KA, TN, KL, PY",te:"KA, TN, KL, PY"},{en:"SC slightly raised KA share; created Cauvery Management Authority",te:"SC తుది తీర్పు; CWMA ఏర్పాటు"}],
+[{en:"Mahadayi (Mandovi) &amp; Mahanadi",te:"మహాదాయి &amp; మహానది"},{en:"2010 &amp; 2018",te:"2010 &amp; 2018"},{en:"Goa–KA–MH; OD–CG",te:"గోవా–KA–MH; ఒడిశా–CG"},{en:"Mahadayi diversion &amp; Odisha–Chhattisgarh barrage row",te:"మళ్లించే నీటి వాటాలపై విచారణలు"}]
+];
+
+const DAM_ROWS=[
+[{en:"Tehri Dam",te:"తెహ్రీ ఆనకట్ట"},{en:"Bhagirathi · Uttarakhand",te:"భాగీరథి · ఉత్తరాఖండ్"},{en:"<b>Tallest dam</b> in India (260.5 m rockfill)",te:"భారత్‌లో అత్యంత ఎత్తైన ఆనకట్ట (260.5 మీ)"}],
+[{en:"Bhakra–Nangal Project",te:"భాక్రా–నంగల్ ప్రాజెక్టు"},{en:"Sutlej · HP / Punjab",te:"సట్లజ్ · HP / పంజాబ్"},{en:"226 m concrete gravity dam; creates <b>Gobind Sagar</b>",te:"226 మీ గ్రావిటీ డ్యామ్; గోవింద్ సాగర్ జలాశయం"}],
+[{en:"Hirakud Dam",te:"హీరాకుడ్ ఆనకట్ట"},{en:"Mahanadi · Odisha",te:"మహానది · ఒడిశా"},{en:"<b>Longest mainstream earthen dam</b> (4.8 km / 25.8 km with dykes)",te:"ప్రపంచంలో అతి పొడవైన మట్టి ఆనకట్టల్లో ఒకటి"}],
+[{en:"Damodar Valley (DVC)",te:"దామోదర్ వ్యాలీ (DVC)"},{en:"Damodar &amp; Barakar · JH / WB",te:"దామోదర్ · జార్ఖండ్ / WB"},{en:"India's <b>1st multipurpose project (1948)</b>, TVA model (Tilaiya, Maithon, Panchet)",te:"దేశ తొలి బహుళార్థసాధక ప్రాజెక్టు (1948)"}],
+[{en:"Sardar Sarovar &amp; Indira Sagar",te:"సర్దార్ సరోవర్ &amp; ఇందిరా సాగర్"},{en:"Narmada · Gujarat / MP",te:"నర్మద · గుజరాత్ / MP"},{en:"4-state lifeline; MP's Indira Sagar has huge reservoir storage",te:"4 రాష్ట్రాలకు నీరు; భారీ నిల్వ సామర్థ్యం"}],
+[{en:"Nagarjuna Sagar &amp; Polavaram",te:"నాగార్జున సాగర్ &amp; పోలవరం"},{en:"Krishna &amp; Godavari · TG / AP",te:"కృష్ణ &amp; గోదావరి · TG / AP"},{en:"Major Telugu states' irrigation/hydropower backbones",te:"తెలుగు రాష్ట్రాల ప్రధాన నీటిపారుదల ఆయువుపట్టు"}],
+[{en:"Rihand Dam (GB Pant Sagar)",te:"రిహాండ్ ఆనకట్ట"},{en:"Rihand (Son trib.) · UP",te:"రిహాండ్ · ఉత్తరప్రదేశ్"},{en:"<b>Largest artificial reservoir by volume</b> (Gobind Ballabh Pant Sagar)",te:"ఘనపరిమాణంలో దేశ అతిపెద్ద మానవనిర్మిత జలాశయం"}]
+];
+
+/* ═════════ QUIZ (18) ═════════ */
+const QUIZ=[
+{q:{en:"Which Indian drainage basin covers roughly 26% of India's geographical area — the largest?",te:"భారతదేశంలో అత్యధికంగా సుమారు 26% భూభాగాన్ని ఆక్రమించిన నదీ పరీవాహకం?"},o:[{en:"Indus Basin",te:"సింధు పరీవాహకం"},{en:"Ganga Basin",te:"గంగా పరీవాహకం"},{en:"Godavari Basin",te:"గోదావరి పరీవాహకం"},{en:"Brahmaputra Basin",te:"బ్రహ్మపుత్ర పరీవాహకం"}],a:1,e:{en:"The Ganga Basin covers ~8.61 lakh sq km (~26% of India), making it the largest river basin in India.",te:"గంగా పరీవాహకం (~8.61 లక్షల చ.కి.మీ) భారత్‌లో అతిపెద్దది."}},
+{q:{en:"Which upland serves as the major water divide separating the Indus and Ganga drainage systems?",te:"సింధు మరియు గంగా నదీ వ్యవస్థలను వేరు చేసే ప్రధాన జల విభాజకం?"},o:[{en:"Western Ghats",te:"పశ్చిమ కనుమలు"},{en:"Ambala Water Divide",te:"అంబాలా జల విభాజకం"},{en:"Satpura Range",te:"సాత్పురా శ్రేణి"},{en:"Maikal Range",te:"మైకాల్ శ్రేణి"}],a:1,e:{en:"The Ambala upland acts as the subtle topographic water divide between the Indus and Ganga river systems.",te:"అంబాలా ఎత్తైన ప్రాంతం సింధు–గంగా వ్యవస్థలను వేరు చేస్తుంది."}},
+{q:{en:"At Amarkantak Plateau, rivers radiate outward in different directions. Which drainage pattern is this?",te:"అమర్‌కంటక్ నుండి నదులు అన్ని దిశలకు ప్రవహించే నమూనా?"},o:[{en:"Trellis",te:"జాలక"},{en:"Centripetal",te:"కేంద్రాభిముఖ"},{en:"Radial",te:"అరేయ (Radial)"},{en:"Dendritic",te:"వృక్షాకార"}],a:2,e:{en:"Outward flow from a central dome/peak (like Narmada, Son &amp; Johilla around Amarkantak) forms a Radial pattern.",te:"ఒకే కేంద్రం నుండి నలువైపులా ప్రవహించడాన్ని అరేయ నమూనా అంటారు."}},
+{q:{en:"Under the Indus Waters Treaty (1960), which 3 rivers were allocated to India for exclusive use?",te:"1960 సింధు జల ఒప్పందం ప్రకారం భారత్‌కు పూర్తి హక్కు ఉన్న 3 తూర్పు నదులు?"},o:[{en:"Indus, Jhelum, Chenab",te:"సింధు, జీలం, చీనాబ్"},{en:"Ravi, Beas, Sutlej",te:"రావి, బియాస్, సట్లజ్"},{en:"Jhelum, Ravi, Sutlej",te:"జీలం, రావి, సట్లజ్"},{en:"Indus, Beas, Chenab",te:"సింధు, బియాస్, చీనాబ్"}],a:1,e:{en:"Eastern rivers (Ravi, Beas, Sutlej) → India; Western rivers (Indus, Jhelum, Chenab) → Pakistan.",te:"రావి, బియాస్, సట్లజ్ (తూర్పు నదులు) భారత్‌కు కేటాయించబడ్డాయి."}},
+{q:{en:"Which of the five Panjnad tributaries of the Indus flows ENTIRELY within India before joining Sutlej?",te:"సింధు ఉపనదులలో పూర్తిగా భారతదేశంలోనే ప్రవహించి సట్లజ్‌లో కలిసే నది?"},o:[{en:"Chenab",te:"చీనాబ్"},{en:"Jhelum",te:"జీలం"},{en:"Beas",te:"బియాస్"},{en:"Ravi",te:"రావి"}],a:2,e:{en:"The Beas rises at Beas Kund near Rohtang and meets the Sutlej at Harike inside Punjab, India.",te:"బియాస్ నది హరికే వద్ద భారతదేశంలోనే సట్లజ్‌లో కలుస్తుంది."}},
+{q:{en:"At Rudraprayag, which tributary merges with the Alaknanda River?",te:"రుద్రప్రయాగ వద్ద అలకనందతో కలిసే నది ఏది?"},o:[{en:"Dhauliganga",te:"ధౌలిగంగ"},{en:"Pindar",te:"పిండార్"},{en:"Mandakini",te:"మందాకిని"},{en:"Bhagirathi",te:"భాగీరథి"}],a:2,e:{en:"Vishnu=Dhauliganga, Nanda=Nandakini, Karna=Pindar, Rudra=Mandakini (from Kedarnath), Dev=Bhagirathi.",te:"రుద్రప్రయాగ వద్ద కేదార్‌నాథ్ నుండి వచ్చే మందాకిని అలకనందలో కలుస్తుంది."}},
+{q:{en:"Which left-bank tributary of the Ganga originates in the plains (Gomat Taal) rather than the Himalayas?",te:"హిమాలయాలలో కాకుండా మైదానంలో పుట్టే గంగా ఎడమవైపు ఉపనది?"},o:[{en:"Ghaghara",te:"ఘాఘరా"},{en:"Gomti",te:"గోమతి"},{en:"Gandak",te:"గండక్"},{en:"Kosi",te:"కోసి"}],a:1,e:{en:"Gomti originates from Gomat Taal (Fulhaar Jheel) in Pilibhit district, Uttar Pradesh plains.",te:"గోమతి నది ఉత్తరప్రదేశ్ మైదానంలోని గోమత్ తాల్ వద్ద పుడుతుంది."}},
+{q:{en:"In Arunachal Pradesh, after bending around Namcha Barwa, the Brahmaputra enters India as the?",te:"నామ్చా బర్వా వద్ద వంపు తిరిగి అరుణాచల్‌లో ప్రవేశించేటప్పుడు బ్రహ్మపుత్ర పేరు?"},o:[{en:"Tsangpo",te:"త్సాంగ్‌పో"},{en:"Dihang / Siang",te:"దిహాంగ్ / సియాంగ్"},{en:"Jamuna",te:"జమున"},{en:"Padma",te:"పద్మా"}],a:1,e:{en:"Tsangpo (Tibet) → Dihang/Siang (Arunachal) → Brahmaputra (Assam) → Jamuna (Bangladesh).",te:"టిబెట్‌లో త్సాంగ్‌పో, అరుణాచల్‌లో దిహాంగ్/సియాంగ్, అస్సాంలో బ్రహ్మపుత్ర."}},
+{q:{en:"Which Peninsular river is famous as 'Dakshin Ganga' and is India's longest Peninsular river (~1,465 km)?",te:"ద్వీపకల్ప భారతదేశంలో అతి పొడవైన నది (~1,465 కి.మీ) మరియు 'దక్షిణ గంగ'?"},o:[{en:"Krishna",te:"కృష్ణ"},{en:"Mahanadi",te:"మహానది"},{en:"Godavari",te:"గోదావరి"},{en:"Kaveri",te:"కావేరి"}],a:2,e:{en:"Godavari (1,465 km) rises at Trimbakeshwar, Maharashtra and drains ~3.13 lakh sq km.",te:"గోదావరి (1,465 కి.మీ) ద్వీపకల్పపు అతిపెద్ద నది."}},
+{q:{en:"Why does the Kaveri carry water almost throughout the year unlike most other Peninsular rivers?",te:"ఇతర ద్వీపకల్ప నదుల్లా కాకుండా కావేరిలో ఏడాదంతా నీరు ఎందుకు ఉంటుంది?"},o:[{en:"Glacial melting in Nilgiris",te:"నీలగిరి మంచు కరగడం"},{en:"Upper basin gets SW monsoon and lower basin gets retreating NE winter monsoon",te:"ఎగువన నైరుతి & దిగువన ఈశాన్య రుతుపవనాల వల్ల"},{en:"Underground Himalayan link",te:"హిమాలయ జల సంధానం"},{en:"Tidal inflow",te:"ఆటుపోట్ల నీరు"}],a:1,e:{en:"Upper catchment in Karnataka gets summer SW rains; lower TN basin gets winter NE rains.",te:"రెండు రుతుపవన కాలాలలోనూ వర్షాలు పొందడం కావేరి ప్రత్యేకత."}},
+{q:{en:"Which river flows through a rift valley between the Vindhya and Satpura ranges to form Dhuandhar Falls?",te:"వింధ్య మరియు సాత్పురా పర్వతాల మధ్య పగులు లోయలో ప్రవహించి ధూంధార్ జలపాతం ఏర్పరిచే నది?"},o:[{en:"Tapi",te:"తపి"},{en:"Mahi",te:"మహి"},{en:"Narmada",te:"నర్మద"},{en:"Son",te:"సోన్"}],a:2,e:{en:"Narmada rises at Amarkantak and carves Marble Rocks / Dhuandhar Falls near Jabalpur inside the Vindhya–Satpura rift.",te:"నర్మదా నది జబల్‌పూర్ వద్ద ధూంధార్ జలపాతాన్ని ఏర్పరుస్తుంది."}},
+{q:{en:"Which Indian river uniquely crosses the Tropic of Cancer twice?",te:"కర్కట రేఖను రెండుసార్లు దాటే భారతదేశపు ఏకైక నది?"},o:[{en:"Sabarmati",te:"సబర్మతి"},{en:"Mahi",te:"మహి"},{en:"Luni",te:"లూనీ"},{en:"Narmada",te:"నర్మద"}],a:1,e:{en:"Mahi rises in MP, flows north across the Tropic of Cancer into Rajasthan, then turns SW across it again into Gujarat.",te:"మహి నది కర్కటరేఖను రెండుసార్లు దాటుతుంది."}},
+{q:{en:"Which is the longest inland (endorheic) river of India that disappears into the Rann of Kutch?",te:"సముద్రంలో కలవకుండా కచ్ రణ్‌లో అంతమయ్యే భారత్‌లోని అతి పొడవైన అంతర్గత నది?"},o:[{en:"Mahi",te:"మహి"},{en:"Luni",te:"లూనీ"},{en:"Periyar",te:"పెరియార్"},{en:"Sabarmati",te:"సబర్మతి"}],a:1,e:{en:"The Luni rises in the Aravallis near Ajmer and dissipates into the marshy Rann of Kutch.",te:"లూనీ నది కచ్ రణ్‌లో అదృశ్యమవుతుంది."}},
+{q:{en:"Which Constitutional Article empowers Parliament to set up tribunals and exclude courts from inter-state river disputes?",te:"అంతర్-రాష్ట్ర నదీ జల వివాదాల కోసం ట్రిబ్యునళ్ళ ఏర్పాటుకు వీలు కల్పించే రాజ్యాంగ అధికరణ?"},o:[{en:"Article 248",te:"అధికరణ 248"},{en:"Article 262",te:"అధికరణ 262"},{en:"Article 263",te:"అధికరణ 263"},{en:"Article 280",te:"అధికరణ 280"}],a:1,e:{en:"Article 262(1) &amp; (2) provide the constitutional basis for the Inter-State River Water Disputes Act, 1956.",te:"ఆర్టికల్ 262 అంతర్-రాష్ట్ర నదీ జల వివాదాలకు రాజ్యాంగ ఆధారం."}},
+{q:{en:"Which dam is India's TALLEST dam (260.5 m) built across the Bhagirathi River?",te:"భాగీరథి నదిపై నిర్మించిన భారతదేశపు అత్యంత ఎత్తైన ఆనకట్ట (260.5 మీ)?"},o:[{en:"Bhakra Dam",te:"భాక్రా డ్యామ్"},{en:"Hirakud Dam",te:"హీరాకుడ్ డ్యామ్"},{en:"Tehri Dam",te:"తెహ్రీ ఆనకట్ట"},{en:"Nagarjuna Sagar",te:"నాగార్జున సాగర్"}],a:2,e:{en:"Tehri Dam (260.5 m) on the Bhagirathi in Uttarakhand is India's highest dam (Hirakud is longest).",te:"ఉత్తరాఖండ్‌లోని తెహ్రీ ఆనకట్ట దేశంలోనే అత్యంత ఎత్తైనది."}},
+{q:{en:"India's first national river-interlinking project transfers surplus water from which river to which water-scarce river?",te:"భారతదేశపు తొలి జాతీయ నదుల అనుసంధాన ప్రాజెక్టు ఏ నదులను కలుపుతుంది?"},o:[{en:"Kosi to Mechi",te:"కోసి – మేచి"},{en:"Ken to Betwa",te:"కెన్ – బెట్వా"},{en:"Godavari to Cauvery",te:"గోదావరి – కావేరి"},{en:"Narmada to Tapi",te:"నర్మద – తపి"}],a:1,e:{en:"The Ken–Betwa Link Project transfers surplus Ken water (MP) to Betwa (UP) to irrigate drought-prone Bundelkhand.",te:"కెన్–బెత్వా అనుసంధాన ప్రాజెక్టు బుందేల్‌ఖండ్ ప్రాంతానికి నీరందిస్తుంది."}},
+{q:{en:"Which pair correctly matches India's largest freshwater lake and largest inland saltwater lake?",te:"భారత్‌లో అతిపెద్ద మంచినీటి సరస్సు & అతిపెద్ద అంతర్గత ఉప్పు సరస్సు జత?"},o:[{en:"Dal & Pulicat",te:"డాల్ & పులికాట్"},{en:"Wular & Sambhar",te:"ఉలార్ & సాంబార్"},{en:"Loktak & Chilika",te:"లోక్‌తక్ & చిలికా"},{en:"Kolleru & Vembanad",te:"కొల్లేరు & వెంబనాడ్"}],a:1,e:{en:"Wular (J&K, tectonic) = largest freshwater; Sambhar (RJ, playa) = largest inland saltwater; Chilika = largest brackish lagoon.",te:"ఉలార్ = అతిపెద్ద మంచినీటి; సాంబార్ = అతిపెద్ద అంతర్గత ఉప్పు సరస్సు."}},
+{q:{en:"Lonar Lake in Buldhana (Maharashtra) is geologically famous as a?",te:"మహారాష్ట్రలోని లోనార్ సరస్సు భౌగోళికంగా దేనికి ప్రసిద్ధి?"},o:[{en:"Coastal lagoon",te:"తీర లాగూన్"},{en:"Oxbow lake",te:"ఆక్స్‌బో సరస్సు"},{en:"Meteorite impact crater lake",te:"ఉల్కాపాత బిలం సరస్సు"},{en:"Glacial cirque lake",te:"హిమానీనద సరస్సు"}],a:2,e:{en:"Lonar Lake is a saline-alkaline crater lake formed by a meteorite impact on Deccan Trap basalt.",te:"దక్కన్ బసాల్ట్‌పై ఉల్క పడటంతో లోనార్ సరస్సు ఏర్పడింది."}}
+];
+
+/* ═════════ FLASHCARDS (18) ═════════ */
+const FC=[
+{f:{en:"Drainage share: Bay of Bengal vs Arabian Sea & Ambala Divide?",te:"బంగాళాఖాతం vs అరేబియా నీటి వాటా & అంబాలా విభాజకం?"},b:{en:"77% drains east to Bay of Bengal; 23% drains west to Arabian Sea. Ambala divides Indus from Ganga.",te:"77% తూర్పు (బంగాళాఖాతం), 23% పశ్చిమ (అరేబియా); అంబాలా సింధు–గంగాలను వేరుచేస్తుంది."}},
+{f:{en:"Contrast Antecedent vs Superimposed rivers with Indian examples.",te:"పూర్వగామి vs అధ్యారోపిత నదుల మధ్య తేడా?"},b:{en:"Antecedent = older than uplift (Indus, Sutlej, Brahmaputra). Superimposed = cut cover onto buried strata (Chambal, Damodar).",te:"పూర్వగామి: సింధు, సట్లజ్, బ్రహ్మపుత్ర; అధ్యారోపిత: చంబల్, దామోదర్."}},
+{f:{en:"4 key differences between Himalayan & Peninsular rivers?",te:"హిమాలయ & ద్వీపకల్ప నదుల మధ్య 4 ముఖ్య తేడాలు?"},b:{en:"Himalayan = perennial, snow+rain, meandering, V-gorges. Peninsular = seasonal, rain-fed, fixed channels, shallow old valleys.",te:"హిమాలయ = జీవనదులు, మెలికలు; ద్వీపకల్ప = వర్షాధార, స్థిర మార్గం."}},
+{f:{en:"5 Panjnad tributaries of Indus & which flows wholly in India?",te:"సింధు 5 ఉపనదులు & పూర్తిగా భారత్‌లో ప్రవహించేది?"},b:{en:"Jhelum, Chenab (largest), Ravi, Beas, Sutlej. Beas flows wholly inside India to join Sutlej at Harike.",te:"జీలం, చీనాబ్, రావి, బియాస్, సట్లజ్. బియాస్ పూర్తిగా భారత్‌లోనే కలుస్తుంది."}},
+{f:{en:"Indus Waters Treaty (1960): Eastern vs Western allocation?",te:"1960 సింధు జల ఒప్పందం: తూర్పు vs పశ్చిమ నదులు?"},b:{en:"Eastern (Ravi, Beas, Sutlej) → India. Western (Indus, Jhelum, Chenab) → Pakistan (India limited hydro/irrigation).",te:"తూర్పు (రావి, బియాస్, సట్లజ్) భారత్; పశ్చిమ (సింధు, జీలం, చీనాబ్) పాకిస్తాన్."}},
+{f:{en:"Name the 5 Panch Prayags along the Alaknanda (N→S).",te:"అలకనంద వెంట 5 పంచ ప్రయాగలు (ఉ→ద)?"},b:{en:"Vishnu (Dhauliganga) → Nanda (Nandakini) → Karna (Pindar) → Rudra (Mandakini) → Dev (Bhagirathi = Ganga).",te:"విష్ణు(ధౌలి) → నంద(నందాకిని) → కర్ణ(పిండార్) → రుద్ర(మందాకిని) → దేవ(భాగీరథి)."}},
+{f:{en:"Ganga Left-bank vs Right-bank tributaries & plains-born river?",te:"గంగా ఎడమ vs కుడి ఉపనదులు & మైదానంలో పుట్టే నది?"},b:{en:"Left: Ramganga, Gomti (plains-born!), Ghaghara, Gandak, Kosi, Mahananda. Right: Yamuna, Son, Damodar.",te:"ఎడమ: గోమతి (మైదాన పుట్టుక!), ఘాఘరా, గండక్, కోసి; కుడి: యమునా, సోన్."}},
+{f:{en:"Brahmaputra's 4 names & largest right-bank tributary?",te:"బ్రహ్మపుత్ర 4 పేర్లు & అతిపెద్ద ఉపనది?"},b:{en:"Tsangpo (Tibet) → Dihang (Arunachal) → Brahmaputra (Assam) → Jamuna (Bangladesh). Subansiri is largest right-bank trib.",te:"త్సాంగ్‌పో → దిహాంగ్ → బ్రహ్మపుత్ర → జమున. సుబన్సిరి పెద్ద ఉపనది."}},
+{f:{en:"Godavari origin, length & major left/right tributaries?",te:"గోదావరి పుట్టుక, పొడవు & ఉపనదులు?"},b:{en:"1,465 km; Trimbakeshwar (MH). Left: Purna, Pranhita, Indravati, Sabari. Right: Manjira, Pravara.",te:"1,465 కి.మీ; త్రయంబకేశ్వర్. ప్రాణహిత, ఇంద్రావతి, శబరి, మంజీర."}},
+{f:{en:"Krishna tributaries & why Kaveri stays perennial?",te:"కృష్ణ ఉపనదులు & కావేరి ఎందుకు నిత్య ప్రవాహం?"},b:{en:"Krishna (1,400 km): Tungabhadra, Bhima, Koyna, Musi. Kaveri (805 km) catches both SW (KA) & NE (TN) monsoons.",te:"కృష్ణ: తుంగభద్ర, భీమా, మూసి. కావేరి రెండు రుతుపవనాలతో ప్రవహిస్తుంది."}},
+{f:{en:"Pennar (Gandikota) & Subarnarekha (Hundru) origins?",te:"పెన్నా & సువర్ణరేఖ పుట్టుకలు & జలపాతాలు?"},b:{en:"Pennar rises in Nandi Hills (KA), carves Gandikota canyon (AP). Subarnarekha rises near Ranchi, hosts Hundru Falls.",te:"పెన్నా: నంది కొండలు (గండికోట); సువర్ణరేఖ: రాంచీ (హుండ్రు)."}},
+{f:{en:"Narmada & Tapi: why estuaries, not deltas + origins?",te:"నర్మద & తపి ఎందుకు ఎశ్చువరీలు ఏర్పరుస్తాయి?"},b:{en:"Both flow west in rift valleys over hard rock (less silt, steep coast). Narmada: Amarkantak (1,312 km). Tapi: Multai (724 km).",te:"పగులు లోయల్లో కఠిన శిలలపై తక్కువ ఒండ్రుతో వేగంగా ప్రవహించి ఎశ్చువరీలు ఏర్పరుస్తాయి."}},
+{f:{en:"Mahi, Sabarmati, Luni, Periyar & Mandovi special facts?",te:"మహి, సబర్మతి, లూనీ, పెరియార్, మాండోవి ప్రత్యేకతలు?"},b:{en:"Mahi crosses Tropic of Cancer 2×; Luni = inland Rann river; Periyar = Kerala lifeline; Dudhsagar Falls on Mandovi (Goa).",te:"మహి కర్కటరేఖను 2× దాటుతుంది; లూనీ అంతర్గతం; పెరియార్ కేరళ; మాండోవి గోవా."}},
+{f:{en:"Record Dams: tallest, longest, 1st multipurpose & largest reservoir?",te:"రికార్డు ఆనకట్టలు: ఎత్తు, పొడవు, తొలి, పెద్ద జలాశయం?"},b:{en:"Tehri (tallest 260.5 m, Bhagirathi), Hirakud (longest, Mahanadi), DVC (1st multipurpose 1948), Rihand/GB Pant Sagar (largest volume).",te:"తెహ్రీ (ఎత్తు), హీరాకుడ్ (పొడవు), DVC (1948 తొలి), రిహాండ్ (పెద్ద జలాశయం)."}},
+{f:{en:"Constitutional Article 262 & 5 major Water Tribunals?",te:"ఆర్టికల్ 262 & 5 ముఖ్య నదీ జల ట్రిబ్యునళ్ళు?"},b:{en:"Art. 262 lets Parliament create ISRWD Act 1956 tribunals (Godavari, Krishna, Narmada, Cauvery, Ravi–Beas, Mahadayi).",te:"ఆర్టికల్ 262 (1956 చట్టం): గోదావరి, కృష్ణ, నర్మద, కావేరి, రావి–బియాస్."}},
+{f:{en:"First national river-interlinking project & Ganga cleanup flagship?",te:"తొలి నదుల అనుసంధాన ప్రాజెక్టు & గంగా శుద్ధి పథకం?"},b:{en:"Ken–Betwa Link (MP–UP, Daudhan Dam, Panna TR); Ganga Action Plan (1985) → Namami Gange (2014). Key pollution metrics: DO & BOD.",te:"కెన్–బెత్వా (పన్నా అభయారణ్యం); నమామి గంగే (2014)."}},
+{f:{en:"Groundwater contamination contrast: Ganga Plain vs Peninsular dry belt?",te:"భూగర్భజల కాలుష్యం: గంగా మైదానం vs ద్వీపకల్పం?"},b:{en:"Alluvial Ganga–Brahmaputra delta suffers Arsenic contamination; Peninsular hard-rock belts suffer Fluoride & over-extraction in NW India.",te:"గంగాలో ఆర్సెనిక్; కఠిన శిలల ప్రాంతాల్లో ఫ్లోరైడ్; NW భారత్‌లో అధిక తోడివేత."}},
+{f:{en:"Match 6 lakes: Wular, Loktak, Kolleru, Chilika, Vembanad, Sambhar, Lonar.",te:"సరస్సుల రకాలు: ఉలార్, లోక్‌తక్, కొల్లేరు, చిలికా, వెంబనాడ్, సాంబార్, లోనార్?"},b:{en:"Fresh: Wular (tectonic max), Loktak (phumdis), Kolleru. Brackish lagoons: Chilika (largest), Vembanad (longest). Salt: Sambhar (inland max), Lonar (crater).",te:"మంచినీరు: ఉలార్, లోక్‌తక్, కొల్లేరు; లాగూన్లు: చిలికా, వెంబనాడ్; ఉప్పు: సాంబార్, లోనార్."}}
+];
+
+/* ═════════ MNEMONICS (15) ═════════ */
+const MN=[
+{t:{en:"Indus Panjnad (N→S)",te:"సింధు 5 ఉపనదులు (ఉ→ద)"},code:"I-J-C-R-B-S",p:{en:"Indus → Jhelum → Chenab → Ravi → Beas → Sutlej.",te:"సింధు → జీలం → చీనాబ్ → రావి → బియాస్ → సట్లజ్."}},
+{t:{en:"Indus Waters Treaty 1960",te:"సింధు జల ఒప్పందం"},code:"E = R-B-S (Ind) · W = I-J-C (Pak)",p:{en:"Eastern (Ravi, Beas, Sutlej) to India; Western (Indus, Jhelum, Chenab) to Pakistan.",te:"తూర్పు 3 భారత్‌కు; పశ్చిమ 3 పాకిస్తాన్‌కు."}},
+{t:{en:"Panch Prayag Order (N→S)",te:"పంచ ప్రయాగల క్రమం"},code:"Vi-Na-Ka-Ru-De",p:{en:"Vishnuprayag → Nandaprayag → Karnaprayag → Rudraprayag → Devprayag.",te:"విష్ణు → నంద → కర్ణ → రుద్ర → దేవప్రయాగ."}},
+{t:{en:"Panch Prayag Tributaries",te:"ప్రయాగల ఉపనదులు"},code:"Dha-Na-Pi-Ma-Bha",p:{en:"Dhauliganga → Nandakini → Pindar → Mandakini → Bhagirathi (+ Alaknanda).",te:"ధౌలి → నందాకిని → పిండార్ → మందాకిని → భాగీరథి."}},
+{t:{en:"Ganga Left-Bank (W→E)",te:"గంగా ఎడమ ఉపనదులు"},code:"Ram-Gom-Gha-Gan-Ko-Ma",p:{en:"Ramganga → Gomti (plains!) → Ghaghara → Gandak → Kosi → Mahananda.",te:"రామ్‌గంగ → గోమతి → ఘాఘరా → గండక్ → కోసి → మహానంద."}},
+{t:{en:"Yamuna Right Tributaries (W→E)",te:"యమునా ఉపనదులు (ప→తూ)"},code:"Cha-Si-Be-Ke",p:{en:"Chambal → Sindh → Betwa → Ken (rising in Vindhyas/Malwa).",te:"చంబల్ → సింధ్ → బెత్వా → కెన్."}},
+{t:{en:"Brahmaputra's 4 Names",te:"బ్రహ్మపుత్ర 4 పేర్లు"},code:"Tsa-Di-Bra-Ja",p:{en:"Tsangpo (Tibet) → Dihang (Arunachal) → Brahmaputra (Assam) → Jamuna (Bangladesh).",te:"త్సాంగ్‌పో → దిహాంగ్ → బ్రహ్మపుత్ర → జమున."}},
+{t:{en:"Godavari Tributaries",te:"గోదావరి ఉపనదులు"},code:"Pu-Pra-In-Sa · Man",p:{en:"Left: Purna, Pranhita, Indravati, Sabari · Right: Manjira.",te:"ఎడమ: పూర్ణ, ప్రాణహిత, ఇంద్రావతి, శబరి; కుడి: మంజీర."}},
+{t:{en:"Rift Ranges & Rivers (N→S)",te:"పగులు లోయలు (ఉ→ద)"},code:"Vi-Nar-Sat-Tap-Aj",p:{en:"Vindhya → Narmada → Satpura → Tapi → Ajanta Range.",te:"వింధ్య → నర్మద → సాత్పురా → తపి → అజంతా."}},
+{t:{en:"Tropic of Cancer 2×",te:"కర్కటరేఖను 2× దాటే నది"},code:"Ma-Hi (2× Cancer)",p:{en:"Mahi crosses Tropic of Cancer twice; Congo=Equator 2×; Limpopo=Capricorn 2×.",te:"మహి = కర్కట 2×; కాంగో = భూమధ్య 2×; లింపోపో = మకర 2×."}},
+{t:{en:"River Length Top 5 (India)",te:"భారత నదుల పొడవు క్రమం"},code:"Ga > Go > Kr > Ya > Nar",p:{en:"Ganga (2525) > Godavari (1465) > Krishna (1400) > Yamuna (1376) > Narmada (1312).",te:"గంగా > గోదావరి > కృష్ణ > యమునా > నర్మద."}},
+{t:{en:"Peninsular Tributaries of Ganga",te:"గంగా–యమునా ద్వీపకల్ప ఉపనదులు"},code:"Ch-Be-Ke-Son-Dam",p:{en:"Chambal, Betwa, Ken (to Yamuna); Son &amp; Damodar (to Ganga/Hugli).",te:"చంబల్, బెత్వా, కెన్, సోన్, దామోదర్."}},
+{t:{en:"Record Dams",te:"రికార్డు ఆనకట్టలు"},code:"Te(Tall)-Hi(Long)-Ri(Vol)",p:{en:"Tehri (tallest 260.5 m), Hirakud (longest), Rihand/GB Pant Sagar (largest volume).",te:"తెహ్రీ (ఎత్తు), హీరాకుడ్ (పొడవు), రిహాండ్ (పెద్ద జలాశయం)."}},
+{t:{en:"Lake Superlatives",te:"సరస్సుల రికార్డులు"},code:"Wu(Fr)-Chi(Lag)-Vem(Lon)-Sam(Sal)",p:{en:"Wular (fresh), Chilika (lagoon), Vembanad (longest), Sambhar (inland salt), Lonar (crater).",te:"ఉలార్(మంచి), చిలికా(లాగూన్), వెంబనాడ్(పొడవు), సాంబార్(ఉప్పు), లోనార్(ఉల్క)."}},
+{t:{en:"Drainage Basin Split",te:"పరీవాహక వాటా"},code:"77% East · 23% West",p:{en:"77% Bay of Bengal deltas vs 23% Arabian Sea estuaries (W. Ghats divide).",te:"77% బంగాళాఖాతం డెల్టాలు · 23% అరేబియా సముద్రం."}}
+];
+
+/* ═════════ STATE ═════════ */
+let lang=store.en("lang",["en","te","both"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=typeof store.get("sound",true)==="boolean"?store.get("sound",true):true;
+let done=new Set(store.arr("done")),marks=new Set(store.arr("marks")),known=new Set(store.arr("known"));
+let best=(()=>{const b=store.get("best",null);return typeof b==="number"&&Number.isFinite(b)&&b>=0&&b<=100?b:null})(),filter="all",term="",mapsPlayed=false,cardsInView=false,chartPlayed=false;
+let curPen="godavari";
+
+/* ═════════ RENDER TOPICS ═════════ */
+function card(t){
+ const f=t.f.map(x=>`<li>${bi(x)}</li>`).join("");
+ const tip=t.tip?`<div class="tip"><b>📝 Exam tip · పరీక్ష చిట్కా</b>${bi(t.tip)}</div>`:"";
+ const mn=t.m?`<div class="mn"><b>💡 Shortcut · షార్ట్‌కట్</b><span class="code">${t.m.code}</span> — ${bi(t.m)}</div>`:"";
+ return `<article class="tc rv" id="${t.id}" data-tid="${t.id}" style="--acc:${t.acc}">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div>
+   <div class="tacts"><button class="tstar" data-star="${t.id}" aria-pressed="false" aria-label="Bookmark">★</button><button class="tchk" data-chk="${t.id}" aria-pressed="false" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${f}</ul>${tip}${mn}</article>`;
+}
+function renderTopics(){
+ const g={patterns:[],himalayan:[],peninsular:[],management:[]};
+ TOPICS.forEach(t=>g[t.g].push(card(t)));
+ $("#gridPatterns").innerHTML=g.patterns.join("")+`<div class="empty" id="emPatterns">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridHimalayan").innerHTML=g.himalayan.join("")+`<div class="empty" id="emHimalayan">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridPeninsular").innerHTML=g.peninsular.join("")+`<div class="empty" id="emPeninsular">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridManagement").innerHTML=g.management.join("")+`<div class="empty" id="emManagement">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $$("[data-star]").forEach(b=>b.addEventListener("click",()=>togMark(b.dataset.star)));
+ $$("[data-chk]").forEach(b=>b.addEventListener("click",()=>togDone(b.dataset.chk)));
+ syncCards();
+}
+function togMark(id){if(marks.has(id)){marks.delete(id);toast("☆ Bookmark removed")}else{marks.add(id);toast("★ Bookmarked · బుక్‌మార్క్ అయింది")}store.set("marks",[...marks]);syncCards();applyFilter();dash();chime()}
+function togDone(id){if(done.has(id)){done.delete(id);toast("○ Marked pending")}else{done.add(id);toast("✓ Revised! · పునశ్చరించారు!")}store.set("done",[...done]);syncCards();applyFilter();dash();chime()}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.dataset.tid;c.classList.toggle("done",done.has(id));c.querySelector(".tstar").setAttribute("aria-pressed",marks.has(id));c.querySelector(".tchk").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let shown=0;
+ $$(".tc").forEach(c=>{
+  const id=c.dataset.tid;let ok=true;
+  if(filter==="marked")ok=marks.has(id);else if(filter==="done")ok=done.has(id);else if(filter==="pending")ok=!done.has(id);
+  if(ok&&term)ok=c.textContent.toLowerCase().includes(term);
+  c.style.display=ok?"":"none";if(ok)shown++;
+ });
+ [["Patterns","#emPatterns"],["Himalayan","#emHimalayan"],["Peninsular","#emPeninsular"],["Management","#emManagement"]].forEach(([g,sel])=>{
+  const grid=$("#grid"+g);if(!grid)return;
+  const vis=[...grid.querySelectorAll(".tc")].some(c=>c.style.display!=="none");
+  const em=$(sel);if(em)em.classList.toggle("show",!vis);
+ });
+ $("#tCount").textContent=shown+" / "+TOPICS.length+" cards shown";
+ const badge=term?shown+" results · ఫలితాలు":"";
+ $("#nMain").textContent=badge;$("#nMob").textContent=badge;
+ $("#sbMain").classList.toggle("has",!!term);$("#sbMob").classList.toggle("has",!!term);
+}
+
+/* ═════════ EXPLORERS, FLOWS & CHARTS ═════════ */
+function renderExplorers(){
+ $("#patternGrid").innerHTML=PATTERNS.map(t=>`<div class="term" style="--tc:var(${t.c})"><b>${t.w}</b><span class="te">${t.t}</span><p>${bi(t.m)}</p></div>`).join("");
+ $("#rRail").innerHTML=R_TABS.map((t,i)=>`<button class="rbtn${i===0?" active":""}" role="tab" aria-selected="${i===0}" data-ti="${i}" style="--rc:var(${t.c})">
+  <span class="ri">${t.ico}</span><b>${t.t.en}</b><span class="te">${t.t.te}</span><small>${t.who.en}</small></button>`).join("");
+ $$("#rRail .rbtn").forEach(b=>b.addEventListener("click",()=>selR(+b.dataset.ti)));selR(0);
+ $("#prayagFlow").innerHTML=PRAYAGS.map((h,i)=>`${i>0?'<span class="farrow" aria-hidden="true">➜</span>':""}
+  <div class="fstep" style="--fc:${h.c}"><b>${bi(h.t)}</b><p>${bi(h.p)}</p><span class="fk">${h.k.en} · ${h.k.te}</span></div>`).join("");
+ $("#lakeTable tbody").innerHTML=LAKE_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#disputeTable tbody").innerHTML=DISPUTE_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#damTable tbody").innerHTML=DAM_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ renderLenChart();
+}
+function selR(i){
+ const t=R_TABS[i];
+ $$("#rRail .rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+ const el=$("#rDetail");el.style.setProperty("--rc",`var(${t.c})`);
+ el.innerHTML=`<span class="rd-d">${t.ico} ${t.who.en} · ${t.who.te}</span><h3>${bi(t.t)}</h3>
+  <p style="margin-top:10px;font-size:.87rem">${bi(t.claim)}</p>
+  <div class="rd-cols two"><div class="ec"><h4>✅ Tributaries &amp; Features · ఉపనదులు</h4><p>${bi(t.ev)}</p></div>
+  <div class="ec"><h4>📌 Key Note · ముఖ్యాంశం</h4><p>${bi(t.prob)}</p></div></div>`;
+ el.style.animation="none";void el.offsetWidth;el.style.animation="";
+}
+function renderLenChart(){
+ $("#lenChart").innerHTML=LEN_CHART.map((d,i)=>{const pct=(d.v/d.max*100),lbl=lang==="te"?d.r.te:d.r.en,inside=pct>=48;return `<div class="cbar" style="--cc:var(${d.col});--cd:${(i*.07).toFixed(2)}s">
+  <div class="cl">${bi(d.n)}</div>
+  <div class="ctrack"><div class="cfill" data-w="${pct.toFixed(1)}" style="width:${chartPlayed?pct.toFixed(1)+"%":"0"}">${inside?`<span>${lbl}</span>`:""}</div>${inside?"":`<span class="crole-out">${lbl}</span>`}</div>
+  <div class="cn">${d.v.toLocaleString("en-IN")} km</div></div>`}).join("");
+}
+function playCharts(){$$("#lenChart .cfill").forEach(f=>{f.style.width=f.dataset.w+"%"})}
+
+/* ═════════ PENINSULAR RIVERS INTERACTIVE SVG ═════════ */
+function drawPenRivers(){
+ const svg=$("#penSvg"),surf=cssv("--surface2"),ink=cssv("--ink");
+ let g=`<rect width="680" height="420" fill="${surf}"/>
+  <path d="M120,90 L380,82 L505,125 L430,220 L335,315 L255,392 L190,320 L135,205 Z" fill="${cssv('--river')}" opacity=".11" stroke="${ink}" stroke-width="2"/>
+  <path d="M295,135 Q200,137 110,145" fill="none" stroke="${cssv('--c-3')}" stroke-width="3.5"/>
+  <path d="M265,175 Q195,177 125,182" fill="none" stroke="${cssv('--c-7')}" stroke-width="3"/>
+  <path d="M360,135 Q430,142 490,155" fill="none" stroke="${cssv('--c-1')}" stroke-width="3.5"/>
+  <path d="M175,208 Q290,218 405,240" fill="none" stroke="${cssv('--c-2')}" stroke-width="4.2"/>
+  <path d="M185,268 Q285,278 365,295" fill="none" stroke="${cssv('--c-6')}" stroke-width="3.8"/>
+  <path d="M205,342 Q265,348 310,360" fill="none" stroke="${cssv('--c-5')}" stroke-width="3.4"/>
+  <text x="64" y="295" font-size="10" font-weight="800" fill="${cssv('--river')}">Arabian Sea</text>
+  <text x="455" y="295" font-size="10" font-weight="800" fill="${cssv('--river')}">Bay of Bengal</text>`;
+ PEN_RIVERS.forEach(p=>{
+  const col=cssv(p.c),on=p.id===curPen;
+  const lbl=lang==="te"?p.n.te.split(" (")[0]:p.n.en.split(" (")[0];
+  g+=`<g class="izone" data-pr="${p.id}" tabindex="0" role="button" aria-label="${p.n.en}">
+   <circle cx="${p.x}" cy="${p.y}" r="${on?15:10}" fill="${col}" opacity="${on?.92:.68}" stroke="${ink}" stroke-width="${on?2.5:1.4}"/>
+   <text x="${p.x}" y="${p.y+25}" text-anchor="middle" font-size="10.2" font-weight="900" fill="${on?col:ink}">${lbl}</text></g>`;
+ });
+ g+=`<text x="24" y="28" font-size="12" font-weight="900" fill="${ink}">${tbi("PENINSULAR RIVER BASINS · EAST vs WEST","ద్వీపకల్ప నదులు · తూర్పు vs పశ్చిమ")}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>${g}`;
+ svg.querySelectorAll(".izone").forEach(el=>{const go=()=>selPen(el.dataset.pr);el.addEventListener("click",go);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})});
+}
+function selPen(id){
+ const p=PEN_RIVERS.find(x=>x.id===id)||PEN_RIVERS[4];curPen=p.id;
+ const el=$("#penInfo");el.style.setProperty("--ec",`var(${p.c})`);
+ el.innerHTML=`<span class="ev-tag">${p.tag}</span><h3>${bi(p.n)}</h3><p>${bi(p.d)}</p>
+  <div class="ec" style="margin-top:12px"><h4>📌 Exam Focus · ముఖ్యాంశం</h4><p>${bi(p.key)}</p></div>`;
+ drawPenRivers();
+}
+
+/* ═════════ LIVE DRAINAGE & RIVER COURSE SIMULATOR (CANVAS) ═════════ */
+const D={mode:"dendritic",flow:70,stage:55,trib:true,dam:false,lbl:true};
+let cv,ctx,CW=800,CH=500,dpr=1;
+const D_INFO={
+ dendritic:{en:"Dendritic Pattern",te:"వృక్షాకార నమూనా",ex:"Ganga / Godavari",vel:"Moderate",load:"Alluvial Silt",desc:{en:"Uniform gentle slope allows branches to join at acute angles like tree roots. High monsoon flow widens floodplains.",te:"సమాన వాలుగల నేలపై నదులు చెట్టు కొమ్మల్లా కలుస్తాయి (గంగా, గోదావరి)."}},
+ trellis:{en:"Trellis Pattern",te:"జాలక నమూనా",ex:"Himalayan Folded Belts",vel:"Fast in Gorges",load:"Coarse Gravel",desc:{en:"Alternating hard ridges and soft parallel valleys force consequent master streams and right-angle subsequent tributaries.",te:"సమాంతర పర్వత శ్రేణుల మధ్య ప్రధాన నదులను ఉపనదులు లంబకోణంలో కలుస్తాయి."}},
+ radial:{en:"Radial Pattern",te:"అరేయ నమూనా",ex:"Amarkantak Plateau",vel:"High Slope Run",load:"Granite / Basalt",desc:{en:"Domal uplift sheds rivers outward in opposite directions: Narmada goes West, Son goes North-East, Johilla/Mahanadi headwaters go East.",te:"అమర్‌కంటక్ శిఖరం నుండి నర్మద పడమరకు, సోన్ తూర్పునకు నలువైపులా ప్రవహిస్తాయి."}},
+ course:{en:"River Profile",te:"నదీ ప్రవాహ మార్గం",ex:"Gangotri → Sundarbans",vel:"High→Low",load:"Boulders→Delta",desc:{en:"From glacial source to sea: Youthful stage cuts V-valleys &amp; waterfalls → Mature meanders &amp; oxbow lakes → Old stage deposits deltas.",te:"పైభాగంలో V-లోయలు, జలపాతాలు → మధ్యలో మెలికలు/ఆక్స్‌బో సరస్సులు → దిగువన డెల్టాలు ఏర్పడతాయి."}}
+};
+function resizeCanvas(){
+ if(!cv)return;const box=cv.parentElement,w=box.clientWidth||800;dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,w);CH=Math.round(CW*10/16);cv.width=Math.round(CW*dpr);cv.height=Math.round(CH*dpr);cv.style.height=CH+"px";ctx.setTransform(dpr,0,0,dpr,0,0);drawStudio();
+}
+function drawBranch(x1,y1,x2,y2,w){ctx.lineWidth=w;ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke()}
+function drawStudio(){
+ if(!ctx)return;
+ const bg=ctx.createLinearGradient(0,0,0,CH);bg.addColorStop(0,"#0a1d2d");bg.addColorStop(1,"#133146");ctx.fillStyle=bg;ctx.fillRect(0,0,CW,CH);
+ const lwScale=.6+D.flow/100*.9;
+ if(D.mode==="dendritic"){
+  ctx.strokeStyle="#4dc4ea";ctx.lineCap="round";
+  drawBranch(CW*.12,CH*.52,CW*.88,CH*.52,5.5*lwScale);
+  if(D.trib){
+   [[CW*.34,CH*.52,CW*.20,CH*.24,3],[CW*.24,CH*.32,CW*.13,CH*.28,1.8],[CW*.54,CH*.52,CW*.42,CH*.18,3.4],[CW*.46,CH*.30,CW*.36,CH*.16,2],
+    [CW*.38,CH*.52,CW*.28,CH*.80,2.8],[CW*.62,CH*.52,CW*.52,CH*.84,3.4],[CW*.74,CH*.52,CW*.68,CH*.24,2.8]].forEach(b=>drawBranch(b[0],b[1],b[2],b[3],b[4]*lwScale));
+  }
+  if(D.dam){ctx.fillStyle="#ffc24f";ctx.fillRect(CW*.57,CH*.45,10,CH*.14);ctx.fillStyle="rgba(77,196,234,.28)";ctx.beginPath();ctx.ellipse(CW*.51,CH*.52,32,20,0,0,6.28);ctx.fill()}
+  if(D.lbl){ctx.fillStyle="#e2f4fa";ctx.font="800 11px Manrope,sans-serif";ctx.fillText("Acute-angle tree branching on uniform rock (Ganga / Godavari)",CW*.06,CH*.10)}
+ }else if(D.mode==="trellis"){
+  // Parallel folded ridges
+  ctx.fillStyle="rgba(194,120,22,.16)";
+  for(let r=0;r<4;r++){ctx.fillRect(CW*.08,CH*(.16+r*.21),CW*.84,CH*.07)}
+  ctx.strokeStyle="#4cd6b5";ctx.lineCap="round";
+  [CH*.28,CH*.50,CH*.72].forEach(y=>drawBranch(CW*.10,y,CW*.84,y,4*lwScale));
+  if(D.trib){
+   [CW*.24,CW*.44,CW*.64].forEach(x=>{drawBranch(x,CH*.18,x,CH*.28,2.2*lwScale);drawBranch(x+14,CH*.40,x+14,CH*.50,2.2*lwScale);drawBranch(x,CH*.62,x,CH*.72,2.2*lwScale)});
+   drawBranch(CW*.84,CH*.24,CW*.84,CH*.84,5*lwScale);
+  }
+  if(D.dam){ctx.fillStyle="#ffc24f";ctx.fillRect(CW*.79,CH*.44,10,CH*.12)}
+  if(D.lbl){ctx.fillStyle="#e2f4fa";ctx.font="800 11px Manrope,sans-serif";ctx.fillText("Folded ridges + right-angle (90°) tributaries (Himalayan belts)",CW*.06,CH*.10)}
+ }else if(D.mode==="radial"){
+  const cx=CW*.50,cy=CH*.50;
+  ctx.fillStyle="rgba(176,71,42,.26)";ctx.beginPath();ctx.arc(cx,cy,68,0,6.28);ctx.fill();
+  ctx.strokeStyle="#ffc24f";ctx.lineWidth=2;ctx.stroke();
+  ctx.strokeStyle="#4dc4ea";ctx.lineCap="round";
+  const dirs=[[-1,0],[.9,-.55],[.85,.6],[-.6,.85],[0,-.95]];
+  dirs.forEach(([dx,dy],i)=>{if(D.trib||i<3)drawBranch(cx+dx*18,cy+dy*18,cx+dx*175,cy+dy*135,(3.6-(i>2?1.2:0))*lwScale)});
+  if(D.dam){ctx.fillStyle="#ffc24f";ctx.fillRect(cx-68,cy-12,8,24)}
+  if(D.lbl){ctx.fillStyle="#fff";ctx.font="900 11.5px Manrope,sans-serif";ctx.fillText("AMARKANTAK DOME",cx-58,cy+4);
+   ctx.fillStyle="#4dc4ea";ctx.font="800 10.5px Manrope,sans-serif";ctx.fillText("← Narmada (W)",CW*.12,CH*.48);ctx.fillText("Son (NE) →",CW*.70,CH*.26);ctx.fillText("Mahanadi sys →",CW*.70,CH*.75)}
+ }else{
+  // Course longitudinal profile
+  ctx.fillStyle="rgba(14,110,140,.32)";ctx.fillRect(CW*.83,CH*.72,CW*.17,CH*.28);
+  ctx.fillStyle="rgba(176,71,42,.36)";ctx.beginPath();ctx.moveTo(0,CH);ctx.lineTo(0,CH*.22);ctx.quadraticCurveTo(CW*.26,CH*.60,CW*.56,CH*.68);ctx.lineTo(CW*.85,CH*.74);ctx.lineTo(CW,CH*.78);ctx.lineTo(CW,CH);ctx.closePath();ctx.fill();
+  ctx.strokeStyle="#4dc4ea";ctx.lineWidth=5*lwScale;ctx.beginPath();ctx.moveTo(CW*.03,CH*.22);ctx.quadraticCurveTo(CW*.26,CH*.60,CW*.56,CH*.68);ctx.lineTo(CW*.85,CH*.74);ctx.stroke();
+  if(D.trib){
+   // Oxbow & Meander loops in mature stage
+   ctx.strokeStyle="#4cd6b5";ctx.lineWidth=3*lwScale;
+   ctx.beginPath();ctx.arc(CW*.56,CH*.61,14,0,4.8);ctx.stroke();
+   ctx.beginPath();ctx.moveTo(CW*.82,CH*.73);ctx.lineTo(CW*.93,CH*.69);ctx.moveTo(CW*.82,CH*.74);ctx.lineTo(CW*.94,CH*.79);ctx.stroke();
+  }
+  if(D.dam){ctx.fillStyle="#ffc24f";ctx.fillRect(CW*.27,CH*.47,12,CH*.14);ctx.fillStyle="rgba(77,196,234,.45)";ctx.fillRect(CW*.18,CH*.49,CW*.09,CH*.10)}
+  // Stage marker
+  const mx=D.stage/100*CW,my=D.stage<35?CH*(.22+(D.stage/35)*.38):CH*(.60+((D.stage-35)/65)*.15);
+  ctx.strokeStyle="#ff8661";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(mx,CH*.08);ctx.lineTo(mx,CH*.92);ctx.stroke();
+  ctx.fillStyle="#ff8661";ctx.beginPath();ctx.arc(mx,my,6.5,0,6.28);ctx.fill();ctx.strokeStyle="#fff";ctx.stroke();
+  if(D.lbl){ctx.fillStyle="#e2f4fa";ctx.font="800 10.5px Manrope,sans-serif";
+   ctx.fillText("Youthful Gorge",CW*.04,CH*.14);ctx.fillText("Mature Meander / Oxbow",CW*.44,CH*.42);ctx.fillText("Delta / Sea",CW*.83,CH*.60)}
+ }
+}
+function updateStudioUI(){
+ const m=D_INFO[D.mode];
+ $("#vFlow").textContent=D.flow+"%";$("#vStage").textContent=D.stage+"%";
+ $("#roPat").textContent=lang==="te"?m.te:m.en;
+ if(D.mode==="course"){
+  const st=D.stage<33?{v:"Very High (Erosive)",l:"V-Gorge / Boulders",e:"Rishikesh / Gorge"}:D.stage<72?{v:"Moderate (Meander)",l:"Alluvial Silt / Oxbow",e:"Patna / Ganga Plain"}:{v:"Slow (Depositional)",l:"Delta / Estuary",e:"Sundarbans / Godavari"};
+  $("#roVel").textContent=st.v;$("#roLoad").textContent=st.l;$("#roEx").textContent=st.e;
+ }else{$("#roVel").textContent=D.flow>75?"Flood Peak":m.vel;$("#roLoad").textContent=m.load;$("#roEx").textContent=m.ex}
+ $("#studioNote").innerHTML=bi({en:`<b>${m.en}:</b> ${m.desc.en}`,te:`<b>${m.te}:</b> ${m.desc.te}`});
+ $("#studioLegend").innerHTML=[`Flow ${D.flow}%`,D.dam?"Dam ON (Silt Trapped)":"Free-flowing River",D.trib?"Tributaries ON":"Main Channel Only"].map(x=>`<span class="lg">${x}</span>`).join("");
+}
+function studioSync(){
+ $("#dMode").value=D.mode;$("#dFlow").value=D.flow;$("#dStage").value=D.stage;
+ $("#tgTrib").setAttribute("aria-pressed",D.trib);$("#tgDam").setAttribute("aria-pressed",D.dam);$("#tgLbl").setAttribute("aria-pressed",D.lbl);
+ updateStudioUI();drawStudio();
+}
+function initStudio(){
+ cv=$("#riverCanvas");ctx=cv.getContext("2d",{alpha:false});
+ resizeCanvas();studioSync();
+ if("ResizeObserver" in window)new ResizeObserver(()=>resizeCanvas()).observe(cv.parentElement);else window.addEventListener("resize",resizeCanvas);
+}
+
+/* ═════════ MIND MAPS ═════════ */
+const MAPS={
+master:{center:{en:"HIMALAYAN RIVERS",te:"హిమాలయ నదులు"},sub:"Patterns · Indus · Ganga · Brahmaputra",c1:"--river",c2:"--indigo",nodes:[
+ {t:{en:"Basins & Divides",te:"పరీవాహకాలు"},s:{en:"77% East vs 23% West · Ambala",te:"77% తూర్పు vs 23% పశ్చిమ"},tgt:"t1",c:"--c-1"},
+ {t:{en:"6 Patterns",te:"6 నమూనాలు"},s:{en:"Dendritic · Radial · Antecedent",te:"వృక్షాకార · అరేయ · పూర్వగామి"},tgt:"patternGrid",c:"--c-5"},
+ {t:{en:"Him vs Pen",te:"హిమాలయ vs ద్వీపకల్ప"},s:{en:"Perennial Snow vs Seasonal Rain",te:"జీవనదులు vs వర్షాధార"},tgt:"t3",c:"--c-2"},
+ {t:{en:"Indus & IWT",te:"సింధు & ఒప్పందం"},s:{en:"5 Panjnad · E=India, W=Pak",te:"బియాస్ భారత్‌లో · 1960"},tgt:"t5",c:"--c-4"},
+ {t:{en:"Panch Prayag",te:"పంచ ప్రయాగలు"},s:{en:"Vi-Na-Ka-Ru-De on Alaknanda",te:"దేవప్రయాగ వద్ద గంగా"},tgt:"prayagFlow",c:"--c-6"},
+ {t:{en:"Ganga Basin",te:"గంగా పరీవాహకం"},s:{en:"2525 km · Gomti · Yamuna · Son",te:"గోమతి మైదానం · కోసి"},tgt:"t7",c:"--c-3"},
+ {t:{en:"Brahmaputra",te:"బ్రహ్మపుత్ర"},s:{en:"Tsangpo → Dihang → Majuli",te:"సుబన్సిరి · అస్సాం వరదలు"},tgt:"t8",c:"--c-7"},
+ {t:{en:"River Lengths",te:"నదుల పొడవు"},s:{en:"Ganga 2525 > Godavari 1465",te:"సుప్రీం నదీ పోలిక"},tgt:"lenChart",c:"--c-8"}]},
+south:{center:{en:"PENINSULA & LAKES",te:"ద్వీపకల్పం & సరస్సులు"},sub:"East/West Rivers · Dams · Lakes",c1:"--deccan",c2:"--teal",nodes:[
+ {t:{en:"Godavari & Mahanadi",te:"గోదావరి & మహానది"},s:{en:"1465 km Dakshin Ganga · Hirakud",te:"త్రయంబకేశ్వర్ · హీరాకుడ్"},tgt:"t9",c:"--c-3"},
+ {t:{en:"Krishna & Kaveri",te:"కృష్ణ & కావేరి"},s:{en:"Tungabhadra · Dual Monsoon",te:"శివసముద్రం · నాగార్జున"},tgt:"t10",c:"--c-6"},
+ {t:{en:"Pennar & Subarna",te:"పెన్నా & సువర్ణరేఖ"},s:{en:"Gandikota · Hundru · Kolleru",te:"కొల్లేరు మధ్యస్థం"},tgt:"t11",c:"--c-2"},
+ {t:{en:"Narmada & Tapi",te:"నర్మద & తపి"},s:{en:"Rifts · Estuaries · Mahi 2×",te:"ధూంధార్ · కర్కటరేఖ 2×"},tgt:"penSvg",c:"--c-4"},
+ {t:{en:"Inland Luni",te:"లూనీ అంతర్గతం"},s:{en:"Vanishes in Rann of Kutch",te:"సముద్రం చేరని నది"},tgt:"t4",c:"--c-7"},
+ {t:{en:"Dams & Art. 262",te:"ఆనకట్టలు & ఆర్టికల్ 262"},s:{en:"Tehri · DVC · Water Tribunals",te:"కావేరి · కృష్ణ వివాదాలు"},tgt:"disputeTable",c:"--c-5"},
+ {t:{en:"Links & Aquifers",te:"అనుసంధానం & భూగర్భం"},s:{en:"Ken–Betwa · Arsenic vs Fluoride",te:"నమామి గంగే · వరదలు"},tgt:"t16",c:"--c-1"},
+ {t:{en:"Lakes & Wetlands",te:"సరస్సులు & చిత్తడి"},s:{en:"Wular · Chilika · Sambhar · Lonar",te:"మంచి, ఉప్పు, ఉల్క"},tgt:"lakeTable",c:"--c-8"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=386,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=206,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10.2" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="11" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="14" font-weight="700" fill="#ffe6c4">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="11" font-weight="700" fill="#ffe6c4">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="142" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--river)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("south");if(mapsPlayed)playLinks();
+ drawPenRivers();selPen(curPen);renderLenChart();if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.15});
+ co.observe($("#lenChart"));
+ const ids=["maps","patterns","himalayan","peninsular","management","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"unit5-himalayan-rivers":"unit5-peninsular-lakes")+".svg")));
+ // studio controls
+ $("#dMode").addEventListener("change",e=>{D.mode=e.target.value;studioSync()});
+ $("#dFlow").addEventListener("input",e=>{D.flow=+e.target.value;studioSync()});
+ $("#dStage").addEventListener("input",e=>{D.stage=+e.target.value;studioSync()});
+ $("#tgTrib").addEventListener("click",()=>{D.trib=!D.trib;studioSync()});
+ $("#tgDam").addEventListener("click",()=>{D.dam=!D.dam;studioSync()});
+ $("#tgLbl").addEventListener("click",()=>{D.lbl=!D.lbl;studioSync()});
+ $("#btnGorge").addEventListener("click",()=>{D.mode="course";D.stage=18;D.flow=84;studioSync();toast("⛰️ Youthful V-Gorge Stage")});
+ $("#btnMeander").addEventListener("click",()=>{D.mode="course";D.stage=58;D.trib=true;studioSync();toast("🌀 Mature Meander & Oxbow Stage")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`india-drainage-${D.mode}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>

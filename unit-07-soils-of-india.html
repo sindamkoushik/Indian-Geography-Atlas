@@ -1,0 +1,1512 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Mṛttikā &amp; Urvarā — Unit 7: Soils of India | భారతదేశ నేలలు</title>
+<meta name="description" content="Bilingual English-Telugu study atlas for Indian Geography Unit 7: Pedogenesis (CLORPT), O-A-E-B-C-R horizons, ICAR 8 soil types, USDA soil taxonomy, erosion (Sheet-Rill-Gully-Ravines), salinity & gypsum reclamation, contour/terrace conservation, Soil Health Card (12 parameters) & sustainable management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — alluvial ochre, laterite terracotta, regur charcoal-umber, humus moss, peat slate ═════════ */
+:root{
+  --bg:#f5f1ea; --bg2:#e8e1d5; --surface:#fdfbf7; --surface2:#f2ece2; --overlay:rgba(253,251,247,.93);
+  --ink:#211d18; --ink-soft:#5a5147; --ink-faint:#8a7f73; --line:rgba(33,29,24,.15);
+  --terra:#a84124; --loam:#c27818; --moss:#1f6e49; --umber:#5e4332; --slate:#2b546e; --rose:#b03856;
+  --success:#1f6e49; --warn:#b87012; --danger:#b83d22; --info:#2b546e;
+  --c-1:#a84124; --c-2:#1f6e49; --c-3:#c27818; --c-4:#5e4332;
+  --c-5:#2b546e; --c-6:#b03856; --c-7:#7a5c3a; --c-8:#4c626b;
+  --shadow:0 10px 28px rgba(33,29,24,.11); --shadow-lg:0 26px 62px rgba(33,29,24,.18);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#2a1d17 0%,#5e4332 25%,#a84124 52%,#c27818 76%,#1f6e49 100%);
+  --grad-fire:linear-gradient(120deg,#a84124,#c27818);
+  --grad-cool:linear-gradient(120deg,#1f6e49,#2b546e);
+  --grad-dawn:linear-gradient(120deg,#5e4332,#a84124 60%,#c27818);
+  --grain:.05;
+}
+[data-theme="night"]{
+  --bg:#120f0c; --bg2:#090705; --surface:#1c1713; --surface2:#15110e; --overlay:rgba(28,23,19,.94);
+  --ink:#f5efe8; --ink-soft:#baaead; --ink-faint:#8a7f73; --line:rgba(245,239,232,.16);
+  --terra:#ff825c; --loam:#ffc24f; --moss:#58d496; --umber:#cfa386; --slate:#5cb8e6; --rose:#ff7898;
+  --success:#58d496; --warn:#ffc24f; --danger:#ff825c; --info:#5cb8e6;
+  --c-1:#ff825c; --c-2:#58d496; --c-3:#ffc24f; --c-4:#cfa386;
+  --c-5:#5cb8e6; --c-6:#ff7898; --c-7:#d4a772; --c-8:#98b0ba;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#0d0a08 0%,#3a281e 28%,#752c17 56%,#804d0e 80%,#144d33 100%);
+  --grain:.08;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--terra)}
+a{color:var(--terra)}
+::selection{background:var(--loam);color:#211d18}
+:focus-visible{outline:3px solid var(--loam);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--umber),var(--terra),var(--loam));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--terra) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.26;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--terra),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--loam),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--moss),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--slate),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--umber),var(--terra),var(--loam),var(--moss),var(--slate));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-fire)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--terra);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--terra);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-fire);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--terra);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-cool);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--terra);background:color-mix(in srgb,var(--terra) 12%,transparent);border:1px solid color-mix(in srgb,var(--terra) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--umber),var(--terra) 38%,var(--loam) 70%,var(--moss));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--terra);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--terra) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--moss) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--terra);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--terra) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--moss) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--moss);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--terra);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--loam);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--slate);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-fire)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.cool i{background:var(--grad-cool)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--terra);color:var(--terra)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--loam);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-fire))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--loam),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-fire));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--loam);color:var(--loam)}
+.tstar[aria-pressed="true"]{background:var(--loam);border-color:var(--loam);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"🌱";position:absolute;left:0;top:8px;font-size:.62rem}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--loam) 15%,transparent);border:1px dashed color-mix(in srgb,var(--loam) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--terra)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--terra);color:var(--ink)}
+.chip.active{background:var(--grad-fire);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--terra));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--terra));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.rd-cols.two{grid-template-columns:1fr 1fr}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--loam);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--terra));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--terra));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (SOIL PH, RECLAMATION & EROSION CANVAS) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--terra);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--terra),var(--loam),var(--moss),var(--slate));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--terra);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--terra)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.05rem;line-height:1.25;color:var(--terra)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#19120c;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.verdict.warn{border-left-color:var(--danger)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:165px 1fr 82px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.88rem;color:var(--cc);text-align:right}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--umber),var(--terra),var(--loam));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--terra);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--loam)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--terra),var(--loam),var(--success));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-fire)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--terra)}
+.fcd.cur{background:var(--terra);color:#fff;border-color:var(--terra)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-fire);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--loam) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--loam) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--terra);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-fire);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--terra)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:108px 1fr 68px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Mrttika and Urvara — home">
+      <span class="bmark">🌱</span>
+      <span><b>Mṛttikā &amp; Urvarā</b><small>Unit 7 · Soils of India</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#genesis" data-spy="genesis">Profile &amp; Taxonomy</a>
+      <a href="#majortypes" data-spy="majortypes">ICAR Soils</a>
+      <a href="#special" data-spy="special">Special &amp; Fertility</a>
+      <a href="#conservation" data-spy="conservation">Erosion &amp; SHC</a>
+      <a href="#studio" data-spy="studio">Soil Studio</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain">
+        <span class="si">🔍</span>
+        <input id="sMain" type="search" placeholder="Search 16 cards…" aria-label="Search topics">
+        <button class="sc" id="cMain" aria-label="Clear search">✕</button>
+        <span class="scount" id="nMain"></span>
+      </div>
+      <div class="lseg" role="group" aria-label="Language">
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false" class="te-font">తె</button>
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-pressed="true" aria-label="Mute or unmute chime" title="Sound on/off">🔔</button>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle day / night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+<div class="srow" id="sRow">
+  <div class="sbox" id="sbMob">
+    <span class="si">🔍</span>
+    <input id="sMob" type="search" placeholder="Search 16 cards…" aria-label="Search topics">
+    <button class="sc" id="cMob" aria-label="Clear search">✕</button>
+    <span class="scount" id="nMob"></span>
+  </div>
+</div>
+<div class="mpanel" id="mPanel">
+  <nav aria-label="Mobile">
+    <a href="#maps">🧠 Mind Maps · మైండ్ మ్యాప్‌లు</a>
+    <a href="#genesis">🪨 Pedogenesis, Profile &amp; USDA Orders · మృత్తిక</a>
+    <a href="#majortypes">🌾 Alluvial, Black, Red, Laterite &amp; Arid · నేల రకాలు</a>
+    <a href="#special">🧂 Saline, Peaty Soils &amp; Fertility · లవణ/పీట్ నేలలు</a>
+    <a href="#conservation">🛡️ Erosion, Ravines, SHC &amp; Conservation · సంరక్షణ</a>
+    <a href="#studio">🧪 Live Soil pH &amp; Reclamation Studio · నేల ప్రయోగశాల</a>
+    <a href="#practice">📝 Quiz · క్విజ్</a>
+    <a href="#cards">🃏 Flashcards · ఫ్లాష్‌కార్డ్‌లు</a>
+    <a href="#revision">⚡ Revision · పునశ్చరణ</a>
+  </nav>
+</div>
+
+<main id="top">
+<!-- ═════════ HERO ═════════ -->
+<div class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 2 · Physical Geography · Unit 07 · Soils of India</span>
+        <h1 class="rv" style="--d:.08s"><span class="gr">Soils of India</span> &amp; Soil Conservation</h1>
+        <div class="tl te rv" style="--d:.14s">యూనిట్ 7: భారతదేశ నేలలు · ఒండ్రు, నల్లరేగడి, ఎర్ర, లాటరైట్ · కోత &amp; మృత్తిక ఆరోగ్య కార్డు</div>
+        <p class="lede rv" style="--d:.2s">
+          <span class="en">Complete mastery of all 24 syllabus topics: CLORPT pedogenesis, O–A–E–B–C–R profile horizons, ICAR 8 soil groups &amp; USDA Soil Taxonomy (Inceptisols to Vertisols), soil fertility, water erosion progression (Splash → Sheet → Rill → Gully → Ravines), salinity/waterlogging, gypsum/lime reclamation, contour/terrace conservation &amp; Soil Health Card (12 parameters).</span>
+          <span class="te">సిలబస్‌లోని 24 అంశాలు: మృత్తిక నిర్మాణ కారకాలు, నేల పొరలు (O–A–E–B–C–R), ICAR 8 నేలలు &amp; USDA వర్గీకరణ, ఒండ్రు, నల్లరేగడి, ఎర్ర, లాటరైట్, ఎడారి, లవణ/క్షార, పీట్ నేలలు, నేల కోత, జిప్సం/సున్నంతో పునరుద్ధరణ, కాంటూర్ దున్నకం &amp; సాయిల్ హెల్త్ కార్డ్.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">🧪 Open Soil Studio <span class="te">నేల ప్రయోగశాల</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>8</b>ICAR Soil Types</span>
+          <span class="chip-s"><b>~40%</b>Alluvial / Inceptisols</span>
+          <span class="chip-s"><b>12</b>SHC Parameters</span>
+          <span class="chip-s"><b>4:2:1</b>Ideal NPK Ratio</span>
+          <span class="chip-s"><b>16</b>Cards + 18 Quiz</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Stylized soil horizon cross-section from O-organic and A-topsoil down to bedrock R">
+            <text x="150" y="22" text-anchor="middle" font-size="11" font-weight="900" fill="#a84124" letter-spacing="1.4">SOIL PROFILE · మృత్తిక ప్రొఫైల్</text>
+            <rect x="40" y="42" width="220" height="24" rx="4" fill="#1f6e49"/>
+            <rect x="40" y="66" width="220" height="44" rx="2" fill="#3e2d23"/>
+            <rect x="40" y="110" width="220" height="30" rx="2" fill="#c9b49a"/>
+            <rect x="40" y="140" width="220" height="54" rx="2" fill="#a84124"/>
+            <rect x="40" y="194" width="220" height="44" rx="2" fill="#9c8974"/>
+            <rect x="40" y="238" width="220" height="32" rx="4" fill="#4c555c"/>
+            <text x="150" y="58" text-anchor="middle" font-size="9.5" font-weight="900" fill="#fff">O · Organic Litter &amp; Humus</text>
+            <text x="150" y="92" text-anchor="middle" font-size="9.5" font-weight="900" fill="#ffe6c4">A · Topsoil (Humus + Roots)</text>
+            <text x="150" y="129" text-anchor="middle" font-size="9" font-weight="900" fill="#211d18">E · Eluviation (Leached Zone)</text>
+            <text x="150" y="171" text-anchor="middle" font-size="9.5" font-weight="900" fill="#fff">B · Subsoil (Illuviation / Clay)</text>
+            <text x="150" y="220" text-anchor="middle" font-size="9" font-weight="900" fill="#fff">C · Parent Material (Regolith)</text>
+            <text x="150" y="258" text-anchor="middle" font-size="9.5" font-weight="900" fill="#fff">R · Unweathered Bedrock</text>
+            <text x="150" y="290" text-anchor="middle" font-size="8.8" font-weight="800" fill="#5a5147">CLORPT: CLIMATE · ORGANISMS · RELIEF · PARENT · TIME</text>
+          </svg>
+        </div>
+        <span class="ftag f1">Alluvial (~40%) · Inceptisols</span>
+        <span class="ftag f2">Black Regur (Self-Ploughing)</span>
+        <span class="ftag f3">Gypsum / Lime Reclamation</span>
+        <span class="ftag f4">SHC · 12 Parameters</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#a84124"/><stop offset="1" stop-color="#c27818"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 16</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--umber),var(--terra))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Pedogenesis (CLORPT), Profile Horizons, ICAR &amp; USDA Classification, and Major Soil Types. Right: Saline/Peaty Soils, Erosion Stages, Ravines, Salinity Reclamation, Soil Health Card &amp; Conservation. Click any node to jump.</span>
+      <span class="te">ఎడమ: మృత్తిక నిర్మాణం, ప్రొఫైల్ పొరలు, ICAR &amp; USDA వర్గీకరణ, ప్రధాన నేలలు. కుడి: లవణ/పీట్ నేలలు, నేల కోత, కందరాలు, జిప్సం/సున్నం &amp; సంరక్షణ.</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Pedogenesis &amp; Major Soils <span class="te">మృత్తిక నిర్మాణం &amp; ప్రధాన నేలలు</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Pedogenesis and major soil types mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Degradation, Erosion &amp; SHC <span class="te">నేల కోత, పునరుద్ధరణ &amp; సంరక్షణ</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Soil erosion and conservation mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → explorer / topic · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ PEDOGENESIS, HORIZONS & TAXONOMY ═════════ -->
+<section id="genesis">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--umber);background:color-mix(in srgb,var(--umber) 12%,transparent);border-color:color-mix(in srgb,var(--umber) 34%,transparent)">Concepts 1–4 · మృత్తిక శాస్త్రం</span>
+      <h2>Soil Formation, Horizons, Properties &amp; Taxonomy <span class="te">మృత్తిక నిర్మాణం, పొరలు, లక్షణాలు &amp; వర్గీకరణ</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any horizon layer on the Soil Profile diagram to inspect eluviation, illuviation, organic humus &amp; parent material.</span>
+      <span class="te">నేల అడ్డుకోత చిత్రంపై ఏ పొరనైనా క్లిక్ చేసి దాని లక్షణాలు, హ్యూమస్ &amp; లీచింగ్ వివరాలను చూడండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="soilSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive soil profile horizons diagram O A E B C R"></svg></div>
+      <div class="expinfo rv" id="soilInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">📊 USDA Soil Taxonomy Distribution in India (NBSS&amp;LUP) <span class="te">భారత్‌లో USDA మృత్తిక వర్గీకరణ వాటా</span></h2></div>
+    <div class="chart rv" id="usdaChart"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 16 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridGenesis"></div>
+  </div>
+</section>
+
+<!-- ═════════ ICAR MAJOR SOIL TYPES ═════════ -->
+<section id="majortypes">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--terra);background:color-mix(in srgb,var(--terra) 12%,transparent);border-color:color-mix(in srgb,var(--terra) 34%,transparent)">Topics 5–10 · ప్రధాన నేల రకాలు</span>
+      <h2>Major Indian Soils: Alluvial, Black, Red, Laterite, Arid &amp; Forest <span class="te">భారత ప్రధాన నేలలు: ఒండ్రు, నల్లరేగడి, ఎర్ర, లాటరైట్, ఎడారి</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="sRail" role="tablist" aria-label="ICAR 8 soil groups"></div>
+    <div class="rdetail rv" id="sDetail" style="--d:.06s"></div>
+
+    <div class="tgrid" id="gridMajortypes" style="margin-top:24px"></div>
+  </div>
+</section>
+
+<!-- ═════════ SPECIAL SOILS, DISTRIBUTION & FERTILITY ═════════ -->
+<section id="special">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--moss);background:color-mix(in srgb,var(--moss) 12%,transparent);border-color:color-mix(in srgb,var(--moss) 34%,transparent)">Topics 11–14 · లవణ, పీట్ నేలలు &amp; సారవంతం</span>
+      <h2>Saline/Alkaline, Peaty Soils, Distribution &amp; Soil Fertility <span class="te">లవణ, క్షార, పీట్ నేలలు &amp; నేల సారవంతం</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="tgrid" id="gridSpecial"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🌾 ICAR 8 Soil Groups — Nutrient Profile &amp; Crop Matrix <span class="te">8 ICAR నేలలు — పోషకాలు &amp; పంటలు</span></h2></div>
+    <div class="tw rv"><table id="soilTable"><thead><tr><th>Soil Type · నేల రకం</th><th>Area &amp; Regions · విస్తీర్ణం</th><th>Rich In · సమృద్ధి</th><th>Deficient In · లోపం</th><th>Key Crops · పంటలు</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ EROSION, RECLAMATION, CONSERVATION & SHC ═════════ -->
+<section id="conservation">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--slate);background:color-mix(in srgb,var(--slate) 12%,transparent);border-color:color-mix(in srgb,var(--slate) 34%,transparent)">Topics 15–24 · కోత, పునరుద్ధరణ, SHC &amp; సంరక్షణ</span>
+      <h2>Soil Erosion, Ravines, Reclamation, Conservation &amp; SHC Scheme <span class="te">నేల కోత, కందరాలు, పునరుద్ధరణ, సాయిల్ హెల్త్ కార్డ్</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="shead rv" style="margin-bottom:12px"><h2 style="font-size:1.26rem">🌧️ Flowchart: Water Erosion Progression (Splash → Ravines) <span class="te">నీటి ద్వారా నేల కోత క్రమం</span></h2></div>
+    <div class="flow rv" id="erodeFlow"></div>
+
+    <div class="tgrid" id="gridConservation" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🛡️ Soil Conservation &amp; Agronomy Toolkit <span class="te">నేల సంరక్షణ పద్ధతులు</span></h2></div>
+    <div class="termgrid rv" id="propGrid"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🧪 Problem Soil Reclamation &amp; Soil Health Card (12 Parameters) <span class="te">సమస్యాత్మక నేలల పునరుద్ధరణ &amp; SHC</span></h2></div>
+    <div class="tw rv"><table id="reclaimTable"><thead><tr><th>Problem Soil · నేల సమస్య</th><th>Diagnostic Clue · లక్షణం (pH/EC)</th><th>Reclamation Amendment · నివారణ పద్ధతి</th></tr></thead><tbody></tbody></table></div>
+    <div class="tw rv" style="margin-top:18px"><table id="shcTable"><thead><tr><th>SHC Category (12 Params)</th><th>Parameters Tested · పరీక్షించే అంశాలు</th><th>Exam Purpose · ప్రాముఖ్యత</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ LIVE SOIL PH, RECLAMATION & EROSION STUDIO ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Interactive Lab · ప్రత్యక్ష ప్రయోగశాల</span>
+      <h2>🧪 Live Soil Profile, pH Reclamation &amp; Slope Erosion Studio <span class="te">ప్రత్యక్ష నేల pH, పునరుద్ధరణ &amp; కోత ప్రయోగశాల</span></h2>
+      <p><span class="en">Select an Indian soil type or adjust <b>pH</b> and <b>Organic Carbon</b> to watch horizon chemistry change. Test applying <b>Gypsum (for Sodic pH &gt;8.5)</b>, <b>Lime (for Acidic pH &lt;5.5)</b>, or <b>Contour Terracing + Mulch</b> to stop gully erosion!</span>
+      <span class="te">నేల రకం, <b>pH</b>, <b>ఆర్గానిక్ కార్బన్</b> మార్చి నేల లక్షణాలు ఎలా మారతాయో చూడండి. క్షార నేలకు <b>జిప్సం</b>, ఆమ్ల నేలకు <b>సున్నం</b>, మరియు <b>కాంటూర్ టెర్రసింగ్</b> ప్రభావాన్ని పరీక్షించండి!</span></p>
+    </div>
+    <div class="lab">
+      <div class="lab-ctrl rv">
+        <h3>Lab controls · నియంత్రణలు</h3>
+        <p><span class="en">Test reclamation amendments &amp; erosion controls</span><span class="te">పునరుద్ధరణ &amp; కోత నివారణ పరీక్షించండి</span></p>
+        <div class="ctrl"><label for="sPreset">Indian Soil Preset · నేల రకం</label>
+          <select id="sPreset">
+            <option value="alluvial">Alluvial Loam (Indo-Gangetic Plain)</option>
+            <option value="black">Black Regur Clay (Deccan Trap)</option>
+            <option value="laterite">Laterite Acidic (Leached Ghats)</option>
+            <option value="alkali">Alkali / Usara Sodic (Over-irrigated Canal)</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="sPh">Soil pH <span class="val" id="vPh">7.1 (Neutral)</span></label><input type="range" id="sPh" min="4.5" max="9.8" step="0.1" value="7.1"></div>
+        <div class="ctrl"><label for="sOm">Organic Carbon (OC %) <span class="val" id="vOm">0.65% (Medium)</span></label><input type="range" id="sOm" min="0.15" max="1.60" step="0.05" value="0.65"></div>
+        <div class="toggles">
+          <button class="tg" id="tgAmend" aria-pressed="false">Apply Chemical Amendment (Gypsum / Lime) <span class="sw"></span></button>
+          <button class="tg" id="tgTerrace" aria-pressed="true">Contour Terracing, Bunds &amp; Mulch <span class="sw"></span></button>
+          <button class="tg" id="tgHoriz" aria-pressed="true">Show Horizons &amp; Root Zone <span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b1" id="btnReclaim">🧂 Reclaim Usara</button>
+          <button class="btn b2" id="btnGully">⚠️ Raw Gully Risk</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+      <div class="lab-view rv" style="--d:.08s">
+        <div class="readouts">
+          <div class="ro"><b id="roEffPh">7.1 (Neutral)</b><span>Effective pH</span></div>
+          <div class="ro"><b id="roAmend">Balanced</b><span>SHC Prescription</span></div>
+          <div class="ro"><b id="roErode">Low (Terraced)</b><span>Erosion Risk · కోత</span></div>
+          <div class="ro"><b id="roCrop">Wheat / Rice</b><span>Best Crops · పంటలు</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="soilCanvas" aria-label="Interactive soil profile, pH reclamation and slope erosion simulation" role="img"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,transparent);border-color:color-mix(in srgb,var(--danger) 34%,transparent)">Self Test · స్వీయ పరీక్ష</span>
+      <h2>Unit 7 Practice Quiz <span class="te">యూనిట్ 7 అభ్యాస క్విజ్</span></h2>
+      <p><span class="en">18 competitive-exam MCQs spanning CLORPT, horizons, USDA taxonomy, ICAR 8 soils, erosion, ravines, gypsum/lime reclamation &amp; Soil Health Card.</span>
+      <span class="te">మృత్తిక నిర్మాణం, పొరలు, USDA వర్గీకరణ, 8 నేల రకాలు, నేల కోత, జిప్సం/సున్నం &amp; సాయిల్ హెల్త్ కార్డ్‌పై 18 ప్రశ్నలు.</span></p>
+    </div>
+    <div class="qshell">
+      <div class="qmain rv">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts">
+            <button class="btn b1" id="qNext" style="display:none">Next → <span class="te">తదుపరి</span></button>
+            <button class="btn b3" id="qRestart">↺ Restart</button>
+          </div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT">Quiz complete!</h3><div class="te" id="qrTt">క్విజ్ పూర్తయింది!</div>
+          <div class="qrbar"><i id="qrBar"></i></div><p id="qrS" style="font-weight:800"></p>
+          <div class="qrev" id="qrRev"></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">↺ Retry</button><button class="btn b2" id="qShuf">🔀 Shuffle &amp; Retry</button></div>
+        </div>
+      </div>
+      <div class="qside rv" style="--d:.1s">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18 correct</small></div>
+        <div class="qinfo">🏅 Best on this device: <b id="qBest">—</b><br><span class="te">ఈ పరికరంలో ఉత్తమ స్కోరు</span></div>
+        <div class="qinfo">💡 <span class="en">Loop: answer → read explanation → mark card ✓ above → re-attempt. Target 16+/18.</span><span class="te">చక్రం: జవాబు → వివరణ → కార్డ్ ✓ → మళ్లీ ప్రయత్నం. లక్ష్యం 16+/18.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--loam);background:color-mix(in srgb,var(--loam) 15%,transparent);border-color:color-mix(in srgb,var(--loam) 42%,transparent)">Active Recall · చురుకైన జ్ఞాపకం</span>
+      <h2>Flashcard Deck <span class="te">ఫ్లాష్‌కార్డ్ డెక్</span></h2>
+      <p><span class="en">Click to flip. Mark what you know; shuffle to break order-memory. Keyboard: <kbd>←</kbd> <kbd>→</kbd> <kbd>Space</kbd>.</span>
+      <span class="te">తిప్పడానికి క్లిక్ చేయండి. తెలిసినవి గుర్తించండి; క్రమ-జ్ఞాపకం పోగొట్టేందుకు షఫుల్. కీబోర్డ్: <kbd>←</kbd> <kbd>→</kbd> <kbd>Space</kbd>.</span></p>
+    </div>
+    <div class="fcshell">
+      <div class="rv">
+        <div class="fcstage">
+          <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click to flip">
+            <div class="fcf fcfront"><span class="fcknown">✓ KNOWN</span><div class="fcl">Question · ప్రశ్న</div><div class="fct" id="fcF"></div></div>
+            <div class="fcf fcback"><div class="fcl">Answer · జవాబు</div><div class="fct" id="fcB"></div></div>
+          </div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">🔄 Flip</button>
+          <button class="btn b3" id="fcNext">Next →</button><button class="btn b2" id="fcKnow">✓ I know this</button>
+          <button class="btn b3" id="fcShuf">🔀 Shuffle</button><span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <div class="fcside rv" style="--d:.1s">
+        <h3>Deck map · డెక్ పటం</h3><div class="fcdots" id="fcDots"></div>
+        <p class="fchint"><span class="en">Green = known. Click a number to jump. Known cards persist on this device.</span><span class="te">ఆకుపచ్చ = తెలిసినవి. సంఖ్య నొక్కి వెళ్లండి. తెలిసిన కార్డ్‌లు ఈ పరికరంలో నిలుస్తాయి.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv"><span class="kick">Final Sweep · తుది పునశ్చరణ</span>
+      <h2>Master Revision &amp; Mnemonic Bank <span class="te">మాస్టర్ పునశ్చరణ &amp; మెమొరిక్ బ్యాంక్</span></h2></div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Topic · అంశం</th><th>One-line exam key · ఒక్క ముక్క పరీక్ష కీ</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv">
+      <h3>🎯 5-Step Exam Loop · 5-దశల పరీక్షా చక్రం</h3>
+      <ol>
+        <li><span class="en"><b>Genesis &amp; Horizons (2 min):</b> CLORPT (Active=C+O, Passive=R+P+T); O–A–E(eluviation)–B(illuviation)–C–R; Indian soils broadly lack Nitrogen, Phosphorus &amp; Humus.</span><span class="te"><b>నిర్మాణం &amp; పొరలు (2 నిమి.):</b> CLORPT; O–A–E–B–C–R పొరలు; నత్రజని–భాస్వరం–హ్యూమస్ లోపం.</span></li>
+        <li><span class="en"><b>ICAR vs USDA Orders (3 min):</b> Alluvial (~40%) &gt; Red (~18%) &gt; Black (~15%) &gt; Forest/Arid/Laterite. USDA: Inceptisols (~40%) &gt; Entisols (~28%) &gt; Alfisols (~13.6%) &gt; Vertisols (Black ~8.5%).</span><span class="te"><b>ICAR &amp; USDA క్రమం (3 నిమి.):</b> ఒండ్రు &gt; ఎర్ర &gt; నల్లరేగడి; USDA: ఇన్సెప్టిసోల్స్ &gt; ఎంటిసోల్స్ &gt; ఆల్ఫిసోల్స్ &gt; వెర్టిసోల్స్.</span></li>
+        <li><span class="en"><b>Problem Soils &amp; Reclamation (3 min):</b> Saline (drainage/leaching) vs Sodic/Alkali Usara (Gypsum CaSO₄·2H₂O) vs Acidic Laterite (Lime CaCO₃).</span><span class="te"><b>పునరుద్ధరణ (3 నిమి.):</b> లవణ (నీటి పారుదల), క్షార/ఉసర (జిప్సం), ఆమ్ల (సున్నం).</span></li>
+        <li><span class="en"><b>Erosion &amp; SHC Scheme (4 min):</b> Splash → Sheet → Rill → Gully → Ravine (Chambal); SHC launched Feb 19, 2015 (Suratgarh, RJ) testing 12 params (NPK+S+5 Micro+pH/EC/OC).</span><span class="te"><b>కోత &amp; SHC (4 నిమి.):</b> స్ప్లాష్→షీట్→రిల్→గల్లీ→చంబల్ కందరాలు; SHC 12 పారామితులు.</span></li>
+        <li><span class="en"><b>Test &amp; Seal (10 min):</b> score 16+/18 on quiz, flip all 18 flashcards, mark cards ✓, print for revision.</span><span class="te"><b>పరీక్ష &amp; ముద్ర (10 నిమి.):</b> క్విజ్‌లో 16+/18, 18 కార్డ్‌లు తిప్పండి, కార్డ్‌లు ✓, ప్రింట్.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><div class="fbrand">Mṛttikā &amp; Urvarā · మృత్తిక &amp; ఉర్వర</div>
+      <p><span class="en">Bilingual exam atlas · Indian Geography · Unit 7: Soils of India · Compiled from NCERT Class 11 (Soils), ICAR–NBSS&amp;LUP &amp; Dept. of Agriculture open sources.</span>
+      <span class="te">ద్విభాషా పరీక్షా అట్లాస్ · భారత భూగోళశాస్త్రం · యూనిట్ 7: భారతదేశ నేలలు · NCERT క్లాస్ 11 &amp; ICAR సంకలనం.</span></p></div>
+    <p>🌱 8 ICAR Types · Inceptisols ~40% · SHC 12 Params · NPK 4:2:1</p>
+  </div>
+</footer>
+
+<button class="fab" id="fab" aria-label="Back to top">↑</button>
+<div class="twrap" id="toasts" aria-live="polite"></div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const store={get(k,f){try{const v=localStorage.getItem("geo7_"+k);return v==null?f:JSON.parse(v)}catch(e){return f}},set(k,v){try{localStorage.setItem("geo7_"+k,JSON.stringify(v))}catch(e){}},
+ arr(k){const v=this.get(k,[]);return Array.isArray(v)?v.filter(x=>typeof x==="string"||typeof x==="number"):[]},
+ en(k,opts,f){const v=this.get(k,f);return opts.includes(v)?v:f}};
+const bi=x=>{if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`};
+const tbi=(en,te)=>lang==="en"?en:(lang==="te"?te:`${en} · ${te}`);
+function toast(m){const t=document.createElement("div");t.className="toast";t.textContent=m;$("#toasts").appendChild(t);setTimeout(()=>{t.classList.add("out");setTimeout(()=>t.remove(),320)},2500)}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+const cssv=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+function dlSvg(el,name){const c=el.cloneNode(true);c.setAttribute("xmlns","http://www.w3.org/2000/svg");
+ const b=new Blob([new XMLSerializer().serializeToString(c)],{type:"image/svg+xml"});const u=URL.createObjectURL(b),a=document.createElement("a");
+ a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500);toast("⬇ SVG exported · ఎగుమతి అయింది")}
+
+/* ═════════ 16 COMPREHENSIVE CARDS COVERING ALL 24 UNIT 7 TOPICS ═════════ */
+const TOPICS=[
+{id:"t1",n:1,g:"genesis",acc:"linear-gradient(120deg,var(--umber),var(--terra))",t:{en:"1. Soil Formation & CLORPT Factors",te:"1. మృత్తిక నిర్మాణం & CLORPT కారకాలు"},f:[
+ {en:"<b>What is Soil?</b> Mixture of weathered mineral rock debris (45%), organic humus (5%), water (25%) &amp; air (25%) capable of supporting plant life.",te:"<b>నేల (మృత్తిక):</b> శిలా శకలాలు, సేంద్రీయ హ్యూమస్, గాలి &amp; నీటి సమ్మేళనం."},
+ {en:"<b>5 CLORPT Factors (Jenny):</b> <b>Active</b> = <b>Climate</b> (temp &amp; rain govern weathering/leaching) &amp; <b>Organisms/Biology</b> (humus, microbes, earthworms); <b>Passive</b> = <b>Parent Material</b> (mineral base), <b>Relief/Topography</b> (slope thickness), <b>Time</b> (horizon maturity).",te:"<b>5 కారకాలు:</b> క్రియాశీల = <b>శీతోష్ణస్థితి, జీవులు</b>; నిష్క్రియ = <b>మాతృశిల, భూస్వరూపం, కాలం</b>."}],
+ m:{code:"C-O (Active) · R-P-T (Passive)",en:"Climate & Organisms actively drive weathering; Relief, Parent rock & Time modulate",te:"శీతోష్ణస్థితి & జీవులు క్రియాశీల కారకాలు"}},
+
+{id:"t2",n:2,g:"genesis",acc:"linear-gradient(120deg,var(--terra),var(--loam))",t:{en:"2. Soil Profile & Horizons (O–A–E–B–C–R)",te:"2. నేల ప్రొఫైల్ & పొరలు (O–A–E–B–C–R)"},f:[
+ {en:"<b>Vertical Horizons:</b> <b>O</b> (Surface leaf litter/humus) → <b>A</b> (Dark topsoil rich in organic humus &amp; roots) → <b>E</b> (Eluviation zone — light-coloured bleached layer where clay/Fe wash downward) → <b>B</b> (Subsoil / Illuviation zone accumulating washed-down clay &amp; minerals) → <b>C</b> (Partially weathered parent regolith) → <b>R</b> (Unweathered bedrock).",te:"<b>పొరలు:</b> O (సేంద్రీయ చెత్త) → A (పైమట్టి) → E (లీచింగ్ / ఎల్యువియేషన్) → B (ఉపమట్టి / ఇల్యువియేషన్) → C (మాతృ శిలా శకలాలు) → R (మూల శిల)."}],
+ tip:{en:"Memory trick: 'E' = Exit (Eluviation washes minerals OUT); 'B' = Bank (Illuviation deposits them IN).",te:"E పొర నుండి పోషకాలు కిందికి కొట్టుకుపోతాయి (Eluviation); B పొరలో పేరుకుంటాయి (Illuviation)."}},
+
+{id:"t3",n:3,g:"genesis",acc:"linear-gradient(120deg,var(--slate),var(--moss))",t:{en:"3. Physical & Chemical Soil Properties",te:"3. నేల భౌతిక & రసాయన లక్షణాలు"},f:[
+ {en:"<b>Physical:</b> <b>Texture</b> = proportion of sand (0.05–2 mm, porous), silt &amp; clay (&lt;0.002 mm, high water retention); ideal agricultural mix = <b>Loam</b>. <b>Structure</b> (crumb/granular = best aeration). <b>Colour</b> (black=humus/magnetite, red=ferric oxide).",te:"<b>భౌతిక లక్షణాలు:</b> <b>ఆకృతి</b> (ఇసుక, సిల్ట్, బంకమట్టి — సమతుల్యం = <i>లోమ్</i>), రంగు, రంధ్రత్వం &amp; నీటి నిల్వ సామర్థ్యం."},
+ {en:"<b>Chemical:</b> <b>pH</b> (&lt;6.5 acidic; 6.5–7.5 ideal neutral; &gt;8.5 sodic alkaline), <b>Cation Exchange Capacity (CEC)</b>, and <b>Organic Matter</b>. Broadly, most Indian soils are deficient in <b>Nitrogen (N), Phosphorus (P) &amp; Humus</b>!",te:"<b>రసాయన లక్షణాలు:</b> pH (6.5–7.5 ఉత్తమం), CEC. భారతీయ నేలలు సాధారణంగా <b>నత్రజని (N), భాస్వరం (P), హ్యూమస్</b> లోపంతో ఉంటాయి."}],
+ tip:{en:"When asked what nutrient almost all Indian soils lack across regions: Nitrogen (N) & Humus! (Potash is relatively adequate in Alluvial & Red/Black).",te:"భారతీయ నేలల్లో సర్వసాధారణంగా లోపించేవి: నత్రజని (N) మరియు సేంద్రీయ హ్యూమస్!"}},
+
+{id:"t4",n:4,g:"genesis",acc:"linear-gradient(120deg,var(--loam),var(--umber))",t:{en:"4. Indian Soil Classification: ICAR & USDA Taxonomy",te:"4. నేలల వర్గీకరణ: ICAR & USDA పద్ధతులు"},f:[
+ {en:"<b>Ancient &amp; ICAR:</b> Ancient Indians split soils into <b>Urvara</b> (fertile) &amp; <b>Usara</b> (sterile). Modern <b>ICAR (1956)</b> classifies 8 groups: Alluvial, Black, Red/Yellow, Laterite, Arid, Mountain/Forest, Saline/Alkaline, Peaty/Marshy.",te:"<b>ప్రాచీన &amp; ICAR వర్గీకరణ:</b> పూర్వం <b>ఉర్వర</b> (సారవంతం) vs <b>ఉసర</b> (నిస్సారం); ఆధునిక ICAR ప్రకారం 8 ప్రధాన నేల రకాలు."},
+ {en:"<b>USDA Soil Taxonomy (NBSS&amp;LUP):</b> <b>Inceptisols (39.74%)</b> largest (Indo-Gangetic young soils) &gt; <b>Entisols (28.08%)</b> (undeveloped recent floodplains) &gt; <b>Alfisols (13.55%)</b> (Red/lateritic leached) &gt; <b>Vertisols (8.52%)</b> (Black Cotton swelling clays) &gt; <b>Aridisols (4.28%)</b> (Desert).",te:"<b>USDA క్రమం:</b> <b>ఇన్సెప్టిసోల్స్ (39.7%)</b> &gt; ఎంటిసోల్స్ (28.1%) &gt; ఆల్ఫిసోల్స్ (13.6%) &gt; <b>వెర్టిసోల్స్ (నల్లరేగడి 8.5%)</b> &gt; అరిడిసోల్స్ (4.3%)."}],
+ m:{code:"I-E-A-V-A",en:"USDA Order in India: Inceptisols (40%) > Entisols (28%) > Alfisols > Vertisols > Aridisols",te:"USDA క్రమం: ఇన్సెప్టి > ఎంటి > ఆల్ఫి > వెర్టి > అరిడిసోల్స్"}},
+
+{id:"t5",n:5,g:"majortypes",acc:"linear-gradient(120deg,var(--loam),var(--moss))",t:{en:"5. Alluvial Soil (~40–43% of India)",te:"5. ఒండ్రు మట్టి నేలలు (~40–43%)"},f:[
+ {en:"<b>Origin &amp; Spread:</b> Transported/depositional silt from Himalayas &amp; Peninsular deltas; covers Northern Plains (Punjab to Assam), Gujarat narrow corridor, and East Coast deltas — <b>India's largest &amp; most productive soil</b>.",te:"<b>విస్తరణ:</b> దేశంలో <b>అతిపెద్ద నేల (~40–43%)</b> — ఉత్తర మైదానాలు &amp; తూర్పు తీర డెల్టాల్లో నదులు తెచ్చిన ఒండ్రుతో ఏర్పడింది."},
+ {en:"<b>Bhangar vs Khadar &amp; Chemistry:</b> <b>Khadar</b> = newer flood-renewed silt (more fertile); <b>Bhangar</b> = older terraces with lime <b>kankar</b>. Texture varies from sandy loam to clay. <b>Rich in Potash &amp; Lime</b>, <b>Poor in Phosphorus &amp; Nitrogen</b>.",te:"<b>లక్షణాలు:</b> ఖాదర్ (కొత్త) vs భంగర్ (పాత, కంకర్). <b>పొటాష్ &amp; సున్నం</b> సమృద్ధి; <b>నత్రజని &amp; భాస్వరం</b> తక్కువ. వరి, గోధుమ, చెరకు, జనపనార పండుతాయి."}],
+ m:{code:"Rich: K + Ca · Poor: N + P",en:"Alluvial = Potash & Lime rich, Phosphorus & Nitrogen poor",te:"ఒండ్రు: పొటాష్ సమృద్ధి · నత్రజని, భాస్వరం తక్కువ"}},
+
+{id:"t6",n:6,g:"majortypes",acc:"linear-gradient(120deg,var(--umber),var(--slate))",t:{en:"6. Black Soil / Regur (~15% — Cotton Soil)",te:"6. నల్ల రేగడి నేలలు / రెగూర్ (~15%)"},f:[
+ {en:"<b>Origin &amp; Spread:</b> Weathered Cretaceous <b>Deccan Trap basalt</b> across Maharashtra, MP, Gujarat, Telangana, North Karnataka &amp; AP. USDA Order: <b>Vertisols</b>.",te:"<b>మూలం &amp; విస్తరణ:</b> దక్కన్ బసాల్ట్ లావా శిలల నుండి MH, MP, గుజరాత్, తెలంగాణ, కర్ణాటకలో ఏర్పడింది (USDA: <b>వెర్టిసోల్స్</b>)."},
+ {en:"<b>Properties &amp; Chemistry:</b> Fine <b>montmorillonite clay</b> with extreme <b>moisture retention</b>; swells &amp; becomes sticky when wet, shrinks to form <b>deep wide cracks</b> when dry (<b>'self-ploughing'</b> aeration!). Rich in <b>Iron, Lime, Calcium, Potash, Al &amp; Mg</b>; poor in <b>P, N &amp; organic matter</b>. Black color from titaniferous magnetite.",te:"<b>లక్షణాలు:</b> అధిక తేమ నిల్వ, ఎండినప్పుడు పగుళ్లు (<b>స్వీయ-దున్నకం</b>). ఇనుము, సున్నం, మెగ్నీషియం సమృద్ధి; నత్రజని–భాస్వరం లోపం. పత్తి, సోయాబీన్, చెరకు, సిట్రస్."}],
+ tip:{en:"Black soil is ideal for dryland farming because its deep moisture retention lets cotton & millets survive long dry spells!",te:"అధిక తేమ నిల్వ సామర్థ్యం వల్ల వర్షాధార పత్తి పంటకు నల్లరేగడి అత్యుత్తమం!"}},
+
+{id:"t7",n:7,g:"majortypes",acc:"linear-gradient(120deg,var(--terra),var(--rose))",t:{en:"7. Red and Yellow Soil (~18.5%)",te:"7. ఎర్ర & పసుపు నేలలు (~18.5%)"},f:[
+ {en:"<b>Origin &amp; Colour:</b> Develops on <b>crystalline igneous &amp; metamorphic rocks</b> (granite/gneiss) in low-rainfall eastern/southern Deccan (TN, Karnataka, Telangana, Odisha, Chhattisgarh, SE Maharashtra). <b>Red</b> = wide diffusion of ferric iron oxide; turns <b>Yellow</b> when hydrated.",te:"<b>మూలం &amp; రంగు:</b> గ్రానైట్, నీస్ శిలల శిథిలావస్థతో ఏర్పడతాయి (తెలంగాణ, TN, ఒడిశా, కర్ణాటక). <b>ఐరన్ ఆక్సైడ్</b> వల్ల ఎరుపు; నీరు చేరి <b>హైడ్రేట్</b> అయితే పసుపు రంగు."},
+ {en:"<b>Properties &amp; Crops:</b> Fine-grained upland soils are fertile; coarse upland gravelly soils are poor. Generally <b>deficient in N, P &amp; humus</b>, slightly acidic to neutral. Grows millets, groundnut, pulses, tobacco &amp; oilseeds with irrigation.",te:"<b>పంటలు:</b> నత్రజని, భాస్వరం, హ్యూమస్ తక్కువ. వేరుశనగ, చిరుధాన్యాలు, పప్పులు, పొగాకు సాగు చేస్తారు."}],
+ m:{code:"Dry Fe = Red · Hydrated Fe = Yellow",en:"Iron diffusion paints it Red; hydration turns it Yellow",te:"ఐరన్ ఆక్సైడ్ = ఎరుపు; హైడ్రేటెడ్ రూపం = పసుపు"}},
+
+{id:"t8",n:8,g:"majortypes",acc:"linear-gradient(120deg,var(--terra),var(--loam))",t:{en:"8. Laterite Soil (~3.7% — Leached Tropical Soil)",te:"8. లాటరైట్ నేలలు (~3.7% — జేగురు నేలలు)"},f:[
+ {en:"<b>Formation (Laterization / Desilication):</b> Forms in areas of <b>high temperature &amp; intense seasonal monsoon rainfall</b> (Western/Eastern Ghats tops, Kerala, Karnataka, Odisha hills, Meghalaya). Heavy rain <b>leaches silica &amp; lime</b> away, leaving <b>iron &amp; aluminium oxides</b> behind.",te:"<b>లాటరైజేషన్:</b> అధిక ఉష్ణోగ్రత &amp; భారీ వర్షాల వల్ల సిలికా, సున్నం కొట్టుకుపోయి <b>ఇనుము, అల్యూమినియం ఆక్సైడ్లు</b> మిగులుతాయి (పశ్చిమ/తూర్పు కనుమలు, కేరళ, మేఘాలయ)."},
+ {en:"<b>Uses &amp; Crops:</b> Name from Latin <i>later</i> ('brick') — hardens irreversibly on drying into building bricks! Poor in N, P, Ca &amp; organic matter (acidic). With manuring, yields <b>cashew (Andhra/Kerala/TN), tea, coffee, rubber, tapioca &amp; cinchona</b>.",te:"<b>ఉపయోగాలు:</b> ఎండితే ఇటుకలా గట్టిపడతాయి ('లాటర్' = ఇటుక). ఎరువులతో <b>జీడిమామిడి, టీ, కాఫీ, రబ్బర్, టపియోకా</b> సాగు చేస్తారు."}],
+ tip:{en:"Classic Prelims combo: Red laterite soil in Tamil Nadu, Andhra Pradesh & Kerala is the top soil for Tree Crops like Cashew Nut!",te:"AP, కేరళ, తమిళనాడులోని ఎర్ర లాటరైట్ నేలలు జీడిమామిడి సాగుకు అత్యుత్తమం!"}},
+
+{id:"t9",n:9,g:"majortypes",acc:"linear-gradient(120deg,var(--loam),var(--moss))",t:{en:"9. Arid (Desert) & Forest (Mountain) Soils",te:"9. ఎడారి & పర్వత / అటవీ నేలలు"},f:[
+ {en:"<b>Arid / Desert Soil (~4.3%, Rajasthan/Kutch):</b> Sandy/saline, high evaporation, normal-to-high <b>Phosphate</b> but deficient in <b>N &amp; humus</b>. Lower horizons contain <b>calcium Kankar layers</b> restricting water infiltration! Fertile under canal irrigation (IGNP).",te:"<b>ఎడారి నేలలు (~4.3%):</b> ఇసుకమయం, ఉప్పు శాతం ఎక్కువ, <b>భాస్వరం (P) సాధారణం</b> కానీ నత్రజని–హ్యూమస్ లోపం; దిగువన <i>కంకర్</i> పొర. నీటి పారుదలతో బాగా పండుతాయి."},
+ {en:"<b>Forest &amp; Mountain Soil (~8.6%, Himalayas &amp; Ghats):</b> Varies sharply with altitude: loamy/silty on valley sides, coarse-grained upper slopes; snowbound Himalayas are <b>acidic with low humus</b>, while lower valleys are fertile (apple, temperate fruits, saffron, tea).",te:"<b>పర్వత నేలలు (~8.6%):</b> ఎత్తును బట్టి మారుతాయి — హిమాలయ మంచు ప్రాంతాల్లో ఆమ్ల &amp; తక్కువ హ్యూమస్; లోయల్లో ఆపిల్, తేయాకు, కుంకుమపువ్వు."}],
+ tip:{en:"Exam trap: Arid soils are NOT deficient in Phosphate (only Nitrogen & Humus are low) — NCERT explicitly highlights high/normal phosphate & Kankar nodules!",te:"ఎడారి నేలల్లో భాస్వరం (Phosphate) తగినంత ఉంటుంది; కేవలం నత్రజని–హ్యూమస్ మాత్రమే తక్కువ!"}},
+
+{id:"t10",n:10,g:"special",acc:"linear-gradient(120deg,var(--slate),var(--terra))",t:{en:"10. Saline & Alkaline Soils ('Usara' Soils)",te:"10. లవణ & క్షార నేలలు ('ఉసర' నేలలు)"},f:[
+ {en:"<b>Nature &amp; Local Names:</b> Infertile soils enriched in Sodium, Potassium &amp; Magnesium salts — called <b>Usara, Reh, Kallar, Thur, Rakar, Karl &amp; Chopan</b>. Spread across western Gujarat deltas, Sundarbans, Rann of Kutch, and over-irrigated Punjab–Haryana–Western UP.",te:"<b>స్థానిక పేర్లు:</b> సోడియం, పొటాషియం లవణాలు ఎక్కువగా ఉండి పంటకు పనికిరాని నేలలు — <i>ఉసర, రెహ్, కల్లార్, థుర్</i>. గుజరాత్, సుందర్బన్స్, పంజాబ్–హర్యానాలో ఉన్నాయి."},
+ {en:"<b>Causes:</b> Dry climate + poor drainage + capillary rise of salt + <b>excessive canal irrigation</b> (Green Revolution belt) + seawater intrusion in deltas.",te:"<b>కారణాలు:</b> పొడి వాతావరణం, మురుగునీటి పారుదల లేకపోవడం, <b>అధిక కాలువ నీటిపారుదల</b> &amp; సముద్రపు ఉప్పునీరు చొరబడటం."}],
+ m:{code:"Reh · Kallar · Usara = Salt/Alkali",en:"Found naturally in arid deltas & artificially in waterlogged Green Revolution canals",te:"శుష్క డెల్టాలు & అధిక నీటిపారుదల కాలువల వద్ద కనిపిస్తాయి"}},
+
+{id:"t11",n:11,g:"special",acc:"linear-gradient(120deg,var(--umber),var(--moss))",t:{en:"11. Peaty & Marshy Soils ('Kari' Soils)",te:"11. పీట్ & చిత్తడి నేలలు ('కరీ' నేలలు)"},f:[
+ {en:"<b>Origin &amp; Regions:</b> Found in heavy rainfall + high humidity waterlogged pockets where massive dead vegetation accumulates slowly: <b>Kottayam &amp; Alappuzha (Kerala — locally called 'Kari')</b>, coastal Odisha, West Bengal (Sundarbans), N. Bihar &amp; Almora (UK).",te:"<b>విస్తరణ:</b> అధిక వర్షం &amp; నీరు నిలిచే చోట్ల మొక్కల అవశేషాలు కుళ్లి ఏర్పడతాయి — కేరళ (<b>కరీ</b>), ఒడిశా తీరం, సుందర్బన్స్, ఉత్తర బీహార్."},
+ {en:"<b>Chemistry:</b> Very rich in <b>organic matter &amp; humus (10% to 40%!)</b>, heavy &amp; black, usually <b>acidic</b> (often pH &lt;5.5), used for rice cultivation once drained.",te:"<b>లక్షణాలు:</b> <b>10–40% సేంద్రీయ హ్యూమస్</b>, నల్లని బరువైన ఆమ్ల నేలలు; నీటిని తోడితే వరి పండుతుంది."}],
+ tip:{en:"Peaty/Marshy soils sit at the exact opposite extreme from Indian mineral soils — having 10–40% humus instead of <1%!",te:"మిగిలిన భారతీయ నేలలకు భిన్నంగా పీట్ నేలల్లో 10–40% వరకు హ్యూమస్ ఉంటుంది!"}},
+
+{id:"t12",n:12,g:"special",acc:"linear-gradient(120deg,var(--moss),var(--loam))",t:{en:"12. Soil Distribution, Fertility & NPK 4:2:1 Balance",te:"12. నేలల వితరణ, సారవంతం & NPK 4:2:1 నిష్పత్తి"},f:[
+ {en:"<b>Spatial Pattern:</b> <b>Alluvial</b> dominates North Plains &amp; Deltas (~40%); <b>Black</b> dominates Deccan basalt (~15%); <b>Red/Yellow</b> rings the outer Peninsular Shield (~18.5%); <b>Laterite</b> caps wet hilltops; <b>Arid</b> anchors Thar.",te:"<b>వితరణ:</b> మైదానాలు/డెల్టాల్లో ఒండ్రు (~40%), దక్కన్ బసాల్ట్‌లో నల్లరేగడి (~15%), బయటి పీఠభూమిలో ఎర్ర (~18.5%), ఎత్తైన వర్షపు కొండలపై లాటరైట్."},
+ {en:"<b>Soil Fertility vs NPK Imbalance:</b> Ideal Indian NPK ratio = <b>4 : 2 : 1</b>, yet Urea subsidy skewed actual use to ~8:3:1 (Punjab &gt;25:6:1!), causing micronutrient depletion (Zn, Fe, B), nitrate leaching &amp; soil fatigue.",te:"<b>సారవంతం &amp; NPK సమతుల్యత:</b> ఆదర్శ నిష్పత్తి <b>4 : 2 : 1</b>. యూరియా అధిక వాడకం వల్ల జింక్, బోరాన్ వంటి సూక్ష్మపోషకాలు తగ్గి నేల సారం క్షీణిస్తోంది."}],
+ tip:{en:"Neem-Coated Urea (100% mandatory since 2015) slows nitrification, curbs black-marketing & improves Nitrogen Use Efficiency.",te:"వేప పూత యూరియా నత్రజని వృథాను తగ్గించి నేల సారాన్ని కాపాడుతుంది."}},
+
+{id:"t13",n:13,g:"conservation",acc:"linear-gradient(120deg,var(--terra),var(--rose))",t:{en:"13. Soil Erosion: Splash, Sheet, Rill & Gully Stages",te:"13. నేల కోత దశలు: స్ప్లాష్ → షీట్ → రిల్ → గల్లీ"},f:[
+ {en:"<b>4 Sequential Water Erosion Stages:</b> (1) <b>Splash Erosion</b> (raindrop impact dislodges grains); (2) <b>Sheet Erosion</b> (uniform thin fertile topsoil layer washed invisibly off gentle slopes — most insidious!); (3) <b>Rill Erosion</b> (finger-like shallow channels); (4) <b>Gully Erosion</b> (deep steep-walled cuts impossible to cross with farm ploughs → <b>Badlands</b>!).",te:"<b>నీటి కోత దశలు:</b> (1) <b>స్ప్లాష్</b> (వానచినుకు దెబ్బ) → (2) <b>షీట్</b> (పైపొర ఏకరీతి కోత — అత్యంత ప్రమాదకరం) → (3) <b>రిల్</b> (చిన్న కాలువలు) → (4) <b>గల్లీ</b> (లోతైన గుంతలు)."},
+ {en:"<b>Wind Erosion:</b> Dominant in arid/semi-arid Thar &amp; coastal dunes via saltation, suspension &amp; surface creep.",te:"<b>గాలి కోత:</b> థార్ ఎడారి &amp; ఇసుక తీరాల్లో గాలి ద్వారా సారవంతమైన రేణువులు కొట్టుకుపోతాయి."}],
+ m:{code:"S → S → R → G → Badlands",en:"Splash → Sheet ('silent thief') → Rill (finger cuts) → Gully (deep trenches) → Ravines",te:"స్ప్లాష్ → షీట్ → రిల్ → గల్లీ → కందరాలు"}},
+
+{id:"t14",n:14,g:"conservation",acc:"linear-gradient(120deg,var(--umber),var(--terra))",t:{en:"14. Ravines (Badlands) & Causes of Soil Degradation",te:"14. కందరాలు (బాడ్‌ల్యాండ్స్) & నేల క్షీణత కారణాలు"},f:[
+ {en:"<b>Indian Ravine Belts (~4 million ha):</b> Advanced deep gully erosion carving dissected badland topography along <b>Chambal, Yamuna, Mahi &amp; Betwa</b> basins across MP (Morena–Bhind), UP (Agra–Etawah), Rajasthan (Kota–Dholpur) &amp; Gujarat.",te:"<b>కందరాలు (Ravines):</b> <b>చంబల్, యమునా, మహి, బెత్వా</b> నదుల వెంట MP, UP, రాజస్థాన్, గుజరాత్‌లలో లోతైన కందర భూములు ఏర్పడ్డాయి."},
+ {en:"<b>Human Drivers of Degradation (~120+ million ha degraded):</b> Deforestation, overgrazing, shifting cultivation (<b>Jhum</b> on steep NE hills), faulty slope ploughing, monoculture &amp; agrochemical overuse.",te:"<b>నేల క్షీణత కారణాలు:</b> అడవుల నరికివేత, అతి మేత, పోడు (ఝూమ్) వ్యవసాయం, తప్పు దిశలో దున్నకం &amp; రసాయన ఎరువుల అతి వాడకం."}],
+ tip:{en:"Chambal Ravines (MP–RJ–UP) are India's textbook example of Gully Erosion turning fertile alluvial/Malwa margins into Badland topography!",te:"చంబల్ లోయ బాడ్‌ల్యాండ్స్ గల్లీ కోతకు అత్యుత్తమ ఉదాహరణ!"}},
+
+{id:"t15",n:15,g:"conservation",acc:"linear-gradient(120deg,var(--slate),var(--moss))",t:{en:"15. Salinity, Waterlogging & Chemical Reclamation",te:"15. లవణీయత, నీరు నిలవడం & రసాయన పునరుద్ధరణ"},f:[
+ {en:"<b>Salinity vs Waterlogging:</b> Unlined canal seepage + over-irrigation raises the water table into the root zone (<b>Waterlogging</b>), bringing dissolved salts up by evaporation → white salt crusts across Punjab, Haryana &amp; IGNP Rajasthan.",te:"<b>లవణీయత &amp; నీటి నిల్వ:</b> కాలువల లీకేజీ &amp; అతి నీటిపారుదల వల్ల భూగర్భజలం పైకి వచ్చి మూలాల్లో ఉప్పు పేరుకుంటుంది (పంజాబ్, హర్యానా, రాజస్థాన్)."},
+ {en:"<b>Match Exact Amendment:</b> (1) <b>Saline Soils</b> (high EC, neutral salts) → <b>Sub-surface drainage &amp; freshwater leaching</b>; (2) <b>Alkali / Sodic Soils</b> (high pH &gt;8.5, excess Na⁺) → <b>Gypsum (CaSO₄·2H₂O)</b> + pyrite; (3) <b>Acidic Soils</b> (pH &lt;5.5, Laterite) → <b>Agricultural Lime (CaCO₃)</b>.",te:"<b>నివారణ:</b> లవణ నేలలు → <b>మురుగునీటి పారుదల &amp; లీచింగ్</b>; క్షార/సోడిక్ నేలలు → <b>జిప్సం</b>; ఆమ్ల నేలలు → <b>సున్నం (Lime)</b>."}],
+ m:{code:"Saline = Leach · Sodic = Gypsum · Acidic = Lime",en:"Gypsum replaces toxic Na⁺ with Ca²⁺ on clay colloids; Lime neutralizes H⁺ acidity",te:"లవణ=లీచింగ్ · క్షార=జిప్సం · ఆమ్ల=సున్నం"}},
+
+{id:"t16",n:16,g:"conservation",acc:"linear-gradient(120deg,var(--moss),var(--loam))",t:{en:"16. Conservation, Soil Health Card (SHC) & Sustainability",te:"16. నేల సంరక్షణ, సాయిల్ హెల్త్ కార్డ్ & సుస్థిర నిర్వహణ"},f:[
+ {en:"<b>Mechanical &amp; Agronomic Conservation:</b> <b>Contour Ploughing</b> (ploughing along equal-elevation lines), <b>Terracing</b> (staircase steps on steep hills), <b>Strip Cropping</b> &amp; <b>Shelterbelts</b> (tree windbreaks in Thar), <b>Check Dams / Contour Bunding</b>, <b>Mulching</b>, <b>Cover Crops</b> &amp; <b>Watershed Afforestation</b>.",te:"<b>సంరక్షణ పద్ధతులు:</b> <b>కాంటూర్ దున్నకం</b>, <b>టెర్రసింగ్ (మెట్ల సాగు)</b>, స్ట్రిప్ క్రాపింగ్, గాలి అడ్డుకట్టలు (షెల్టర్‌బెల్ట్స్), మల్చింగ్, చెక్ డ్యామ్‌లు."},
+ {en:"<b>Soil Health Card Scheme (Feb 19, 2015, Suratgarh, RJ — <i>'Swasth Dharaa, Khet Haraa'</i>):</b> Issued every 2–3 years testing <b>12 parameters</b>: 3 Macro (<b>N, P, K</b>), 1 Secondary (<b>S</b>), 5 Micro (<b>Zn, Fe, Cu, Mn, B</b>) &amp; 3 Physical/Chemical (<b>pH, EC, Organic Carbon</b>). Backed by Natural Farming, zero-tillage &amp; biofertilizers.",te:"<b>సాయిల్ హెల్త్ కార్డ్ (ఫిబ్ర 19, 2015, సూరత్‌గఢ్):</b> 2–3 ఏళ్లకోసారి <b>12 అంశాలు</b> పరీక్ష (N, P, K, S, Zn, Fe, Cu, Mn, B, pH, EC, OC). ప్రకృతి వ్యవసాయం &amp; జీరో టిల్లేజ్."}],
+ tip:{en:"Zero Tillage + Crop Residue Retention (Happy Seeder) stops stubble burning in Punjab–Haryana while rebuilding soil Organic Carbon!",te:"జీరో టిల్లేజ్ (హ్యాపీ సీడర్) పంట వ్యర్థాల దహనాన్ని ఆపి నేలలో ఆర్గానిక్ కార్బన్ పెంచుతుంది!"}}
+];
+
+const KEYS={
+t1:{en:"CLORPT: Climate & Organisms (Active) + Relief, Parent, Time (Passive)",te:"CLORPT కారకాలు: క్రియాశీల (C,O) & నిష్క్రియ (R,P,T)"},
+t2:{en:"Horizons: O(litter) → A(topsoil) → E(eluviation out) → B(illuviation in) → C → R",te:"పొరలు: O → A → E(లీచింగ్) → B(నిల్వ) → C → R"},
+t3:{en:"Loam texture; pH 6.5–7.5 ideal; Indian soils broadly lack N, P & Humus",te:"లోమ్ ఆకృతి; భారతీయ నేలల్లో నత్రజని, భాస్వరం, హ్యూమస్ లోపం"},
+t4:{en:"ICAR 8 types; USDA: Inceptisols (~40%) > Entisols (~28%) > Alfisols > Vertisols",te:"ICAR 8 రకాలు; USDA క్రమం: ఇన్సెప్టిసోల్స్ (40%) అతిపెద్దది"},
+t5:{en:"Alluvial (~40–43%, Khadar/Bhangar): Rich in Potash/Lime; Poor in N & P",te:"ఒండ్రు (~40%): పొటాష్ సమృద్ధి, నత్రజని–భాస్వరం లోపం"},
+t6:{en:"Black Regur (~15%, Deccan basalt, Vertisol): Clay cracks, self-ploughing, Cotton",te:"నల్లరేగడి (~15%): పగుళ్లు (స్వీయ దున్నకం), అధిక తేమ, పత్తి"},
+t7:{en:"Red/Yellow (~18.5%, granite/gneiss): Ferric oxide (Red) / Hydrated (Yellow)",te:"ఎర్ర/పసుపు (~18.5%): ఐరన్ ఆక్సైడ్ (ఎరుపు), హైడ్రేట్ (పసుపు)"},
+t8:{en:"Laterite (~3.7%): Monsoon leaching (desilication); bricks, cashew, tea, coffee",te:"లాటరైట్ (~3.7%): లీచింగ్ నేల; జీడిమామిడి, టీ, కాఫీ"},
+t9:{en:"Arid (~4.3%): High phosphate normal + Kankar layer; Mountain (~8.6%): altitude-varied",te:"ఎడారి (భాస్వరం సాధారణం, కంకర్) & పర్వత నేలలు"},
+t10:{en:"Saline/Alkaline (Usara/Reh/Kallar): natural arid & Green Rev. over-irrigated belts",te:"లవణ/క్షార (ఉసర/రెహ్): అధిక నీటిపారుదల వల్ల ఏర్పడతాయి"},
+t11:{en:"Peaty/Marshy (Kari in Kerala, Sundarbans): 10–40% humus, heavy black acidic",te:"పీట్/చిత్తడి (కేరళ కరీ): 10–40% హ్యూమస్, ఆమ్ల గుణం"},
+t12:{en:"Ideal NPK = 4:2:1 (skewed by Urea); Neem-coated urea curbs N loss",te:"ఆదర్శ NPK = 4:2:1; వేప పూత యూరియాతో నత్రజని పొదుపు"},
+t13:{en:"Water erosion progression: Splash → Sheet (invisible) → Rill → Gully → Ravine",te:"నీటి కోత క్రమం: స్ప్లాష్ → షీట్ → రిల్ → గల్లీ → కందరాలు"},
+t14:{en:"Chambal/Yamuna/Mahi badland ravines; Jhum, overgrazing & deforestation degrade",te:"చంబల్/యమునా కందరాలు; అడవుల నరికివేత, ఝూమ్ సాగు"},
+t15:{en:"Reclamation: Saline = Leaching/Drainage · Sodic = Gypsum · Acidic = Lime",te:"నివారణ: లవణ=లీచింగ్ · క్షార=జిప్సం · ఆమ్ల=సున్నం"},
+t16:{en:"Contour/Terrace/Shelterbelts; SHC (Feb 19, 2015, Suratgarh) tests 12 params",te:"కాంటూర్/టెర్రసింగ్; SHC (2015) 12 పారామితులు పరీక్షిస్తుంది"}
+};
+
+/* ═════════ EXPLORER & GRID DATA ═════════ */
+const HORIZONS=[
+{id:"O",n:{en:"O Horizon — Organic Surface Litter",te:"O పొర — సేంద్రీయ ఆకు చెత్త"},tag:"0–5 cm · Forest & Meadow Top",c:"--c-2",y:40,h:34,col:"#1f6e49",
+ d:{en:"Composed of fresh &amp; partially decomposed leaves, twigs, and organic humus. Prominent in dense forests; nearly absent in ploughed/arid lands.",te:"రాలిన ఆకులు, కుళ్లిన మొక్కల అవశేషాలతో కూడిన ఉపరితల హ్యూమస్ పొర; అడవుల్లో స్పష్టంగా ఉంటుంది."},
+ key:{en:"Supplies nutrients &amp; shields soil beneath from raindrop splash erosion.",te:"వానచినుకుల కోత నుండి నేలను రక్షిస్తుంది."}},
+{id:"A",n:{en:"A Horizon — Topsoil (Biomantle)",te:"A పొర — పైమట్టి (టాప్‌సాయిల్)"},tag:"5–35 cm · Dark Humus + Minerals",c:"--c-4",y:74,h:64,col:"#4a3525",
+ d:{en:"The vital agricultural zone mixing mineral particles with decomposed humus, plant roots, microbes &amp; earthworms.",te:"మొక్కల వేర్లు, హ్యూమస్, సూక్ష్మజీవులు, ఖనిజాలు ఉండే అత్యంత సారవంతమైన వ్యవసాయ పొర."},
+ key:{en:"Sheet erosion silently steals this A Horizon, destroying crop productivity!",te:"షీట్ కోత వల్ల ఈ పైమట్టి పొర కొట్టుకుపోతే సారం నశిస్తుంది."}},
+{id:"E",n:{en:"E Horizon — Eluviation (Leaching Zone)",te:"E పొర — ఎల్యువియేషన్ (లీచింగ్)"},tag:"35–55 cm · Pale Bleached Silica",c:"--c-3",y:138,h:46,col:"#c4aa8b",
+ d:{en:"Zone of maximum downward washing (<b>Eluviation</b>): percolating rain strips clay, iron &amp; organic matter downward, leaving pale quartz silt.",te:"వర్షపు నీరు బంకమట్టి &amp; ఐరన్‌ను కిందికి కొట్టుకుపోవడంతో మిగిలిన లేత రంగు పొర."},
+ key:{en:"Strongly developed in humid Laterite &amp; forest soils.",te:"అధిక వర్షపాత లాటరైట్ &amp; అటవీ నేలల్లో ఎక్కువగా కనిపిస్తుంది."}},
+{id:"B",n:{en:"B Horizon — Subsoil (Illuviation Zone)",te:"B పొర — ఉపమట్టి (ఇల్యువియేషన్)"},tag:"55–120 cm · Clay & Oxide Accumulation",c:"--c-1",y:184,h:76,col:"#a84124",
+ d:{en:"Zone of accumulation (<b>Illuviation</b>): clay, iron oxides, aluminium &amp; calcium (kankar) washed from A/E settle here.",te:"పై పొరల నుండి కొట్టుకువచ్చిన బంకమట్టి, ఇనుము &amp; సున్నపు గడ్డలు పేరుకునే పొర."},
+ key:{en:"Forms brick-hard ferric/aluminium crusts in Laterite &amp; kankar pans in Bhangar/Arid soils.",te:"లాటరైట్‌లో ఇనుము పొరలు, ఎడారి/భంగర్‌లో కంకర్ గడ్డలు ఇక్కడ ఏర్పడతాయి."}},
+{id:"C",n:{en:"C Horizon — Regolith / Parent Material",te:"C పొర — మాతృ శిలా శకలాలు"},tag:"120–175 cm · Weathered Rock Fragments",c:"--c-7",y:260,h:66,col:"#8c7b6a",
+ d:{en:"Partially broken, unweathered-to-weathered rock fragments largely unaffected by biological activity.",te:"జీవక్రియలు తక్కువగా ఉండి, మాతృ శిల పగిలి ఏర్పడిన రాతి శకలాల పొర."},
+ key:{en:"Supplies the primary mineral signature (e.g., Deccan basalt → Black soil; Granite → Red soil).",te:"నేల ప్రాథమిక ఖనిజ లక్షణాన్ని (బసాల్ట్/గ్రానైట్) నిర్ణయిస్తుంది."}},
+{id:"R",n:{en:"R Horizon — Unweathered Bedrock",te:"R పొర — మూల శిల (బెడ్‌రాక్)"},tag:">175 cm · Continuous Solid Rock",c:"--c-8",y:326,h:60,col:"#4c555c",
+ d:{en:"Continuous unweathered parent bedrock beneath the soil profile (granite, basalt, limestone or sandstone).",te:"భూమి లోపల ఏకీకృతమై ఉన్న కఠినమైన మూల శిలా పొర."},
+ key:{en:"In-situ soils mirror R directly beneath; transported Alluvial soils rest on unrelated sediments.",te:"స్థానిక నేలలు దీని నుండే పుడతాయి; ఒండ్రు మట్టి నదులు తెచ్చి వేసినది."}}
+];
+
+const USDA_CHART=[
+{n:{en:"Inceptisols",te:"ఇన్సెప్టిసోల్స్"},v:39.7,max:45,col:"--c-3",r:{en:"Young profiles · Indo-Gangetic Plains",te:"దేశంలో అతిపెద్ద ఆర్డర్ (గంగా మైదానం)"}},
+{n:{en:"Entisols",te:"ఎంటిసోల్స్"},v:28.1,max:45,col:"--c-5",r:{en:"Recent floodplains / minimal horizons",te:"కొత్త ఒండ్రు & వాలు ప్రాంతాలు"}},
+{n:{en:"Alfisols",te:"ఆల్ఫిసోల్స్"},v:13.6,max:45,col:"--c-1",r:{en:"Red & sub-humid clay-enriched soils",te:"ఎర్ర & తూర్పు/దక్షిణ పీఠభూమి"}},
+{n:{en:"Vertisols",te:"వెర్టిసోల్స్"},v:8.5,max:45,col:"--c-4",r:{en:"Black Regur / swelling smectite clay",te:"నల్ల రేగడి / దక్కన్ బసాల్ట్"}},
+{n:{en:"Aridisols",te:"అరిడిసోల్స్"},v:4.3,max:45,col:"--c-7",r:{en:"Thar Desert / Kutch dry soils",te:"థార్ ఎడారి & కచ్"}},
+{n:{en:"Others (Ulti/Molli/etc.)",te:"ఇతర ఆర్డర్లు"},v:5.8,max:45,col:"--c-2",r:{en:"Lateritic Ultisols & Mountain Mollisols",te:"లాటరైట్ & హిమాలయ గడ్డిభూములు"}}
+];
+
+const S_TABS=[
+{id:"alluvial",ico:"🌾",c:"--c-3",t:{en:"Alluvial Soil",te:"ఒండ్రు మట్టి"},who:{en:"~40–43% Area · Northern Plains & Deltas",te:"~40–43% · మైదానాలు & డెల్టాలు"},
+ claim:{en:"Depositional silt of Indus–Ganga–Brahmaputra and East Coast deltas; India's widest and most fertile agricultural soil.",te:"నదులు తెచ్చిన ఒండ్రుతో ఏర్పడిన దేశపు అతిపెద్ద & అత్యంత సారవంతమైన నేల."},
+ ev:{en:"<b>Rich:</b> Potash &amp; Lime · <b>Poor:</b> Nitrogen &amp; Phosphorus. Divided into Khadar (new) &amp; Bhangar (old/kankar).",te:"<b>సమృద్ధి:</b> పొటాష్, సున్నం · <b>లోపం:</b> నత్రజని, భాస్వరం."},
+ prob:{en:"Crops: Rice, wheat, sugarcane, jute, maize, oilseeds.",te:"పంటలు: వరి, గోధుమ, చెరకు, జనపనార."}},
+{id:"black",ico:"🖤",c:"--c-4",t:{en:"Black Soil (Regur)",te:"నల్ల రేగడి నేల"},who:{en:"~15% Area · Deccan Trap Basalt · Vertisols",te:"~15% · దక్కన్ బసాల్ట్"},
+ claim:{en:"Fine clay weathered from basalt lava; high moisture retention and 'self-ploughing' wide cracks when dry.",te:"లావా శిలల నుండి ఏర్పడిన బంకమట్టి నేల — పగుళ్లు పడి 'స్వీయ దున్నకం' జరుగుతుంది."},
+ ev:{en:"<b>Rich:</b> Fe, Ca, Mg, K, Al · <b>Poor:</b> N, P &amp; organic matter. Black from titaniferous magnetite.",te:"<b>సమృద్ధి:</b> ఇనుము, సున్నం, Mg · <b>లోపం:</b> నత్రజని, భాస్వరం."},
+ prob:{en:"Crops: Cotton ('Black Cotton Soil'), soybean, jowar, citrus, sugarcane.",te:"పంటలు: పత్తి, సోయాబీన్, జొన్న, చెరకు."}},
+{id:"red",ico:"🧱",c:"--c-1",t:{en:"Red & Yellow Soil",te:"ఎర్ర & పసుపు నేల"},who:{en:"~18.5% Area · Crystalline Rocks",te:"~18.5% · గ్రానైట్, నీస్"},
+ claim:{en:"Develops over Archaean granite/gneiss around the eastern/southern Deccan periphery.",te:"ఆర్కియన్ గ్రానైట్/నీస్ శిలలపై తక్కువ వర్షపాత ప్రాంతాల్లో ఏర్పడుతుంది."},
+ ev:{en:"<b>Colour:</b> Ferric iron diffusion = Red; Hydrated = Yellow. <b>Poor:</b> N, P &amp; humus.",te:"<b>రంగు:</b> ఐరన్ ఆక్సైడ్ (ఎరుపు), హైడ్రేట్ అయితే పసుపు. N, P, హ్యూమస్ తక్కువ."},
+ prob:{en:"Crops: Millets, groundnut, pulses, tobacco, ragi (with irrigation/fertilizer).",te:"పంటలు: వేరుశనగ, చిరుధాన్యాలు, పప్పులు, పొగాకు."}},
+{id:"laterite",ico:"🧱",c:"--c-6",t:{en:"Laterite Soil",te:"లాటరైట్ నేలలు"},who:{en:"~3.7% Area · Wet-Dry Tropics",te:"~3.7% · అధిక వర్ష కొండలు"},
+ claim:{en:"Formed by intense monsoon leaching (desilication), stripping silica &amp; lime and leaving Fe/Al oxides.",te:"భారీ వర్షాల లీచింగ్ వల్ల సిలికా కొట్టుకుపోయి ఇనుము, అల్యూమినియం ఆక్సైడ్లు మిగులుతాయి."},
+ ev:{en:"<b>Rich:</b> Fe &amp; Al oxides · <b>Poor:</b> N, P, K, Ca &amp; organic matter; acidic; hardens into bricks!",te:"<b>సమృద్ధి:</b> Fe, Al · <b>లోపం:</b> N, P, K, సున్నం; ఆమ్ల గుణం, ఇటుకల్లా గట్టిపడతాయి."},
+ prob:{en:"Crops: Cashew nut, tea, coffee, rubber, tapioca.",te:"పంటలు: జీడిమామిడి, టీ, కాఫీ, రబ్బర్."}},
+{id:"arid",ico:"🏜️",c:"--c-3",t:{en:"Arid / Desert Soil",te:"ఎడారి నేలలు"},who:{en:"~4.3% Area · Thar & Kutch",te:"~4.3% · థార్ & కచ్"},
+ claim:{en:"Sandy, porous, saline-prone soils with lower-horizon Calcium Kankar layers limiting percolation.",te:"ఇసుకమయం, ఉప్పు శాతం &amp; దిగువన కాల్షియం కంకర్ పొర ఉంటాయి."},
+ ev:{en:"<b>Normal/High:</b> Phosphate &amp; Calcium · <b>Deficient:</b> Nitrogen &amp; Humus.",te:"<b>భాస్వరం సాధారణం</b>; నత్రజని &amp; హ్యూమస్ తక్కువ."},
+ prob:{en:"Crops: Bajra, guar, pulses; thrives on IGNP canal irrigation.",te:"పంటలు: సజ్జలు, పప్పులు; కాలువ నీటితో పండుతుంది."}},
+{id:"forest",ico:"🌲",c:"--c-2",t:{en:"Forest & Mountain Soil",te:"అటవీ & పర్వత నేలలు"},who:{en:"~8.6% Area · Himalayas & Ghats",te:"~8.6% · హిమాలయాలు"},
+ claim:{en:"Immature, thin &amp; heterogeneous by slope/elevation: silty in valleys, coarse on upper slopes.",te:"ఎత్తును బట్టి మారుతూ ఉంటాయి — లోయల్లో మెత్తగా, వాలుల్లో రాళ్ళతో."},
+ ev:{en:"Snowbound areas are <b>acidic with low humus</b>; dense temperate belts hold rich litter humus.",te:"మంచు ప్రాంతాల్లో ఆమ్ల &amp; తక్కువ హ్యూమస్; దిగువ లోయలు సారవంతం."},
+ prob:{en:"Crops: Tea, coffee, spices, apples, temperate fruits.",te:"పంటలు: టీ, కాఫీ, సుగంధ ద్రవ్యాలు, ఆపిల్స్."}},
+{id:"saline",ico:"🧂",c:"--c-5",t:{en:"Saline & Alkaline (Usara)",te:"లవణ & క్షార (ఉసర) నేలలు"},who:{en:"Usara / Reh / Kallar / Thur",te:"ఉసర / రెహ్ / కల్లార్"},
+ claim:{en:"Excess Na, K, Mg salts make soils infertile across arid deltas &amp; over-irrigated Punjab–Haryana.",te:"సోడియం–పొటాషియం లవణాలు పేరుకుపోయి పంటకు పనికిరావు."},
+ ev:{en:"<b>Reclamation:</b> Saline = drainage/leaching; Sodic/Alkali = <b>Gypsum (CaSO₄·2H₂O)</b>.",te:"<b>నివారణ:</b> లవణ=లీచింగ్; క్షార=<b>జిప్సం</b>."},
+ prob:{en:"Add salt-tolerant crops (dhaincha green manure, barley) after gypsum.",te:"జిప్సం తర్వాత జీలుగు వంటి పచ్చిరొట్ట పంటలు వేయాలి."}},
+{id:"peaty",ico:"🌿",c:"--c-7",t:{en:"Peaty & Marshy (Kari)",te:"పీట్ & చిత్తడి (కరీ) నేలలు"},who:{en:"10–40% Humus · Kerala / Sundarbans",te:"10–40% హ్యూమస్ · కేరళ"},
+ claim:{en:"Waterlogged coastal/humid pockets accumulating dense decaying organic matter.",te:"నీరు నిలిచే చోట్ల మొక్కల అవశేషాలు కుళ్లి ఏర్పడతాయి."},
+ ev:{en:"<b>Rich:</b> Humus (10–40%!) · Heavy black, strongly <b>acidic</b>; treat with lime if needed.",te:"<b>సమృద్ధి:</b> 10–40% హ్యూమస్, నల్లని ఆమ్ల నేల."},
+ prob:{en:"Crops: Waterlogged paddy (rice) after draining excess water.",te:"పంటలు: నీరు తోడిన తర్వాత వరి సాగు."}}
+];
+
+const SOIL_ROWS=[
+[{en:"1. Alluvial",te:"1. ఒండ్రు"},{en:"~40–43% · N. Plains &amp; Deltas",te:"ఉత్తర మైదానాలు &amp; డెల్టాలు"},{en:"Potash, Lime",te:"పొటాష్, సున్నం"},{en:"Nitrogen, Phosphorus",te:"నత్రజని, భాస్వరం"},{en:"Rice, Wheat, Sugarcane, Jute",te:"వరి, గోధుమ, చెరకు, జనపనార"}],
+[{en:"2. Red &amp; Yellow",te:"2. ఎర్ర/పసుపు"},{en:"~18.5% · S/E Peninsula",te:"తెలంగాణ, TN, ఒడిశా"},{en:"Iron, Potash (some)",te:"ఇనుము, పొటాష్"},{en:"N, P, Humus",te:"నత్రజని, భాస్వరం, హ్యూమస్"},{en:"Millets, Groundnut, Pulses",te:"చిరుధాన్యాలు, వేరుశనగ"}],
+[{en:"3. Black (Regur)",te:"3. నల్ల రేగడి"},{en:"~15% · Deccan Trap",te:"MH, MP, గుజరాత్, TG"},{en:"Ca, Fe, Mg, K, Al",te:"సున్నం, ఇనుము, Mg, K"},{en:"N, P, Organic matter",te:"నత్రజని, భాస్వరం"},{en:"Cotton, Soybean, Citrus",te:"పత్తి, సోయాబీన్, నారింజ"}],
+[{en:"4. Forest/Mtn",te:"4. పర్వత"},{en:"~8.6% · Himalayas/Ghats",te:"హిమాలయాలు &amp; కనుమలు"},{en:"Organic litter (mid)",te:"మధ్యస్థ సేంద్రీయ పదార్థం"},{en:"Potash, P, Lime",te:"పొటాష్, భాస్వరం, సున్నం"},{en:"Tea, Coffee, Apples, Spices",te:"టీ, కాఫీ, ఆపిల్, మసాలాలు"}],
+[{en:"5. Arid/Desert",te:"5. ఎడారి"},{en:"~4.3% · W. Rajasthan",te:"పశ్చిమ రాజస్థాన్"},{en:"Phosphate, Calcium",te:"భాస్వరం, సున్నం"},{en:"Nitrogen, Humus",te:"నత్రజని, హ్యూమస్"},{en:"Bajra, Guar, IGNP Wheat",te:"సజ్జలు, పప్పులు"}],
+[{en:"6. Laterite",te:"6. లాటరైట్"},{en:"&lt;4% · Wet Ghats/NE",te:"ప.కనుమలు, కేరళ, మేఘాలయ"},{en:"Iron, Aluminium",te:"ఇనుము, అల్యూమినియం"},{en:"N, P, K, Ca, Humus",te:"నత్రజని, భాస్వరం, పొటాష్, సున్నం"},{en:"Cashew, Tea, Coffee, Rubber",te:"జీడిమామిడి, టీ, రబ్బర్"}],
+[{en:"7. Saline/Alkali",te:"7. లవణ/క్షార"},{en:"Minor · PB, HR, Deltas",te:"పంజాబ్, హర్యానా, తీరాలు"},{en:"Na, K, Mg salts",te:"సోడియం, పొటాషియం లవణాలు"},{en:"Nitrogen, Calcium",te:"నత్రజని, కాల్షియం"},{en:"Salt-tolerant barley/rice",te:"పచ్చిరొట్ట తర్వాత వరి/బార్లీ"}],
+[{en:"8. Peaty/Marshy",te:"8. పీట్/చిత్తడి"},{en:"Minor · Kerala (Kari), WB",te:"కేరళ, సుందర్బన్స్"},{en:"Humus (10–40%!)",te:"సేంద్రీయ హ్యూమస్ (10–40%)"},{en:"Phosphate, Potash",te:"భాస్వరం, పొటాష్"},{en:"Paddy (after drainage)",te:"వరి సాగు"}]
+];
+
+const ERODE_FLOW=[
+{c:"var(--c-3)",t:{en:"1. Splash",te:"1. స్ప్లాష్ కోత"},p:{en:"Raindrops strike bare soil, breaking aggregates.",te:"వానచినుకులు నేల కణాలను విడదీస్తాయి."},k:{en:"Detachment",te:"విచ్ఛేదన"}},
+{c:"var(--c-1)",t:{en:"2. Sheet",te:"2. షీట్ కోత"},p:{en:"Uniform removal of fertile A-horizon topsoil; unnoticed!",te:"సారవంతమైన పైపొర నిశ్శబ్దంగా కొట్టుకుపోతుంది."},k:{en:"Silent Thief",te:"పైపొర నష్టం"}},
+{c:"var(--c-4)",t:{en:"3. Rill",te:"3. రిల్ కోత"},p:{en:"Runoff concentrates into tiny finger-like channels.",te:"చిన్న వేలి పరిమాణపు కాలువలు ఏర్పడతాయి."},k:{en:"Micro-channels",te:"చిన్న కాలువలు"}},
+{c:"var(--c-6)",t:{en:"4. Gully",te:"4. గల్లీ కోత"},p:{en:"Deep steep trenches uncrossable by ploughs.",te:"నాగలితో చదును చేయలేని లోతైన గుంతలు."},k:{en:"Deep Cuts",te:"లోతైన చీలికలు"}},
+{c:"var(--c-8)",t:{en:"5. Ravines",te:"5. కందరాలు"},p:{en:"Large badland networks — Chambal, Yamuna, Mahi.",te:"చంబల్, యమునా లోయ బాడ్‌ల్యాండ్స్."},k:{en:"Badlands",te:"బాడ్‌ల్యాండ్స్"}}
+];
+
+const PROPS=[
+{w:"Contour Ploughing",t:"కాంటూర్ దున్నకం",c:"--c-2",m:{en:"Ploughing along contour lines of equal elevation across hill slopes creates mini-barriers slowing runoff.",te:"కొండ వాలుకు అడ్డంగా సమాన ఎత్తు రేఖల వెంబడి దున్నడం వల్ల నీటి వేగం తగ్గుతుంది."}},
+{w:"Terracing (Bench Steps)",t:"మెట్ల వ్యవసాయం (టెర్రసింగ్)",c:"--c-1",m:{en:"Cutting flat bench-like steps into steep mountain slopes (Himalayas, Nilgiris) traps water &amp; eliminates gully cuts.",te:"నిటారు కొండలపై మెట్లలా కట్టి సాగు చేయడం — హిమాలయాలు &amp; నీలగిరిలో ప్రసిద్ధి."}},
+{w:"Shelterbelts & Windbreaks",t:"గాలి అడ్డుకట్టలు (షెల్టర్‌బెల్ట్స్)",c:"--c-3",m:{en:"Planting rows of hardy trees perpendicular to prevailing winds in Thar &amp; coasts to stabilize shifting dunes.",te:"ఎడారులలో గాలి కోతను &amp; ఇసుక దిబ్బల కదలికను ఆపడానికి వరుసగా చెట్లు నాటడం."}},
+{w:"Strip & Cover Cropping",t:"స్ట్రిప్ & కవర్ క్రాపింగ్",c:"--c-5",m:{en:"Alternating strips of erosion-prone crops (maize) with dense cover crops (legumes/grass) to intercept runoff.",te:"ప్రధాన పంటల మధ్యలో గడ్డి లేదా పప్పుధాన్యాలను చారలుగా వేసి కోతను ఆపడం."}},
+{w:"Mulching & Zero Tillage",t:"మల్చింగ్ & జీరో టిల్లేజ్",c:"--c-4",m:{en:"Covering soil surface with straw/crop residue reduces evaporation, blocks splash erosion &amp; boosts Organic Carbon.",te:"పంట అవశేషాలతో నేలను కప్పడం వల్ల తేమ నిలిచి, కోత ఆగి ఆర్గానిక్ కార్బన్ పెరుగుతుంది."}},
+{w:"Watershed Check Dams",t:"వాటర్‌షెడ్ & చెక్ డ్యామ్‌లు",c:"--c-6",m:{en:"Gully plugging, contour bunding &amp; check dams (e.g., Ralegan Siddhi) arrest silt &amp; recharge groundwater together.",te:"చిన్న చెక్ డ్యామ్‌లు, బండ్లు కట్టి మట్టి కొట్టుకుపోకుండా భూగర్భజలాన్ని రీఛార్జ్ చేయడం."}}
+];
+
+const RECLAIM_ROWS=[
+[{en:"Saline Soil",te:"లవణ నేల"},{en:"High EC (&gt;4 dS/m), pH &lt;8.5 · White salt crust (Cl⁻, SO₄²⁻)",te:"అధిక EC, తెల్లని ఉప్పు పొర"},{en:"<b>Good sub-surface drainage &amp; leaching</b> (flushing excess salts with water)",te:"<b>మురుగునీటి పారుదల &amp; లీచింగ్</b> (నీటితో ఉప్పు కడగడం)"}],
+[{en:"Alkali / Sodic (Usara)",te:"క్షార / ఉసర నేల"},{en:"High pH (&gt;8.5), ESP &gt;15% · Blackish hardpan, poor infiltration",te:"pH &gt;8.5, సోడియం ఎక్కువ"},{en:"<b>Gypsum (CaSO₄·2H₂O)</b> + Pyrite + Green Manure (Dhaincha)",te:"<b>జిప్సం (CaSO₄·2H₂O)</b> &amp; పచ్చిరొట్ట ఎరువు"}],
+[{en:"Acidic Soil (Laterite/Peat)",te:"ఆమ్ల నేల (లాటరైట్/పీట్)"},{en:"Low pH (&lt;5.5) · Fe/Al toxicity, Ca/Mg deficiency",te:"pH &lt;5.5, అధిక ఆమ్లత"},{en:"<b>Agricultural Lime (CaCO₃)</b> / Dolomite to neutralize H⁺ acidity",te:"<b>వ్యవసాయ సున్నం (CaCO₃)</b> చల్లడం"}]
+];
+
+const SHC_ROWS=[
+[{en:"Macro-nutrients (3)",te:"ప్రధాన పోషకాలు (3)"},{en:"<b>Nitrogen (N), Phosphorus (P), Potassium (K)</b>",te:"నత్రజని (N), భాస్వరం (P), పొటాష్ (K)"},{en:"Corrects India's skewed NPK (4:2:1 ideal) &amp; saves Urea waste",te:"సమతుల్య 4:2:1 ఎరువుల వాడకానికి తోడ్పడుతుంది"}],
+[{en:"Secondary Nutrient (1)",te:"ద్వితీయ పోషకం (1)"},{en:"<b>Sulphur (S)</b>",te:"సల్ఫర్ / గంధకం (S)"},{en:"Crucial for oilseeds (groundnut, mustard) &amp; pulses",te:"నూనెగింజలు &amp; పప్పుధాన్యాలకు అత్యవసరం"}],
+[{en:"Micro-nutrients (5)",te:"సూక్ష్మ పోషకాలు (5)"},{en:"<b>Zinc (Zn), Iron (Fe), Copper (Cu), Manganese (Mn), Boron (B)</b>",te:"జింక్, ఇనుము, రాగి, మాంగనీస్, బోరాన్"},{en:"Prevents 'hidden hunger' across intensively cropped plains",te:"తీవ్ర సాగు భూములలో సూక్ష్మపోషక లోప నివారణ"}],
+[{en:"Physical/Chemical (3)",te:"భౌతిక/రసాయన (3)"},{en:"<b>pH, Electrical Conductivity (EC), Organic Carbon (OC)</b>",te:"pH, విద్యుత్ వాహకత (EC), ఆర్గానిక్ కార్బన్ (OC)"},{en:"Diagnoses acidity/sodicity (pH), salinity (EC) &amp; humus (OC)",te:"ఆమ్ల/క్షారత్వం (pH), ఉప్పు (EC), హ్యూమస్ (OC) తెలుపుతుంది"}]
+];
+
+/* ═════════ QUIZ (18) ═════════ */
+const QUIZ=[
+{q:{en:"Which soil-forming factors are classified as ACTIVE agents in Jenny's CLORPT equation?",te:"CLORPT సమీకరణంలో క్రియాశీల (Active) మృత్తిక నిర్మాణ కారకాలు ఏవి?"},o:[{en:"Climate & Organisms (Biological activity)",te:"శీతోష్ణస్థితి & జీవులు"},{en:"Parent rock & Time",te:"మాతృశిల & కాలం"},{en:"Relief & Slope",te:"భూస్వరూపం"},{en:"Bedrock only",te:"మూల శిల మాత్రమే"}],a:0,e:{en:"Climate (rain/temp) and Organisms actively drive weathering &amp; humus; Parent rock, Relief &amp; Time are passive.",te:"శీతోష్ణస్థితి మరియు జీవులు క్రియాశీల కారకాలు; మాతృశిల, భూస్వరూపం, కాలం నిష్క్రియ కారకాలు."}},
+{q:{en:"In a soil profile, what occurs inside the 'E Horizon'?",te:"నేల ప్రొఫైల్‌లోని 'E పొర'లో ఏ ప్రక్రియ జరుగుతుంది?"},o:[{en:"Illuviation (clay builds up)",te:"ఇల్యువియేషన్ (పేరుకోవడం)"},{en:"Unweathered bedrock",te:"మూల శిల"},{en:"Eluviation (minerals & clay leach downward)",te:"ఎల్యువియేషన్ (ఖనిజాలు కిందికి కొట్టుకుపోవడం)"},{en:"Pure lime accumulation",te:"సున్నం నిల్వ"}],a:2,e:{en:"E stands for Eluviation (Exit downward), leaching clay &amp; Fe down into the B (Illuviation) horizon.",te:"E పొరలో లీచింగ్ (Eluviation) జరిగి ఖనిజాలు B పొరలోకి వెళ్తాయి."}},
+{q:{en:"Most Indian soils across diverse regions are broadly deficient in which pair of nutrients?",te:"భారతదేశంలోని చాలా నేలల్లో సర్వసాధారణంగా లోపించే పోషకాల జత?"},o:[{en:"Iron & Aluminium",te:"ఇనుము & అల్యూమినియం"},{en:"Calcium & Magnesium",te:"కాల్షియం & మెగ్నీషియం"},{en:"Silica & Quartz",te:"సిలికా & క్వార్ట్జ్"},{en:"Nitrogen & Humus (Organic matter)",te:"నత్రజని & హ్యూమస్"}],a:3,e:{en:"Warm tropical climates decompose organic matter fast, leaving Indian soils widely short of Nitrogen, Phosphorus &amp; Humus.",te:"అధిక ఉష్ణోగ్రతల వల్ల భారత నేలల్లో నత్రజని మరియు హ్యూమస్ తక్కువగా ఉంటాయి."}},
+{q:{en:"According to NBSS&LUP USDA Soil Taxonomy, which soil order covers the LARGEST share (~39.7%) of India?",te:"USDA మృత్తిక వర్గీకరణ ప్రకారం భారత్‌లో అత్యధిక విస్తీర్ణం (~39.7%) ఆక్రమించిన ఆర్డర్?"},o:[{en:"Vertisols",te:"వెర్టిసోల్స్"},{en:"Inceptisols",te:"ఇన్సెప్టిసోల్స్"},{en:"Alfisols",te:"ఆల్ఫిసోల్స్"},{en:"Aridisols",te:"అరిడిసోల్స్"}],a:1,e:{en:"Inceptisols (~39.7%) > Entisols (~28.1%) > Alfisols (~13.6%) > Vertisols (~8.5%) > Aridisols (~4.3%).",te:"ఇన్సెప్టిసోల్స్ (~39.7%) అతిపెద్ద ఆర్డర్ (ప్రధానంగా గంగా మైదానం)."}},
+{q:{en:"Which USDA Soil Order directly corresponds to India's Black Cotton (Regur) soils?",te:"భారతదేశ నల్ల రేగడి నేలలకు సరిపోయే USDA మృత్తిక ఆర్డర్?"},o:[{en:"Vertisols",te:"వెర్టిసోల్స్"},{en:"Entisols",te:"ఎంటిసోల్స్"},{en:"Aridisols",te:"అరిడిసోల్స్"},{en:"Ultisols",te:"అల్టిసోల్స్"}],a:0,e:{en:"Vertisols (from Latin vertere = invert/churn) shrink &amp; swell seasonally, forming deep 'self-ploughing' cracks.",te:"పగుళ్లు పడి లోపలికి చలించే స్వభావం ఉన్న నల్లరేగడి నేలలు 'వెర్టిసోల్స్'."}},
+{q:{en:"Which two chemical constituents are typically RICH in India's Alluvial soils?",te:"భారతదేశ ఒండ్రు నేలల్లో సమృద్ధిగా ఉండే పోషకాలు?"},o:[{en:"Nitrogen & Phosphorus",te:"నత్రజని & భాస్వరం"},{en:"Aluminium & Silica",te:"అల్యూమినియం & సిలికా"},{en:"Potash & Lime",te:"పొటాష్ & సున్నం"},{en:"Sulphur & Zinc",te:"సల్ఫర్ & జింక్"}],a:2,e:{en:"NCERT notes Alluvial soils are generally rich in Potash and Lime, but poor in Phosphorus and Nitrogen.",te:"ఒండ్రు నేలల్లో పొటాష్ మరియు సున్నం సమృద్ధిగా ఉండి, భాస్వరం–నత్రజని తక్కువగా ఉంటాయి."}},
+{q:{en:"Why does Red soil turn YELLOW in certain areas?",te:"కొన్ని ప్రాంతాల్లో ఎర్ర నేల పసుపు రంగులోకి మారడానికి కారణం?"},o:[{en:"High humus addition",te:"అధిక హ్యూమస్"},{en:"Gypsum crusting",te:"జిప్సం పొర"},{en:"Basalt intrusion",te:"బసాల్ట్ లావా"},{en:"When the iron oxide occurs in a hydrated form",te:"ఇనుము ఆక్సైడ్ హైడ్రేటెడ్ (తేమ) రూపంలో ఉండటం"}],a:3,e:{en:"Red soil gets red colour from wide diffusion of iron in crystalline/metamorphic rocks; it looks yellow when hydrated.",te:"ఐరన్ ఆక్సైడ్ నీటితో కలిసి హైడ్రేట్ రూపంలోకి మారినప్పుడు పసుపు రంగు వస్తుంది."}},
+{q:{en:"Laterite soils develop primarily through which soil-forming process under alternate wet and dry monsoon climates?",te:"లాటరైట్ నేలలు ప్రధానంగా ఏ ప్రక్రియ ద్వారా ఏర్పడతాయి?"},o:[{en:"Calcification",te:"కాల్సిఫికేషన్"},{en:"Intense leaching (desilication) of silica & lime",te:"అధిక వర్షాల లీచింగ్ (సిలికా & సున్నం కొట్టుకుపోవడం)"},{en:"Glacial plucking",te:"హిమానీనద కోత"},{en:"Wind deposition",te:"గాలి నిక్షేపణ"}],a:1,e:{en:"Intense tropical rain washes silica &amp; lime downward, concentrating insoluble iron &amp; aluminium oxides at the top.",te:"భారీ వర్షాల్లో సిలికా &amp; సున్నం కొట్టుకుపోయి ఇనుము, అల్యూమినియం మిగిలి లాటరైట్ ఏర్పడుతుంది."}},
+{q:{en:"Which statement accurately describes Arid / Desert soils of Rajasthan according to NCERT?",te:"రాజస్థాన్ ఎడారి నేలల గురించి NCERT ప్రకారం సరైన వాక్యం?"},o:[{en:"Phosphate content is normal, nitrogen is low & lower horizons have Kankar calcium layers",te:"భాస్వరం సాధారణంగా ఉండి, నత్రజని తక్కువ & దిగువన కంకర్ పొర ఉంటుంది"},{en:"They lack phosphate completely",te:"భాస్వరం పూర్తిగా ఉండదు"},{en:"Contain 40% humus",te:"40% హ్యూమస్ ఉంటుంది"},{en:"Purely volcanic basalt",te:"బసాల్ట్ లావా మూలం"}],a:0,e:{en:"NCERT notes desert soils have low N &amp; humus, normal phosphate, and calcium Kankar horizons restricting infiltration.",te:"ఎడారి నేలల్లో భాస్వరం సాధారణంగా ఉండి, దిగువన కంకర్ కాల్షియం పొర ఉంటుంది."}},
+{q:{en:"Locally known as 'Kari' in Kerala (Kottayam/Alappuzha), these heavy, black acidic soils hold 10–40% organic matter:",te:"కేరళలో 'కరీ' అని పిలిచే, 10–40% సేంద్రీయ పదార్థం కలిగిన నల్లని ఆమ్ల నేలలు?"},o:[{en:"Black Regur",te:"నల్ల రేగడి"},{en:"Alluvial Khadar",te:"ఖాదర్ ఒండ్రు"},{en:"Peaty & Marshy soils",te:"పీట్ & చిత్తడి నేలలు"},{en:"Arid soil",te:"ఎడారి నేల"}],a:2,e:{en:"Peaty/Marshy soils accumulate 10–40% organic humus in humid waterlogged regions like Kottayam &amp; Sundarbans.",te:"పీట్ & చిత్తడి నేలల్లో 10–40% వరకు హ్యూమస్ ఉంటుంది; కేరళలో వీటిని కరీ అంటారు."}},
+{q:{en:"Which form of water erosion is called the 'silent thief' because it removes a thin uniform film of topsoil invisibly?",te:"పైపొర మట్టిని సమానంగా, కనిపించకుండా కొట్టుకుపోయేలా చేసే 'నిశ్శబ్ద దొంగ' కోత?"},o:[{en:"Gully erosion",te:"గల్లీ కోత"},{en:"Rill erosion",te:"రిల్ కోత"},{en:"Ravine erosion",te:"కందర కోత"},{en:"Sheet erosion",te:"షీట్ కోత"}],a:3,e:{en:"Sheet erosion strips the thin humus-rich A-horizon uniformly across gentle slopes without obvious channels.",te:"షీట్ కోత సమతల వాలులపై సారవంతమైన పైపొరను కంటికి కనిపించకుండా తుడిచివేస్తుంది."}},
+{q:{en:"India's famous Chambal Valley 'Badlands' (MP–UP–RJ) are the result of severe?",te:"మధ్యప్రదేశ్–యూపీ–రాజస్థాన్‌లలోని ప్రసిద్ధ 'చంబల్ బాడ్‌ల్యాండ్స్' దేని ఫలితం?"},o:[{en:"Wind saltation",te:"గాలి కోత"},{en:"Gully / Ravine water erosion",te:"గల్లీ / కందర నీటి కోత"},{en:"Glacial scouring",te:"మంచు కోత"},{en:"Acid leaching",te:"ఆమ్ల లీచింగ్"}],a:1,e:{en:"Deep gully erosion over soft alluvium/Malwa margins carves steep impassable ravines.",te:"గల్లీ కోత తీవ్రతరం కావడంతో చంబల్ లోయలో లోతైన కందర భూములు ఏర్పడ్డాయి."}},
+{q:{en:"Which chemical amendment is applied to reclaim Sodic / Alkali ('Usara') soils rich in exchangeable Sodium (pH >8.5)?",te:"అధిక సోడియం గల క్షార / ఉసర నేలలను (pH >8.5) పునరుద్ధరించడానికి వాడే రసాయనం?"},o:[{en:"Gypsum (CaSO₄·2H₂O)",te:"జిప్సం (CaSO₄·2H₂O)"},{en:"Agricultural Lime (CaCO₃)",te:"సున్నం"},{en:"Urea",te:"యూరియా"},{en:"Potash",te:"పొటాష్"}],a:0,e:{en:"Gypsum supplies Ca²⁺ ions to displace harmful Na⁺ from clay particles so sodium can be leached out.",te:"జిప్సం లోని కాల్షియం అయాన్లు విషపూరిత సోడియంను తొలగించి క్షార నేలను బాగు చేస్తాయి."}},
+{q:{en:"To neutralize strongly ACIDIC soils (pH <5.5, e.g., Laterite/Peat), farmers apply?",te:"అధిక ఆమ్ల గుణం గల నేలలను (లాటరైట్ వంటివి) తటస్థీకరించడానికి ఏది కలుపుతారు?"},o:[{en:"Gypsum",te:"జిప్సం"},{en:"Sodium chloride",te:"ఉప్పు"},{en:"Lime (Agricultural Limestone / CaCO₃)",te:"వ్యవసాయ సున్నం (Lime)"},{en:"Sulphuric acid",te:"సల్ఫ్యూరిక్ ఆమ్లం"}],a:2,e:{en:"Agricultural lime neutralizes excess H⁺ acidity and supplies Calcium.",te:"ఆమ్ల నేలల్లో pH పెంచడానికి సున్నం (లైమ్) వాడతారు."}},
+{q:{en:"Which mechanical conservation method involves cutting flat staircase-like steps on steep hill slopes?",te:"నిటారు కొండ వాలులపై మెట్లలా చదును చేసి సాగు చేసే నేల సంరక్షణ పద్ధతి?"},o:[{en:"Shelterbelts",te:"గాలి అడ్డుకట్టలు"},{en:"Sub-surface drainage",te:"భూగర్భ పారుదల"},{en:"Jhum shifting cultivation",te:"ఝూమ్ సాగు"},{en:"Terracing",te:"టెర్రసింగ్ (మెట్ల వ్యవసాయం)"}],a:3,e:{en:"Terracing reduces slope length and speed of surface runoff, preventing rill and gully formation in Himalayan/Nilgiri hills.",te:"టెర్రసింగ్ ద్వారా కొండ వాలులపై ప్రవాహ వేగం తగ్గి కోత నివారించబడుతుంది."}},
+{q:{en:"Where and when was India's Soil Health Card (SHC) Scheme launched, and how many parameters does it test?",te:"సాయిల్ హెల్త్ కార్డ్ పథకం ఎప్పుడు, ఎక్కడ ప్రారంభమైంది & ఎన్ని అంశాలను పరీక్షిస్తుంది?"},o:[{en:"2016, Bhopal · 8 parameters",te:"2016, భోపాల్ · 8"},{en:"Feb 19, 2015, Suratgarh (Rajasthan) · 12 parameters",te:"ఫిబ్రవరి 19, 2015, సూరత్‌గఢ్ (RJ) · 12 అంశాలు"},{en:"2014, Varanasi · 10 parameters",te:"2014, వారణాసి · 10"},{en:"2018, Nagpur · 15 parameters",te:"2018, నాగ్‌పూర్ · 15"}],a:1,e:{en:"Launched 19 Feb 2015 at Suratgarh, Sri Ganganagar (RJ) testing 12 params: N, P, K, S, Zn, Fe, Cu, Mn, B, pH, EC, OC.",te:"2015 ఫిబ్రవరి 19న రాజస్థాన్‌లోని సూరత్‌గఢ్‌లో ప్రారంభమై 12 అంశాలను పరీక్షిస్తుంది."}},
+{q:{en:"In the Soil Health Card scheme, which three are the physical/chemical indicators (non-nutrient)?",te:"సాయిల్ హెల్త్ కార్డ్‌లో పరీక్షించే 3 భౌతిక/రసాయన సూచికలు ఏవి?"},o:[{en:"pH, Electrical Conductivity (EC), Organic Carbon (OC)",te:"pH, విద్యుత్ వాహకత (EC), ఆర్గానిక్ కార్బన్ (OC)"},{en:"N, P, K",te:"N, P, K"},{en:"Zn, Fe, Boron",te:"Zn, Fe, బోరాన్"},{en:"Clay, Sand, Silt",te:"బంకమట్టి, ఇసుక, సిల్ట్"}],a:0,e:{en:"The 12 SHC parameters = 3 Macro (N,P,K) + 1 Secondary (S) + 5 Micro (Zn,Fe,Cu,Mn,B) + 3 Physical/Chemical (pH, EC, OC).",te:"pH (ఆమ్ల/క్షారత), EC (లవణీయత), OC (ఆర్గానిక్ కార్బన్) ఆ 3 సూచికలు."}},
+{q:{en:"What is the widely accepted balanced NPK fertilizer consumption ratio recommended for Indian soils?",te:"భారతదేశ నేలలకు సిఫార్సు చేసిన సమతుల్య NPK ఎరువుల నిష్పత్తి?"},o:[{en:"8 : 3 : 1",te:"8 : 3 : 1"},{en:"1 : 1 : 1",te:"1 : 1 : 1"},{en:"4 : 2 : 1",te:"4 : 2 : 1"},{en:"10 : 5 : 2",te:"10 : 5 : 2"}],a:2,e:{en:"4:2:1 (N:P:K) is the standard recommended norm, though heavy urea subsidies have pushed actual ratios much higher.",te:"4 : 2 : 1 సమతుల్య NPK నిష్పత్తిగా సిఫార్సు చేయబడింది."}}
+];
+
+/* ═════════ FLASHCARDS (18) ═════════ */
+const FC=[
+{f:{en:"Jenny's 5 CLORPT factors: which are Active vs Passive?",te:"CLORPT 5 కారకాల్లో క్రియాశీల vs నిష్క్రియ కారకాలు?"},b:{en:"Active: Climate & Organisms. Passive: Parent material, Relief (topography) & Time.",te:"క్రియాశీల: శీతోష్ణస్థితి, జీవులు; నిష్క్రియ: మాతృశిల, భూస్వరూపం, కాలం."}},
+{f:{en:"List O–A–E–B–C–R Soil Horizons & contrast Eluviation vs Illuviation.",te:"O–A–E–B–C–R పొరలు & ఎల్యువియేషన్ vs ఇల్యువియేషన్?"},b:{en:"O(litter) → A(humus topsoil) → E(Eluviation = washed OUT) → B(Illuviation = deposited IN) → C(regolith) → R(bedrock).",te:"E పొరలో పోషకాలు కొట్టుకుపోతాయి; B పొరలో పేరుకుంటాయి."}},
+{f:{en:"Which 3 elements do almost all Indian soils lack?",te:"దాదాపు అన్ని భారతీయ నేలల్లో లోపించే 3 అంశాలు?"},b:{en:"Nitrogen (N), Phosphorus (P) & Humus / Organic Carbon (tropical heat rapidly oxidizes humus).",te:"నత్రజని (N), భాస్వరం (P) & సేంద్రీయ హ్యూమస్."}},
+{f:{en:"Rank India's top 5 USDA Soil Orders (NBSS&LUP).",te:"భారత్‌లో USDA మృత్తిక ఆర్డర్ల క్రమం (పెద్ద నుండి చిన్న)?"},b:{en:"Inceptisols (39.7%) > Entisols (28.1%) > Alfisols (13.6%) > Vertisols (8.5%) > Aridisols (4.3%).",te:"ఇన్సెప్టిసోల్స్ > ఎంటిసోల్స్ > ఆల్ఫిసోల్స్ > వెర్టిసోల్స్ > అరిడిసోల్స్."}},
+{f:{en:"Alluvial Soil (~40%): Rich in vs Deficient in & Khadar/Bhangar?",te:"ఒండ్రు నేల (~40%): సమృద్ధి vs లోపం?"},b:{en:"Rich in Potash & Lime; Poor in Phosphorus & Nitrogen. Khadar = new flood silt; Bhangar = old terrace with Kankar.",te:"పొటాష్, సున్నం సమృద్ధి; భాస్వరం, నత్రజని లోపం. ఖాదర్ కొత్తది, భంగర్ పాతది."}},
+{f:{en:"Black Soil (Regur): USDA order, clay mineral & 'self-ploughing'?",te:"నల్ల రేగడి: USDA ఆర్డర్, బంకమట్టి & 'స్వీయ దున్నకం'?"},b:{en:"Vertisols; montmorillonite clay from Deccan basalt swells when wet & cracks deeply when dry ('self-ploughing'), ideal for cotton.",te:"వెర్టిసోల్స్; ఎండినప్పుడు లోతైన పగుళ్లు పడి గాలి చొరబడటాన్ని స్వీయ దున్నకం అంటారు."}},
+{f:{en:"Why are Red Soils red, and when do they look yellow?",te:"ఎర్ర నేల ఎరుపు రంగుకి & పసుపు రంగుకి కారణం?"},b:{en:"Red from wide diffusion of ferric iron oxide in crystalline rocks; looks yellow when hydrated.",te:"ఐరన్ ఆక్సైడ్ వల్ల ఎరుపు; హైడ్రేట్ రూపంలో పసుపు రంగు."}},
+{f:{en:"Laterite Soil formation process, brick use & top plantation crops?",te:"లాటరైట్ నేల మూలం, పేరు అర్థం & ముఖ్య పంటలు?"},b:{en:"Monsoon leaching/desilication leaves Fe/Al oxides (Latin 'later'=brick). Grows cashew, tea, coffee, rubber, tapioca.",te:"లీచింగ్ ప్రక్రియ (లాటర్=ఇటుక); జీడిమామిడి, టీ, కాఫీ, రబ్బర్."}},
+{f:{en:"Two exam facts about Arid / Desert Soil (~4.3%)?",te:"ఎడారి నేలల (~4.3%) గురించి 2 పరీక్ష ముఖ్య విషయాలు?"},b:{en:"(1) Phosphate content is normal (not poor!), only N & humus are low; (2) Lower horizons hold Calcium Kankar layers.",te:"భాస్వరం సాధారణం (లోపం లేదు); దిగువన కాల్షియం కంకర్ పొర ఉంటుంది."}},
+{f:{en:"What are 'Kari' soils in Kerala & their humus percentage?",te:"కేరళలోని 'కరీ' నేలలు ఏవి & హ్యూమస్ శాతం ఎంత?"},b:{en:"Peaty & Marshy soils (Kottayam/Alappuzha, Sundarbans) holding 10–40% organic humus; heavy, black & acidic.",te:"పీట్ & చిత్తడి నేలలు; వీటిలో 10–40% సేంద్రీయ హ్యూమస్ ఉంటుంది."}},
+{f:{en:"Local names of Saline/Alkali soils & their two main origins?",te:"లవణ/క్షార నేలల స్థానిక పేర్లు & కారణాలు?"},b:{en:"Usara, Reh, Kallar, Thur, Rakar, Chopan. Originate in arid coastal deltas AND over-irrigated canal command belts.",te:"ఉసర, రెహ్, కల్లార్. శుష్క డెల్టాలు & అధిక కాలువ నీటిపారుదల ప్రాంతాలు."}},
+{f:{en:"Sequence the 5 stages of Water Erosion & where Ravines peak.",te:"నీటి కోత 5 దశలు & కందరాలకు ప్రసిద్ధ ప్రాంతం?"},b:{en:"Splash → Sheet ('silent thief') → Rill → Gully → Ravines/Badlands (Chambal, Yamuna, Mahi, Betwa basins).",te:"స్ప్లాష్ → షీట్ → రిల్ → గల్లీ → కందరాలు (చంబల్ లోయ)."}},
+{f:{en:"Match the Reclamation Amendment: Saline vs Sodic/Alkali vs Acidic.",te:"పునరుద్ధరణ మందులు: లవణ vs క్షార vs ఆమ్ల నేలలు?"},b:{en:"Saline = Drainage & Leaching; Alkali/Sodic (pH >8.5) = Gypsum (CaSO₄·2H₂O); Acidic (pH <5.5) = Lime (CaCO₃).",te:"లవణ=లీచింగ్; క్షార=జిప్సం; ఆమ్ల=సున్నం."}},
+{f:{en:"Contrast Contour Ploughing vs Terracing vs Shelterbelts.",te:"కాంటూర్ దున్నకం vs టెర్రసింగ్ vs షెల్టర్‌బెల్ట్స్?"},b:{en:"Contour = ploughing across equal elevation lines; Terracing = flat steps on steep hills; Shelterbelts = tree rows halting desert wind.",te:"కాంటూర్=సమాన ఎత్తు దున్నకం; టెర్రసింగ్=మెట్ల సాగు; షెల్టర్‌బెల్ట్స్=గాలి అడ్డు చెట్లు."}},
+{f:{en:"Soil Health Card (SHC) launch date, place & cycle?",te:"సాయిల్ హెల్త్ కార్డ్ ప్రారంభ తేదీ, స్థలం & పునరుద్ధరణ కాలం?"},b:{en:"Feb 19, 2015 at Suratgarh, Rajasthan ('Swasth Dharaa, Khet Haraa'); issued every 2–3 years.",te:"ఫిబ్రవరి 19, 2015, సూరత్‌గఢ్ (రాజస్థాన్); 2–3 ఏళ్లకోసారి ఇస్తారు."}},
+{f:{en:"Name ALL 12 parameters tested on India's Soil Health Card.",te:"సాయిల్ హెల్త్ కార్డ్‌లో పరీక్షించే 12 అంశాలు ఏవి?"},b:{en:"3 Macro (N, P, K) + 1 Sec (S) + 5 Micro (Zn, Fe, Cu, Mn, B) + 3 Physical/Chemical (pH, EC, OC).",te:"N, P, K (3) + S (1) + Zn, Fe, Cu, Mn, B (5) + pH, EC, OC (3) = 12."}},
+{f:{en:"Recommended Indian NPK ratio & role of Neem-Coated Urea?",te:"భారత ఆదర్శ NPK నిష్పత్తి & వేప పూత యూరియా ప్రయోజనం?"},b:{en:"Ideal = 4:2:1 (Urea subsidy skewed it to ~8:3:1+). Neem coating slows nitrification & improves Nitrogen Use Efficiency.",te:"ఆదర్శ నిష్పత్తి 4:2:1; వేప పూత యూరియా నత్రజని వృథాను తగ్గిస్తుంది."}},
+{f:{en:"Ancient Indian dual soil division & sustainable zero-till benefit?",te:"ప్రాచీన భారత నేలల విభజన & జీరో టిల్లేజ్ ప్రయోజనం?"},b:{en:"Urvara (fertile) vs Usara (sterile). Zero Tillage + mulch stops Punjab stubble burning & builds Soil Organic Carbon.",te:"ఉర్వర (సారవంతం) vs ఉసర (నిస్సారం); జీరో టిల్లేజ్ కొయ్యకాలు దహనాన్ని ఆపుతుంది."}}
+];
+
+/* ═════════ MNEMONICS (15) ═════════ */
+const MN=[
+{t:{en:"Jenny's 5 Factors",te:"CLORPT కారకాలు"},code:"C-O (Act) · R-P-T (Pas)",p:{en:"Climate + Organisms = Active; Relief + Parent + Time = Passive.",te:"శీతోష్ణస్థితి, జీవులు క్రియాశీల; మిగతా 3 నిష్క్రియ."}},
+{t:{en:"Profile Horizons (Top→Bot)",te:"నేల పొరల క్రమం"},code:"O — A — E — B — C — R",p:{en:"Organic → All-topsoil → Exit(Eluv) → Bank(Illuv) → Crushed C → Rock R.",te:"O → A → E(లీచింగ్) → B(నిల్వ) → C → R."}},
+{t:{en:"E vs B Horizon Rule",te:"E vs B పొర సూత్రం"},code:"E = Exit · B = Bank",p:{en:"Eluviation washes minerals OUT of E; Illuviation banks them IN B.",te:"E నుండి పోషకాలు వెళ్లి, B లో పేరుకుంటాయి."}},
+{t:{en:"Universal Indian Deficiency",te:"భారతీయ నేలల లోపం"},code:"N — P — Humus Low",p:{en:"Nitrogen, Phosphorus & Humus are broadly deficient across Indian soils.",te:"నత్రజని, భాస్వరం & హ్యూమస్ సాధారణంగా తక్కువ."}},
+{t:{en:"USDA Soil Orders in India",te:"USDA ఆర్డర్ల క్రమం"},code:"I(40) > E(28) > A(14) > V(9) > Ar(4)",p:{en:"Inceptisols > Entisols > Alfisols > Vertisols > Aridisols.",te:"ఇన్సెప్టి > ఎంటి > ఆల్ఫి > వెర్టి > అరిడిసోల్స్."}},
+{t:{en:"ICAR Top 3 Soils",te:"ICAR అతిపెద్ద 3 నేలలు"},code:"Alluv (40%) > Red (18.5%) > Black (15%)",p:{en:"Alluvial covers ~40–43%, Red ~18.5%, Black Regur ~15%.",te:"ఒండ్రు > ఎర్ర > నల్ల రేగడి."}},
+{t:{en:"Alluvial NPK Split",te:"ఒండ్రు పోషక నియమం"},code:"Rich: K-Ca · Poor: N-P",p:{en:"Potash & Lime rich; Nitrogen & Phosphorus poor.",te:"పొటాష్ & సున్నం సమృద్ధి; నత్రజని, భాస్వరం తక్కువ."}},
+{t:{en:"Arid Soil Paradox",te:"ఎడారి నేల ప్రత్యేకత"},code:"P Normal · Kankar Pan · N Low",p:{en:"Desert soils have normal Phosphate & lower Calcium Kankar layers.",te:"భాస్వరం సాధారణం; దిగువన కంకర్ పొర ఉంటుంది."}},
+{t:{en:"Reclamation Trio",te:"పునరుద్ధరణ మందులు"},code:"Saline=Leach · Sodic=Gypsum · Acid=Lime",p:{en:"Match neutral salt, high-pH sodium, and low-pH acidity accurately.",te:"లవణ=లీచింగ్, క్షార=జిప్సం, ఆమ్ల=సున్నం."}},
+{t:{en:"Erosion Progression",te:"నీటి కోత దశలు"},code:"Sp → Sh → Ri → Gu → Rav",p:{en:"Splash → Sheet (silent) → Rill → Gully → Ravine Badlands (Chambal).",te:"స్ప్లాష్ → షీట్ → రిల్ → గల్లీ → కందరాలు."}},
+{t:{en:"12 SHC Parameters",te:"12 SHC పారామితులు"},code:"3(NPK) + 1(S) + 5(Micro) + 3(Phys)",p:{en:"Macro(N,P,K) + S + Micro(Zn,Fe,Cu,Mn,B) + pH, EC, OC.",te:"3 ప్రధాన + 1 S + 5 సూక్ష్మ + 3 భౌతిక/రసాయన = 12."}},
+{t:{en:"SHC Launch Code",te:"SHC ప్రారంభ వివరాలు"},code:"19 Feb 2015 · Suratgarh, RJ",p:{en:"Tagline: 'Swasth Dharaa, Khet Haraa' — card issued every 2–3 yrs.",te:"సూరత్‌గఢ్, రాజస్థాన్ (2015) — 2–3 ఏళ్లకోసారి."}},
+{t:{en:"Balanced NPK Norm",te:"ఆదర్శ NPK నిష్పత్తి"},code:"4 : 2 : 1 (N : P : K)",p:{en:"Excess Urea pushes actual ratios above 8:3:1, depleting Zn/B/Fe.",te:"ఆదర్శ నిష్పత్తి 4:2:1; యూరియా ఎక్కువైతే పోషక సమతుల్యం దెబ్బతింటుంది."}},
+{t:{en:"Peaty Soil Superlative",te:"పీట్ నేల రికార్డు"},code:"Kari (KL) = 10–40% Humus",p:{en:"Acidic waterlogged coastal soils; huge organic carbon storage.",te:"కేరళ 'కరీ' నేలల్లో 10–40% హ్యూమస్ ఉంటుంది."}},
+{t:{en:"Ancient Indian Soil Split",te:"ప్రాచీన వర్గీకరణ"},code:"Urvara (Fertile) vs Usara (Sterile)",p:{en:"Vedic/ancient distinction still remembered in 'Usara' saline tracts.",te:"ఉర్వర (సారవంతం) vs ఉసర (లవణ/నిస్సారం)."}}
+];
+
+/* ═════════ STATE ═════════ */
+let lang=store.en("lang",["en","te","both"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=typeof store.get("sound",true)==="boolean"?store.get("sound",true):true;
+let done=new Set(store.arr("done")),marks=new Set(store.arr("marks")),known=new Set(store.arr("known"));
+let best=(()=>{const b=store.get("best",null);return typeof b==="number"&&Number.isFinite(b)&&b>=0&&b<=100?b:null})(),filter="all",term="",mapsPlayed=false,cardsInView=false,chartPlayed=false;
+let curHor="A";
+
+/* ═════════ RENDER TOPICS ═════════ */
+function card(t){
+ const f=t.f.map(x=>`<li>${bi(x)}</li>`).join("");
+ const tip=t.tip?`<div class="tip"><b>📝 Exam tip · పరీక్ష చిట్కా</b>${bi(t.tip)}</div>`:"";
+ const mn=t.m?`<div class="mn"><b>💡 Shortcut · షార్ట్‌కట్</b><span class="code">${t.m.code}</span> — ${bi(t.m)}</div>`:"";
+ return `<article class="tc rv" id="${t.id}" data-tid="${t.id}" style="--acc:${t.acc}">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div>
+   <div class="tacts"><button class="tstar" data-star="${t.id}" aria-pressed="false" aria-label="Bookmark">★</button><button class="tchk" data-chk="${t.id}" aria-pressed="false" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${f}</ul>${tip}${mn}</article>`;
+}
+function renderTopics(){
+ const g={genesis:[],majortypes:[],special:[],conservation:[]};
+ TOPICS.forEach(t=>g[t.g].push(card(t)));
+ $("#gridGenesis").innerHTML=g.genesis.join("")+`<div class="empty" id="emGenesis">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridMajortypes").innerHTML=g.majortypes.join("")+`<div class="empty" id="emMajortypes">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridSpecial").innerHTML=g.special.join("")+`<div class="empty" id="emSpecial">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $("#gridConservation").innerHTML=g.conservation.join("")+`<div class="empty" id="emConservation">🔍 No cards match · సరిపోలే కార్డులు లేవు</div>`;
+ $$("[data-star]").forEach(b=>b.addEventListener("click",()=>togMark(b.dataset.star)));
+ $$("[data-chk]").forEach(b=>b.addEventListener("click",()=>togDone(b.dataset.chk)));
+ syncCards();
+}
+function togMark(id){if(marks.has(id)){marks.delete(id);toast("☆ Bookmark removed")}else{marks.add(id);toast("★ Bookmarked · బుక్‌మార్క్ అయింది")}store.set("marks",[...marks]);syncCards();applyFilter();dash();chime()}
+function togDone(id){if(done.has(id)){done.delete(id);toast("○ Marked pending")}else{done.add(id);toast("✓ Revised! · పునశ్చరించారు!")}store.set("done",[...done]);syncCards();applyFilter();dash();chime()}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.dataset.tid;c.classList.toggle("done",done.has(id));c.querySelector(".tstar").setAttribute("aria-pressed",marks.has(id));c.querySelector(".tchk").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let shown=0;
+ $$(".tc").forEach(c=>{
+  const id=c.dataset.tid;let ok=true;
+  if(filter==="marked")ok=marks.has(id);else if(filter==="done")ok=done.has(id);else if(filter==="pending")ok=!done.has(id);
+  if(ok&&term)ok=c.textContent.toLowerCase().includes(term);
+  c.style.display=ok?"":"none";if(ok)shown++;
+ });
+ [["Genesis","#emGenesis"],["Majortypes","#emMajortypes"],["Special","#emSpecial"],["Conservation","#emConservation"]].forEach(([g,sel])=>{
+  const grid=$("#grid"+g);if(!grid)return;
+  const vis=[...grid.querySelectorAll(".tc")].some(c=>c.style.display!=="none");
+  const em=$(sel);if(em)em.classList.toggle("show",!vis);
+ });
+ $("#tCount").textContent=shown+" / "+TOPICS.length+" cards shown";
+ const badge=term?shown+" results · ఫలితాలు":"";
+ $("#nMain").textContent=badge;$("#nMob").textContent=badge;
+ $("#sbMain").classList.toggle("has",!!term);$("#sbMob").classList.toggle("has",!!term);
+}
+
+/* ═════════ EXPLORERS, FLOWS & CHARTS ═════════ */
+function renderExplorers(){
+ $("#sRail").innerHTML=S_TABS.map((t,i)=>`<button class="rbtn${i===0?" active":""}" role="tab" aria-selected="${i===0}" data-ti="${i}" style="--rc:var(${t.c})">
+  <span class="ri">${t.ico}</span><b>${t.t.en}</b><span class="te">${t.t.te}</span><small>${t.who.en}</small></button>`).join("");
+ $$("#sRail .rbtn").forEach(b=>b.addEventListener("click",()=>selS(+b.dataset.ti)));selS(0);
+ $("#erodeFlow").innerHTML=ERODE_FLOW.map((h,i)=>`${i>0?'<span class="farrow" aria-hidden="true">➜</span>':""}
+  <div class="fstep" style="--fc:${h.c}"><b>${bi(h.t)}</b><p>${bi(h.p)}</p><span class="fk">${h.k.en} · ${h.k.te}</span></div>`).join("");
+ $("#propGrid").innerHTML=PROPS.map(t=>`<div class="term" style="--tc:var(${t.c})"><b>${t.w}</b><span class="te">${t.t}</span><p>${bi(t.m)}</p></div>`).join("");
+ $("#soilTable tbody").innerHTML=SOIL_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#reclaimTable tbody").innerHTML=RECLAIM_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ $("#shcTable tbody").innerHTML=SHC_ROWS.map(r=>`<tr>${r.map(c=>`<td>${bi(c)}</td>`).join("")}</tr>`).join("");
+ renderUsdaChart();
+}
+function selS(i){
+ const t=S_TABS[i];
+ $$("#sRail .rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+ const el=$("#sDetail");el.style.setProperty("--rc",`var(${t.c})`);
+ el.innerHTML=`<span class="rd-d">${t.ico} ${t.who.en} · ${t.who.te}</span><h3>${bi(t.t)}</h3>
+  <p style="margin-top:10px;font-size:.87rem">${bi(t.claim)}</p>
+  <div class="rd-cols two"><div class="ec"><h4>🧪 Chemistry &amp; Texture · లక్షణాలు</h4><p>${bi(t.ev)}</p></div>
+  <div class="ec"><h4>🌾 Crops &amp; Use · పంటలు</h4><p>${bi(t.prob)}</p></div></div>`;
+ el.style.animation="none";void el.offsetWidth;el.style.animation="";
+}
+function renderUsdaChart(){
+ $("#usdaChart").innerHTML=USDA_CHART.map((d,i)=>{const pct=(d.v/d.max*100),lbl=lang==="te"?d.r.te:d.r.en,inside=pct>=48;return `<div class="cbar" style="--cc:var(${d.col});--cd:${(i*.07).toFixed(2)}s">
+  <div class="cl">${bi(d.n)}</div>
+  <div class="ctrack"><div class="cfill" data-w="${pct.toFixed(1)}" style="width:${chartPlayed?pct.toFixed(1)+"%":"0"}">${inside?`<span>${lbl}</span>`:""}</div>${inside?"":`<span class="crole-out">${lbl}</span>`}</div>
+  <div class="cn">${d.v.toFixed(1)}%</div></div>`}).join("");
+}
+function playCharts(){$$("#usdaChart .cfill").forEach(f=>{f.style.width=f.dataset.w+"%"})}
+
+/* ═════════ SOIL PROFILE HORIZONS INTERACTIVE SVG ═════════ */
+function drawHorizons(){
+ const svg=$("#soilSvg"),surf=cssv("--surface2"),ink=cssv("--ink");
+ let g=`<rect width="680" height="420" fill="${surf}"/>`;
+ HORIZONS.forEach(p=>{
+  const on=p.id===curHor,strokeCol=on?"#ffc24f":ink;
+  const lbl=lang==="te"?p.n.te.split(" — ")[0]:p.n.en.split(" — ")[0];
+  g+=`<g class="izone" data-hr="${p.id}" tabindex="0" role="button" aria-label="${p.n.en}">
+   <rect x="65" y="${p.y}" width="550" height="${p.h}" rx="6" fill="${p.col}" opacity="${on?1:.80}" stroke="${strokeCol}" stroke-width="${on?3.5:1.2}"/>
+   <text x="105" y="${p.y+p.h/2+4}" font-size="14" font-weight="900" fill="${p.id==='E'?'#211d18':'#fff'}">${p.id}</text>
+   <text x="345" y="${p.y+p.h/2+4}" text-anchor="middle" font-size="11.5" font-weight="800" fill="${p.id==='E'?'#211d18':'#fff'}">${lbl}</text></g>`;
+ });
+ g+=`<text x="65" y="25" font-size="12" font-weight="900" fill="${ink}">${tbi("SOIL PROFILE HORIZONS (CLICK LAYER)","నేల అడ్డుకోత పొరలు (క్లిక్ చేయండి)")}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>${g}`;
+ svg.querySelectorAll(".izone").forEach(el=>{const go=()=>selHor(el.dataset.hr);el.addEventListener("click",go);el.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}})});
+}
+function selHor(id){
+ const p=HORIZONS.find(x=>x.id===id)||HORIZONS[1];curHor=p.id;
+ const el=$("#soilInfo");el.style.setProperty("--ec",`var(${p.c})`);
+ el.innerHTML=`<span class="ev-tag">${p.tag}</span><h3>${bi(p.n)}</h3><p>${bi(p.d)}</p>
+  <div class="ec" style="margin-top:12px"><h4>📌 Exam Significance · ముఖ్యాంశం</h4><p>${bi(p.key)}</p></div>`;
+ drawHorizons();
+}
+
+/* ═════════ LIVE SOIL PH, RECLAMATION & EROSION STUDIO (CANVAS) ═════════ */
+const S={preset:"alluvial",ph:7.1,om:0.65,amend:false,terrace:true,horiz:true};
+const S_PRESETS={
+ alluvial:{ph:7.2,om:0.65,col:"#c49b66",cropEn:"Rice / Wheat / Sugarcane",cropTe:"వరి / గోధుమ / చెరకు"},
+ black:{ph:7.8,om:0.50,col:"#3b312b",cropEn:"Cotton / Soybean / Jowar",cropTe:"పత్తి / సోయాబీన్ / జొన్న"},
+ laterite:{ph:4.9,om:0.40,col:"#a84124",cropEn:"Cashew / Tea / Coffee",cropTe:"జీడిమామిడి / టీ / కాఫీ"},
+ alkali:{ph:9.3,om:0.25,col:"#9e978e",cropEn:"Salt-Tolerant after Gypsum",cropTe:"జిప్సం తర్వాత పంటలు"}
+};
+let cv,ctx,CW=800,CH=500,dpr=1;
+function resizeCanvas(){
+ if(!cv)return;const box=cv.parentElement,w=box.clientWidth||800;dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,w);CH=Math.round(CW*10/16);cv.width=Math.round(CW*dpr);cv.height=Math.round(CH*dpr);cv.style.height=CH+"px";ctx.setTransform(dpr,0,0,dpr,0,0);drawStudio();
+}
+function computeSoil(){
+ let effPh=S.ph,amendEn="Balanced (NPK 4:2:1)",amendTe="సమతుల్యం (4:2:1)",cls="good",noteEn="",noteTe="";
+ if(S.amend){
+  if(S.ph>8.2){effPh=Math.max(7.2,+(S.ph-1.5).toFixed(1));amendEn="Gypsum (CaSO₄·2H₂O) Applied!";amendTe="జిప్సం వేశాము!"}
+  else if(S.ph<5.8){effPh=Math.min(6.7,+(S.ph+1.3).toFixed(1));amendEn="Lime (CaCO₃) Applied!";amendTe="సున్నం వేశాము!"}
+ }else{
+  if(effPh>8.4){amendEn="Needs Gypsum (Sodic)";amendTe="జిప్సం అవసరం";cls="warn"}
+  else if(effPh<5.6){amendEn="Needs Lime (Acidic)";amendTe="సున్నం అవసరం";cls="warn"}
+ }
+ const erodeEn=S.terrace?"Low (Terraced + Mulch)":(S.om<0.4?"SEVERE (Gully / Sheet Risk)":"Moderate (Slope Runoff)");
+ const erodeTe=S.terrace?"తక్కువ (టెర్రసింగ్)":"అధిక కోత ప్రమాదం";
+ if(!S.terrace)cls="warn";
+ if(effPh>8.4){noteEn="Alkali/Sodic stress (pH &gt;8.4): excess Na⁺ disperses clay &amp; blocks root uptake. Toggle <b>Chemical Amendment</b> to apply Gypsum (CaSO₄·2H₂O)!";noteTe="క్షార ఒత్తిడి (pH &gt;8.4): సోడియం తగ్గించడానికి జిప్సం వాడండి!"}
+ else if(effPh<5.6){noteEn="Acidic leaching stress (pH &lt;5.6): Al/Fe toxicity locks Phosphorus. Toggle <b>Chemical Amendment</b> to apply Agricultural Lime (CaCO₃)!";noteTe="ఆమ్ల ఒత్తిడి (pH &lt;5.6): సున్నం (Lime) చల్లి తటస్థీకరించండి!"}
+ else if(!S.terrace){noteEn="Slope erosion active: without contour terracing &amp; crop mulch, rainwater strips the nutrient-rich A-horizon via Sheet → Rill → Gully erosion!";noteTe="కాంటూర్ టెర్రసింగ్ లేకపోతే షీట్ → గల్లీ కోత ద్వారా పైమట్టి కొట్టుకుపోతుంది!"}
+ else{noteEn="Healthy pH (6.0–7.8) + Contour Terracing + Organic Carbon protect soil structure, microbial life, and sustainable crop yields.";noteTe="సమతుల్య pH + టెర్రసింగ్ + ఆర్గానిక్ కార్బన్ నేల ఆరోగ్యాన్ని కాపాడుతాయి."}
+ const pr=S_PRESETS[S.preset];
+ return {effPh,amendEn,amendTe,erodeEn,erodeTe,cls,noteEn,noteTe,cropEn:effPh>8.4?"Barley / Dhaincha only":pr.cropEn,cropTe:effPh>8.4?"బార్లీ / జీలుగు":pr.cropTe};
+}
+function drawStudio(){
+ if(!ctx)return;
+ const m=computeSoil(),pr=S_PRESETS[S.preset];
+ const sky=ctx.createLinearGradient(0,0,0,CH*.45);sky.addColorStop(0,"#19283b");sky.addColorStop(1,"#2f4c63");ctx.fillStyle=sky;ctx.fillRect(0,0,CW,CH);
+ // Slope profile (terraced steps vs smooth erodible slope)
+ ctx.fillStyle=pr.col;
+ ctx.beginPath();ctx.moveTo(0,CH);
+ if(S.terrace){
+  ctx.lineTo(0,CH*.32);ctx.lineTo(CW*.25,CH*.32);ctx.lineTo(CW*.28,CH*.44);ctx.lineTo(CW*.55,CH*.44);ctx.lineTo(CW*.58,CH*.56);ctx.lineTo(CW,CH*.56);
+ }else{
+  ctx.lineTo(0,CH*.32);ctx.lineTo(CW*.52,CH*.48);ctx.lineTo(CW,CH*.58);
+ }
+ ctx.lineTo(CW,CH);ctx.closePath();ctx.fill();
+ // Horizons layering overlay
+ if(S.horiz){
+  ctx.fillStyle=`rgba(31,110,73,${Math.min(.75,0.2+S.om*.45)})`;
+  ctx.fillRect(0,CH*.56,CW,CH*.07);
+  ctx.fillStyle="rgba(168,65,36,.35)";ctx.fillRect(0,CH*.70,CW,CH*.16);
+  ctx.fillStyle="#4c555c";ctx.fillRect(0,CH*.86,CW,CH*.14);
+  ctx.fillStyle="#fff";ctx.font="800 10px Manrope,sans-serif";
+  ctx.fillText(`A Horizon (OC ${S.om.toFixed(2)}%)`,CW*.04,CH*.61);
+  ctx.fillText("B Horizon (Illuviation)",CW*.04,CH*.79);
+  ctx.fillText("C / R Bedrock",CW*.04,CH*.94);
+ }
+ // Salt crust or Acidic leach glow or Erosion gully lines
+ if(m.effPh>8.4){ctx.strokeStyle="rgba(255,255,255,.78)";ctx.lineWidth=3.5;ctx.setLineDash([8,5]);ctx.beginPath();ctx.moveTo(CW*.05,CH*.31);ctx.lineTo(CW*.95,CH*.55);ctx.stroke();ctx.setLineDash([]);
+  ctx.fillStyle="#fff";ctx.font="800 10.5px Manrope,sans-serif";ctx.fillText("🧂 White Usara Salt Crust (Needs Gypsum)",CW*.34,CH*.14)}
+ if(!S.terrace){ctx.strokeStyle="#ff825c";ctx.lineWidth=3;for(let k=0;k<4;k++){ctx.beginPath();ctx.moveTo(CW*(.18+k*.20),CH*.38);ctx.lineTo(CW*(.23+k*.20),CH*.55);ctx.stroke()}
+  ctx.fillStyle="#ff825c";ctx.font="800 10.5px Manrope,sans-serif";ctx.fillText("⚠️ Unchecked Runoff → Rill / Gully Cuts!",CW*.34,CH*.26)}
+ else{ctx.fillStyle="#58d496";ctx.font="800 10.5px Manrope,sans-serif";ctx.fillText("🌾 Bench Terraces + Mulch Holding Topsoil",CW*.34,CH*.26)}
+}
+function updateStudioUI(){
+ const m=computeSoil();
+ $("#vPh").textContent=`${S.ph.toFixed(1)} (${S.ph>8.2?"Alkali":S.ph<5.8?"Acidic":"Neutral"})`;
+ $("#vOm").textContent=`${S.om.toFixed(2)}% (${S.om>0.75?"High":S.om<0.5?"Low":"Med"})`;
+ $("#roEffPh").textContent=`${m.effPh.toFixed(1)} (${m.effPh>8.2?"Sodic":m.effPh<5.8?"Acidic":"OK"})`;
+ $("#roAmend").textContent=lang==="te"?m.amendTe:m.amendEn;
+ $("#roErode").textContent=lang==="te"?m.erodeTe:m.erodeEn;
+ $("#roCrop").textContent=lang==="te"?m.cropTe:m.cropEn;
+ const note=$("#studioNote");note.className="verdict "+m.cls;note.innerHTML=bi({en:m.noteEn,te:m.noteTe});
+ $("#studioLegend").innerHTML=[`pH ${m.effPh.toFixed(1)}`,`OC ${S.om.toFixed(2)}%`,S.amend?"Amendment ON":"No Amendment",S.terrace?"Terraced":"Bare Slope"].map(x=>`<span class="lg">${x}</span>`).join("");
+}
+function studioSync(){
+ $("#sPreset").value=S.preset;$("#sPh").value=S.ph;$("#sOm").value=S.om;
+ $("#tgAmend").setAttribute("aria-pressed",S.amend);$("#tgTerrace").setAttribute("aria-pressed",S.terrace);$("#tgHoriz").setAttribute("aria-pressed",S.horiz);
+ updateStudioUI();drawStudio();
+}
+function initStudio(){
+ cv=$("#soilCanvas");ctx=cv.getContext("2d",{alpha:false});
+ resizeCanvas();studioSync();
+ if("ResizeObserver" in window)new ResizeObserver(()=>resizeCanvas()).observe(cv.parentElement);else window.addEventListener("resize",resizeCanvas);
+}
+
+/* ═════════ MIND MAPS ═════════ */
+const MAPS={
+master:{center:{en:"GENESIS & SOILS",te:"నిర్మాణం & నేలలు"},sub:"CLORPT · Horizons · ICAR 8 · USDA",c1:"--terra",c2:"--umber",nodes:[
+ {t:{en:"CLORPT Factors",te:"CLORPT కారకాలు"},s:{en:"Climate+Org (Act) · R-P-T (Pas)",te:"క్రియాశీల & నిష్క్రియ"},tgt:"t1",c:"--c-4"},
+ {t:{en:"Soil Horizons",te:"నేల పొరలు"},s:{en:"O → A → E(Out) → B(In) → C → R",te:"ఎల్యువియేషన్ vs ఇల్యువియేషన్"},tgt:"soilSvg",c:"--c-1"},
+ {t:{en:"Properties & NPK",te:"లక్షణాలు & NPK"},s:{en:"Loam · pH · Low N, P & Humus",te:"భారత నేలల్లో N, P లోపం"},tgt:"t3",c:"--c-5"},
+ {t:{en:"ICAR & USDA Orders",te:"ICAR & USDA"},s:{en:"Inceptisols (40%) > Entisols > Verti",te:"ప్రాచీన ఉర్వర vs ఉసర"},tgt:"usdaChart",c:"--c-3"},
+ {t:{en:"Alluvial (~40%)",te:"ఒండ్రు (~40%)"},s:{en:"Khadar/Bhangar · K,Ca rich · N,P low",te:"దేశ అతిపెద్ద సారవంత నేల"},tgt:"t5",c:"--c-2"},
+ {t:{en:"Black Regur (~15%)",te:"నల్ల రేగడి"},s:{en:"Basalt Vertisol · Self-ploughing",te:"పగుళ్లు, తేమ నిల్వ, పత్తి"},tgt:"t6",c:"--c-7"},
+ {t:{en:"Red & Laterite",te:"ఎర్ర & లాటరైట్"},s:{en:"Fe Oxide vs Monsoon Leaching",te:"జీడిమామిడి, టీ, ఇటుకలు"},tgt:"t7",c:"--c-6"},
+ {t:{en:"Arid & Forest",te:"ఎడారి & పర్వత"},s:{en:"Kankar + Normal P · Slope Humus",te:"థార్ & హిమాలయ నేలలు"},tgt:"t9",c:"--c-8"}]},
+south:{center:{en:"EROSION & SHC",te:"కోత & సంరక్షణ"},sub:"Usara · Ravines · Gypsum · 12 Params",c1:"--moss",c2:"--slate",nodes:[
+ {t:{en:"Saline/Alkali Usara",te:"లవణ/క్షార ఉసర"},s:{en:"Reh/Kallar · Excess Canal Water",te:"సోడియం, లవణ పొరలు"},tgt:"t10",c:"--c-5"},
+ {t:{en:"Peaty Kari (10–40%)",te:"పీట్ కరీ నేల"},s:{en:"Kerala & Sundarbans Organic",te:"అధిక హ్యూమస్ ఆమ్ల నేల"},tgt:"t11",c:"--c-4"},
+ {t:{en:"Soil Matrix & NPK",te:"నేల పట్టిక & 4:2:1"},s:{en:"All 8 ICAR Nutrients & Crops",te:"యూరియా సమతుల్యత"},tgt:"soilTable",c:"--c-2"},
+ {t:{en:"Water Erosion",te:"నీటి కోత దశలు"},s:{en:"Splash → Sheet → Rill → Gully",te:"నిశ్శబ్ద దొంగ షీట్ కోత"},tgt:"erodeFlow",c:"--c-1"},
+ {t:{en:"Chambal Ravines",te:"చంబల్ కందరాలు"},s:{en:"MP–UP–RJ Badlands · Jhum",te:"గల్లీ కోత తీవ్ర రూపం"},tgt:"t14",c:"--c-7"},
+ {t:{en:"Gypsum vs Lime",te:"జిప్సం vs సున్నం"},s:{en:"Sodic=Gypsum · Acidic=Lime",te:"పునరుద్ధరణ పట్టిక"},tgt:"reclaimTable",c:"--c-6"},
+ {t:{en:"Conservation Tools",te:"సంరక్షణ పద్ధతులు"},s:{en:"Contour · Terracing · Shelterbelts",te:"మల్చింగ్ & చెక్ డ్యామ్‌లు"},tgt:"propGrid",c:"--c-3"},
+ {t:{en:"Soil Health Card",te:"సాయిల్ హెల్త్ కార్డ్"},s:{en:"Feb 2015 Suratgarh · 12 Params",te:"NPK + S + 5 Micro + pH/EC/OC"},tgt:"shcTable",c:"--c-8"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=386,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=206,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12.5" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10.2" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="15.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="11" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="14" font-weight="700" fill="#ffe6c4">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="17.5" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="11" font-weight="700" fill="#ffe6c4">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="142" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--terra)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("south");if(mapsPlayed)playLinks();
+ drawHorizons();selHor(curHor);renderUsdaChart();if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.15});
+ co.observe($("#usdaChart"));
+ const ids=["maps","genesis","majortypes","special","conservation","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"unit7-soil-types":"unit7-erosion-shc")+".svg")));
+ // studio controls
+ $("#sPreset").addEventListener("change",e=>{S.preset=e.target.value;const pr=S_PRESETS[S.preset];S.ph=pr.ph;S.om=pr.om;S.amend=false;studioSync()});
+ $("#sPh").addEventListener("input",e=>{S.ph=+e.target.value;studioSync()});
+ $("#sOm").addEventListener("input",e=>{S.om=+e.target.value;studioSync()});
+ $("#tgAmend").addEventListener("click",()=>{S.amend=!S.amend;studioSync()});
+ $("#tgTerrace").addEventListener("click",()=>{S.terrace=!S.terrace;studioSync()});
+ $("#tgHoriz").addEventListener("click",()=>{S.horiz=!S.horiz;studioSync()});
+ $("#btnReclaim").addEventListener("click",()=>{S.preset="alkali";S.ph=9.3;S.om=0.30;S.amend=true;S.terrace=true;studioSync();toast("🧂 Gypsum Applied to Alkali Soil!")});
+ $("#btnGully").addEventListener("click",()=>{S.preset="laterite";S.ph=4.9;S.om=0.25;S.amend=false;S.terrace=false;studioSync();toast("⚠️ Severe Gully Erosion Risk!")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`india-soil-${S.preset}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>

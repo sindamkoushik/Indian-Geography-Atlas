@@ -1,0 +1,1565 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Bhū-Śāstra — Unit 28: Advanced Physical Geography (UPSC Optional) | ఉన్నత భౌతిక భూగోళశాస్త్రం</title>
+<meta name="description" content="Bilingual English-Telugu UPSC Geography Optional atlas for Unit 28 Advanced Physical Geography: Endogenic & Exogenic Forces, Airy vs Pratt Isostasy, Wegener Drift & Vine-Matthews Plate Tectonics, Kober/Holmes Orogeny, Volcanism & Seismic Shadow Zones (105°-145°), Weathering & Mass Wasting, Davis/Penck/King/Hack Landscape Models, Fluvial/Glacial/Aeolian/Coastal/Karst Landforms, Wood's Slope Elements, and Applied Geomorphology.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — Basalt indigo, Magma terracotta, Karst emerald, Sandstone amber, Orogenic olive ═════════ */
+:root{
+  --bg:#f5f6f9; --bg2:#e4e8f0; --surface:#ffffff; --surface2:#eef1f6; --overlay:rgba(255,255,255,.93);
+  --ink:#141b29; --ink-soft:#414d63; --ink-faint:#6f7c94; --line:rgba(20,27,41,.15);
+  --gold:#c47a0e; --brick:#b83c2a; --indigo:#1b4b8a; --teal:#0d7a69; --olive:#4f6d24; --slate:#4a5a6e;
+  --success:#0d7a69; --warn:#c47a0e; --danger:#b83c2a; --info:#1b4b8a;
+  --c-1:#1b4b8a; --c-2:#c47a0e; --c-3:#0d7a69; --c-4:#b83c2a;
+  --c-5:#4f6d24; --c-6:#5c3c8a; --c-7:#7a4e26; --c-8:#4a5a6e;
+  --shadow:0 10px 28px rgba(20,27,41,.10); --shadow-lg:0 26px 62px rgba(20,27,41,.17);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#081326 0%,#1b4b8a 30%,#0d7a69 58%,#c47a0e 82%,#b83c2a 100%);
+  --grad-fire:linear-gradient(120deg,#1b4b8a,#0d7a69);
+  --grad-cool:linear-gradient(120deg,#c47a0e,#b83c2a);
+  --grad-dawn:linear-gradient(120deg,#5c3c8a,#1b4b8a 54%,#0d7a69);
+  --grain:.05;
+}
+[data-theme="night"]{
+  --bg:#090d14; --bg2:#04060a; --surface:#121924; --surface2:#0d131c; --overlay:rgba(18,25,36,.94);
+  --ink:#edf1f8; --ink-soft:#b0bdd1; --ink-faint:#707e96; --line:rgba(237,241,248,.16);
+  --gold:#ffc44d; --brick:#ff826c; --indigo:#7ab2ff; --teal:#4de2c7; --olive:#a2cc5e; --slate:#9db1c7;
+  --success:#4de2c7; --warn:#ffc44d; --danger:#ff826c; --info:#7ab2ff;
+  --c-1:#7ab2ff; --c-2:#ffc44d; --c-3:#4de2c7; --c-4:#ff826c;
+  --c-5:#a2cc5e; --c-6:#cc99f4; --c-7:#dfa972; --c-8:#9db1c7;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#050c19 0%,#123768 30%,#08584a 58%,#794908 82%,#782419 100%);
+  --grain:.08;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--indigo)}
+a{color:var(--indigo)}
+::selection{background:var(--gold);color:#141b29}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--indigo),var(--teal),var(--gold));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--indigo) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.26;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--indigo),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--teal),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--gold),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--brick),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold),var(--brick),var(--olive));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-fire)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--indigo);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--indigo);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-fire);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--indigo);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-cool);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border:1px solid color-mix(in srgb,var(--indigo) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--indigo),var(--teal) 36%,var(--gold) 68%,var(--brick));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--indigo);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--indigo) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--gold) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--indigo);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--indigo) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--gold) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--indigo);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--teal);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--brick);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--gold);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-fire)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.cool i{background:var(--grad-cool)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--indigo);color:var(--indigo)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--gold);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-fire))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--gold),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-fire));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--gold);color:var(--gold)}
+.tstar[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"◆";position:absolute;left:2px;top:8px;font-size:.64rem;color:var(--indigo)}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--gold) 15%,transparent);border:1px dashed color-mix(in srgb,var(--gold) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--indigo)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--indigo);color:var(--ink)}
+.chip.active{background:var(--grad-fire);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--indigo));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--indigo));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--gold);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--indigo));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--indigo));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (SLOPE EVOLUTION, ISOSTASY & SEISMIC SHADOW LAB) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--indigo);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--indigo);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--indigo)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.01rem;line-height:1.25;color:var(--indigo)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#081322;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.verdict.warn{border-left-color:var(--warn)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:206px 1fr 84px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0;overflow:hidden}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.85rem;color:var(--cc);text-align:right;white-space:nowrap}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--indigo);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--gold)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-fire)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--indigo)}
+.fcd.cur{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-fire);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--gold) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--gold) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--indigo);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-fire);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--indigo)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:120px 1fr 74px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Bhu-Sastra — home">
+      <span class="bmark">🌋</span>
+      <span><b>Bhū-Śāstra</b><small>Unit 28 · Geomorphology</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#pillars" data-spy="pillars">Tectonics &amp; Quakes</a>
+      <a href="#sector" data-spy="sector">Cycles &amp; Landforms</a>
+      <a href="#conflicts" data-spy="conflicts">Slopes &amp; Applied</a>
+      <a href="#studio" data-spy="studio">Geo Studio</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain"><span class="si">🔍</span><input type="search" id="sMain" placeholder="Search Penck, Airy, 105°…" aria-label="Search syllabus"><button class="sc" id="cMain" aria-label="Clear search">✕</button><span class="scount" id="nMain"></span></div>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <div class="lseg" role="group" aria-label="Language mode">
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false">తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-label="Toggle sound" aria-pressed="true">🔔</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle daylight or night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+
+<div class="srow" id="sRow"><div class="sbox" id="sbMob"><span class="si">🔍</span><input type="search" id="sMob" placeholder="Search Davis, Hack, Strahler…"><button class="sc" id="cMob" aria-label="Clear">✕</button><span class="scount" id="nMob"></span></div></div>
+<div class="mpanel" id="mPanel"><nav aria-label="Mobile menu"><a href="#maps">Mind Maps · మ్యాప్‌లు</a><a href="#pillars">Tectonics &amp; Quakes · అంతర్జనక బలాలు</a><a href="#sector">Cycles &amp; Landforms · భూస్వరూప చక్రాలు</a><a href="#conflicts">Slopes &amp; Applied · వాలు &amp; అనువర్తిత</a><a href="#studio">Geo Studio · ప్రయోగశాల</a><a href="#practice">Quiz · క్విజ్ (18)</a><a href="#cards">Flashcards · ఫ్లాష్‌కార్డ్‌లు</a><a href="#revision">Revision · పునశ్చరణ</a></nav></div>
+
+<!-- ═════════ HERO ═════════ -->
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 9 · UPSC Geography Optional · Unit 28: Advanced Physical Geography (10 Topics)</span>
+        <h1 class="rv" style="--d:.07s">Advanced <span class="gr">Geomorphology</span></h1>
+        <p class="tl te-font rv" style="--d:.13s">అంతర్జనక–బహిర్జనక బలాలు, ప్లేట్ టెక్టానిక్స్, భూకంప ఛాయా మండలాలు, డేవిస్–పెంక్–కింగ్ చక్రాలు &amp; అనువర్తిత భూస్వరూప శాస్త్రం</p>
+        <p class="lede rv" style="--d:.19s">
+          <span class="en">Built for <b>UPSC Geography Optional Paper I &amp; Prelims/Mains</b>: master all <b>10 syllabus domains</b> from <b>Thornbury's Geomorphic Principles</b>, <b>Airy vs Pratt Isostasy</b>, <b>Wegener Drift &amp; Vine–Matthews Seafloor Spreading</b>, <b>Kober &amp; Holmes Orogeny</b>, <b>Plutons &amp; 105°–145° Seismic Shadow Zones</b> (BIS Zones II–V) to <b>Weathering/Mass Wasting</b>, <b>Davis vs Penck vs King vs Hack Dynamic Equilibrium</b>, <b>Strahler Morphometry &amp; 5-Agent Landforms</b>, <b>Wood's 4 Slope Elements</b>, and <b>Applied Engineering Geomorphology</b>.</span>
+          <span class="te"><b>UPSC భూగోళశాస్త్రం ఆప్షనల్ &amp; ప్రిలిమ్స్</b> కోసం <b>10 ఉన్నత అంశాలు</b>: థార్న్‌బరీ సూత్రాలు, <b>ఎయిరీ వర్సెస్ ప్రాట్ సమతుల్యత (Isostasy)</b>, వెజినర్ ఖండచలన–ప్లేట్ టెక్టానిక్స్, కోబర్–హోమ్స్ పర్వతోత్పత్తి, ప్లుటాన్లు &amp; <b>105°–145° భూకంప ఛాయా మండలాలు (BIS జోన్లు II–V)</b>, శిలా శైథిల్యం, <b>డేవిస్–పెంక్–కింగ్–హాక్</b> భూస్వరూప నమూనాలు, <b>స్ట్రాలర్ నదీ క్రమం</b> &amp; 5 కారకాల భూస్వరూపాలు, <b>వుడ్ 4 వాలు భాగాలు</b> మరియు అనువర్తిత భూస్వరూప శాస్త్రం.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">🌋 Interactive Slope &amp; Seismic Lab <span class="te">వాలు &amp; భూకంప ల్యాబ్</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>10 Topics</b>UPSC Optional Core</span>
+          <span class="chip-s"><b>105°–145°</b>P &amp; S Shadow Zones</span>
+          <span class="chip-s"><b>4 Theorists</b>Davis · Penck · King · Hack</span>
+          <span class="chip-s"><b>Strahler Rb</b>Horton Drainage Laws</span>
+          <span class="chip-s"><b>BIS II–V</b>~58.6% Quake-Prone</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Geomorphology 5-pillar synthesis linking Endogenic Tectonics, Seismic & Volcanic Forces, Weathering & Cycles, 5-Agent Landforms, and Slope & Applied Engineering">
+            <text x="150" y="22" text-anchor="middle" font-size="10.2" font-weight="900" fill="var(--indigo)" letter-spacing=".8">GEOMORPHOLOGY · భూస్వరూప శాస్త్రం</text>
+            <circle cx="150" cy="152" r="95" fill="none" stroke="var(--indigo)" stroke-width="2" stroke-dasharray="5 4"/>
+            <circle cx="150" cy="60" r="25" fill="#1b4b8a"/><text x="150" y="59" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">TECTONICS</text><text x="150" y="70" text-anchor="middle" font-size="6.2" fill="#ffe6c4">Drift · Plates</text>
+            <circle cx="240" cy="122" r="25" fill="#b83c2a"/><text x="240" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">SEISMIC</text><text x="240" y="132" text-anchor="middle" font-size="6.2" fill="#ffe6c4">105°–145° · Plutons</text>
+            <circle cx="206" cy="226" r="25" fill="#0d7a69"/><text x="206" y="225" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">CYCLES</text><text x="206" y="236" text-anchor="middle" font-size="6.2" fill="#ffe6c4">Davis · Penck · King</text>
+            <circle cx="94" cy="226" r="25" fill="#4f6d24"/><text x="94" y="225" text-anchor="middle" font-size="6.6" font-weight="900" fill="#fff">LANDFORMS</text><text x="94" y="236" text-anchor="middle" font-size="6.2" fill="#ffe6c4">River·Glac·Aeol</text>
+            <circle cx="60" cy="122" r="25" fill="#c47a0e"/><text x="60" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">APPLIED</text><text x="60" y="132" text-anchor="middle" font-size="6.2" fill="#ffe6c4">Slopes · Dams</text>
+            <circle cx="150" cy="152" r="36" fill="#5c3c8a" stroke="#fff" stroke-width="2"/>
+            <text x="150" y="149" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">PROCESS +</text>
+            <text x="150" y="162" text-anchor="middle" font-size="6.6" font-weight="700" fill="#ffe6c4">FORM</text>
+            <text x="150" y="286" text-anchor="middle" font-size="7.8" font-weight="800" fill="var(--ink-soft)">AIRY–PRATT · HESS · HOLMES · THORNBURY · HACK</text>
+          </svg>
+        </div>
+        <span class="ftag f1">Airy vs Pratt</span>
+        <span class="ftag f2">Davis · Penck · King</span>
+        <span class="ftag f3">105°–145° Shadow</span>
+        <span class="ftag f4">Wood's 4 Slopes</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b4b8a"/><stop offset="1" stop-color="#0d7a69"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 16</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--gold),var(--brick))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Endogenic Foundations &amp; Geomorphic Theory (Topics 1–5) — Thornbury Concepts, Endogenic vs Exogenic Balance, Isostasy (Airy vs Pratt), Drift &amp; Plate Tectonics, Kober/Holmes Orogeny, Plutons &amp; Seismic Shadow Zones (105°–145°). Right: Exogenic Cycles, 5-Agent Landforms &amp; Applied Geomorphology (Topics 6–10) — Weathering &amp; Mass Wasting, Davis/Penck/King/Hack, Fluvial Strahler Order, Glacial/Aeolian/Coastal/Karst Forms, Wood's 4 Slope Elements &amp; Applied Engineering.</span>
+      <span class="te">ఎడమ: అంతర్జనక బలాలు &amp; ప్లేట్ టెక్టానిక్స్ (1–5 అంశాలు) — సమతుల్యత, ఖండచలన–ప్లేట్ టెక్టానిక్స్, పర్వతోత్పత్తి, అగ్నిపర్వతాలు &amp; 105°–145° భూకంప ఛాయా మండలాలు. కుడి: బహిర్జనక చక్రాలు, 5 కారకాల భూస్వరూపాలు &amp; అనువర్తిత భూగోళశాస్త్రం (6–10 అంశాలు).</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Endogenic Forces, Tectonics &amp; Seismic Dynamics (1–5) <span class="te">అంతర్జనక బలాలు, ప్లేట్ టెక్టానిక్స్ &amp; భూకంపాలు</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Endogenic forces isostasy continental drift plate tectonics orogeny volcanism and seismic shadow zones mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card / explorer · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Cycles, 5-Agent Landforms, Slopes &amp; Applied (6–10) <span class="te">శైథిల్యం, డేవిస్–పెంక్–కింగ్, వాలు &amp; అనువర్తిత శాస్త్రం</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Weathering mass wasting landform cycles river glacial aeolian coastal karst slope development and applied geomorphology mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → table / chart · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 1–5: PROCESS, ISOSTASY, TECTONICS, OROGENY, VOLCANISM & SEISMOLOGY ═════════ -->
+<section id="pillars">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 34%,transparent)">Topics 1–5 · భూస్వరూప ప్రక్రియలు, అంతర్జనక–బహిర్జనక, ప్లేట్ టెక్టానిక్స్, పర్వతోత్పత్తి & భూకంపాలు</span>
+      <h2>Endogenic Dynamics, Isostasy, Tectonics &amp; Seismology <span class="te">సమతుల్యత, ఖండచలన–ప్లేట్ టెక్టానిక్స్, పర్వతోత్పత్తి &amp; భూకంప శాస్త్రం</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any pillar of the 4-Tier Geomorphic System (<b>ENDOGENIC_CORE</b> Isostasy &amp; Plates → <b>EXOGENIC_CYCLES</b> Davis, Penck, King &amp; Hack → <b>FIVE_AGENT_FORMS</b> Fluvial, Glacial, Aeolian, Coastal &amp; Karst → <b>SLOPES_APPLIED</b> Wood's 4 Elements &amp; Engineering Geomorphology) to unpack key exam doctrines.</span>
+      <span class="te">క్రింది 4-స్థాయి భూస్వరూప వ్యవస్థపై (<b>ENDOGENIC_CORE, EXOGENIC_CYCLES, FIVE_AGENT_FORMS, SLOPES_APPLIED</b>) క్లిక్ చేసి సిద్ధాంతాలను చూడండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="mapSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive 4-tier Geomorphology system stack: Endogenic Tectonics, Exogenic Landscape Cycles, Five-Agent Landforms, and Slope & Applied Geomorphology"></svg></div>
+      <div class="expinfo rv" id="mapInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">📊 Crustal Composition, Seismic Shadow Arcs &amp; Hazard Share (%) <span class="te">భూపటల మూలకాలు, భూకంప ఛాయా మండలాలు &amp; విపత్తు వాటా (%)</span></h2></div>
+    <div class="chart rv" id="locChart"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 16 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridPillars"></div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 6–8: WEATHERING, CYCLES & 5-AGENT LANDFORMS ═════════ -->
+<section id="sector">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent);border-color:color-mix(in srgb,var(--gold) 40%,transparent)">Topics 6–8 · శైథిల్యం, డేవిస్–పెంక్–కింగ్–హాక్ & నదీ–హిమ–పవన–తీర–కార్స్ట్ భూస్వరూపాలు</span>
+      <h2>Weathering, Landscape Cycles &amp; Process Landforms <span class="te">శిలా శైథిల్యం, భూస్వరూప చక్రాలు &amp; 5 కారకాల భూస్వరూపాలు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="rRail" role="tablist" aria-label="8 advanced geomorphology theme panels"></div>
+    <div class="rdetail rv" id="rDetail" style="--d:.06s"></div>
+
+    <div class="tgrid" id="gridSector" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🧭 Landscape &amp; Slope Evolution Theorists Matrix (UPSC Core) <span class="te">భూస్వరూప &amp; వాలు అభివృద్ధి సిద్ధాంతకర్తల పోలిక పట్టిక</span></h2></div>
+    <div class="tw rv"><table id="physTable"><thead><tr><th>Theorist &amp; Year · శాస్త్రవేత్త</th><th>Model &amp; Keyword · సిద్ధాంతం</th><th>Core Mechanism · ప్రధాన ప్రక్రియ</th><th>Critique / Diagnostic Term · విమర్శ &amp; పదాలు</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">⛰️ Erosional vs Depositional Landforms Across 5 Geomorphic Agents <span class="te">5 భూస్వరూప కారకాల క్షయ–నిక్షేపణ స్వరూపాల పట్టిక</span></h2></div>
+    <div class="tw rv"><table id="infraTable"><thead><tr><th>Agent · కారకం</th><th>Erosional Landforms · క్షయ స్వరూపాలు</th><th>Depositional Landforms · నిక్షేపణ స్వరూపాలు</th><th>Classic Indian Example · భారత ఉదాహరణ</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 9–10: SLOPE DEVELOPMENT & APPLIED GEOMORPHOLOGY ═════════ -->
+<section id="conflicts">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,transparent);border-color:color-mix(in srgb,var(--teal) 34%,transparent)">Topics 9–10 · వాలు అభివృద్ధి (వుడ్ 4 భాగాలు) & అనువర్తిత భూస్వరూప శాస్త్రం</span>
+      <h2>Slope Evolution, Morphometry &amp; Applied Geomorphology <span class="te">వాలు పరిణామ సిద్ధాంతాలు, జల–ఖనిజ &amp; ఇంజనీరింగ్ అనువర్తనాలు</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="flow rv" id="planFlow"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🔑 High-Yield Optional Distinctions &amp; Laws <span class="te">కీలక భూస్వరూప వ్యత్యాసాలు &amp; సూత్రాలు</span></h2></div>
+    <div class="termgrid rv" id="propGrid"></div>
+
+    <div class="tgrid" id="gridConflicts" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🌋 Plutons, Seismic Shadow Geometry &amp; BIS Indian Seismic Zones <span class="te">ప్లుటాన్లు, భూకంప ఛాయా మండలం &amp; BIS భారత భూకంప జోన్లు</span></h2></div>
+    <div class="tw rv"><table id="borderTable"><thead><tr><th>Geophysical Feature · అంశం</th><th>Parameters / Geometry · ప్రమాణాలు</th><th>Diagnostic Mechanism · ప్రక్రియ</th><th>UPSC / Indian Context · పరీక్షా ప్రాముఖ్యత</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ INTERACTIVE GEOMORPHOLOGY STUDIO ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Interactive Geomorphology Studio · భూస్వరూప &amp; భూకంప ప్రయోగశాల</span>
+      <h2>Slope Evolution, Airy–Pratt Isostasy &amp; Seismic Shadow Lab <span class="te">వాలు పరిణామం, సమతుల్యత &amp; భూకంప ఛాయా మండల సిమ్యులేటర్</span></h2>
+      <p><span class="en">Switch between <b>Slope Evolution (Davis vs Penck vs King + Wood's 4 Elements)</b>, <b>Airy vs Pratt Isostasy Columns</b>, <b>Earth Seismic Shadow Zones (105°–145° P &amp; >105° S)</b>, and <b>Fluvial Graded Equilibrium</b>. Adjust the primary parameter slider and rock resistance / density ratio to watch theoretical curves respond live!</span>
+      <span class="te">డేవిస్–పెంక్–కింగ్ వాలు నమూనాలు, ఎయిరీ–ప్రాట్ సమతుల్యత, 105°–145° భూకంప ఛాయా మండలాలు మరియు నదీ గ్రేడెడ్ ప్రొఫైల్‌లను ఎంచుకుని స్లైడర్లతో ప్రత్యక్షంగా పరిశీలించండి.</span></p>
+    </div>
+
+    <div class="lab rv">
+      <div class="lab-ctrl">
+        <h3>🎛️ Model &amp; Parameter Controls <span class="te">నమూనా &amp; పారామీటర్ నియంత్రణలు</span></h3>
+        <p>Select a geomorphological model and scrub stage progression, epicentral angle, or lithological resistance.</p>
+        <div class="ctrl">
+          <label for="uPreset">Geomorphic Simulator Mode · ప్రయోగశాల</label>
+          <select id="uPreset">
+            <option value="slope_models">Slope Evolution (Davis Decline / Penck / King Retreat)</option>
+            <option value="seismic_shadow">Seismic Shadow Zones (105°–145° P-Wave &amp; >105° S-Wave)</option>
+            <option value="isostasy">Isostasy Compensation (Airy Root vs Pratt Density)</option>
+            <option value="fluvial_grade">Fluvial Graded Long Profile (Source → Base Level)</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="uStage"><span id="lblStage">Evolution Stage / Epicenter Angle</span> <span class="val" id="vStage">55%</span></label><input type="range" id="uStage" min="5" max="100" step="1" value="55"></div>
+        <div class="ctrl"><label for="uResis"><span id="lblResis">Cap-Rock Resistance / Tectonic Uplift</span> <span class="val" id="vResis">1.2×</span></label><input type="range" id="uResis" min="0.5" max="2.0" step="0.1" value="1.2"></div>
+        <div class="toggles">
+          <button class="tg" id="tgGrid" aria-pressed="true"><span>Show Reference Grid &amp; Base-Level / Core Shells · గ్రిడ్ &amp; ఆధార స్థాయి</span><span class="sw"></span></button>
+          <button class="tg" id="tgLabs" aria-pressed="true"><span>Show Annotations &amp; Theoretical Vectors · వివరణలు &amp; బాణాలు</span><span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b1" id="btnKing">⛰️ King Retreat (Stage 65%)</button>
+          <button class="btn b3" id="btnShadow">🌍 Shadow Zone (~126° Arc)</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+
+      <div class="lab-view">
+        <div class="readouts">
+          <div class="ro"><b id="roMode">Slope</b><span>Active Model · నమూనా</span></div>
+          <div class="ro"><b id="roParam">55%</b><span>Stage / Angle · దశ/కోణం</span></div>
+          <div class="ro"><b id="roMetric">—</b><span>Diagnostic Output · ఫలితం</span></div>
+          <div class="ro"><b id="roKey">—</b><span>Key Law · ముఖ్య సూత్రం</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="geoCanvas" aria-label="Interactive geomorphology canvas showing slope decline replacement parallel retreat, Airy Pratt isostasy, seismic shadow zones, and fluvial graded profile"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Exam Practice · పరీక్షా సాధన (18 Questions)</span>
+      <h2>18 Bilingual UPSC Optional &amp; GS Physical MCQs <span class="te">18 ద్విభాషా భూగోళశాస్త్ర ఆప్షనల్ ప్రశ్నలు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="qshell rv">
+      <div class="qmain">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts"><button class="btn b1" id="qNext" style="display:none">Next →</button><button class="btn b3" id="qRestart">↺ Restart</button></div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT"></h3><p class="te" id="qrTt"></p><p id="qrS"></p>
+          <div class="qrbar"><i id="qrBar"></i></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">Try again · మళ్లీ</button><button class="btn b2" id="qShuf">🔀 Shuffle</button></div>
+          <div class="qrev" id="qrRev"></div>
+        </div>
+      </div>
+      <aside class="qside">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18</small></div>
+        <div class="qinfo">🏅 <b>Best score:</b> <span id="qBest">—</span><p style="margin-top:8px">Drills Thornbury principles, Airy vs Pratt isostasy, Wegener/Hess/Vine–Matthews plate proofs, Kober &amp; Holmes orogeny, intrusive plutons, 105°–145° P/S seismic shadow zones, BIS Seismic Zones II–V (~58.6%), weathering vs mass wasting, Davis/Penck/King/Hack, Strahler Rb, glacial/aeolian/coastal/karst forms, Wood's 4 slope elements &amp; applied geomorphology.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Active Recall · ఫ్లాష్‌కార్డ్‌లు</span>
+      <h2>18 Geomorphology Revision Flashcards <span class="te">18 ఉన్నత భూగోళశాస్త్ర ఫ్లాష్‌కార్డ్‌లు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="fcshell rv">
+      <div class="fcstage">
+        <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click or press Space to flip">
+          <span class="fcknown">KNOWN ✓</span>
+          <div class="fcf fcfront"><span class="fcl">Front · ప్రశ్న (click / Space to flip)</span><div class="fct" id="fcF"></div></div>
+          <div class="fcf fcback"><span class="fcl">Back · సమాధానం</span><div class="fct" id="fcB"></div></div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">↻ Flip</button><button class="btn b3" id="fcNext">Next →</button>
+          <button class="btn b2" id="fcKnow">✓ I know this</button><button class="btn b3" id="fcShuf">🔀 Shuffle</button>
+          <span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <aside class="fcside">
+        <h3>Card Navigator · కార్డులు</h3>
+        <div class="fcdots" id="fcDots"></div>
+        <p class="fchint">Shortcuts: <kbd>←</kbd> <kbd>→</kbd> navigate, <kbd>Space</kbd> flip.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION + MNEMONICS ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Final 15-Minute Sheet · తుది పునశ్చరణ</span>
+      <h2>Master Concept Table &amp; 15 Memory Mnemonics <span class="te">మాస్టర్ పట్టిక &amp; 15 మెమరీ ట్రిక్స్</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Unit 28 Topic · అంశం</th><th>Optional Bullseye · పరీక్షా సారాంశం</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv">
+      <h3>🏆 UPSC Geography Optional Paper-I Geomorphology Strategy <span class="te">భూగోళశాస్త్రం ఆప్షనల్‌లో పూర్తి మార్కుల వ్యూహం</span></h3>
+      <ol>
+        <li><b>Anchor Every Answer in Theorist + Year + Diagram:</b> Davis (1899 Slope Decline) vs Penck (1924 Slope Replacement / Haldenhang) vs King (Pediplanation / Parallel Retreat) vs Hack (1960 Dynamic Equilibrium). <span class="te">ప్రతి సమాధానంలో శాస్త్రవేత్త పేరు, సంవత్సరం &amp; చిన్న చిత్రాన్ని తప్పక వేయండి.</span></li>
+        <li><b>Separate Endogenic Drivers Quantitatively:</b> Contrast Airy (uniform density, deeper roots) vs Pratt (uniform depth, varying block density), and cite Vine–Matthews (1963) magnetic stripes as quantitative proof of Hess seafloor spreading. <span class="te">ఎయిరీ–ప్రాట్ సమతుల్యత తేడాను &amp; వైన్–మాథ్యూస్ అయస్కాంత చారల ఆధారాన్ని స్పష్టంగా రాయండి.</span></li>
+        <li><b>Quote Exact Seismic Geometry:</b> P-wave shadow zone <b>105°–145°</b> (outer-core refraction) and S-wave shadow zone <b>&gt;105°</b> (shear waves fail in liquids), plus BIS Indian Zones II–V (~58.6% vulnerable landmass). <span class="te">105°–145° P-తరంగ ఛాయా మండలం &amp; &gt;105° S-తరంగ మండలాన్ని ఖచ్చితంగా పేర్కొనండి.</span></li>
+        <li><b>Distinguish Plutonic Geometries Instantly:</b> Concordant (Sill horizontal, Laccolith dome-arch, Lopolith saucer-basin, Phacolith lens along fold crest/trough) vs Discordant (Batholith deep dome, Dyke vertical wall). <span class="te">కన్‌కార్డంట్ (సిల్, లాకోలిత్, లోపోలిత్) vs డిస్కార్డంట్ (బాథోలిత్, డైక్) ప్లుటాన్లను వేరు చేయండి.</span></li>
+        <li><b>Include Quantitative Fluvial Morphometry:</b> Strahler stream ordering and Horton's Bifurcation Ratio (<i>R</i><sub>b</sub> = <i>N</i><sub>u</sub> / <i>N</i><sub>u+1</sub>, typically <b>3–5</b> in uniform basins) immediately elevate a GS answer to Geography Optional level. <span class="te">స్ట్రాలర్ నదీ క్రమం &amp; హోర్టన్ విభజన నిష్పత్తి (3–5) రాయడం ఆప్షనల్ మార్కులను పెంచుతుంది.</span></li>
+        <li><b>Close with Indian Applied Geomorphology:</b> Pair theory with Indian cases — Chambal gully/badland ravines, Borra/Meghalaya karst, Tehri seismic dam siting, Ratnagiri beach placers, and Himalayan Landslide Hazard Zonation (LHZ). <span class="te">సిద్ధాంతాన్ని చంబల్ లోయలు, బొర్రా కార్స్ట్, తెహ్రీ డ్యామ్ &amp; హిమాలయ కొండచరియల వంటి భారత ఉదాహరణలతో కలపండి.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><span class="fbrand">Bhū-Śāstra · Indian Geography Syllabus Atlas (Unit 28)</span><p>Part 9 Advanced Physical Geography &amp; Geomorphology (UPSC Optional) · Self-contained, offline-ready, print-friendly.</p></div>
+    <p><kbd>←</kbd> <kbd>→</kbd> flip deck · <kbd>Esc</kbd> clear search · <a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+<button class="fab" id="fab" aria-label="Scroll to top">↑</button>
+<div class="twrap" id="twrap" aria-live="polite"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const PFX="geoU28_";
+const store={get:(k,d)=>{try{const v=localStorage.getItem(PFX+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(PFX+k,JSON.stringify(v))}catch(e){}},arr:(k)=>{const v=store.get(k,[]);return Array.isArray(v)?v.filter(x=>typeof x==="string"||typeof x==="number"):[]},en:(k,a,d)=>{const v=store.get(k,d);return a.includes(v)?v:d},num:(k,d)=>{const v=store.get(k,d);return typeof v==="number"&&Number.isFinite(v)?v:d},bool:(k,d)=>{const v=store.get(k,d);return typeof v==="boolean"?v:d}};
+function cssv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function bi(x){if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`}
+function tbi(e,t){return lang==="te"?t:e}
+function toast(msg){const el=document.createElement("div");el.className="toast";el.textContent=msg;$("#twrap").appendChild(el);setTimeout(()=>{el.classList.add("out");setTimeout(()=>el.remove(),320)},2600)}
+function dlSvg(svg,name){try{const b=new Blob([new XMLSerializer().serializeToString(svg)],{type:"image/svg+xml"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);toast("⬇ SVG downloaded")}catch(e){toast("Export failed")}}
+
+let lang=store.en("lang",["both","en","te"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=store.bool("sound",true);
+let filter="all",term="",marks=new Set(store.arr("marks")),done=new Set(store.arr("done")),known=new Set(store.arr("known")),best=store.num("best",null);
+let mapsPlayed=false,chartPlayed=false,cardsInView=false,curTier="ENDOGENIC_CORE";
+const S={preset:"slope_models",stage:55,resis:1.2,grid:true,labs:true};
+
+/* ═════════ TOPIC DATA (16 CARDS · UNIT 28 TOPICS 1–10) ═════════ */
+const TOPICS=[
+{id:"t1",sec:"pillars",n:"01",c:"--c-1",cat:"Concepts",
+ t:{en:"Geomorphological Processes & Thornbury's Principles (Topic 1)",te:"భూస్వరూప ప్రక్రియలు & థార్న్‌బరీ మౌలిక సూత్రాలు"},
+ f:[{en:"<b>Uniformitarianism (James Hutton, 1785 / Playfair):</b> <i>'The present is the key to the past'</i> — the same physical/chemical laws operate across deep geologic time, though process rates and magnitudes shift with climate and tectonics.",te:"<b>ఏకరూపతా సిద్ధాంతం (హట్టన్):</b> 'వర్తమానమే భూతకాలానికి తాళం చెవి' — ప్రకృతి సూత్రాలు ఎల్లప్పుడూ ఒకేలా ఉంటాయి, కానీ వేగం మారుతుంది."},
+    {en:"<b>W.D. Thornbury's Core Concepts:</b> (1) Complexity is more common than simplicity; (2) Little of Earth's topography is older than Tertiary (~66 Ma) and most is no older than Pleistocene; (3) Proper interpretation requires appreciating Quaternary climatic shifts &amp; eustatic sea changes.",te:"<b>థార్న్‌బరీ సూత్రాలు:</b> నేటి భూస్వరూపాలలో ఎక్కువ భాగం టెర్షియరీ–ప్లీస్టోసీన్ కాలపు శీతోష్ణస్థితి మార్పులచే ప్రభావితమయ్యాయి."},
+    {en:"<b>Scale & Hierarchy (Schumm &amp; Lichty):</b> Variables act as independent at cyclic timescales (10⁶ yrs: initial relief, climate) but become dependent at graded (10²–10³ yrs) and steady timescales.",te:"<b>కాలమాన స్థాయిలు:</b> దీర్ఘకాలంలో స్వతంత్రంగా ఉండే కారకాలు స్వల్పకాలంలో పరస్పర ఆధారితమవుతాయి."}],
+ tip:{en:"Quote Hutton's Uniformitarianism + Thornbury's 'little topography is older than Tertiary/Pleistocene' cleanly in Paper-I intros.",te:"పేపర్-1 సమాధానాల్లో హట్టన్ సూత్రంతో పాటు థార్న్‌బరీ టెర్షియరీ–ప్లీస్టోసీన్ సూత్రాన్ని ఉదహరించండి."},
+ mn:{code:"Hu–Th–Sch",te:"హట్టన్–థార్న్‌బరీ–షుమ్",en:"Hutton (Present=Key), Thornbury (Tertiary/Pleistocene youth), Schumm (Time-scale causality)."}},
+
+{id:"t2",sec:"pillars",n:"02",c:"--c-2",cat:"Endo vs Exo",
+ t:{en:"Endogenic vs Exogenic Forces & Isostasy (Topic 2)",te:"అంతర్జనక vs బహిర్జనక బలాలు & భూసమతుల్యత (Isostasy)"},
+ f:[{en:"<b>Endogenic Forces (Relief Builders):</b> Geothermal heat &amp; radioactivity drive <b>Diastrophism</b> (slow <b>Epeirogenic</b> continent-building up/down warping vs rapid <b>Orogenic</b> horizontal mountain-folding) and sudden volcanism/earthquakes.",te:"<b>అంతర్జనక బలాలు:</b> భూఅంతర్గత ఉష్ణం &amp; రేడియోధార్మికత వల్ల మహాఖండ (Epeirogenic) &amp; పర్వత (Orogenic) కదలికలు ఏర్పడతాయి."},
+    {en:"<b>Exogenic Forces (Denudational Levellers):</b> Solar insolation &amp; gravity power weathering, mass wasting, and erosion (fluvial, glacial, aeolian, coastal, groundwater) striving toward a graded base level.",te:"<b>బహిర్జనక బలాలు:</b> సూర్యరశ్మి &amp; గురుత్వాకర్షణ వల్ల శైథిల్యం, క్షయం జరిగి భూమి సమతలమవుతుంది."},
+    {en:"<b>Isostasy (Dutton 1889; Airy vs Pratt):</b> <b>Airy (1855)</b> proposes <i>uniform crustal density</i> with deeper roots beneath higher mountains ('iceberg model'); <b>Pratt (1859)</b> assumes <i>uniform depth of compensation</i> where lighter columns rise higher than denser oceanic blocks; <b>Heiskanen &amp; Vening Meinesz</b> combined both.",te:"<b>భూసమతుల్యత (Isostasy):</b> ఎయిరీ సిద్ధాంతం = ఒకే సాంద్రత, లోతైన వేర్లు; ప్రాట్ సిద్ధాంతం = ఒకే లోతులో సమతుల్యత, వేర్వేరు సాంద్రతలు."}],
+ tip:{en:"Airy = Uniform Density, Varying Root Depth; Pratt = Uniform Compensation Depth, Varying Column Density.",te:"ఎయిరీ = సమాన సాంద్రత + మారే లోతు; ప్రాట్ = సమాన లోతు + మారే సాంద్రత."},
+ mn:{code:"Ai-Den · Pra-Dep",te:"ఎయిరీ-సాంద్రత · ప్రాట్-లోతు",en:"Airy holds constant density (deep roots); Pratt holds constant depth (varying densities)."}},
+
+{id:"t3",sec:"pillars",n:"03",c:"--c-3",cat:"Drift & Plates",
+ t:{en:"Continental Drift, Paleomagnetism & Plate Tectonics (Topic 3)",te:"ఖండచలన సిద్ధాంతం, పురాతన అయస్కాంతత్వం & ప్లేట్ టెక్టానిక్స్"},
+ f:[{en:"<b>Wegener's Continental Drift (1912):</b> <b>Pangaea</b> (Laurasia + Gondwana separated by Tethys Sea) surrounded by <b>Panthalassa</b>; evidence via jig-saw fit, Glossopteris flora, Mesosaurus, Permo-Carboniferous tillites, placer gold; failed on driving force (pole-fleeing &amp; tidal drag too weak).",te:"<b>వెజినర్ సిద్ధాంతం (1912):</b> పాంజియా–పాంథలస్సా, గ్లోసోప్టెరిస్ శిలాజాలు &amp; జిగ్-సా అమరిక; కానీ ఖండాలను కదిపే బలంపై విమర్శలు."},
+    {en:"<b>Seafloor Spreading & Vine–Matthews (1962–63):</b> <b>Harry Hess</b> proposed new oceanic crust upwelling at mid-ocean ridges &amp; sinking at trenches; <b>Vine &amp; Matthews (1963)</b> proved symmetrical alternating normal/reversed paleomagnetic stripes parallel to ridges.",te:"<b>సముద్రపు అడుగు విస్తరణ (హ్యారీ హెస్, 1962):</b> మధ్య మహాసముద్ర పర్వత శ్రేణుల వద్ద కొత్త భూపటలం పుట్టి, వైన్–మాథ్యూస్ (1963) అయస్కాంత చారలతో నిరూపించబడింది."},
+    {en:"<b>Plate Tectonics (McKenzie–Parker–Morgan 1967–68):</b> Rigid lithospheric plates (~100 km) float over ductile asthenosphere along <b>Divergent</b> (MOR, East African Rift), <b>Convergent</b> (O–O island arcs, O–C Andes, C–C Himalaya; Wadati–Benioff zone), and <b>Transform</b> (San Andreas) margins + mantle plume hotspots (Deccan/Hawaii).",te:"<b>ప్లేట్ టెక్టానిక్స్:</b> అపసరణ (MOR), అభిసరణ (అండీస్, హిమాలయాలు, బెనిఆఫ్ జోన్) &amp; రూపాంతర అంచులు + హాట్‌స్పాట్‌లు."}],
+ tip:{en:"Vine–Matthews paleomagnetic stripes & Wadati–Benioff deep earthquake planes provide the decisive proof missing in Wegener's 1912 model.",te:"వైన్–మాథ్యూస్ అయస్కాంత చారలు & వడాటి–బెనిఆఫ్ లోతైన భూకంప మండలం ప్లేట్ టెక్టానిక్స్‌కు తుది సాక్ష్యాలు."},
+ mn:{code:"We-12 → He-62 → VM-63",te:"వెజినర్-12 → హెస్-62 → VM-63",en:"Wegener 1912 Drift → Hess 1962 Spreading → Vine–Matthews 1963 Magnetic Stripes → 1967 Plates."}},
+
+{id:"t4",sec:"pillars",n:"04",c:"--c-6",cat:"Mountain Building",
+ t:{en:"Mountain Building & Orogenic Theories (Topic 4)",te:"పర్వతోత్పత్తి సిద్ధాంతాలు (కోబర్, హోమ్స్ & ప్లేట్ టెక్టానిక్స్)"},
+ f:[{en:"<b>Major Global Orogenies:</b> Pre-Cambrian (Aravalli/Dharwar), <b>Caledonian</b> (~Silurian–Devonian: Appalachians N, Scotland), <b>Hercynian / Variscan</b> (~Carboniferous–Permian: Urals, Black Forest, Tian Shan), and <b>Alpine / Tertiary</b> (Himalayas, Alps, Rockies, Andes).",te:"<b>ప్రపంచ పర్వతోత్పత్తి యుగాలు:</b> అరవల్లి (ప్రీ-కేంబ్రియన్), కాలెడోనియన్, హెర్సీనియన్ &amp; ఆల్పైన్ (హిమాలయాలు, ఆల్ప్స్, అండీస్)."},
+    {en:"<b>Kober's Geosynclinal Orogen Theory (1923):</b> Narrow subsiding mobile troughs (<i>geosynclines</i>) flanked by rigid forelands (<i>Kratogens</i>) undergo lithogenesis → orogenesis into marginal ranges (<i>Randketten</i>) bordering a <i>Median Mass (Zwischengebirge)</i> like Tibetan Plateau between Kunlun &amp; Himalaya.",te:"<b>కోబర్ భూసంక్లినల్ సిద్ధాంతం:</b> దృఢ క్రాటోజెన్ల మధ్య అవక్షేపాలు నలిగిపోవడం వల్ల అంచు పర్వతాలు &amp; మధ్యస్థ పీఠభూమి (టిబెట్) ఏర్పడతాయి."},
+    {en:"<b>Arthur Holmes' Convection Currents (1928–31) & Plate Model:</b> Radiogenic mantle convection cells rise under ridges and converge/descend beneath geosynclines; Plate Tectonics unifies Cordillera-type (Nazca under S. America: trench + volcanic arc) and Himalaya-type (India–Eurasia collision, Main Boundary/Central Thrusts).",te:"<b>హోమ్స్ ఉష్ణ సంవహన ప్రవాహాలు &amp; ప్లేట్ విధానం:</b> రేడియోధార్మిక ఉష్ణ ప్రవాహాలు సముద్ర–ఖండ (అండీస్) &amp; ఖండ–ఖండ (హిమాలయ) పర్వతాలను నిర్మిస్తాయి."}],
+ tip:{en:"Always illustrate Kober's 'Median Mass' with the Tibetan Plateau sandwiched between the Kunlun Shan and Himalayas.",te:"కోబర్ సిద్ధాంతంలోని 'మీడియన్ మాస్'కు కున్‌లున్–హిమాలయాల మధ్య ఉన్న టిబెట్ పీఠభూమిని ఉదాహరణగా చూపండి."},
+ mn:{code:"Ca–Her–Alp · Ko–Ho–PT",te:"కాలె–హెర్సీ–ఆల్ప్ · కోబర్–హోమ్స్–PT",en:"Caledonian→Hercynian→Alpine epochs; Kober→Holmes→Plate Tectonic mechanisms."}},
+
+{id:"t5",sec:"pillars",n:"05",c:"--c-4",cat:"Volcanoes & Quakes",
+ t:{en:"Volcanism, Intrusive Plutons & Seismic Shadow Zones (Topic 5)",te:"అగ్నిపర్వతాలు, ప్లుటాన్లు & 105°–145° భూకంప ఛాయా మండలాలు"},
+ f:[{en:"<b>Volcanic Style & Intrusive Plutons:</b> Silica-poor basaltic magma (low viscosity → Hawaiian shields &amp; <b>Flood Basalts</b> like Deccan Traps) vs silica-rich viscous rhyolitic magma (explosive Pelean/Plinian cones). Intrusive concordant forms (<b>Sill, Laccolith, Lopolith, Phacolith</b>) vs discordant (<b>Batholith, Boss, Dyke</b>).",te:"<b>అగ్నిపర్వత రకాలు &amp; ప్లుటాన్లు:</b> బసాల్ట్ షీల్డ్ (దక్కన్ ట్రాప్స్) vs పేలుడు స్ట్రాటో అగ్నిపర్వతాలు; సిల్–లాకోలిత్–లోపోలిత్ (సమాంతర) vs బాథోలిత్–డైక్ (అడ్డంగా)."},
+    {en:"<b>Elastic Rebound (H.F. Reid 1906) & Wave Types:</b> Body waves — <b>P-waves</b> (longitudinal compressional, travel through solids+liquids) &amp; <b>S-waves</b> (transverse shear, solids ONLY); Surface waves — <b>Love (horizontal shear) &amp; Rayleigh (elliptical rolling)</b> cause max destruction.",te:"<b>భూకంప తరంగాలు:</b> P-తరంగాలు (ఘన+ద్రవ మాధ్యమాల్లో), S-తరంగాలు (ఘన పదార్థంలో మాత్రమే); L &amp; R ఉపరితల తరంగాలు అత్యధిక నష్టం కలిగిస్తాయి."},
+    {en:"<b>Shadow Zones & BIS Zones:</b> <b>S-waves vanish beyond 105°</b> (absorbed by liquid outer core — ~41.7% of arc); <b>P-wave shadow zone spans 105°–145°</b> due to core refraction. India's BIS Seismic classification divides landmass into <b>Zones II–V</b> (~<b>58.6%</b> vulnerable: Zone V includes NE India, J&amp;K, HP, Uttarakhand, Kutch, A&amp;N).",te:"<b>ఛాయా మండలాలు &amp; BIS జోన్లు:</b> &gt;105° S-తరంగాలు లేవు (ద్రవ బాహ్య కేంద్రం); <b>105°–145° P-తరంగ ఛాయా మండలం</b>. భారతదేశంలో ~58.6% భూభాగం BIS జోన్లలో ఉంది."}],
+ tip:{en:"105°–145° P-wave shadow proves core velocity refraction; >105° total S-wave extinction proves the outer core is liquid.",te:"105°–145° P-ఛాయా మండలం వక్రీభవనాన్ని, &gt;105° S-అదృశ్యం ద్రవ బాహ్య కేంద్రాన్ని నిరూపిస్తాయి."},
+ mn:{code:"S > 105° · P 105–145°",te:"S > 105° · P 105°–145°",en:"S-waves stop at 105° (liquid outer core); P-waves skip 105°–145°; BIS Zones II–V (~58.6%)."}},
+
+{id:"t6",sec:"sector",n:"06",c:"--c-5",cat:"Weathering",
+ t:{en:"Weathering, Erosion & Mass Wasting Mechanics (Topic 6)",te:"శిలా శైథిల్యం, క్షయీకరణం & రాతి-మట్టి చలనాలు (Mass Wasting)"},
+ f:[{en:"<b>Physical Weathering (In-situ Disintegration):</b> <b>Frost shattering / congelifraction</b> (water expands ~9% on freezing in periglacial joints), <b>unloading/exfoliation sheets</b> (unburdening plutons like granite tors), thermal granular disintegration, and haloclasty (salt-crystal wedging in coasts/deserts).",te:"<b>భౌతిక శైథిల్యం:</b> మంచు విస్తరణ (~9%), ఒత్తిడి తగ్గింపు పొలుసులు ఊడిపోవడం (Exfoliation), ఉష్ణోగ్రత విఘటనం &amp; లవణ శైథిల్యం."},
+    {en:"<b>Chemical Weathering (Decomposition):</b> <b>Carbonation</b> (carbonic acid dissolves CaCO₃ limestone → karst), <b>Hydrolysis</b> (feldspar + H₂O → kaolinite clay in granite), <b>Oxidation/Reduction</b> (iron-bearing minerals form red rust crusts), &amp; hydration (swelling clays).",te:"<b>రసాయన శైథిల్యం:</b> కార్బోనేషన్ (సున్నపురాయి కరగడం), హైడ్రోలిసిస్ (ఫెల్డ్‌స్పార్ → కయోలిన్ బంకమన్ను), ఆక్సీకరణం."},
+    {en:"<b>Mass Wasting (Gravity-Driven Transport):</b> Graded from imperceptibly slow <b>soil creep &amp; solifluction</b> (permafrost active layer) to rapid rotational <b>slumps</b>, translational <b>rockslides</b>, <b>debris avalanches/lahars</b>, and <b>rockfalls</b> along oversteepened Himalayan/Western Ghat scarps.",te:"<b>మాస్ వేస్టింగ్:</b> అతి నెమ్మదైన సాయిల్ క్రీప్/సోలిఫ్లక్షన్ నుండి వేగవంతమైన స్లంపులు, కొండచరియలు విరిగిపడటం &amp; బురద ప్రవాహాలు."}],
+ tip:{en:"Weathering is strictly IN-SITU rock breakdown (zero long-distance transport agent), whereas Erosion adds mobile transport (river, ice, wind, wave).",te:"శైథిల్యం స్వస్థానంలోనే శిలను విచ్ఛిన్నం చేస్తుంది; క్షయీకరణంలో ప్రవాహ కారకం ద్వారా రవాణా జరుగుతుంది."},
+ mn:{code:"Fr-Ex-Ca-Hy · Cr-Sl-Fl",te:"భౌతిక–రసాయన · క్రీప్–స్లంప్–ఫాల్",en:"Physical: Frost/Exfoliation; Chemical: Carbonation/Hydrolysis; Mass wasting: Creep→Slump→Slide→Fall."}},
+
+{id:"t7",sec:"sector",n:"07",c:"--c-2",cat:"Cycles",
+ t:{en:"Landscape Evolution Models: Davis, Penck, King & Hack (Topic 7)",te:"భూస్వరూప అభివృద్ధి నమూనాలు: డేవిస్, పెంక్, కింగ్ & హాక్"},
+ f:[{en:"<b>W.M. Davis (1899 Geographical Cycle):</b> Landforms are a function of <b>Structure, Process &amp; Time/Stage</b>. Rapid brief uplift is followed by prolonged crustal stability through <b>Youth → Maturity → Old Age</b> culminating in a low-relief <b>Peneplain</b> dotted with resistant <b>Monadnocks</b>.",te:"<b>డబ్ల్యు.ఎం. డేవిస్ (1899):</b> నిర్మాణం–ప్రక్రియ–కాలం; తక్షణ ఉన్నతి తర్వాత యవ్వన–ప్రౌఢ–వార్ధక్య దశల్లో చివరికి <b>పెనిప్లెయిన్</b> &amp; మోనాడ్‌నాక్‌లు ఏర్పడతాయి."},
+    {en:"<b>Walther Penck (1924 Morphological System):</b> Rejected Davis's paused uplift; relief is a continuous ratio of tectonic uplift vs denudation: <i>aufsteigende</i> (waxing relief), <i>gleichförmige</i> (uniform), and <i>absteigende Entwicklung</i> (waning → <b>Endrumpf</b>).",te:"<b>వాల్టర్ పెంక్ (1924):</b> భూఉన్నతి &amp; క్షయీకరణం ఒకేసారి జరుగుతాయి; తీవ్ర ఉన్నతి నుండి క్షీణించే దశలో <b>ఎండ్రంఫ్ (Endrumpf)</b> ఏర్పడుతుంది."},
+    {en:"<b>L.C. King (1948–62) &amp; J.T. Hack (1960):</b> King replaced peneplains with arid/savanna <b>Pediplains</b> formed by scarp parallel retreat leaving <b>Bornhardts/Inselbergs</b>. Hack replaced linear time-stages altogether with timeless <b>Dynamic Equilibrium</b> adjusted to rock resistance &amp; process rates.",te:"<b>ఎల్.సి. కింగ్ &amp; జె.టి. హాక్:</b> కింగ్ సమాంతర వాలు వెనక్కి తగ్గడంతో <b>పెడిప్లెయిన్</b>, బోర్న్‌హార్డ్ట్‌లు ఏర్పడతాయన్నారు; హాక్ 1960లో <b>గతిశీల సమతుల్యత</b>ను ప్రతిపాదించారు."}],
+ tip:{en:"Terminology check: Davis = Peneplain + Monadnock; Penck = Primärrumpf → Endrumpf; King = Pediplain + Bornhardt/Inselberg.",te:"డేవిస్ = పెనిప్లెయిన్/మోనాడ్‌నాక్; పెంక్ = ఎండ్రంఫ్; కింగ్ = పెడిప్లెయిన్/బోర్న్‌హార్డ్ట్."},
+ mn:{code:"Da-Pene · Pe-End · Ki-Pedi",te:"డేవిస్-పెని · పెంక్-ఎండ్రంఫ్ · కింగ్-పెడి",en:"Davis→Peneplain, Penck→Endrumpf, King→Pediplain, Hack→Dynamic Equilibrium."}},
+
+{id:"t8",sec:"sector",n:"08",c:"--c-3",cat:"Fluvial Forms",
+ t:{en:"Fluvial Geomorphology & Quantitative Morphometry (Topic 8a)",te:"నదీ భూస్వరూపాలు & పరిమాణాత్మక పరీవాహక విశ్లేషణ"},
+ f:[{en:"<b>Strahler Ordering & Horton's Laws:</b> Unbranched headstreams = Order 1; two Order-<i>u</i> streams form Order (<i>u</i>+1). <b>Bifurcation Ratio (<i>R</i><sub>b</sub> = <i>N</i><sub>u</sub> / <i>N</i><sub>u+1</sub>)</b> normally falls between <b>3.0 and 5.0</b> in structurally uniform basins; high <i>R</i><sub>b</sub> (&gt;6) flags structural/fault control &amp; peaked flood lag.",te:"<b>స్ట్రాలర్ క్రమం &amp; విభజన నిష్పత్తి (<i>R</i><sub>b</sub>):</b> ఒకే క్రమం కలిగిన రెండు వాగులు కలిస్తే తదుపరి క్రమం ఏర్పడుతుంది; సాధారణ <i>R</i><sub>b</sub> విలువ <b>3–5</b>."},
+    {en:"<b>Erosional Fluvial Landforms:</b> V-shaped gorges/canyons (Indus, Gandikota), <b>potholes &amp; plunge pools</b>, interlocking spurs, rapids, structural benches, knickpoints (rejuvenation waterfalls), &amp; <b>incised meanders</b> (uplifted Narmada/Colorado plateaus).",te:"<b>నదీ క్షయ స్వరూపాలు:</b> V-ఆకార లోయలు, పాట్‌హోల్స్, ఇంటర్‌లాకింగ్ స్పర్స్, జలపాతాలు, నిక్‌పాయింట్లు &amp; లోతైన మీండర్లు."},
+    {en:"<b>Depositional & Equilibrium Forms:</b> <b>Alluvial fans &amp; bajadas</b> (Bhabar zone), braided channels (Kosi/Brahmaputra), point bars, floodplains, natural levees, <b>oxbow lakes</b> (Kabartal), paired terraces (tectonic/climatic rejuvenation), and <b>arcuate/bird's-foot deltas</b>.",te:"<b>నిక్షేపణ స్వరూపాలు:</b> జలోఢ విసనకర్రలు (భాబర్), గుర్రపునాడా సరస్సులు (ఆక్స్‌బో), సహజ కరకట్టలు, నదీ వేదికలు &amp; డెల్టాలు."}],
+ tip:{en:"Knickpoints + paired river terraces are premier geomorphic proofs of tectonic or eustatic rejuvenation interrupting Davis's cycle.",te:"నిక్‌పాయింట్లు &amp; జత నదీ వేదికలు (Paired terraces) భూభాగ పునరుజ్జీవనానికి (Rejuvenation) నిదర్శనం."},
+ mn:{code:"Rb 3–5 · Knick = Rejuv",te:"Rb 3–5 · నిక్‌పాయింట్ = పునరుజ్జీవనం",en:"Uniform basin Rb = 3–5; Knickpoint waterfalls + paired terraces signal base-level drop/uplift."}},
+
+{id:"t9",sec:"sector",n:"09",c:"--c-1",cat:"Glacial Forms",
+ t:{en:"Glacial & Periglacial Landforms (Topic 8b)",te:"హిమనీనద (Glacial) & పరి-హిమనీనద భూస్వరూపాలు"},
+ f:[{en:"<b>Glacial Erosion Mechanisms:</b> <b>Plucking / Quarrying</b> (basal meltwater freezes into bedrock joints and rips blocks) + <b>Abrasion</b> (embedded rock debris polishes &amp; carves striations).",te:"<b>హిమ క్షయ ప్రక్రియలు:</b> ప్లకింగ్ (మంచు రాళ్లను పీకివేయడం) &amp; అబ్రాషన్ (రాతి రజనుతో అడుగును అరగదీయడం)."},
+    {en:"<b>Glacial Erosional Forms:</b> Armchair <b>Cirques / Corries</b> holding <b>tarn lakes</b>, sharp knife-edged <b>Arêtes</b>, three-sided pyramidal <b>Horns</b> (Matterhorn, Nilkanth), U-shaped <b>glacial troughs</b>, <b>hanging valleys</b> (waterfalls), roche moutonnées (smooth stoss, plucked lee), and drowned <b>Fjords</b>.",te:"<b>హిమ క్షయ స్వరూపాలు:</b> సర్క్‌లు (టార్న్ సరస్సులు), అరేట్లు, కొమ్ము శిఖరాలు (హార్న్), U-లోయలు, వేలాడే లోయలు, రోషే మౌటోనీ &amp; ఫ్యోర్డ్‌లు."},
+    {en:"<b>Glacio-Fluvial & Till Deposits:</b> Unsorted <b>Moraines</b> (terminal, lateral, medial, ground) &amp; inverted-spoon/egg-basket <b>Drumlins</b> (indicate ice-flow direction via steep stoss face); sorted meltwater <b>Eskers</b> (sinuous sub-glacial ridges), <b>Kames</b>, &amp; pitted <b>Outwash Plains</b> with kettle holes.",te:"<b>నిక్షేపణ స్వరూపాలు:</b> మొరైన్లు, డ్రమ్లిన్లు ('బాస్కెట్ ఆఫ్ ఎగ్స్'), ఎస్కర్లు, కేమ్‌లు &amp; అవుట్‌వాష్ మైదానాలు."}],
+ tip:{en:"Always separate unstratified ice-laid Till (Moraines, Drumlins) from stratified meltwater glacio-fluvial sands/gravels (Eskers, Kames, Outwash).",te:"మంచు నేరుగా వేసే క్రమరహిత నిక్షేపాలు (మొరైన్, డ్రమ్లిన్) vs కరిగిన నీటి పొరల నిక్షేపాలు (ఎస్కర్, కేమ్)."},
+ mn:{code:"Ci-Ar-Ho · Dr-Es-Ka",te:"సర్క్–అరేట్–హార్న్ · డ్రమ్లిన్–ఎస్కర్",en:"Cirque→Arête→Horn (Erosional); Drumlin (unsorted egg hills) vs Esker/Kame (meltwater sorted)."}},
+
+{id:"t10",sec:"sector",n:"10",c:"--c-7",cat:"Aeolian Forms",
+ t:{en:"Aeolian (Arid) Landforms & Wind Transport (Topic 8c)",te:"పవన (ఎడారి) భూస్వరూపాలు & ఇసుక రవాణా విధానాలు"},
+ f:[{en:"<b>3 Modes of Wind Transport:</b> Fine clay/silt in high <b>suspension</b> (&lt;0.06 mm, travels transcontinentally as loess); medium sand by bouncing <b>saltation</b> (0.06–0.5 mm, ~75% of sand flux within 1 m of ground); coarse gravel by <b>surface creep</b>.",te:"<b>పవన రవాణా:</b> సన్నని ధూళి (సస్పెన్షన్ → లోయెస్), మధ్యస్థ ఇసుక (సాల్టేషన్ — ఎగిరి పడటం), పెద్ద రేణువులు (క్రీప్)."},
+    {en:"<b>Aeolian Erosional Forms:</b> Sand-blasting concentrates within 1–2 m producing <b>Mushroom / Pedestal Rocks (Gara)</b>, wind-aligned ridges <b>Yardangs</b> vs horizontal caprock <b>Zeugen</b>, deflation hollows/blowouts, faceted <b>Ventifacts (Dreikanter)</b>, &amp; rocky <b>Hamada / Reg</b> desert pavements.",te:"<b>పవన క్షయ స్వరూపాలు:</b> పుట్టగొడుగు రాళ్లు (గారా), యార్డాంగ్‌లు, జ్యూగెన్‌లు, అపవాహన గుంతలు (బ్లోఅవుట్స్), వెంటీఫాక్ట్స్ &amp; హమాడా."},
+    {en:"<b>Depositional & Arid-Water Forms:</b> Crescentic <b>Barchans</b> (wings/horns point DOWNWIND, transverse to limited sand supply), long linear <b>Seif / Longitudinal dunes</b> (bidirectional winds), star dunes, plus desert flash-flood <b>wadis, playas &amp; pediments</b>; fertile windblown <b>Loess</b> (China's Loess Plateau).",te:"<b>నిక్షేపణ స్వరూపాలు:</b> బార్కాన్లు (కొమ్ములు గాలి వాలు దిశలో), సీఫ్ దిబ్బలు, వాడీలు–ప్లయా సరస్సులు &amp; సారవంతమైన <b>లోయెస్</b> మైదానాలు."}],
+ tip:{en:"Barchan horns always point DOWNWIND (away from approaching wind), whereas parabolic dunes anchored by vegetation point UPWIND!",te:"బార్కాన్ దిబ్బ కొమ్ములు గాలి వెళ్లే దిశకు (Downwind) ఉంటాయి; పారాబొలిక్ దిబ్బ కొమ్ములు గాలి వచ్చే దిశకు ఉంటాయి."},
+ mn:{code:"Barchan → Downwind Horns",te:"బార్కాన్ కొమ్ములు → గాలి దిశ",en:"Yardang = vertical beds; Zeugen = horizontal caprock; Barchan horns point downwind."}},
+
+{id:"t11",sec:"sector",n:"11",c:"--c-8",cat:"Coastal & Karst",
+ t:{en:"Coastal & Karst Geomorphology (Topic 8d)",te:"తీరప్రాంత (Coastal) & సున్నపురాయి (Karst) భూస్వరూపాలు"},
+ f:[{en:"<b>Coastal Erosion Sequence:</b> Wave refraction concentrates energy on headlands → notches → <b>Sea Cliffs &amp; Wave-Cut Platforms</b> → <b>Sea Caves → Sea Arches → Sea Stacks</b> (like Old Harry) → eroded <b>Stumps</b>.",te:"<b>తీర క్షయ వరుస:</b> హెడ్‌ల్యాండ్ గుహలు (Caves) → ఆర్చ్ → స్టాక్ → స్టంప్ &amp; తరంగ వేదిక."},
+    {en:"<b>Coastal Deposits & Coast Types:</b> Longshore drift builds <b>Spits, Bars, Lagoons</b> (Chilika, Pulicat) &amp; island-linking <b>Tombolos</b>. <b>Submergent coasts</b> (drowned valleys: Rias; drowned glacial troughs: Fjords; drowned parallel folds: Dalmatian) vs <b>Emergent coasts</b> (raised wave benches, Kerala lagoons).",te:"<b>తీర నిక్షేపణ &amp; తీర రకాలు:</b> స్పిట్స్, బార్లు, లాగూన్లు &amp; టోంబోలో; నిమగ్న తీరాలు (రియా, ఫ్యోర్డ్, డల్మాటియన్) vs ఉద్గమ తీరాలు."},
+    {en:"<b>Karst Topography (Soluble Limestone/Dolomite):</b> Surface <b>lapies/karren, sinkholes/dolines, uvalas &amp; giant poljes</b>, disappearing streams, blind valleys; subterranean caves with hanging calcite <b>Stalactites</b> (ceiling), rising <b>Stalagmites</b> (floor), &amp; fused <b>Pillars</b> (Borra Caves AP, Krem Liat Prah Meghalaya, Bastar Kotumsar).",te:"<b>కార్స్ట్ భూస్వరూపాలు:</b> లాపీస్, సింక్‌హోల్స్, డోలిన్లు, పోల్జే, స్టాలక్టైట్ (పైకప్పు) &amp; స్టాలగ్మైట్ (నేల) — బొర్రా గుహలు &amp; మేఘాలయ."}],
+ tip:{en:"Classic submergence trap: Rias = drowned non-glaciated river valleys (Konkan north coast); Fjords = drowned glaciated U-valleys (Norway).",te:"రియా తీరం = మునిగిన నదీ లోయలు; ఫ్యోర్డ్ తీరం = మునిగిన హిమనీనద U-లోయలు."},
+ mn:{code:"Ca-Ar-St-Stu · Do-Uv-Po",te:"గుహ–ఆర్చ్–స్టాక్ · డోలిన్–యువాల–పోల్జే",en:"Wave headlands: Cave→Arch→Stack→Stump; Karst hollows expand: Sinkhole/Doline→Uvala→Polje."}},
+
+{id:"t12",sec:"conflicts",n:"12",c:"--c-2",cat:"Slope Elements",
+ t:{en:"Alan Wood's 4 Slope Elements & Slope Theories (Topic 9)",te:"అలన్ వుడ్ 4 వాలు భాగాలు & వాలు అభివృద్ధి సిద్ధాంతాలు"},
+ f:[{en:"<b>Alan Wood's 4-Element Hillslope Profile (1942):</b> Top to bottom — (1) <b>Waxing / Convex Crest</b> (soil creep &amp; rainsplash dominate), (2) <b>Free Face / Scarp</b> (steep bare rock cliff, gravity rockfalls), (3) <b>Debris / Constant Slope</b> (straight talus/scree ~25°–35° repose), (4) <b>Waning / Concave Foot (Pediment)</b> (unconcentrated sheetwash).",te:"<b>వుడ్ 4 వాలు భాగాలు (1942):</b> (1) వాక్సింగ్ కుంభాకార శిఖరం (క్రీప్), (2) ఫ్రీ ఫేస్ నిటారు కొండ, (3) డెబ్రిస్/టాలస్ వాలు, (4) వానింగ్ పుటాకార పాదం (షీట్‌వాష్)."},
+    {en:"<b>Three Classic Genetic Models of Slope Change:</b> <b>Davis = Slope Decline</b> (progressive flattening from above via downwasting); <b>Penck = Slope Replacement</b> (gentle basal <i>Haldenhang</i> grows upward replacing steep upper <i>Böschung</i>); <b>King = Parallel Retreat</b> (free face &amp; debris slope backwaste at constant angle).",te:"<b>3 వాలు పరిణామ నమూనాలు:</b> డేవిస్ (వాలు తగ్గుదల), పెంక్ (కింది నుండి వాలు భర్తీ), కింగ్ (సమాంతరంగా వెనక్కి తగ్గడం)."},
+    {en:"<b>Dalrymple 9-Unit Landsurface Model (1968):</b> Refines slope hydrology into 9 process zones from interfluve to river channel bed, widely used in soil-catena &amp; catchment modeling.",te:"<b>డాల్రింపుల్ 9-యూనిట్ నమూనా:</b> వాలు జల–మట్టి ప్రక్రియలను 9 సూక్ష్మ మండలాలుగా విభజించింది."}],
+ tip:{en:"Always map process to segment: Convex Crest = Soil Creep; Free Face = Rockfall; Debris Slope = Angle of Repose; Concave Waning = Sheetwash.",te:"కుంభాకార శిఖరం = క్రీప్, ఫ్రీ ఫేస్ = రాతి పతనం, పుటాకార పాదం = షీట్‌వాష్ ప్రక్రియలు."},
+ mn:{code:"Wa–Fr–De–Wa · Dec–Rep–Ret",te:"వాక్సింగ్–ఫ్రీ–డెబ్రిస్–వానింగ్",en:"Wood: Waxing, Free face, Debris, Waning; Theories: Decline (Davis), Replacement (Penck), Retreat (King)."}},
+
+{id:"t13",sec:"conflicts",n:"13",c:"--c-3",cat:"Applied Hydro-Geo",
+ t:{en:"Applied Geomorphology: Hydrology, Dams & Mineral Prospecting (Topic 10a)",te:"అనువర్తిత భూస్వరూప శాస్త్రం: జలవనరులు, డ్యాములు & ఖనిజ అన్వేషణ"},
+ f:[{en:"<b>Hydrogeology & Groundwater Exploration:</b> Lineaments, buried palaeochannels (Saraswati–Ghaggar), karst conduits, alluvial fans (Bhabar high-recharge vs Terai artesian emergence), and basalt vesicular traps guide borewell siting across India.",te:"<b>భూగర్భ జల అన్వేషణ:</b> ఫ్రాక్చర్ లైన్లు, పురాతన నదీ మార్గాలు, భాబర్–టెరాయ్ మండలాలు &amp; కార్స్ట్ రంధ్రాలు బోర్‌వెల్ ప్రణాళికకు ఆధారం."},
+    {en:"<b>Dam & Reservoir Geomorphology:</b> Demands narrow valley gorges with sound unfractured bedrock abutments, minimal active thrust faults, low siltation yields, and water-tight karst/shale checks (Bhakra, Idukki arch, Tehri seismic design).",te:"<b>డ్యామ్ స్థల ఎంపిక:</b> ఇరుకైన లోయ, దృఢ శిలా పునాది, తక్కువ పూడిక &amp; క్రియాశీల భ్రంశాల పరిశీలన (భాక్రా, ఇడుక్కి, తెహ్రీ)."},
+    {en:"<b>Geomorphic Mineral Prospecting:</b> Surface iron/aluminium crusts mark tropical lateritic <b>bauxite</b> (Odisha Panchpatmali); sorted palaeo-bars &amp; wave-concentrated beaches yield <b>placer gold, diamond (Panna terraces), monazite/ilmenite (Kerala/Vizag/Odisha coast)</b>; salt domes trap hydrocarbons.",te:"<b>ఖనిజ అన్వేషణ:</b> లేటరైట్ పీఠభూముల్లో బాక్సైట్; బీచ్–నదీ నిక్షేపాల్లో బంగారం, వజ్రాలు, మోనాజైట్ &amp; ఇల్మెనైట్ ప్లేసర్ ఖనిజాలు."}],
+ tip:{en:"Bhabar (coarse piedmont gravel = losing stream recharge belt) vs Terai (fine silt marsh = groundwater resurgence springs) is India's classic applied-geomorphology pair.",te:"భాబర్ (నీరు ఇంకే గులకరాళ్ల మండలం) vs టెరాయ్ (భూగర్భ జలాలు ఊరే చిత్తడి నేల) భారతదేశంలో అత్యుత్తమ ఉదాహరణ."},
+ mn:{code:"Hy–Da–Mi (Thornbury)",te:"నీరు–డ్యామ్–ఖనిజం",en:"Hydrology (palaeochannels/Bhabar), Dam siting (gorge + abutments), Mineral placers & laterite bauxite."}},
+
+{id:"t14",sec:"conflicts",n:"14",c:"--c-4",cat:"Applied Hazards",
+ t:{en:"Applied Geomorphology: Highways, Hazards & Coastal Management (Topic 10b)",te:"అనువర్తిత భూస్వరూపం: రహదారులు, విపత్తులు & తీర రక్షణ"},
+ f:[{en:"<b>Highway, Rail & Tunnel Geotechnics:</b> Steep dip-slopes (bedding planes inclined parallel to road cut) trigger planar landslides (NH-10 Sikkim, Char Dham roads, Konkan Railway cuttings); permafrost heave &amp; debris flows require viaduct/cut-and-cover engineering.",te:"<b>రహదారి–సొరంగ ఇంజనీరింగ్:</b> ఏటవాలు రాతి పొరల దిశలో రోడ్డు తవ్వకాలు జరిపితే హిమాలయ–కొంకణ్ ప్రాంతాల్లో కొండచరియలు విరిగిపడతాయి."},
+    {en:"<b>Terrain Evaluation & Military/Urban Planning:</b> Relief, slope-angle classes, drainage texture, and soil trafficability guide urban growth (avoiding floodways, collapsible loess, peat/liquefaction zones like Bihar Gangetic sands).",te:"<b>భూభాగ మూల్యాంకనం &amp; పట్టణ ప్రణాళిక:</b> వరద మైదానాలు, ఇసుక ద్రవీభవన (Liquefaction) జోన్లను వదిలి నగర విస్తరణ జరగాలి."},
+    {en:"<b>Flood, Ravine & Coastal Erosion Mitigation:</b> Channelized spurs vs setback levees along braided rivers; contour bunding &amp; check-dams to arrest Chambal–Yamuna badland gullying; groynes, seawalls, and natural mangrove shields along Kerala–Odisha coasts.",te:"<b>విపత్తు నివారణ:</b> చంబల్ లోయల్లో చెక్‌డ్యాములు, తీర కోతకు గ్రోయిన్లు &amp; మడ అడవుల పెంపకం."}],
+ tip:{en:"Always check bedding-plane 'dip vs slope' orientation: when strata dip into a road cut (daylighting beds), landslides become acute.",te:"రాతి పొరల వాలు (Dip) రోడ్డు కటింగ్ వైపు ఉంటే తీవ్ర భూతాప–కొండచరియల ప్రమాదం ఉంటుంది."},
+ mn:{code:"Dip-Cut · Badland · Groyne",te:"రాతివాలు–చంబల్–గ్రోయిన్",en:"Daylighting dip-slopes (roads), Chambal badland check-dams, Coastal groynes & mangrove belts."}},
+
+{id:"t15",sec:"conflicts",n:"15",c:"--c-6",cat:"Climatic Geo",
+ t:{en:"Climatic Geomorphology, Morphogenetic Regions & Polycyclic Relief",te:"శీతోష్ణస్థితి భూస్వరూప శాస్త్రం & బహుళ-చక్ర భూభాగాలు"},
+ f:[{en:"<b>Morphogenetic Regions (Peltier 1950 / Büdel):</b> Distinct climate zones (temperate fluvial, arid aeolian, periglacial cryoplanation, tropical deep chemical weathering/etchplanation) yield distinct dominant landform suites even on identical bedrock.",te:"<b>మార్ఫోజెనెటిక్ ప్రాంతాలు (పెల్టియర్ 1950):</b> ఒకే శిలపై శీతోష్ణస్థితిని బట్టి (ఉష్ణమండల, ఎడారి, పరి-హిమ) వేర్వేరు భూస్వరూపాలు ఏర్పడతాయి."},
+    {en:"<b>Tropical Etchplanation & Inselbergs:</b> Deep chemical rotting under humid tropics creates a thick weathered saprolite mantle (basal weathering front) that upon stripping exposes domical granite inselbergs / bornhardts (Peninsular India).",te:"<b>ఉష్ణమండల ఎచ్‌ప్లనేషన్:</b> లోతైన రసాయన శైథిల్యం తొలగించబడిన తర్వాత దక్కన్ పీఠభూమిపై ఇన్‌సెల్‌బర్గ్‌లు/టార్స్ బయటపడతాయి."},
+    {en:"<b>Polycyclic & Exhumed Landforms:</b> Peninsular Indian plateaus (Nilgiri, Chota Nagpur Pats, Eastern Ghats) preserve multiple uplifted bevelled erosion surfaces from Gondwana–Tertiary cycles alongside exhumed pre-Cambrian topography.",te:"<b>బహుళ-చక్ర భూభాగాలు:</b> నీలగిరి, చోటా నాగ్‌పూర్ పాట్ పీఠభూములు వివిధ యుగాల నాటి పలు క్షయ ఉపరితలాలను కలిగి ఉన్నాయి."}],
+ tip:{en:"Quote Chota Nagpur's stepped 'Pat' lands (Ranchi & Netarhat) as India's textbook example of polycyclic uplifted peneplains.",te:"చోటా నాగ్‌పూర్ 'పాట్' పీఠభూములను భారతదేశ బహుళ-చక్ర భూస్వరూపాలకు ఉదాహరణగా రాయండి."},
+ mn:{code:"Peltier · Etch · Chota Pat",te:"పెల్టియర్ · ఎచ్‌ప్లేన్ · పాట్",en:"Peltier (9 morphogenetic climates), Etchplain (tropical saprolite stripping), Chota Nagpur Pats (polycyclic)."}},
+
+{id:"t16",sec:"conflicts",n:"16",c:"--c-5",cat:"Exam Synthesis",
+ t:{en:"UPSC Optional Paper-I Synthesis: Structure, Process, Time vs Space",te:"UPSC ఆప్షనల్ సమన్వయం: నిర్మాణం–ప్రక్రియ–కాలం వర్సెస్ స్థలం"},
+ f:[{en:"<b>Davisian Historicism vs Modern Quantitative Shift:</b> Early 20th-century qualitative stage models (Davis 1899) gave way post-1945 to Strahler–Horton morphometry, thermodynamic open systems (Chorley 1962), and GIS/DEM terrain analysis.",te:"<b>సమకాలీన మార్పు:</b> డేవిస్ గుణాత్మక దశల నుండి హోర్టన్–స్ట్రాలర్ పరిమాణాత్మక శాస్త్రం, ఓపెన్ సిస్టమ్ (చోర్లీ) &amp; GIS/DEM దిశగా మారింది."},
+    {en:"<b>Chorley (1962) Open vs Closed Systems:</b> Davis's cycle treated basins like a decaying closed system losing initial potential energy, whereas real drainage basins operate as open systems continuously exchanging mass and energy with rainfall &amp; uplift.",te:"<b>చోర్లీ (1962) వ్యవస్థలు:</b> డేవిస్ క్లోజ్డ్ సిస్టమ్ కాగా, వాస్తవ నదీ పరీవాహకాలు వర్షం–ఉన్నతితో నిరంతరం శక్తిని మార్చుకునే ఓపెన్ సిస్టమ్‌లు."},
+    {en:"<b>Diagram-First Answer Formula:</b> Every Paper-I geomorphology question rewards labeled cross-sections (Benioff trench, 105°–145° core, Wood 4 slope zones, cirque–arête–horn, meandering point bar) paired with Indian illustrations.",te:"<b>చిత్రపట ఆధారిత రచన:</b> ప్రతీ ఆప్షనల్ ప్రశ్నలో లేబుల్ చేసిన రేఖాచిత్రం + భారత ఉదాహరణ జతచేయడం వల్ల అత్యధిక మార్కులు వస్తాయి."}],
+ tip:{en:"Always mention Chorley (1962) 'Open System' when criticizing Davis's closed thermodynamic assumptions in Mains answers.",te:"డేవిస్ చక్రంలోని క్లోజ్డ్ సిస్టమ్ లోపాన్ని విమర్శించేటప్పుడు చోర్లీ (1962) 'ఓపెన్ సిస్టమ్' ను తప్పనిసరిగా ఉదహరించండి."},
+ mn:{code:"Ch-62 Open · Strahler · DEM",te:"చోర్లీ-62 ఓపెన్ · స్ట్రాలర్",en:"Chorley 1962 Open System + Strahler Morphometry + GIS/DEM modern synthesis."}}
+];
+
+const KEYS={
+ t1:{en:"Hutton Uniformitarianism (1785); Thornbury Tertiary/Pleistocene youth; Schumm time scales",te:"హట్టన్ ఏకరూపతా సిద్ధాంతం; థార్న్‌బరీ సూత్రాలు; షుమ్ కాలమానం"},
+ t2:{en:"Diastrophism vs Denudation; Airy (constant density, roots) vs Pratt (constant depth)",te:"ఎయిరీ (సమాన సాంద్రత, వేర్లు) vs ప్రాట్ (సమాన లోతు)"},
+ t3:{en:"Wegener (1912 Pangaea); Hess (1962) + Vine–Matthews (1963) stripes; Plate margins",te:"వెజినర్ (1912), హెస్ (1962), వైన్–మాథ్యూస్ (1963) & ప్లేట్ అంచులు"},
+ t4:{en:"Caledonian, Hercynian, Alpine; Kober (Kratogen/Median Mass) & Holmes convection",te:"కోబర్ భూసంక్లినల్ (మీడియన్ మాస్) & హోమ్స్ ఉష్ణ సంవహనం"},
+ t5:{en:"Plutons (Sill/Laccolith vs Batholith/Dyke); S >105°, P 105°–145°; BIS Zones II–V (~58.6%)",te:"S >105°, P 105°–145° ఛాయా మండలాలు; BIS జోన్లు (~58.6%)"},
+ t6:{en:"Physical (frost/exfoliation) vs Chemical (carbonation/hydrolysis); Creep→Slump→Fall",te:"భౌతిక vs రసాయన శైథిల్యం; క్రీప్–స్లంప్–రాతి పతనం"},
+ t7:{en:"Davis (Peneplain, Decline), Penck (Endrumpf, Replacement), King (Pediplain), Hack (Equil)",te:"డేవిస్ (పెనిప్లెయిన్), పెంక్ (ఎండ్రంఫ్), కింగ్ (పెడిప్లెయిన్), హాక్"},
+ t8:{en:"Strahler ordering, Horton Rb (3–5), Knickpoints, paired terraces & deltas",te:"స్ట్రాలర్ క్రమం, హోర్టన్ Rb (3–5), నిక్‌పాయింట్లు & డెల్టాలు"},
+ t9:{en:"Cirque, Arête, Horn, Tarn, Fjord; Till (Moraine/Drumlin) vs Stratified (Esker/Kame)",te:"సర్క్, అరేట్, హార్న్, ఫ్యోర్డ్; మొరైన్/డ్రమ్లిన్ vs ఎస్కర్/కేమ్"},
+ t10:{en:"Suspension/Saltation/Creep; Yardang, Zeugen, Barchan (downwind horns), Seif & Loess",te:"సాల్టేషన్, యార్డాంగ్, జ్యూగెన్, బార్కాన్ (గాలి దిశ కొమ్ములు) & లోయెస్"},
+ t11:{en:"Cave→Arch→Stack→Stump; Ria/Fjord/Dalmatian; Karst Polje, Stalactite & Stalagmite",te:"గుహ–ఆర్చ్–స్టాక్; రియా–ఫ్యోర్డ్; కార్స్ట్ పోల్జే–స్టాలక్టైట్"},
+ t12:{en:"Wood (1942): Waxing Crest, Free Face, Debris Slope, Waning Pediment; Dalrymple 9-unit",te:"వుడ్ 4 భాగాలు: వాక్సింగ్, ఫ్రీ ఫేస్, డెబ్రిస్, వానింగ్; డాల్రింపుల్"},
+ t13:{en:"Bhabar vs Terai hydrology, Dam gorge/fault checks, Laterite bauxite & Beach placers",te:"భాబర్–టెరాయ్ నీరు, డ్యామ్ పునాది, బాక్సైట్ & ప్లేసర్ ఖనిజాలు"},
+ t14:{en:"Daylighting dip-slope roadslides, Liquefaction urban risk, Chambal bunds & Groynes",te:"రాతివాలు కొండచరియలు, చంబల్ చెక్‌డ్యాములు & తీర రక్షణ"},
+ t15:{en:"Peltier morphogenetic regions, Tropical etchplain inselbergs & Chota Nagpur Pat steps",te:"పెల్టియర్ ప్రాంతాలు, ఉష్ణమండల ఎచ్‌ప్లేన్ & చోటా నాగ్‌పూర్ పాట్‌లు"},
+ t16:{en:"Chorley (1962) Open-System basins + Quantitative DEM/GIS terrain analysis",te:"చోర్లీ ఓపెన్ సిస్టమ్ + పరిమాణాత్మక DEM/GIS విశ్లేషణ"}
+};
+
+/* ═════════ 4-TIER ARCHITECTURE EXPLORER ═════════ */
+const TIER_DATA={
+ ENDOGENIC_CORE:{c:"--indigo",tag:"Topics 1–5 · Internal Heat, Isostasy & Lithospheric Dynamics",t:{en:"Endogenic Forces, Tectonics & Seismology",te:"అంతర్జనక బలాలు, ప్లేట్ టెక్టానిక్స్ & భూకంపాలు"},
+  b:{en:"<b>Foundations:</b> Hutton's Uniformitarianism + Thornbury's Tertiary/Pleistocene framework. <b>Isostasy:</b> Airy (constant density, deep roots) vs Pratt (constant compensation depth, varying density). <b>Plate Proofs:</b> Wegener (1912) → Hess seafloor spreading (1962) → Vine–Matthews magnetic stripes (1963) + Benioff subduction. <b>Seismology:</b> P (all media, <b>105°–145° shadow</b>) vs S (solids only, <b>&gt;105° liquid outer-core extinction</b>); India BIS Zones II–V (~58.6% area).",
+     te:"<b>అంతర్గత గతిశాస్త్రం:</b> ఎయిరీ (సమాన సాంద్రత, వేర్లు) vs ప్రాట్ (సమాన లోతు, సాంద్రత వ్యత్యాసం). <b>సాక్ష్యాలు:</b> వెజినర్ (1912) → హెస్ (1962) → వైన్–మాథ్యూస్ అయస్కాంత చారలు (1963). <b>భూకంపాలు:</b> P-తరంగ 105°–145° ఛాయా మండలం &amp; &gt;105° S-తరంగ నిరోధం; భారతదేశం ~58.6% BIS జోన్లలో ఉంది."}},
+ EXOGENIC_CYCLES:{c:"--gold",tag:"Topics 6–7 · Weathering & Time vs Dynamic Equilibrium",t:{en:"Weathering, Mass Wasting & Landscape Cycles",te:"శిలా శైథిల్యం & భూస్వరూప పరిణామ చక్రాలు"},
+  b:{en:"<b>Breakdown:</b> Physical (frost ~9%, exfoliation) + Chemical (carbonation, hydrolysis) + Gravity mass wasting (creep → slump → avalanche). <b>Landscape Models:</b> Davis (1899 Slope Decline → Peneplain + Monadnock), Penck (1924 continuous uplift vs denudation → Haldenhang Replacement → Endrumpf), King (1948–62 Parallel Retreat → Pediplain + Bornhardt), Hack (1960 Dynamic Equilibrium), Chorley (1962 Open System).",
+     te:"<b>శైథిల్యం &amp; నమూనాలు:</b> భౌతిక–రసాయన శైథిల్యం + మాస్ వేస్టింగ్. <b>సిద్ధాంతాలు:</b> డేవిస్ (1899 వాలు తగ్గుదల → పెనిప్లెయిన్), పెంక్ (1924 వాలు భర్తీ → ఎండ్రంఫ్), కింగ్ (సమాంతర వెనక్కి తగ్గడం → పెడిప్లెయిన్), హాక్ (1960 గతిశీల సమతుల్యత), చోర్లీ (ఓపెన్ సిస్టమ్)."}},
+ FIVE_AGENT_FORMS:{c:"--teal",tag:"Topic 8 · Morphometry, Ice, Wind, Wave & Soluble Relief",t:{en:"5-Agent Erosional & Depositional Landforms",te:"నదీ, హిమ, పవన, తీర & కార్స్ట్ భూస్వరూపాలు"},
+  b:{en:"<b>Fluvial:</b> Strahler order &amp; Horton <i>R</i><sub>b</sub> (3–5), knickpoints, paired terraces, oxbows, deltas. <b>Glacial:</b> Cirque, arête, horn, U-valley, fjord vs unsorted drumlin/moraine &amp; meltwater esker/kame. <b>Aeolian:</b> Yardang, zeugen, mushroom rock, barchan (downwind horns), loess. <b>Coastal:</b> Cave→arch→stack→stump, spit/tombolo, ria vs fjord. <b>Karst:</b> Doline→uvala→polje, stalactite &amp; stalagmite.",
+     te:"<b>5 కారకాలు:</b> నది (<i>R</i><sub>b</sub> 3–5, ఆక్స్‌బో, డెల్టా), హిమనీనదం (సర్క్–అరేట్–హార్న్; డ్రమ్లిన్ vs ఎస్కర్), పవన (యార్డాంగ్, బార్కాన్, లోయెస్), తీర (గుహ–ఆర్చ్–స్టాక్, రియా–ఫ్యోర్డ్) &amp; కార్స్ట్ (డోలిన్–పోల్జే, స్టాలక్టైట్)."}},
+ SLOPES_APPLIED:{c:"--brick",tag:"Topics 9–10 · Hillslope Mechanics & Practical Engineering",t:{en:"Slope Elements & Applied Geomorphology",te:"వాలు భాగాలు & అనువర్తిత భూస్వరూప శాస్త్రం"},
+  b:{en:"<b>Wood (1942):</b> Waxing Crest (creep) → Free Face (rockfall) → Debris Slope (25°–35° scree) → Waning Pediment (sheetwash) + Dalrymple 9-unit model. <b>Applied Field:</b> Palaeochannel &amp; Bhabar–Terai groundwater siting, Tehri/Arch dam gorge geology, laterite bauxite &amp; coastal monazite/ilmenite placers, dip-slope highway landslide control, Chambal check-dams &amp; coastal groynes.",
+     te:"<b>వుడ్ 4 భాగాలు:</b> వాక్సింగ్, ఫ్రీ ఫేస్, డెబ్రిస్ వాలు &amp; వానింగ్ పాదం. <b>అనువర్తిత రంగం:</b> భాబర్–టెరాయ్ భూగర్భ జలాలు, డ్యామ్ పునాది, బాక్సైట్ &amp; బీచ్ ప్లేసర్లు, రాతివాలు కొండచరియలు, చంబల్ చెక్‌డ్యాములు &amp; తీర గ్రోయిన్లు."}}
+};
+
+function drawMapSvg(){
+ const svg=$("#mapSvg"),surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const layers=[
+  {k:"ENDOGENIC_CORE",y:38,h:78,c:cssv("--indigo"),t:"ENDOGENIC CORE · అంతర్జనక బలాలు (Topics 1–5)",d:"Airy vs Pratt · Hess & Vine–Matthews · Kober/Holmes · S >105° & P 105°–145° · BIS II–V"},
+  {k:"EXOGENIC_CYCLES",y:128,h:78,c:cssv("--gold"),t:"EXOGENIC & CYCLES · శైథిల్యం & చక్రాలు (Topics 6–7)",d:"Frost/Carbonation/Mass Wasting · Davis (1899) · Penck (1924) · King · Hack Dynamic Eq."},
+  {k:"FIVE_AGENT_FORMS",y:218,h:78,c:cssv("--teal"),t:"5-AGENT LANDFORMS · 5 కారకాల భూస్వరూపాలు (Topic 8)",d:"Strahler Rb (3–5) · Cirque/Esker · Yardang/Barchan · Stack/Ria/Fjord · Karst Polje"},
+  {k:"SLOPES_APPLIED",y:308,h:78,c:cssv("--brick"),t:"SLOPES & APPLIED · వాలు & అనువర్తిత (Topics 9–10)",d:"Wood's 4 Elements · Bhabar–Terai Hydro · Dam Siting · Placers · Dip-Slope & Groynes"}
+ ];
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style><rect width="680" height="420" rx="16" fill="${surf}"/><text x="340" y="25" text-anchor="middle" font-size="11.5" font-weight="900" fill="${soft}" letter-spacing="1.2">CLICK ANY GEOMORPHIC TIER · భూస్వరూప స్థాయిని ఎంచుకోండి</text>`+
+  layers.map(l=>{const act=curTier===l.k;return`<g class="izone" data-tier="${l.k}" tabindex="0" role="button" aria-label="${l.t}">
+   <rect x="28" y="${l.y}" width="624" height="${l.h}" rx="14" fill="${act?l.c:surf}" fill-opacity="${act?".14":"1"}" stroke="${act?l.c:line}" stroke-width="${act?"3":"1.5"}"/>
+   <rect x="28" y="${l.y}" width="10" height="${l.h}" rx="5" fill="${l.c}"/>
+   <text x="52" y="${l.y+30}" font-size="13.8" font-weight="900" fill="${act?l.c:ink}">${l.t}</text>
+   <text x="52" y="${l.y+54}" font-size="11.1" font-weight="700" fill="${soft}">${l.d}</text></g>`}).join("")+
+  `<text x="340" y="407" text-anchor="middle" font-size="10.2" font-weight="800" fill="${ink}">ENDOGENIC + EXOGENIC PROCESS–RESPONSE ARCHITECTURE (UNIT 28)</text>`;
+ svg.querySelectorAll(".izone").forEach(z=>{
+  const pick=()=>selTier(z.dataset.tier);
+  z.addEventListener("click",pick);z.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick()}});
+ });
+}
+function selTier(k){
+ curTier=k;const d=TIER_DATA[k],el=$("#mapInfo");el.style.setProperty("--ec",cssv(d.c));
+ el.innerHTML=`<span class="ev-tag">${d.tag}</span><h3>${bi(d.t)}</h3><p>${bi(d.b)}</p>`;
+ drawMapSvg();
+}
+
+/* ═════════ BAR CHART (VERIFIED % GEOPHYSICAL INDICATORS) ═════════ */
+const BARS=[
+ {t:{en:"India Seismic-Prone Area (BIS)",te:"భారత భూకంప ప్రభావిత భూభాగం"},v:58.6,max:100,u:"%",c:"--c-4",r:"Moderate to Very Severe (NDMA/BIS)"},
+ {t:{en:"Oxygen Weight in Earth Crust",te:"భూపటలంలో ఆక్సిజన్ బరువు %"},v:46.6,max:100,u:"%",c:"--c-1",r:"Most abundant lithospheric element"},
+ {t:{en:"S-Wave Shadow Arc (>105°)",te:"S-తరంగ ఛాయా మండల వ్యాప్తి"},v:41.7,max:100,u:"%",c:"--c-6",r:"150° of 360° circle (liquid core)"},
+ {t:{en:"Silicon Weight in Earth Crust",te:"భూపటలంలో సిలికాన్ బరువు %"},v:27.7,max:100,u:"%",c:"--c-2",r:"Silicate rock framework (#2)"},
+ {t:{en:"P-Wave Shadow Arc (105°–145°)",te:"P-తరంగ ఛాయా మండల వ్యాప్తి"},v:22.2,max:100,u:"%",c:"--c-3",r:"80° total bilateral core refraction"}
+];
+function renderLocChart(){
+ $("#locChart").innerHTML=BARS.map((b,i)=>{const w=(b.v/b.max*100).toFixed(1),inside=b.v>=42;return`<div class="cbar"><div class="cl">${bi(b.t)}</div><div class="ctrack"><div class="cfill" data-w="${w}%" style="--cc:var(${b.c});--cd:${(i*.08).toFixed(2)}s">${inside?`<span>${b.r}</span>`:""}</div>${inside?"":`<span class="crole-out">${b.r}</span>`}</div><div class="cn" style="--cc:var(${b.c})">${b.v}${b.u}</div></div>`}).join("");
+}
+function playCharts(){$$(".cfill").forEach(f=>f.style.width=f.dataset.w)}
+
+/* ═════════ TOPIC CARDS + EXPLORER RAIL + TABLES + FLOW + CONTRASTS ═════════ */
+function renderTopics(){
+ const card=t=>`<article class="tc rv" id="${t.id}" data-cat="${esc(t.cat)}" style="--acc:var(${t.c})">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div><div class="tacts"><button class="tstar" data-m="${t.id}" aria-pressed="${marks.has(t.id)}" aria-label="Bookmark">★</button><button class="tchk" data-d="${t.id}" aria-pressed="${done.has(t.id)}" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${t.f.map(x=>`<li>${bi(x)}</li>`).join("")}</ul>
+  <div class="tip"><b>🎯 Exam Bullseye · పరీక్షా లక్ష్యం</b>${bi(t.tip)}</div>
+  <div class="mn"><b>💡 Shortcut · జ్ఞాపక సూత్రం</b><span class="code">${t.mn.code}</span> — ${bi(t.mn)}</div></article>`;
+ ["pillars","sector","conflicts"].forEach(s=>{
+  const el=$(s==="pillars"?"#gridPillars":s==="sector"?"#gridSector":"#gridConflicts");
+  el.innerHTML=TOPICS.filter(t=>t.sec===s).map(card).join("");
+ });
+ $("#gridConflicts").insertAdjacentHTML("beforeend",`<div class="empty" id="emptyMsg">No cards match your filter/search. <button class="lbtn" id="clearEmpty">Reset filter</button></div>`);
+ $$("[data-m]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.m;marks.has(id)?marks.delete(id):marks.add(id);store.set("marks",[...marks]);syncCards();applyFilter();dash();toast(marks.has(id)?"★ Bookmarked · బుక్‌మార్క్":"☆ Removed")}));
+ $$("[data-d]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.d;done.has(id)?done.delete(id):done.add(id);store.set("done",[...done]);syncCards();applyFilter();dash();if(done.has(id)){toast("✓ Revised! · పునశ్చరణ!");chime()}}));
+ $("#clearEmpty").addEventListener("click",()=>{filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()});
+ syncCards();
+}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.id;c.classList.toggle("done",done.has(id));c.querySelector("[data-m]").setAttribute("aria-pressed",marks.has(id));c.querySelector("[data-d]").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let vis=0;
+ $$(".tc").forEach(c=>{const id=c.id,okF=filter==="all"?true:filter==="marked"?marks.has(id):filter==="done"?done.has(id):!done.has(id);
+  const okS=!term||c.textContent.toLowerCase().includes(term);const show=okF&&okS;c.style.display=show?"":"none";if(show)vis++});
+ $("#emptyMsg").classList.toggle("show",vis===0);
+ $("#tCount").textContent=`Showing ${vis} / ${TOPICS.length} · (${done.size} revised)`;
+ ["Main","Mob"].forEach(w=>{const sb=$("#sb"+w),nm=$("#n"+w);if(sb){sb.classList.toggle("has",!!term);if(nm)nm.textContent=term?`${vis} hit${vis===1?"":"s"}`:""}});
+}
+
+const RAIL=[
+ {i:"🧭",c:"--c-1",t:{en:"1–2. Processes & Isostasy",te:"1–2. ప్రక్రియలు & సమతుల్యత"},sub:"Hutton · Airy · Pratt",
+  k1:{en:"Core Axioms",te:"మౌలిక సూత్రాలు"},v1:{en:"Hutton Uniformitarianism (1785) + Thornbury's Tertiary/Pleistocene rule + Schumm's cyclic/graded/steady time-scales.",te:"హట్టన్ ఏకరూపత + థార్న్‌బరీ టెర్షియరీ–ప్లీస్టోసీన్ సూత్రం + షుమ్ కాలమానం."},
+  k2:{en:"Airy vs Pratt Equilibrium",te:"ఎయిరీ vs ప్రాట్"},v2:{en:"Airy: constant density (2.67) + mountain roots sinking into dense substratum. Pratt: equal compensation depth + variable densities.",te:"ఎయిరీ = సమాన సాంద్రత, లోతు వేర్లు; ప్రాట్ = సమాన లోతు, వేరు సాంద్రత."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Isostatic rebound continues today in Scandinavia following Pleistocene Fennoscandian ice-sheet melting.",te:"హిమ కవచం కరిగిన తర్వాత స్కాండినేవియా నేటికీ పైకి లేవడం సమతుల్యతకు నిదర్శనం."}},
+ {i:"🌍",c:"--c-3",t:{en:"3–4. Plates & Orogeny",te:"3–4. ప్లేట్లు & పర్వతోత్పత్తి"},sub:"Hess · Kober · Holmes",
+  k1:{en:"Drift to Tectonics",te:"ఖండచలనం → ప్లేట్లు"},v1:{en:"Wegener (1912) lacked force; Hess (1962) + Vine–Matthews (1963) magnetic stripes & Benioff zones proved plate motion.",te:"హెస్ సముద్ర విస్తరణ + వైన్–మాథ్యూస్ అయస్కాంత చారలు ప్లేట్ కదలికను నిరూపించాయి."},
+  k2:{en:"Orogenic Doctrines",te:"పర్వతోత్పత్తి సిద్ధాంతాలు"},v2:{en:"Kober geosyncline (Kratogen margins + Tibetan Median Mass); Holmes (1928–31) mantle convection; Plate convergence.",te:"కోబర్ మీడియన్ మాస్ (టిబెట్) & హోమ్స్ ఉష్ణ సంవహన ప్రవాహాలు."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Deccan Traps (~66 Ma) track the Indian Plate drifting northward over the Réunion mantle plume hotspot.",te:"దక్కన్ ట్రాప్స్ భారత ప్లేట్ రీయూనియన్ హాట్‌స్పాట్ మీదుగా కదలడం వల్ల ఏర్పడ్డాయి."}},
+ {i:"🌋",c:"--c-4",t:{en:"5. Volcanism & Quakes",te:"5. అగ్నిపర్వతాలు & భూకంపాలు"},sub:"Plutons · 105°–145° · BIS",
+  k1:{en:"Magma & Plutons",te:"మాగ్మా & ప్లుటాన్లు"},v1:{en:"Basaltic shield/flood (low silica) vs Rhyolitic explosive cones; Sill/Laccolith/Lopolith (concordant) vs Batholith/Dyke.",te:"బసాల్ట్ vs రయోలైట్; సిల్–లాకోలిత్ vs బాథోలిత్–డైక్ ప్లుటాన్లు."},
+  k2:{en:"Shadow Geometry",te:"ఛాయా మండలాలు"},v2:{en:"S-waves blocked past 105° (liquid outer core); P-waves refracted out of 105°–145° band; Love & Rayleigh surface waves destroy cities.",te:"&gt;105° S-తరంగ నిరోధం; 105°–145° P-తరంగ ఛాయా మండలం."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"~58.6% of India sits in seismic-prone BIS Zones II–V, with Zone V spanning Himalayas, NE India, Kutch & A&N.",te:"భారతదేశంలో ~58.6% భూభాగం BIS భూకంప జోన్లలో ఉంది."}},
+ {i:"🪨",c:"--c-5",t:{en:"6. Weathering & Slumping",te:"6. శైథిల్యం & చలనం"},sub:"Frost · Hydrolysis · Creep",
+  k1:{en:"Physical Breakdown",te:"భౌతిక విఘటనం"},v1:{en:"Frost wedging (~9% ice expansion), pressure-release exfoliation domes, salt crystal growth, thermal spalling.",te:"మంచు విస్తరణ (~9%), ఎక్స్‌ఫోలియేషన్ &amp; లవణ స్ఫటికీకరణ."},
+  k2:{en:"Chemical & Mass Motion",te:"రసాయన & మాస్ వేస్టింగ్"},v2:{en:"Carbonation (limestone), Hydrolysis (granite feldspar→clay), Oxidation; Creep→Solifluction→Slump→Debris Slide→Rockfall.",te:"కార్బోనేషన్, హైడ్రోలిసిస్, ఆక్సీకరణం; క్రీప్ → స్లంప్ → రాతి పతనం."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Exfoliation unloads deep granite batholiths when overlying rock erodes, forming exfoliation domes.",te:"పై శిలలు కొట్టుకుపోయాక ఒత్తిడి తగ్గి గ్రానైట్ గోపురాలు (Exfoliation domes) ఏర్పడతాయి."}},
+ {i:"⏳",c:"--c-2",t:{en:"7. Landscape Theorists",te:"7. భూస్వరూప చక్ర సిద్ధాంతాలు"},sub:"Davis · Penck · King · Hack",
+  k1:{en:"Davis vs Penck",te:"డేవిస్ vs పెంక్"},v1:{en:"Davis (1899): abrupt uplift → Youth/Mature/Old → Peneplain + Monadnock. Penck (1924): simultaneous uplift/erosion → Endrumpf.",te:"డేవిస్ (1899 పెనిప్లెయిన్) vs పెంక్ (1924 నిరంతర ఉన్నతి–ఎండ్రంఫ్)."},
+  k2:{en:"King & Hack Shift",te:"కింగ్ & హాక్"},v2:{en:"King (1948–62): savanna/arid parallel retreat → Pediplain + Bornhardt. Hack (1960): Dynamic Equilibrium adjusted to bedrock.",te:"కింగ్ (పెడిప్లెయిన్) &amp; హాక్ (1960 గతిశీల సమతుల్యత)."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Chorley (1962) framed Davis as a closed entropy system while real river basins behave as open thermodynamic systems.",te:"చోర్లీ (1962) నదీ పరీవాహకాలను 'ఓపెన్ సిస్టమ్'లుగా వివరించారు."}},
+ {i:"🌊",c:"--c-6",t:{en:"8a. Fluvial & Karst",te:"8a. నది & కార్స్ట్ స్వరూపాలు"},sub:"Strahler · Oxbow · Polje",
+  k1:{en:"Drainage Morphometry",te:"పరీవాహక కొలతలు"},v1:{en:"Strahler stream ordering + Horton Bifurcation Ratio (<i>R</i><sub>b</sub> = <i>N</i><sub>u</sub> / <i>N</i><sub>u+1</sub> ≈ 3–5); high drainage density in impermeable clay.",te:"స్ట్రాలర్ క్రమం &amp; హోర్టన్ విభజన నిష్పత్తి (<i>R</i><sub>b</sub> 3–5)."},
+  k2:{en:"Rejuvenation & Karst",te:"పునరుజ్జీవనం & కార్స్ట్"},v2:{en:"Knickpoints & paired river terraces record base-level falls; Karst lapies, doline, uvala, polje, stalactite &amp; stalagmite.",te:"నిక్‌పాయింట్లు–వేదికలు; కార్స్ట్ సింక్‌హోల్స్, పోల్జే &amp; స్టాలక్టైట్."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Krem Liat Prah (Meghalaya) and Borra Caves (AP) display India's classic subtropical karst cavern development.",te:"మేఘాలయ గుహలు &amp; ఏపీ బొర్రా గుహలు భారత కార్స్ట్ స్వరూపాలకు ఉదాహరణలు."}},
+ {i:"🏔️",c:"--c-7",t:{en:"8b–8d. Ice, Wind & Coast",te:"8b–8d. హిమ, పవన & తీరాలు"},sub:"Esker · Barchan · Ria",
+  k1:{en:"Glacial Suites",te:"హిమ స్వరూపాలు"},v1:{en:"Erosional: Cirque, arête, horn, U-valley, fjord. Depositional: Till (moraine, drumlin) vs meltwater sorted (esker, kame, outwash).",te:"సర్క్–అరేట్–హార్న్; డ్రమ్లిన్ (అస్తవ్యస్త టిల్) vs ఎస్కర్ (నీటి ప్రవాహం)."},
+  k2:{en:"Aeolian & Coastal",te:"పవన & తీర స్వరూపాలు"},v2:{en:"Yardang, zeugen, mushroom rock, barchan (downwind horns), loess; Sea cave→arch→stack→stump, spit/tombolo, ria vs fjord.",te:"యార్డాంగ్, బార్కాన్, లోయెస్; గుహ–ఆర్చ్–స్టాక్, స్పిట్–టోంబోలో &amp; రియా–ఫ్యోర్డ్."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Dalmatian coasts form where mountain fold ridges run PARALLEL to a subsiding coastline (forming elongated islands).",te:"తీరానికి సమాంతరంగా ఉన్న పర్వత శ్రేణులు మునిగితే డల్మాటియన్ తీరం ఏర్పడుతుంది."}},
+ {i:"📐",c:"--c-8",t:{en:"9–10. Slopes & Applied",te:"9–10. వాలులు & అనువర్తిత"},sub:"Wood 4 · Dams · Placers",
+  k1:{en:"Wood (1942) Elements",te:"వుడ్ 4 వాలు భాగాలు"},v1:{en:"Waxing Crest (creep) → Free Face (rockfall) → Debris Slope (talus) → Waning Pediment (sheetwash); Dalrymple 9-unit model.",te:"వాక్సింగ్ (క్రీప్) → ఫ్రీ ఫేస్ → డెబ్రిస్ → వానింగ్ (షీట్‌వాష్)."},
+  k2:{en:"Applied Engineering",te:"ఇంజనీరింగ్ అనువర్తనం"},v2:{en:"Bhabar–Terai recharge, Dam gorges & seismic checks, Dip-slope highway landslide control, Bauxite & Beach placers.",te:"భాబర్–టెరాయ్ జలాలు, డ్యామ్ పునాది, రాతివాలు రహదారులు &amp; ప్లేసర్ ఖనిజాలు."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Chambal badland gully reclamation uses contour bunding, check-dams & ravine stabilization based on threshold slope failure.",te:"చంబల్ లోయల రక్షణలో చెక్‌డ్యాములు &amp; కాంటూర్ బండింగ్ ప్రధాన అనువర్తనాలు."}}
+];
+function renderExplorers(){
+ $("#rRail").innerHTML=RAIL.map((r,i)=>`<button class="rbtn${i===0?" active":""}" data-ri="${i}" role="tab" aria-selected="${i===0}" style="--rc:var(${r.c})"><span class="ri">${r.i}</span><b>${bi(r.t)}</b><small>${r.sub}</small></button>`).join("");
+ const showR=i=>{const r=RAIL[i];$$(".rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+  $("#rDetail").style.setProperty("--rc",cssv(r.c));
+  $("#rDetail").innerHTML=`<span class="rd-d">${r.sub}</span><h3>${r.i} ${bi(r.t)}</h3><div class="rd-cols"><div class="ec"><h4>${bi(r.k1)}</h4><p>${bi(r.v1)}</p></div><div class="ec"><h4>${bi(r.k2)}</h4><p>${bi(r.v2)}</p></div><div class="ec"><h4>${bi(r.k3)}</h4><p>${bi(r.v3)}</p></div></div>`;};
+ $$(".rbtn").forEach(b=>b.addEventListener("click",()=>showR(+b.dataset.ri)));showR(0);
+
+ const PHYS_ROWS=[
+  [{en:"W.M. Davis (1899)",te:"డబ్ల్యు.ఎం. డేవిస్ (1899)"},{en:"Geographical Cycle · Slope Decline",te:"భౌగోళిక చక్రం · వాలు తగ్గుదల"},{en:"Rapid brief uplift → prolonged stability: Youth, Maturity, Old Age",te:"తక్షణ ఉన్నతి → యవ్వన, ప్రౌఢ, వార్ధక్య దశలు"},{en:"Peneplain + Monadnock · Critiqued for ignoring continuous uplift",te:"పెనిప్లెయిన్, మోనాడ్‌నాక్ · నిరంతర ఉన్నతి నిర్లక్ష్యం"}],
+  [{en:"Walther Penck (1924)",te:"వాల్టర్ పెంక్ (1924)"},{en:"Morphological System · Slope Replacement",te:"రూపశాస్త్ర వ్యవస్థ · వాలు భర్తీ"},{en:"Simultaneous uplift vs denudation (waxing, uniform, waning)",te:"ఒకేసారి భూఉన్నతి &amp; క్షయీకరణం"},{en:"Haldenhang replaces steep Böschung → Endrumpf",te:"కింది వాలు పైకి విస్తరించి ఎండ్రంఫ్ ఏర్పడుతుంది"}],
+  [{en:"Alan Wood (1942)",te:"అలన్ వుడ్ (1942)"},{en:"4-Element Hillslope Model",te:"4-భాగాల కొండవాలు నమూనా"},{en:"Creep on convex crest → rockfall free face → talus → sheetwash pediment",te:"కుంభాకార–నిటారు–టాలస్–పుటాకార భాగాలు"},{en:"Standard morphological geometry adopted by L.C. King",te:"ఎల్.సి. కింగ్ తన పెడిప్లనేషన్‌లో దీనిని వాడారు"}],
+  [{en:"L.C. King (1948–62)",te:"ఎల్.సి. కింగ్ (1948–62)"},{en:"Pediplanation · Parallel Retreat",te:"పెడిప్లనేషన్ · సమాంతర వెనకడుగు"},{en:"Scarps backwaste at constant angle leaving broad rock pediments",te:"వాలు కోణం మారకుండా వెనక్కి తగ్గుతుంది"},{en:"Pediplain + Bornhardt / Inselberg (African savanna)",te:"పెడిప్లెయిన్ &amp; బోర్న్‌హార్డ్ట్ (సవన్నా ప్రాంతం)"}],
+  [{en:"J.T. Hack (1960)",te:"జె.టి. హాక్ (1960)"},{en:"Dynamic Equilibrium Theory",te:"గతిశీల సమతుల్యత సిద్ధాంతం"},{en:"Timeless steady adjustment of topography to rock resistance &amp; erosion",te:"శిలా నిరోధకత &amp; క్షయం మధ్య స్థిర సమతుల్యత"},{en:"Rejects stage/age determinism; paired with Chorley Open System",te:"దశల ఆధారిత కాలక్రమాన్ని తిరస్కరించారు"}]
+ ];
+ $("#physTable tbody").innerHTML=PHYS_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const INFRA_ROWS=[
+  [{en:"Fluvial (River)",te:"నదీ వ్యవస్థ"},{en:"V-valley, Gorge, Potholes, Knickpoint, Incised meander",te:"V-లోయ, గార్జ్, పాట్‌హోల్స్, నిక్‌పాయింట్"},{en:"Alluvial fan, Braided bar, Natural levee, Oxbow, Delta",te:"విసనకర్ర, కరకట్ట, ఆక్స్‌బో సరస్సు, డెల్టా"},{en:"Bhabar fans, Chambal badlands, Kabartal oxbow, Sundarbans",te:"భాబర్, చంబల్, కబర్‌తాల్, సుందర్బన్ డెల్టా"}],
+  [{en:"Glacial (Ice)",te:"హిమనీనదం"},{en:"Cirque, Tarn, Arête, Horn, U-valley, Hanging valley, Fjord",te:"సర్క్, టార్న్, అరేట్, హార్న్, U-లోయ, ఫ్యోర్డ్"},{en:"Moraines, Drumlins (till), Esker, Kame, Outwash plain",te:"మొరైన్లు, డ్రమ్లిన్, ఎస్కర్, కేమ్, అవుట్‌వాష్"},{en:"Gangotri/Milam glacial valleys, Karewa lacustrine-glacio clay",te:"గంగోత్రి, కశ్మీర్ కరేవాలు"}],
+  [{en:"Aeolian (Wind)",te:"పవన (ఎడారి)"},{en:"Mushroom rock (Gara), Yardang, Zeugen, Blowout, Ventifact",te:"పుట్టగొడుగు రాయి, యార్డాంగ్, జ్యూగెన్, బ్లోఅవుట్"},{en:"Barchan (downwind horns), Seif, Parabolic dune, Loess",te:"బార్కాన్, సీఫ్, పారాబొలిక్ దిబ్బలు &amp; లోయెస్"},{en:"Thar Marusthali Barchans (Jaisalmer) &amp; Sambhar playa",te:"థార్ జైసల్మేర్ బార్కాన్లు &amp; సాంభార్ ప్లయా"}],
+  [{en:"Coastal (Waves)",te:"తీర తరంగాలు"},{en:"Sea cliff, Wave-cut platform, Cave, Arch, Stack, Stump",te:"సముద్ర కొండ, గుహ, ఆర్చ్, స్టాక్, స్టంప్"},{en:"Beach, Spit, Barrier Bar, Lagoon, Tombolo, Mudflat",te:"బీచ్, స్పిట్, అవరోధక ఇసుక దిబ్బ, లాగూన్, టోంబోలో"},{en:"Chilika Spit, Pulicat Barrier (Sriharikota), Varkala Cliffs",te:"చిలికా స్పిట్, పులికాట్–శ్రీహరికోట, వర్కలా"}],
+  [{en:"Karst (Soluble)",te:"కార్స్ట్ (సున్నపురాయి)"},{en:"Lapies/Karren, Sinkhole, Doline, Uvala, Polje, Blind valley",te:"లాపీస్, సింక్‌హోల్, డోలిన్, యువాల, పోల్జే"},{en:"Stalactite (ceiling), Stalagmite (floor), Pillar/Column, Travertine",te:"స్టాలక్టైట్ (పైకప్పు), స్టాలగ్మైట్ (నేల), స్తంభాలు"},{en:"Borra Caves (AP), Krem Liat Prah (Meghalaya), Kotumsar (CG)",te:"బొర్రా గుహలు (ఏపీ), మేఘాలయ &amp; కొతుంసర్ (CG)"}]
+ ];
+ $("#infraTable tbody").innerHTML=INFRA_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const GEO_ROWS=[
+  [{en:"Concordant Intrusive Plutons",te:"సమాంతర అంతర్గత శిలలు"},{en:"Parallel to bedding: Sill (sheet), Laccolith (dome arch), Lopolith (saucer), Phacolith (fold lens)",te:"సిల్ (సమాంతర), లాకోలిత్ (గుమ్మటం), లోపోలిత్ (పళ్లెం), ఫాకోలిత్"},{en:"Magma injects along low-pressure sedimentary planes or fold crests",te:"అవక్షేప పొరల మధ్య మాగ్మా చొచ్చుకుపోతుంది"},{en:"Chota Nagpur Ranchi/Singhbhum traps &amp; Bushveld-type lopoliths",te:"సమస్థాయి అంతర్గత విస్ఫోటనాలు"}],
+  [{en:"Discordant Intrusive Plutons",te:"అడ్డంగా కత్తిరించే ప్లుటాన్లు"},{en:"Cross-cuts strata: Batholith (>100 km² granite root), Stock/Boss, Vertical Dyke",te:"బాథోలిత్ (>100 చ.కి.మీ), స్టాక్, నిలువు డైక్"},{en:"Deep granitic batholiths underpin continental mountain cores",te:"భూపటల పొరలను నిలువుగా చీల్చుకుపోతాయి"},{en:"Closepet &amp; Singhbhum granite batholiths; Deccan feeder dykes",te:"సింగ్‌భూమ్ బాథోలిత్ &amp; దక్కన్ డైక్‌లు"}],
+  [{en:"P-Wave & S-Wave Shadow Zones",te:"P & S-తరంగ ఛాయా మండలాలు"},{en:"P-wave shadow: 105°–145° (~22.2% arc) · S-wave shadow: >105° (~41.7% arc)",te:"P: 105°–145° · S: &gt;105°"},{en:"Velocity drop refracts P-waves inward; fluid outer core stops S-waves completely",te:"ద్రవ బాహ్య కేంద్రం S-తరంగాలను ఆపుతుంది, P ని వక్రీభవిస్తుంది"},{en:"Primary geophysical proof of liquid outer + solid inner core",te:"భూ అంతర్భాగ నిర్మాణానికి ప్రధాన ఆధారం"}],
+  [{en:"BIS Indian Seismic Zones (II–V)",te:"BIS భారత భూకంప జోన్లు (II–V)"},{en:"4 active zones (Zone I merged into II); ~58.6% Indian landmass vulnerable",te:"4 జోన్లు (II, III, IV, V); ~58.6% భూభాగం"},{en:"MSK VI (Zone II Low) → MSK VII (III Mod) → MSK VIII (IV Severe) → MSK IX+ (V Very Severe)",te:"MSK VI నుండి IX+ వరకు తీవ్రత స్థాయిలు"},{en:"Zone V: NE India, Himalayas (HP/UK/J&amp;K), Kutch &amp; A&amp;N Islands",te:"జోన్ V: ఈశాన్య రాష్ట్రాలు, హిమాలయాలు, కచ్, A&amp;N"}]
+ ];
+ $("#borderTable tbody").innerHTML=GEO_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const STEPS=[
+  {c:"--c-1",t:{en:"1. Define Force & Axiom",te:"1. బలం & సూత్రం"},p:{en:"Anchor in Endogenic/Exogenic drivers, Hutton Uniformitarianism &amp; Thornbury scale.",te:"అంతర్జనక–బహిర్జనక బలాలు &amp; థార్న్‌బరీ సూత్రాలతో ప్రారంభించండి."},k:"Step 1"},
+  {c:"--c-3",t:{en:"2. State Core Mechanism",te:"2. ప్రక్రియ & యాంత్రికత"},p:{en:"Detail Airy/Pratt roots, Vine–Matthews stripes, core refraction, or hydrolysis.",te:"సమతుల్యత, ప్లేట్లు, ఛాయా కోణం లేదా రసాయన శైథిల్యం వివరించండి."},k:"Step 2"},
+  {c:"--c-2",t:{en:"3. Draw Labeled Profile",te:"3. రేఖాచిత్రం వేయండి"},p:{en:"Sketch Wood's 4 slopes, cirque–horn, 105°–145° core, or incised meander.",te:"వుడ్ 4 వాలులు, 105°–145° కేంద్రం లేదా హిమ లోయ చిత్రం వేయండి."},k:"Step 3"},
+  {c:"--c-6",t:{en:"4. Cite Theorists & Metrics",te:"4. సిద్ధాంతాలు & కొలతలు"},p:{en:"Contrast Davis, Penck, King, Hack &amp; cite Strahler–Horton Rb (3–5).",te:"డేవిస్–పెంక్–కింగ్–హాక్ &amp; స్ట్రాలర్ <i>R</i><sub>b</sub> విలువలను పేర్కొనండి."},k:"Step 4"},
+  {c:"--c-4",t:{en:"5. Link Indian Applied Case",te:"5. భారత అనువర్తన"},p:{en:"End with Deccan/Himalaya, Chambal badlands, Borra karst, or Tehri/Kutch BIS.",te:"దక్కన్, హిమాలయ, చంబల్, బొర్రా లేదా తెహ్రీ ఉదాహరణలతో ముగించండి."},k:"Step 5"}
+ ];
+ $("#planFlow").innerHTML=STEPS.map((s,i)=>`<div class="fstep" style="--fc:var(${s.c})"><b>${bi(s.t)}</b><p>${bi(s.p)}</p><span class="fk">${s.k}</span></div>${i<STEPS.length-1?'<span class="farrow" aria-hidden="true">→</span>':""}`).join("");
+
+ const PROPS=[
+  {c:"--c-1",t:{en:"Airy vs Pratt Isostasy",te:"ఎయిరీ vs ప్రాట్ సమతుల్యత"},p:{en:"<b>Airy (1855)</b> = uniform rock density (light crust) with deeper roots under tall peaks ('icebergs'). <b>Pratt (1859)</b> = uniform depth of compensation with lower density under higher mountains.",te:"<b>ఎయిరీ</b> = ఒకే సాంద్రత, లోతైన వేర్లు; <b>ప్రాట్</b> = ఒకే లోతులో సమతుల్యత, మారే సాంద్రతలు."}},
+  {c:"--c-2",t:{en:"Davis vs Penck vs King vs Hack",te:"డేవిస్ vs పెంక్ vs కింగ్ vs హాక్"},p:{en:"<b>Davis</b> = Decline (Peneplain); <b>Penck</b> = Replacement (Haldenhang→Endrumpf); <b>King</b> = Parallel Retreat (Pediplain); <b>Hack</b> = timeless Dynamic Equilibrium.",te:"డేవిస్ (పెనిప్లెయిన్), పెంక్ (ఎండ్రంఫ్), కింగ్ (పెడిప్లెయిన్), హాక్ (గతిశీల సమతుల్యత)."}},
+  {c:"--c-3",t:{en:"P-Shadow vs S-Shadow Zone",te:"P vs S-తరంగ ఛాయా మండలం"},p:{en:"<b>S-waves vanish &gt;105°</b> completely (liquid outer core blocks shear waves). <b>P-waves skip 105°–145°</b> ring due to refractive bending at the core–mantle boundary.",te:"S-తరంగాలు &gt;105° వద్ద ఆగిపోతాయి; P-తరంగాలు 105°–145° మధ్య వక్రీభవనం చెందుతాయి."}},
+  {c:"--c-4",t:{en:"Weathering vs Mass Wasting",te:"శిలా శైథిల్యం vs మాస్ వేస్టింగ్"},p:{en:"<b>Weathering</b> is static in-situ rock breakdown (frost, hydrolysis, carbonation). <b>Mass Wasting</b> is downslope gravity transport of regolith (creep, slump, slide, rockfall) without a flowing water/ice medium.",te:"శైథిల్యం స్థానంలోనే జరుగుతుంది; మాస్ వేస్టింగ్ గురుత్వాకర్షణ వల్ల కిందకు జారడం."}},
+  {c:"--c-5",t:{en:"Drumlin vs Esker (Glacial)",te:"డ్రమ్లిన్ vs ఎస్కర్"},p:{en:"<b>Drumlin</b> = unsorted glacial till shaped into inverted-spoon egg-basket hills (steep stoss faces oncoming ice). <b>Esker</b> = long sinuous ridge of water-sorted sand/gravel laid in sub-glacial meltwater tunnels.",te:"డ్రమ్లిన్ = క్రమరహిత టిల్ దిబ్బ; ఎస్కర్ = హిమనీనదం కింది నీటి ప్రవాహం వేసిన వంకర గట్టు."}},
+  {c:"--c-6",t:{en:"Barchan vs Parabolic Dune",te:"బార్కాన్ vs పారాబొలిక్ దిబ్బ"},p:{en:"Both are crescentic in plan, yet opposite: <b>Barchan horns point DOWNWIND</b> (mobile unvegetated sand tips); <b>Parabolic horns point UPWIND</b> (anchored by desert scrub).",te:"బార్కాన్ కొమ్ములు గాలి వెళ్లే దిశకు (Downwind); పారాబొలిక్ కొమ్ములు గాలి వచ్చే దిశకు ఉంటాయి."}}
+ ];
+ $("#propGrid").innerHTML=PROPS.map(p=>`<div class="term" style="--tc:var(${p.c})"><b>${bi(p.t)}</b><p>${bi(p.p)}</p></div>`).join("");
+}
+
+/* ═════════ INTERACTIVE GEOMORPHOLOGY CANVAS STUDIO ═════════ */
+let cv=null,ctx=null,CW=0,CH=0;
+function resizeCanvas(){
+ if(!cv)return;
+ const r=cv.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,Math.round(r.width));CH=Math.max(200,Math.round(CW*10/16));
+ cv.width=CW*dpr;cv.height=CH*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ drawStudio();
+}
+function computeGeo(){
+ const t=S.stage/100,res=S.resis;
+ if(S.preset==="slope_models"){
+  const scarpPos=(0.18+0.42*t/Math.sqrt(res)).toFixed(2);
+  const davisAng=Math.max(6,Math.round(46*(1-0.78*t)));
+  const noteEn=t<0.3?`📐 <b>Early Stage (${S.stage}% · Res ${res.toFixed(1)}×):</b> Steep Wood Free-Face scarp active! <b>Davis</b> cuts sharp valley walls (~${davisAng}°), while <b>King</b> begins scarp backwasting leaving a narrow basal pediment.`:
+   t<0.7?`⛰️ <b>Mid-Evolution (${S.stage}% · Res ${res.toFixed(1)}×):</b> Divergence peaks — <b>Davis</b> rounds crests downward (<b>${davisAng}°</b> decline); <b>Penck</b> grows a gentler basal <i>Haldenhang</i> upward; <b>King</b> shifts the constant scarp back across a widening pediment.`:
+   `🏜️ <b>Late End-Surface (${S.stage}% · Res ${res.toFixed(1)}×):</b> Davis reaches an undulating <b>Peneplain</b> (~${davisAng}° max slope), Penck leaves an <b>Endrumpf</b>, and King creates a wide <b>Pediplain</b> dotted with resistant <b>Bornhardts</b>.`;
+  const noteTe=`📐 <b>దశ ${S.stage}%:</b> డేవిస్ వాలు కోణం ~<b>${davisAng}°</b>కి తగ్గింది; పెంక్ కింది నుండి <i>హాల్డెన్‌హాంగ్</i>ను పెంచుతోంది; కింగ్ సమాంతరంగా వెనక్కి తగ్గుతూ పెడిమెంట్‌ను విస్తరిస్తోంది.`;
+  return{mode:"Slope Evolution",param:S.stage+"%",metric:`Davis ~${davisAng}°`,key:"Wood 4 · D/P/K",noteEn,noteTe,cls:"good",davisAng,scarpPos:+scarpPos};
+ }
+ if(S.preset==="seismic_shadow"){
+  const ang=Math.round(5+(S.stage/100)*175);
+  let zone="Direct P + S Zone (0°–105°)",cls="good",pOn=true,sOn=true;
+  if(ang>105&&ang<=145){zone="P & S Shadow Zone (105°–145°)";cls="warn";pOn=false;sOn=false}
+  else if(ang>145){zone="Refracted P Only · S-Shadow (>145°)";cls="good";pOn=true;sOn=false}
+  const noteEn=`🌍 <b>Station at ${ang}° Epicentral Arc:</b> ${pOn&&sOn?"Both direct <b>P</b> and <b>S</b> body waves arrive!":(!pOn?"<b>Dead Ring (105°–145°):</b> S-waves are absorbed by the <b>liquid outer core</b>, while P-waves refract inward leaving no direct arrivals.":"<b>Core-Refracted P Only (&gt;145°):</b> P-waves emerge delayed after crossing the outer core, while S-waves remain permanently blocked past 105°.")}`;
+  const noteTe=`🌍 <b>${ang}° భూకంప కోణం:</b> ${pOn&&sOn?"నేరుగా P &amp; S తరంగాలు రెండూ చేరుతాయి.":(!pOn?"105°–145° ఛాయా మండలం: ద్రవ బాహ్య కేంద్రం S-తరంగాలను ఆపుతుంది, P-తరంగాలు లోపలికి వంగిపోతాయి.":"&gt;145° వద్ద వక్రీభవన P-తరంగాలు మాత్రమే చేరుతాయి; S-తరంగాలు రావు.")}`;
+  return{mode:"Seismic Core",param:ang+"° Arc",metric:pOn?(sOn?"P + S Hit":"P Refracted"):"Dead Zone",key:"105°–145° Core",noteEn,noteTe,cls,ang,pOn,sOn};
+ }
+ if(S.preset==="isostasy"){
+  const mtnH=(3.5*res).toFixed(1),airyRoot=(mtnH*4.4).toFixed(1),prattDen=(2.85-0.18*res).toFixed(2);
+  const noteEn=`⚖️ <b>Isostatic Balance (Mountain Relief ${mtnH} km):</b> <b>Airy</b> keeps constant crust density (~2.67 g/cm³) and compensates height with a deep root extending <b>~${airyRoot} km</b> downward. <b>Pratt</b> stops all blocks at uniform depth while lowering mountain column density to <b>~${prattDen} g/cm³</b>.`;
+  const noteTe=`⚖️ <b>సమతుల్యత (${mtnH} కి.మీ పర్వతం):</b> ఎయిరీ నమూనా ~<b>${airyRoot} కి.మీ</b> లోతైన వేరును ఏర్పరుస్తుంది; ప్రాట్ నమూనా ఒకే లోతులో సాంద్రతను <b>${prattDen}</b>కు తగ్గిస్తుంది.`;
+  return{mode:"Isostasy",param:mtnH+" km Peak",metric:`Root ~${airyRoot} km`,key:"Airy vs Pratt",noteEn,noteTe,cls:"good",mtnH:+mtnH,airyRoot:+airyRoot,prattDen:+prattDen};
+ }
+ const knickX=Math.min(0.75,Math.max(0.25,1-t*0.65));
+ const noteEn=`🌊 <b>Fluvial Long Profile (${S.stage}% Equilibrium · Res ${res.toFixed(1)}×):</b> Headwater incision drops steeply over resistant rock (<b>knickpoint waterfall</b> near ${(knickX*100).toFixed(0)}% reach) before smoothing toward an exponential graded curve asymptotically approaching marine <b>Base Level</b>.`;
+ const noteTe=`🌊 <b>నదీ ప్రొఫైల్ (${S.stage}%):</b> కఠిన శిలా భాగం వద్ద <b>నిక్‌పాయింట్ జలపాతం</b> ఏర్పడి, దిగువకు వెళ్లే కొద్దీ సముద్ర ఆధార స్థాయికి సమీపంగా మృదువైన పుటాకార వక్రంగా మారుతుంది.`;
+ return{mode:"Graded River",param:S.stage+"%",metric:`Knick @ ${(knickX*100).toFixed(0)}%`,key:"Base Level",noteEn,noteTe,cls:"good",knickX};
+}
+function drawStudio(){
+ if(!ctx)return;
+ const g=computeGeo(),sc=CH/500;
+ ctx.fillStyle="#081322";ctx.fillRect(0,0,CW,CH);
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,255,255,.07)";ctx.lineWidth=1;
+  for(let i=1;i<8;i++){const x=CW*i/8;ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,CH);ctx.stroke()}
+  for(let j=1;j<6;j++){const y=CH*j/6;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(CW,y);ctx.stroke()}
+ }
+ if(S.preset==="slope_models"){
+  const x0=CW*.09,x1=CW*.91,baseY=CH*.82,topY=CH*.22;
+  const t=S.stage/100;
+  // Base level
+  ctx.strokeStyle="rgba(176,189,209,.35)";ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(x0,baseY);ctx.lineTo(x1,baseY);ctx.stroke();ctx.setLineDash([]);
+  // Davis (Declining curve - Gold)
+  const dCrestY=topY+(baseY-topY)*0.58*t;
+  ctx.strokeStyle="#ffc44d";ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(x0,dCrestY);
+  ctx.bezierCurveTo(x0+(x1-x0)*.32,dCrestY,x0+(x1-x0)*.52,baseY-(baseY-dCrestY)*.18,x1,baseY);ctx.stroke();
+  // Penck (Slope Replacement - Teal)
+  const pKn=x0+(x1-x0)*(0.72-0.42*t),pKnY=baseY-(baseY-topY)*(0.38+0.32*t);
+  ctx.strokeStyle="#4de2c7";ctx.lineWidth=2.6;ctx.beginPath();ctx.moveTo(x0,topY+(baseY-topY)*.12*t);ctx.lineTo(pKn,pKnY);ctx.lineTo(x1,baseY);ctx.stroke();
+  // King (Parallel Retreat - Coral)
+  const kTopX=x0+(x1-x0)*g.scarpPos,kDebX=kTopX+CW*.09;
+  ctx.strokeStyle="#ff826c";ctx.lineWidth=3;ctx.beginPath();ctx.moveTo(x0,topY);ctx.lineTo(kTopX,topY);ctx.lineTo(kTopX+CW*.025,CH*.50);ctx.lineTo(kDebX,CH*.72);ctx.quadraticCurveTo((kDebX+x1)/2,baseY-.01*CH,x1,baseY);ctx.stroke();
+  if(S.labs){
+   ctx.font=`800 ${Math.max(10,11.5*sc)}px Manrope,sans-serif`;ctx.textAlign="left";
+   ctx.fillStyle="#ff826c";ctx.fillText("King Parallel Retreat (Crest → Free Face → Talus → Pediment)",x0,topY-10*sc);
+   ctx.fillStyle="#ffc44d";ctx.fillText(`Davis Decline (~${g.davisAng}°)`,x0+CW*.12,dCrestY-10*sc);
+   ctx.fillStyle="#4de2c7";ctx.fillText("Penck Replacement (Haldenhang)",pKn-40*sc,pKnY-10*sc);
+  }
+ }else if(S.preset==="seismic_shadow"){
+  const cx=CW*.50,cy=CH*.54,R=Math.min(CW,CH)*.39,Rcore=R*.54,Rinn=R*.21;
+  // Mantle + Core shells
+  ctx.beginPath();ctx.arc(cx,cy,R,0,Math.PI*2);ctx.fillStyle="#1b4b8a";ctx.fill();ctx.strokeStyle="#7ab2ff";ctx.lineWidth=2;ctx.stroke();
+  ctx.beginPath();ctx.arc(cx,cy,Rcore,0,Math.PI*2);ctx.fillStyle="#b83c2a";ctx.fill();ctx.strokeStyle="#ffc44d";ctx.lineWidth=2;ctx.stroke();
+  ctx.beginPath();ctx.arc(cx,cy,Rinn,0,Math.PI*2);ctx.fillStyle="#ffc44d";ctx.fill();
+  // Highlight bilateral 105-145 P-shadow arcs
+  const drawWedge=(a1,a2,col)=>{const r1=(-90+a1)*Math.PI/180,r2=(-90+a2)*Math.PI/180;ctx.beginPath();ctx.moveTo(cx,cy);ctx.arc(cx,cy,R,r1,r2);ctx.closePath();ctx.fillStyle=col;ctx.fill()};
+  drawWedge(105,145,"rgba(255,130,108,.30)");drawWedge(-145,-105,"rgba(255,130,108,.30)");
+  drawWedge(145,215,"rgba(77,226,199,.18)");
+  // Epicenter at top + Station marker at g.ang
+  ctx.beginPath();ctx.arc(cx,cy-R,7*sc,0,Math.PI*2);ctx.fillStyle="#ff826c";ctx.fill();
+  const sRad=(-90+g.ang)*Math.PI/180,sx=cx+R*Math.cos(sRad),sy=cy+R*Math.sin(sRad);
+  ctx.strokeStyle=g.pOn?"#4de2c7":"#ff826c";ctx.lineWidth=2.5;ctx.beginPath();ctx.moveTo(cx,cy-R);
+  if(g.ang>105)ctx.quadraticCurveTo(cx+(g.ang>145?15:55)*sc,cy,sx,sy);else ctx.lineTo(sx,sy);
+  ctx.stroke();
+  ctx.beginPath();ctx.arc(sx,sy,6*sc,0,Math.PI*2);ctx.fillStyle="#ffffff";ctx.fill();
+  if(S.labs){
+   ctx.fillStyle="#fff";ctx.font=`800 ${Math.max(9.5,11*sc)}px Manrope,sans-serif`;ctx.textAlign="center";
+   ctx.fillText("0° Focus",cx,cy-R-11*sc);
+   ctx.fillStyle="#ffc44d";ctx.fillText("Liquid Outer Core",cx,cy+Rcore*.72);
+   ctx.fillStyle="#ff826c";ctx.fillText("105°–145° P-Shadow",cx+R*1.12,cy+R*.55);
+   ctx.fillText("S-Waves Absent >105°",cx,cy+R+18*sc);
+   ctx.fillStyle="#ffffff";ctx.fillText(`Station ${g.ang}°`,sx+(sx>=cx?34:-34)*sc,sy);
+  }
+ }else if(S.preset==="isostasy"){
+  const seaY=CH*.44,compY=CH*.82;
+  ctx.strokeStyle="rgba(77,226,199,.5)";ctx.setLineDash([6,4]);ctx.beginPath();ctx.moveTo(CW*.08,seaY);ctx.lineTo(CW*.92,seaY);ctx.moveTo(CW*.52,compY);ctx.lineTo(CW*.92,compY);ctx.stroke();ctx.setLineDash([]);
+  // Left: Airy blocks (same color #7ab2ff, varying bottom depth)
+  const airy=[{h:95*S.resis,d:130*S.resis,lbl:"Peak"},{h:45*S.resis,d:65*S.resis,lbl:"Plat"},{h:18,d:28,lbl:"Plain"}];
+  airy.forEach((b,i)=>{const bx=CW*(0.11+i*0.11);ctx.fillStyle="#7ab2ff";ctx.fillRect(bx,seaY-b.h*.75,CW*.085,(b.h*.75+b.d*.75));ctx.strokeStyle="#fff";ctx.strokeRect(bx,seaY-b.h*.75,CW*.085,(b.h*.75+b.d*.75));if(S.labs){ctx.fillStyle="#fff";ctx.font=`700 ${Math.max(9,10.5*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(b.lbl,bx+CW*.042,seaY-b.h*.75-6)}});
+  // Right: Pratt blocks (bottom stops at compY, varying shades/density)
+  const pratt=[{h:92*S.resis,col:"#ffc44d",lbl:`${g.prattDen}`},{h:44*S.resis,col:"#d99b26",lbl:"2.75"},{h:14,col:"#0d7a69",lbl:"2.95"}];
+  pratt.forEach((b,i)=>{const bx=CW*(0.56+i*0.11);ctx.fillStyle=b.col;ctx.fillRect(bx,seaY-b.h*.75,CW*.085,compY-(seaY-b.h*.75));ctx.strokeStyle="#fff";ctx.strokeRect(bx,seaY-b.h*.75,CW*.085,compY-(seaY-b.h*.75));if(S.labs){ctx.fillStyle="#fff";ctx.font=`700 ${Math.max(9,10.5*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(b.lbl,bx+CW*.042,seaY-b.h*.75-6)}});
+  if(S.labs){
+   ctx.fillStyle="#7ab2ff";ctx.font=`900 ${Math.max(11,12.5*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText("AIRY: Same Density · Deeper Roots",CW*.26,CH*.14);
+   ctx.fillStyle="#ffc44d";ctx.fillText("PRATT: Same Depth · Lighter Density",CW*.71,CH*.14);
+  }
+ }else{
+  const x0=CW*.09,x1=CW*.91,topY=CH*.20,baseY=CH*.82,kx=x0+(x1-x0)*g.knickX,ky=topY+(baseY-topY)*.55;
+  ctx.strokeStyle="rgba(77,226,199,.5)";ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(x0,baseY);ctx.lineTo(x1,baseY);ctx.stroke();ctx.setLineDash([]);
+  // Smooth graded ideal
+  ctx.strokeStyle="rgba(255,196,77,.4)";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(x0,topY);ctx.quadraticCurveTo(x0+(x1-x0)*.28,baseY-.06*CH,x1,baseY);ctx.stroke();
+  // Active profile with knickpoint
+  ctx.strokeStyle="#4de2c7";ctx.lineWidth=3.5;ctx.beginPath();ctx.moveTo(x0,topY);ctx.quadraticCurveTo((x0+kx)/2,ky-.08*CH,kx,ky-.06*CH);ctx.lineTo(kx,ky+.03*CH);ctx.quadraticCurveTo((kx+x1)/2,baseY-.02*CH,x1,baseY);ctx.stroke();
+  ctx.beginPath();ctx.arc(kx,ky-.06*CH,6*sc,0,Math.PI*2);ctx.fillStyle="#ff826c";ctx.fill();
+  if(S.labs){
+   ctx.fillStyle="#ff826c";ctx.font=`800 ${Math.max(10,11.5*sc)}px Manrope,sans-serif`;ctx.textAlign="left";ctx.fillText("Knickpoint Waterfall (Rejuvenation)",kx+8*sc,ky-.07*CH);
+   ctx.fillStyle="#ffc44d";ctx.fillText("Ideal Graded Concave Curve → Base Level",CW*.48,baseY+18*sc);
+  }
+ }
+ ctx.fillStyle="rgba(255,255,255,.94)";ctx.font=`900 ${Math.max(12,14*sc)}px Fraunces,sans-serif`;ctx.textAlign="left";
+ ctx.fillText(tbi(`UNIT 28 LAB · ${g.mode.toUpperCase()}`,"యూనిట్ 28 ల్యాబ్ · భూస్వరూప సిమ్యులేటర్"),CW*.04,CH*.07);
+}
+function updateStudioUI(){
+ const g=computeGeo();
+ const isSeis=S.preset==="seismic_shadow",isIso=S.preset==="isostasy";
+ $("#lblStage").textContent=isSeis?"Epicentral Angle (0°–180°)":(isIso?"Topographic Relief Factor":"Evolution Stage (Time)");
+ $("#lblResis").textContent=isIso?"Mountain Height Multiplier":"Bedrock / Uplift Resistance";
+ $("#vStage").textContent=isSeis?(g.ang+"°"):(S.stage+"%");
+ $("#vResis").textContent=S.resis.toFixed(1)+"×";
+ $("#roMode").textContent=g.mode;$("#roParam").textContent=g.param;
+ $("#roMetric").textContent=g.metric;$("#roKey").textContent=g.key;
+ const note=$("#studioNote");note.className="verdict "+g.cls;note.innerHTML=lang==="te"?g.noteTe:g.noteEn;
+ $("#studioLegend").innerHTML=`<span class="lg">🔬 ${g.mode}</span><span class="lg">📏 ${g.metric}</span><span class="lg">📘 ${g.key}</span>`;
+}
+function studioSync(){$("#uPreset").value=S.preset;$("#uStage").value=S.stage;$("#uResis").value=S.resis;$("#tgGrid").setAttribute("aria-pressed",S.grid);$("#tgLabs").setAttribute("aria-pressed",S.labs);updateStudioUI();drawStudio()}
+function initStudio(){cv=$("#geoCanvas");ctx=cv.getContext("2d");resizeCanvas();window.addEventListener("resize",resizeCanvas);studioSync()}
+
+/* ═════════ MIND MAPS (NODE TITLE <= 21 EN CHARS) ═════════ */
+const MAPS={
+master:{center:{en:"ENDOGENIC & SEISMIC",te:"అంతర్జనక & భూకంపాలు"},sub:"Airy · Vine–Matthews · Kober · 105°–145°",c1:"--indigo",c2:"--brick",nodes:[
+ {t:{en:"Geomorphic Principles",te:"థార్న్‌బరీ సూత్రాలు"},s:{en:"Hutton Uniformitarianism · Scale",te:"టెర్షియరీ–ప్లీస్టోసీన్ నియమం"},tgt:"t1",c:"--c-1"},
+ {t:{en:"Airy & Pratt Isostasy",te:"ఎయిరీ vs ప్రాట్"},s:{en:"Endogenic vs Exogenic Balance",te:"సమాన సాంద్రత vs సమాన లోతు"},tgt:"t2",c:"--c-2"},
+ {t:{en:"Drift & Plate Motion",te:"ప్లేట్ టెక్టానిక్స్"},s:{en:"Wegener · Hess · Vine–Matthews",te:"సముద్ర విస్తరణ & అయస్కాంత చారలు"},tgt:"t3",c:"--c-3"},
+ {t:{en:"Kober & Holmes Orogen",te:"పర్వతోత్పత్తి సిద్ధాంతాలు"},s:{en:"Kratogens · Median Mass · Plumes",te:"కోబర్, హోమ్స్ ఉష్ణ సంవహనం"},tgt:"t4",c:"--c-6"},
+ {t:{en:"4-Tier Geo System",te:"4-స్థాయి భూస్వరూపం"},s:{en:"Click Endo / Exo / 5-Agent / Applied",te:"క్లిక్ చేసి విభాగాలు చూడండి"},tgt:"mapSvg",c:"--c-8"},
+ {t:{en:"Volcanoes & Plutons",te:"అగ్నిపర్వత & ప్లుటాన్లు"},s:{en:"Sill/Laccolith vs Batholith/Dyke",te:"షీల్డ్ vs స్ట్రాటో, దక్కన్ ట్రాప్స్"},tgt:"t5",c:"--c-4"},
+ {t:{en:"105°–145° Shadow Zone",te:"105°–145° ఛాయా మండలం"},s:{en:"S Blocked >105° · BIS Zones II–V",te:"ద్రవ బాహ్య కేంద్రం (~58.6% భారత్)"},tgt:"borderTable",c:"--c-7"},
+ {t:{en:"Crust & Hazard Chart",te:"భూపటల & విపత్తు చార్ట్"},s:{en:"58.6% Quake · 46.6% O · 27.7% Si",te:"S-ఛాయా 41.7% & P-ఛాయా 22.2%"},tgt:"locChart",c:"--c-5"}]},
+south:{center:{en:"EXOGENIC & APPLIED",te:"బహిర్జనక & అనువర్తిత"},sub:"Davis · Penck · King · 5-Agents · Wood",c1:"--gold",c2:"--teal",nodes:[
+ {t:{en:"Weathering & Slumps",te:"శైథిల్యం & చలనాలు"},s:{en:"Frost ~9% · Hydrolysis · Creep",te:"కార్బోనేషన్ & మాస్ వేస్టింగ్"},tgt:"t6",c:"--c-5"},
+ {t:{en:"Davis, Penck & King",te:"డేవిస్, పెంక్ & కింగ్"},s:{en:"Decline, Replacement & Retreat",te:"పెనిప్లెయిన్, ఎండ్రంఫ్ & హాక్"},tgt:"t7",c:"--c-2"},
+ {t:{en:"Fluvial & Strahler Rb",te:"నదీ క్రమం & స్ట్రాలర్ Rb"},s:{en:"Rb 3–5 · Knickpoints · Oxbows",te:"నదీ వేదికలు, విసనకర్ర & డెల్టాలు"},tgt:"t8",c:"--c-3"},
+ {t:{en:"Glacial & Periglacial",te:"హిమనీనద భూస్వరూపాలు"},s:{en:"Cirque/Horn · Drumlin vs Esker",te:"ఫ్యోర్డ్, మొరైన్ & అవుట్‌వాష్"},tgt:"t9",c:"--c-1"},
+ {t:{en:"Aeolian & Arid Dunes",te:"పవన & ఎడారి దిబ్బలు"},s:{en:"Yardang, Zeugen, Barchan & Loess",te:"సాల్టేషన్, గారా & సీఫ్ దిబ్బలు"},tgt:"t10",c:"--c-7"},
+ {t:{en:"Coastal & Karst Forms",te:"తీర & కార్స్ట్ స్వరూపాలు"},s:{en:"Stack, Ria/Fjord & Polje/Caves",te:"లాపీస్, స్టాలక్టైట్ & బొర్రా గుహలు"},tgt:"t11",c:"--c-8"},
+ {t:{en:"Wood 4 Slope Elements",te:"వుడ్ 4 వాలు భాగాలు"},s:{en:"Waxing · Free Face · Talus · Waning",te:"డాల్రింపుల్ 9-యూనిట్ నమూనా"},tgt:"t12",c:"--c-6"},
+ {t:{en:"Applied Geomorphology",te:"అనువర్తిత భూస్వరూపం"},s:{en:"Bhabar–Terai · Dams · Placers",te:"చంబల్ లోయలు, రహదారి & గ్రోయిన్లు"},tgt:"t13",c:"--c-4"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=380,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=228,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="14" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="14.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="10.8" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="16" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="13" font-weight="700" fill="#ffe6c4">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="16" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe6c4">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="150" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ QUIZ (18 QUESTIONS · BALANCED A=5, B=4, C=5, D=4 · VARIED PATTERN) ═════════ */
+const QUIZ=[
+ {q:{en:"1. How do Airy's (1855) and Pratt's (1859) hypotheses of isostasy fundamentally differ?",te:"1. ఎయిరీ (1855) మరియు ప్రాట్ (1859) భూసమతుల్యత సిద్ధాంతాల మధ్య ప్రధాన తేడా ఏమిటి?"},
+  o:[{en:"Airy assumes varying crustal density; Pratt assumes uniform density",te:"ఎయిరీ మారే సాంద్రతను; ప్రాట్ సమాన సాంద్రతను ఊహిస్తారు"},{en:"Airy assumes uniform crustal density with deeper roots under mountains; Pratt assumes uniform depth of compensation with varying densities",te:"ఎయిరీ = సమాన సాంద్రత & లోతైన వేర్లు; ప్రాట్ = ఒకే లోతులో మారే సాంద్రతలు"},{en:"Both claim oceanic crust is thicker than continental mountains",te:"రెండూ సముద్ర పలక మందంగా ఉందని చెబుతాయి"},{en:"Airy explains volcanism; Pratt explains river erosion",te:"ఎయిరీ అగ్నిపర్వతాలను; ప్రాట్ నదులను వివరిస్తారు"}],a:1,
+  e:{en:"Airy ('iceberg model') keeps uniform crustal density (~2.67 g/cm³) and balances high peaks with deep roots; Pratt uses a fixed compensation depth where taller blocks are less dense.",te:"ఎయిరీ సమాన సాంద్రత–లోతైన వేర్లను, ప్రాట్ సమాన లోతు–మారే సాంద్రతలను ప్రతిపాదించారు."}},
+ {q:{en:"2. Which 1963 discovery provided decisive quantitative proof of Harry Hess's seafloor spreading hypothesis?",te:"2. 1963లో హ్యారీ హెస్ సముద్రపు అడుగు విస్తరణ సిద్ధాంతానికి నిర్ణయాత్మక నిరూపణ అందించిన ఆవిష్కరణ ఏది?"},
+  o:[{en:"Richter earthquake magnitude scale",te:"రిక్టర్ స్కేలు"},{en:"Jigsaw match of Ural Mountains",te:"యూరల్ పర్వతాల అమరిక"},{en:"Vine–Matthews symmetrical alternating magnetic stripes parallel to mid-ocean ridges",te:"మధ్య మహాసముద్ర శ్రేణులకు ఇరువైపులా వైన్–మాథ్యూస్ సమమితి అయస్కాంత చారలు"},{en:"Isostatic glacial rebound in Patagonia",te:"పాటగోనియా హిమ సమతుల్యత"}],a:2,
+  e:{en:"Vine & Matthews (1963) demonstrated mirror-image normal and reversed palaeomagnetic bands flanking mid-ocean ridges, proving lateral plate divergence.",te:"వైన్–మాథ్యూస్ (1963) మధ్య మహాసముద్ర శ్రేణుల వద్ద సమమితి అయస్కాంత చారలను నిరూపించారు."}},
+ {q:{en:"3. In earthquake seismology, what define the S-wave and P-wave shadow zones respectively?",te:"3. భూకంప శాస్త్రంలో S-తరంగ మరియు P-తరంగ ఛాయా మండలాలను ఏ కోణాలు నిర్వచిస్తాయి?"},
+  o:[{en:"S-waves absent beyond 105° (liquid outer core); P-waves absent between 105° and 145° (core refraction)",te:"S-తరంగాలు >105° వద్ద లేవు (ద్రవ బాహ్య కేంద్రం); P-తరంగాలు 105°–145° మధ్య లేవు"},{en:"S-waves absent 40°–60°; P-waves vanish everywhere beyond 145°",te:"S 40°–60°; P >145° వద్ద లేవు"},{en:"Both P and S waves vanish strictly at 180°",te:"రెండూ 180° వద్ద మాత్రమే ఆగుతాయి"},{en:"S-waves travel through the liquid core faster than P-waves",te:"S-తరంగాలు ద్రవంలో వేగంగా ప్రయాణిస్తాయి"}],a:0,
+  e:{en:"Shear S-waves cannot propagate through liquids, vanishing globally past 105°; compressional P-waves refract downward at the core boundary, skipping 105°–145°.",te:"ద్రవ బాహ్య కేంద్రంలో S-తరంగాలు >105° వద్ద ఆగిపోతాయి; P-తరంగాలు 105°–145° మధ్య వక్రీభవనం చెందుతాయి."}},
+ {q:{en:"4. In Eduard Kober's Geosynclinal Orogen theory, what does 'Zwischengebirge' (Median Mass) represent?",te:"4. ఎడ్వర్డ్ కోబర్ భూసంక్లినల్ పర్వతోత్పత్తి సిద్ధాంతంలో 'జ్వీషెన్‌గెబిర్గ్' (మీడియన్ మాస్) దేనిని సూచిస్తుంది?"},
+  o:[{en:"Deep oceanic trench subducted beneath an island arc",te:"ద్వీప వంపు కిందకు జారే కందకం"},{en:"Molten magma feeder pipe inside a volcano",te:"అగ్నిపర్వత మాగ్మా నాళం"},{en:"Sub-glacial meltwater ridge",te:"హిమనీనద ఎస్కర్"},{en:"Stable intermontane plateau sandwiched between two flanking mountain chains (e.g., Tibetan Plateau between Kunlun & Himalaya)",te:"రెండు అంచు పర్వత శ్రేణుల మధ్య ఉండే స్థిర పీఠభూమి (ఉదా: టిబెట్ పీఠభూమి)"}],a:3,
+  e:{en:"Kober modeled opposing forelands (Kratogens) squeezing a geosyncline into two marginal ranges (Randketten) bordering an undeformed Median Mass such as the Tibetan Plateau.",te:"కున్‌లున్–హిమాలయాల మధ్య ఉన్న టిబెట్ పీఠభూమి వంటి అంతర్-పర్వత పీఠభూమిని కోబర్ 'మీడియన్ మాస్'గా పేర్కొన్నారు."}},
+ {q:{en:"5. Which igneous intrusion is a CONCORDANT lens-shaped mass injected along the crest of an anticline or trough of a syncline?",te:"5. మడత శిఖరాలు (అంటిక్లైన్) లేదా లోయల (సింక్లైన్) వంపుల వెంబడి కన్‌కార్డంట్‌గా ఏర్పడే కటకాకార అగ్నిశిల ఏది?"},
+  o:[{en:"Batholith",te:"బాథోలిత్"},{en:"Dyke",te:"డైక్"},{en:"Phacolith",te:"ఫాకోలిత్"},{en:"Stock",te:"స్టాక్"}],a:2,
+  e:{en:"Phacoliths are concordant lensoid plutons trapped in folded crests/troughs; Batholiths and Dykes are discordant (cut across strata).",te:"మడతల శిఖరాలు/లోయల వెంబడి కటకాకారంలో ఏర్పడేది ఫాకోలిత్."}},
+ {q:{en:"6. Approximately what share of India's landmass falls within BIS earthquake-prone zones (Zones II–V) according to NDMA/BIS?",te:"6. NDMA/BIS ప్రకారం భారతదేశ భూభాగంలో దాదాపు ఎంత శాతం భూకంప ప్రభావిత మండలాలలో (జోన్లు II–V) ఉంది?"},
+  o:[{en:"58.6% (~59%)",te:"58.6% (~59%)"},{en:"12.4%",te:"12.4%"},{en:"25.0%",te:"25.0%"},{en:"94.2%",te:"94.2%"}],a:0,
+  e:{en:"About 58.6% (~59%) of India's landmass is prone to moderate-to-very-severe earthquakes (Zone V covers NE India, Himalayas, Kutch & A&N).",te:"భారత భూభాగంలో సుమారు 58.6% (~59%) భూకంప ప్రభావిత ప్రాంతం కింద ఉంది."}},
+ {q:{en:"7. Which chemical weathering process transforms granite feldspar minerals into kaolinite clay?",te:"7. గ్రానైట్‌లోని ఫెల్డ్‌స్పార్ ఖనిజాలను కయోలిన్ బంకమన్నుగా మార్చే రసాయన శైథిల్య ప్రక్రియ ఏది?"},
+  o:[{en:"Frost wedging",te:"మంచు విఘటనం"},{en:"Salt crystal haloclasty",te:"లవణ స్ఫటికీకరణ"},{en:"Halite exfoliation",te:"ఎక్స్‌ఫోలియేషన్"},{en:"Hydrolysis",te:"హైడ్రోలిసిస్ (జలవిశ్లేషణ)"}],a:3,
+  e:{en:"Hydrolysis chemically reacts silicate feldspars with H⁺ and OH⁻ ions in water to produce clay minerals (kaolinite) and soluble silica.",te:"హైడ్రోలిసిస్ చర్య ద్వారా ఫెల్డ్‌స్పార్ నీటితో చర్య జరిపి కయోలిన్ బంకమన్నుగా మారుతుంది."}},
+ {q:{en:"8. Contrast Walther Penck's (1924) and L.C. King's (1948–62) slope evolution mechanisms:",te:"8. వాల్టర్ పెంక్ (1924) మరియు ఎల్.సి. కింగ్ (1948–62) వాలు పరిణామ ప్రక్రియల మధ్య సరైన పోలిక ఏది?"},
+  o:[{en:"Penck proposed Parallel Retreat; King proposed Slope Decline",te:"పెంక్ = సమాంతర వెనకడుగు; కింగ్ = వాలు తగ్గుదల"},{en:"Penck proposed Slope Replacement (basal Haldenhang grows upward); King proposed Parallel Retreat of scarps leaving a Pediment",te:"పెంక్ = వాలు భర్తీ (హాల్డెన్‌హాంగ్ పైకి పెరుగుదల); కింగ్ = సమాంతరంగా వెనక్కి తగ్గడం (పెడిమెంట్)"},{en:"Both argued slopes vanish instantly without retreat",te:"రెండూ వాలులు తక్షణమే అదృశ్యమవుతాయన్నాయి"},{en:"Neither considered tectonic uplift",te:"ఎవరూ భూఉన్నతిని ప్రస్తావించలేదు"}],a:1,
+  e:{en:"Penck argued gentle basal slopes (Haldenhang) progressively replace upper steep slopes (Slope Replacement), whereas King argued scarps retreat laterally at constant angle (Parallel Retreat → Pediplain).",te:"పెంక్ కింది వాలు పైకి విస్తరించే 'స్లోప్ రీప్లేస్‌మెంట్' ను, కింగ్ స్థిర కోణంతో వెనక్కి తగ్గే 'పారలల్ రిట్రీట్' ను ప్రతిపాదించారు."}},
+ {q:{en:"9. In Alan Wood's (1942) four-element hillslope profile, which geomorphic process dominates the uppermost convex 'Waxing Slope'?",te:"9. అలన్ వుడ్ (1942) 4-భాగాల కొండవాలు నమూనాలో, పైభాగపు కుంభాకార 'వాక్సింగ్ స్లోప్' పై ప్రధానంగా జరిగే ప్రక్రియ ఏది?"},
+  o:[{en:"Soil creep & rain-splash",te:"సాయిల్ క్రీప్ & వర్షపు బిందువుల తాకిడి"},{en:"Vertical glacial plucking",te:"హిమ ప్లకింగ్"},{en:"Free-fall boulder shattering",te:"రాతి ఫ్రీ ఫాల్"},{en:"Tidal wave-cut notching",te:"సముద్ర తరంగ కోత"}],a:0,
+  e:{en:"Waxing Convex Crest = Soil creep/rainsplash; Free Face = Rockfall; Debris Slope = Talus repose; Waning Concave Foot = Sheetwash.",te:"వాక్సింగ్ కుంభాకార శిఖరం పై సాయిల్ క్రీప్ & వర్షపు తాకిడి ప్రధానమైనవి."}},
+ {q:{en:"10. Under Horton's morphometric laws applied to Strahler stream orders, what typical range does the Bifurcation Ratio (Rb = Nu / Nu+1) occupy in uniform basins?",te:"10. హోర్టన్–స్ట్రాలర్ నదీ పరీవాహక కొలతల్లో, ఏకరూప భూభాగాల్లో విభజన నిష్పత్తి (Rb) సాధారణంగా ఏ పరిధిలో ఉంటుంది?"},
+  o:[{en:"0.1 to 0.8",te:"0.1 నుండి 0.8"},{en:"15 to 25",te:"15 నుండి 25"},{en:"3.0 to 5.0",te:"3.0 నుండి 5.0"},{en:"50 to 100",te:"50 నుండి 100"}],a:2,
+  e:{en:"In basins free of strong structural fault distortion, Rb consistently averages between 3.0 and 5.0; values >6–10 point to acute fault/geologic control.",te:"భ్రంశాల ప్రభావం లేని ఏకరూప బేసిన్లలో విభజన నిష్పత్తి <i>R</i><sub>b</sub> సాధారణంగా 3 నుండి 5 మధ్య ఉంటుంది."}},
+ {q:{en:"11. Which glacial depositional landform consists of UNSORTED boulder clay till shaped into asymmetric 'basket-of-eggs' hills indicating ice-flow direction?",te:"11. హిమనీనదం కదిలిన దిశను సూచిస్తూ 'బాస్కెట్ ఆఫ్ ఎగ్స్' ఆకారంలో క్రమరహిత టిల్‌తో ఏర్పడే నిక్షేపణ స్వరూపం ఏది?"},
+  o:[{en:"Esker",te:"ఎస్కర్"},{en:"Kame terrace",te:"కేమ్ వేదిక"},{en:"Outwash delta",te:"అవుట్‌వాష్ డెల్టా"},{en:"Drumlin",te:"డ్రమ్లిన్"}],a:3,
+  e:{en:"Drumlins are streamlined unsorted till hills whose blunt steep stoss side faces upstream toward oncoming ice; Eskers and Kames are sorted meltwater deposits.",te:"డ్రమ్లిన్లు క్రమరహిత టిల్‌తో ఏర్పడి 'బాస్కెట్ ఆఫ్ ఎగ్స్' భూస్వరూపాన్ని ఇస్తాయి."}},
+ {q:{en:"12. How do the horns of an arid Barchan sand dune orient relative to the prevailing wind direction?",te:"12. ఎడారిలో అర్ధచంద్రాకార బార్కాన్ ఇసుక దిబ్బ కొమ్ములు గాలి దిశకు ఏ వైపు చూపుతాయి?"},
+  o:[{en:"Pointing directly UPWIND into approaching wind",te:"గాలి వచ్చే దిశకు (Upwind)"},{en:"Pointing DOWNWIND (away from wind, leeward)",te:"గాలి వెళ్లే దిశకు (Downwind)"},{en:"Rotating vertically above bedrock",te:"నిలువుగా ఉంటాయి"},{en:"Always perpendicular to coastlines",te:"ఎల్లప్పుడూ తీరానికి లంబంగా"}],a:1,
+  e:{en:"On barren sand sheets, dune tips migrate faster than the central crest, making Barchan horns point DOWNWIND; vegetation-anchored Parabolic dunes point UPWIND.",te:"బార్కాన్ దిబ్బ కొమ్ములు గాలి వెళ్లే దిశకు (Downwind) ఉంటాయి; పారాబొలిక్ దిబ్బ కొమ్ములు గాలి వచ్చే దిశకు ఉంటాయి."}},
+ {q:{en:"13. A coastline formed by partial marine submergence of parallel folded mountain ranges, leaving elongated islands parallel to shore, is called:",te:"13. తీరానికి సమాంతరంగా ఉన్న మడత పర్వత శ్రేణులు సముద్రంలో పాక్షికంగా మునగడం వల్ల పొడవైన దీవులతో ఏర్పడే తీరం ఏది?"},
+  o:[{en:"Concordant / Dalmatian Coast",te:"కన్‌కార్డంట్ / డల్మాటియన్ తీరం"},{en:"Ria Coast",te:"రియా తీరం"},{en:"Fjord Coast",te:"ఫ్యోర్డ్ తీరం"},{en:"Estuarine Delta Coast",te:"డెల్టా తీరం"}],a:0,
+  e:{en:"Dalmatian (Adriatic Croatia) coasts submerge longitudinal fold valleys/ridges; Ria coasts drown transverse river valleys; Fjord coasts drown deep glacial troughs.",te:"తీరానికి సమాంతరంగా ఉన్న పర్వతాలు మునిగితే డల్మాటియన్ తీరం; నదీ లోయలు మునిగితే రియా తీరం ఏర్పడతాయి."}},
+ {q:{en:"14. What sequence accurately orders Karst surface solution hollows from smallest to largest?",te:"14. సున్నపురాయి (కార్స్ట్) ఉపరితల కరిగిపోయే గుంటలను చిన్న నుండి పెద్దకు సరైన వరుసలో అమర్చండి:"},
+  o:[{en:"Polje → Uvala → Sinkhole/Doline → Lapies",te:"పోల్జే → యువాల → డోలిన్ → లాపీస్"},{en:"Doline → Polje → Lapies → Travertine",te:"డోలిన్ → పోల్జే → లాపీస్"},{en:"Sinkhole / Doline → Coalesced Uvala → Giant Polje",te:"సింక్‌హోల్ / డోలిన్ → యువాల → అతిపెద్ద పోల్జే"},{en:"Stalagmite → Stalactite → Arch → Stack",te:"స్టాలగ్మైట్ → స్టాలక్టైట్ → ఆర్చ్"}],a:2,
+  e:{en:"Individual funnel-shaped Dolines/sinkholes coalesce into larger compound Uvalas and expand further into vast flat-floored tectonic-karst Poljes.",te:"డోలిన్లు కలిసి యువాలగా, అవి మరింత విస్తరించి అతిపెద్ద పోల్జేలుగా మారతాయి."}},
+ {q:{en:"15. Which theorist replaced time-dependent stages of Davis with 'Dynamic Equilibrium' adjusted continuously to rock resistance and process rates (1960)?",te:"15. డేవిస్ కాల-దశల చక్రాన్ని తిరస్కరించి 1960లో శిలా నిరోధకతకు అనుగుణంగా ఉండే 'గతిశీల సమతుల్యత' (Dynamic Equilibrium) సిద్ధాంతాన్ని ఎవరు ప్రతిపాదించారు?"},
+  o:[{en:"John T. Hack",te:"జాన్ టి. హాక్"},{en:"Eduard Suess",te:"ఎడ్వర్డ్ సూస్"},{en:"G.K. Gilbert",te:"జి.కె. గిల్బర్ట్"},{en:"W.D. Thornbury",te:"డబ్ల్యు.డి. థార్న్‌బరీ"}],a:0,
+  e:{en:"J.T. Hack (1960) proposed Dynamic Equilibrium in Appalachian geomorphology, removing Davis's Youth–Maturity–Old Age cycle.",te:"1960లో జె.టి. హాక్ గతిశీల సమతుల్యత సిద్ధాంతాన్ని ప్రతిపాదించారు."}},
+ {q:{en:"16. Who criticized Davis's Geographical Cycle for treating drainage basins as closed thermodynamic systems rather than 'Open Systems' (1962)?",te:"16. నదీ పరీవాహకాలను 'ఓపెన్ సిస్టమ్'గా కాకుండా క్లోజ్డ్ సిస్టమ్‌గా పరిగణించినందుకు 1962లో డేవిస్ సిద్ధాంతాన్ని ఎవరు విమర్శించారు?"},
+  o:[{en:"Alfred Wegener",te:"ఆల్ఫ్రెడ్ వెజినర్"},{en:"L.C. King",te:"ఎల్.సి. కింగ్"},{en:"S.W. Wooldridge",te:"ఎస్.డబ్ల్యు. వూల్డ్‌రిడ్జ్"},{en:"R.J. Chorley",te:"ఆర్.జె. చోర్లీ"}],a:3,
+  e:{en:"Richard J. Chorley (1962) applied General Systems Theory, arguing landscapes continuously receive and export mass/energy as open systems.",te:"1962లో ఆర్.జె. చోర్లీ భూస్వరూప వ్యవస్థలను 'ఓపెన్ సిస్టమ్'గా వివరించారు."}},
+ {q:{en:"17. In India, why do road-cuts across Himalayas or Western Ghats suffer severe planar landslides when sedimentary beds 'daylight' toward the valley?",te:"17. హిమాలయాలు లేదా పశ్చిమ కనుమల్లో రోడ్డు కటింగ్ వైపు శిలా పొరల వాలు (Dip) ఉంటే తీవ్ర కొండచరియలు ఎందుకు విరిగిపడతాయి?"},
+  o:[{en:"Glacial plucking increases bedrock density",te:"హిమ ప్లకింగ్ సాంద్రతను పెంచుతుంది"},{en:"Excavation removes basal toe support along weak dip-slope bedding planes",te:"రోడ్డు తవ్వకం వల్ల బలహీనమైన రాతి పొరల అడుగు ఆధారం తొలగిపోయి బరువు కిందకు జారుతుంది"},{en:"Earthquake S-waves focus at 145°",te:"S-తరంగాలు 145° వద్ద కేంద్రీకృతమవుతాయి"},{en:"Aeolian saltation lifts boulders",te:"పవన సాల్టేషన్ రాళ్లను ఎత్తుతుంది"}],a:1,
+  e:{en:"Removing toe support on valley-dipping strata creates daylighting slip planes lubricated by monsoon seepage, a key principle of applied engineering geomorphology.",te:"లోయ వైపు వాలి ఉన్న శిలా పొరల అడుగు ఆధారం తవ్వకంలో కోల్పోవడం వల్ల వర్షాకాలంలో కొండచరియలు జారిపడతాయి."}},
+ {q:{en:"18. According to Britannica/geochemical Clarke averages, which two elements together form ~74.3% by weight of the Earth's solid crust?",te:"18. భూపటలం బరువులో దాదాపు ~74.3% వాటా కలిగిన మొదటి రెండు మూలకాలు ఏవి?"},
+  o:[{en:"Iron (46.6%) & Nickel (27.7%)",te:"ఇనుము & నికెల్"},{en:"Magnesium (46.6%) & Calcium (27.7%)",te:"మెగ్నీషియం & కాల్షియం"},{en:"Oxygen (46.6%) & Silicon (27.7%)",te:"ఆక్సిజన్ (46.6%) & సిలికాన్ (27.7%)"},{en:"Aluminum (46.6%) & Carbon (27.7%)",te:"అల్యూమినియం & కార్బన్"}],a:2,
+  e:{en:"Oxygen (46.6%) + Silicon (27.7%) = ~74.3% of Earth's crust by weight, forming the silicate mineral foundation of crustal rocks.",te:"ఆక్సిజన్ (46.6%) & సిలికాన్ (27.7%) కలిసి భూపటలం బరువులో ~74.3% ఉంటాయి."}}
+];
+
+/* ═════════ 18 FLASHCARDS ═════════ */
+const FC=[
+ {f:{en:"James Hutton's Uniformitarianism (1785) & Thornbury's Tertiary-age rule?",te:"హట్టన్ ఏకరూపత & థార్న్‌బరీ టెర్షియరీ నియమం?"},b:{en:"'The present is the key to the past' (physical laws constant, rates vary); little Earth relief is older than Tertiary (~66 Ma) and most is no older than Pleistocene.",te:"'వర్తమానమే భూతకాలానికి తాళం చెవి'; నేటి భూస్వరూపాలు ఎక్కువగా టెర్షియరీ–ప్లీస్టోసీన్ కాలానివి."}},
+ {f:{en:"Airy (1855) vs Pratt (1859) Isostasy?",te:"ఎయిరీ (1855) vs ప్రాట్ (1859) భూసమతుల్యత?"},b:{en:"Airy = uniform density (~2.67) + deeper roots under high mountains ('icebergs'). Pratt = uniform depth of compensation + lighter density columns rising higher.",te:"ఎయిరీ = సమాన సాంద్రత + లోతైన వేర్లు; ప్రాట్ = సమాన లోతు + వేర్వేరు సాంద్రతలు."}},
+ {f:{en:"Wegener (1912), Hess (1962) & Vine–Matthews (1963) link?",te:"వెజినర్, హెస్ & వైన్–మాథ్యూస్ మధ్య సంబంధం?"},b:{en:"Wegener proposed Pangaea/Panthalassa drift; Hess proposed ridge seafloor spreading; Vine–Matthews proved it via symmetrical alternating magnetic stripes.",te:"వెజినర్ ఖండచలన; హెస్ సముద్ర విస్తరణ; వైన్–మాథ్యూస్ అయస్కాంత చారలతో నిరూపించారు."}},
+ {f:{en:"Kober's Geosynclinal Orogen terms (Kratogen, Randketten, Zwischengebirge)?",te:"కోబర్ పర్వతోత్పత్తి పదాలు ఏవి?"},b:{en:"Rigid Kratogens squeeze sedimentary geosynclines into twin marginal chains (Randketten) flanking a Median Mass / Zwischengebirge (e.g., Tibet between Kunlun & Himalaya).",te:"క్రాటోజెన్ల మధ్య అవక్షేపాలు నలిగి రాండ్‌కెట్టెన్ శ్రేణులు & మీడియన్ మాస్ (టిబెట్) ఏర్పడతాయి."}},
+ {f:{en:"P-wave & S-wave shadow zone angles + what each proves?",te:"P & S-తరంగ ఛాయా మండల కోణాలు & అవి ఏమి నిరూపిస్తాయి?"},b:{en:"S-waves vanish past 105° (~41.7% of arc) → liquid outer core; P-waves skip 105°–145° (~22.2% arc) due to sharp velocity refraction at the core–mantle boundary.",te:"S-తరంగాలు >105° వద్ద ఆగుతాయి (ద్రవ బాహ్య కేంద్రం); P-తరంగాలు 105°–145° మధ్య వక్రీభవనం చెందుతాయి."}},
+ {f:{en:"Concordant vs Discordant Igneous Plutons?",te:"సమాంతర (Concordant) vs అడ్డంగా కత్తిరించే (Discordant) ప్లుటాన్లు?"},b:{en:"Concordant (parallel to bedding): Sill, Laccolith (dome), Lopolith (saucer), Phacolith (fold lens). Discordant (cross-cutting): Batholith, Stock/Boss, Dyke.",te:"కన్‌కార్డంట్: సిల్, లాకోలిత్, లోపోలిత్, ఫాకోలిత్. డిస్కార్డంట్: బాథోలిత్, డైక్."}},
+ {f:{en:"BIS Indian Seismic Zones & total vulnerable landmass percentage?",te:"BIS భారత భూకంప జోన్లు & ప్రభావిత భూభాగ శాతం?"},b:{en:"Four active zones: II (Low), III (Moderate), IV (Severe), V (Very Severe — NE, Himalaya, Kutch, A&N); ~58.6% (~59%) of India's landmass is vulnerable.",te:"జోన్లు II, III, IV, V; భారత భూభాగంలో ~58.6% భూకంప ప్రభావిత ప్రాంతం."}},
+ {f:{en:"Exfoliation domes vs Hydrolysis vs Carbonation?",te:"ఎక్స్‌ఫోలియేషన్ vs హైడ్రోలిసిస్ vs కార్బోనేషన్?"},b:{en:"Exfoliation = physical unloading/sheet spalling of granite; Hydrolysis = chemical water reaction turning feldspar into clay; Carbonation = carbonic acid dissolving CaCO₃ karst.",te:"ఎక్స్‌ఫోలియేషన్ = భౌతిక పొలుసులు; హైడ్రోలిసిస్ = బంకమన్ను; కార్బోనేషన్ = కార్స్ట్."}},
+ {f:{en:"Four Landscape Theorists & their iconic end-forms?",te:"4 భూస్వరూప శాస్త్రవేత్తలు & వారి అంతిమ స్వరూపాలు?"},b:{en:"Davis (1899 Slope Decline) → Peneplain/Monadnock; Penck (1924 Slope Replacement) → Endrumpf; King (1948–62 Parallel Retreat) → Pediplain/Bornhardt; Hack (1960) → Dynamic Equilibrium.",te:"డేవిస్ → పెనిప్లెయిన్; పెంక్ → ఎండ్రంఫ్; కింగ్ → పెడిప్లెయిన్; హాక్ → గతిశీల సమతుల్యత."}},
+ {f:{en:"Strahler ordering & Horton's Bifurcation Ratio (Rb)?",te:"స్ట్రాలర్ నదీ క్రమం & హోర్టన్ విభజన నిష్పత్తి (<i>R</i><sub>b</sub>)?"},b:{en:"Two Order-u channels join to make Order u+1; Rb = Nu / Nu+1 typically 3.0–5.0 in uniform basins; higher Rb indicates fault/structural control.",te:"రెండు u-క్రమ వాగులు u+1 ను ఏర్పరుస్తాయి; సాధారణ <i>R</i><sub>b</sub> 3.0–5.0."}},
+ {f:{en:"Knickpoint + Paired River Terraces geomorphic significance?",te:"నిక్‌పాయింట్ + జత నదీ వేదికల ప్రాముఖ్యత?"},b:{en:"Diagnostic proof of Rejuvenation (fall in sea base-level or tectonic uplift interrupting equilibrium and causing renewed vertical downcutting).",te:"భూఉన్నతి లేదా సముద్ర మట్టం తగ్గడం వల్ల నది మళ్లీ లోతుగా కోయడం (పునరుజ్జీవనం) జరిగిందని సూచిస్తాయి."}},
+ {f:{en:"Glacial Till vs Glacio-Fluvial Stratified Deposits?",te:"హిమ టిల్ vs హిమ-నదీ పొరల నిక్షేపాలు?"},b:{en:"Till (unsorted ice-laid): Moraines & Drumlins ('basket of eggs'). Stratified meltwater sands/gravels: Eskers (sinuous ridges), Kames & Outwash plains.",te:"టిల్: మొరైన్లు, డ్రమ్లిన్; కరిగిన నీటి పొరలు: ఎస్కర్, కేమ్ & అవుట్‌వాష్."}},
+ {f:{en:"Yardang vs Zeugen (Aeolian erosion)?",te:"యార్డాంగ్ vs జ్యూగెన్ (పవన క్షయం) తేడా?"},b:{en:"Yardangs erode steep vertical ridges between alternating hard/soft vertical strata; Zeugen cap tabular flat-topped mesas/pedestals formed on horizontal caprock.",te:"యార్డాంగ్ నిలువు శిలా పొరలపై, జ్యూగెన్ క్షితిజ సమాంతర కఠిన శిలా పొరలపై ఏర్పడతాయి."}},
+ {f:{en:"Barchan vs Parabolic dune horn orientation?",te:"బార్కాన్ vs పారాబొలిక్ ఇసుక దిబ్బ కొమ్ముల దిశ?"},b:{en:"Barchan (mobile barren sand) = horns point DOWNWIND; Parabolic (vegetation-anchored flanks) = horns point UPWIND.",te:"బార్కాన్ కొమ్ములు గాలి వెళ్లే దిశకు (Downwind); పారాబొలిక్ గాలి వచ్చే దిశకు."}},
+ {f:{en:"Ria vs Fjord vs Dalmatian Coast?",te:"రియా vs ఫ్యోర్డ్ vs డల్మాటియన్ తీరాల తేడా?"},b:{en:"Ria = drowned river valleys; Fjord = drowned deep glaciated troughs; Dalmatian = drowned mountain fold ridges running parallel to coastline.",te:"రియా = మునిగిన నదీ లోయ; ఫ్యోర్డ్ = మునిగిన హిమ లోయ; డల్మాటియన్ = సమాంతర పర్వత తీరం."}},
+ {f:{en:"Alan Wood's 4 Slope Elements (top to bottom) & process?",te:"వుడ్ 4 వాలు భాగాలు & వాటి ప్రక్రియలు?"},b:{en:"(1) Waxing Crest (soil creep), (2) Free Face (bare rockfall cliff), (3) Debris Slope (talus/scree ~25°–35°), (4) Waning Concave Pediment (sheetwash).",te:"వాక్సింగ్ (క్రీప్) → ఫ్రీ ఫేస్ (రాతి పతనం) → డెబ్రిస్ (టాలస్) → వానింగ్ (షీట్‌వాష్)."}},
+ {f:{en:"Peltier Morphogenetic Regions vs Chorley Open Systems?",te:"పెల్టియర్ మార్ఫోజెనెటిక్ ప్రాంతాలు vs చోర్లీ ఓపెన్ సిస్టమ్?"},b:{en:"Peltier (1950) mapped 9 climatic process regimes; Chorley (1962) framed drainage basins as Open Thermodynamic Systems (unlike Davis's closed system).",te:"పెల్టియర్ 9 శీతోష్ణస్థితి ప్రాంతాలు; చోర్లీ (1962) ఓపెన్ థర్మోడైనమిక్ సిస్టమ్ నమూనా."}},
+ {f:{en:"5 Applied Geomorphology fields in India?",te:"భారతదేశంలో అనువర్తిత భూస్వరూప శాస్త్ర 5 రంగాలు?"},b:{en:"(1) Bhabar–Terai & palaeochannel groundwater, (2) Arch/Tehri dam gorge engineering, (3) Laterite bauxite & coastal monazite placers, (4) Dip-slope road landslide control, (5) Chambal gullies & coastal groynes.",te:"భాబర్–టెరాయ్ జలాలు, డ్యామ్ పునాది, బాక్సైట్–ప్లేసర్లు, రాతివాలు రోడ్లు & చంబల్–గ్రోయిన్ రక్షణ."}}
+];
+
+/* ═════════ 15 MNEMONICS ═════════ */
+const MN=[
+ {code:"Hu-1785 · Th-TePl",t:{en:"1. Uniformity & Tertiary Youth",te:"1. ఏకరూపత & థార్న్‌బరీ"},p:{en:"Hutton (1785): Present is key to past; Thornbury: Little topography predates Tertiary/Pleistocene shifts.",te:"హట్టన్ ఏకరూపత; థార్న్‌బరీ టెర్షియరీ–ప్లీస్టోసీన్ సూత్రం."}},
+ {code:"Ai-Den · Pra-Dep",t:{en:"2. Airy vs Pratt Isostasy",te:"2. ఎయిరీ vs ప్రాట్ సమతుల్యత"},p:{en:"Airy = Equal Density (deeper iceberg roots); Pratt = Equal Compensation Depth (lighter mountain density).",te:"ఎయిరీ = సమాన సాంద్రత; ప్రాట్ = సమాన లోతు."}},
+ {code:"We-12 → He-62 → VM-63",t:{en:"3. Tectonic Proof Timeline",te:"3. ప్లేట్ టెక్టానిక్స్ కాలక్రమం"},p:{en:"Wegener 1912 Drift → Hess 1962 Spreading → Vine–Matthews 1963 Stripes → 1967–68 Plate Tectonics.",te:"వెజినర్ (1912) → హెస్ (1962) → వైన్–మాథ్యూస్ (1963)."}},
+ {code:"Kra → Geosync → Med-Mass",t:{en:"4. Kober Orogen Chain",te:"4. కోబర్ పర్వతోత్పత్తి"},p:{en:"Opposing Kratogens compress geosyncline margins (Randketten) around a stable Median Mass (Tibet).",te:"క్రాటోజెన్ల మధ్య రాండ్‌కెట్టెన్ శ్రేణులు & టిబెట్ మీడియన్ మాస్."}},
+ {code:"Si-La-Lo-Pha vs Ba-Dy",t:{en:"5. Igneous Pluton Split",te:"5. అగ్నిశిల ప్లుటాన్లు"},p:{en:"Concordant: Sill, Laccolith, Lopolith, Phacolith. Discordant cross-cutters: Batholith & Dyke.",te:"సమాంతర: సిల్, లాకోలిత్, లోపోలిత్, ఫాకోలిత్; అడ్డంగా: బాథోలిత్, డైక్."}},
+ {code:"S > 105° · P 105–145°",t:{en:"6. Seismic Core Shadow",te:"6. భూకంప ఛాయా మండలం"},p:{en:"S-waves vanish past 105° (liquid outer core); P-waves refract around 105°–145°; India ~58.6% BIS Zones II–V.",te:"&gt;105° S-అదృశ్యం; 105°–145° P-ఛాయా మండలం; భారత్ ~58.6%."}},
+ {code:"O 46.6 · Si 27.7",t:{en:"7. Crustal Clarke Duo",te:"7. భూపటల మూలకాలు"},p:{en:"Oxygen (46.6%) + Silicon (27.7%) form ~74.3% of the Earth's silicate crust by weight.",te:"ఆక్సిజన్ (46.6%) + సిలికాన్ (27.7%) = ~74.3% భూపటల బరువు."}},
+ {code:"Fr-9 · Hy-Cl · Ca-Ka",t:{en:"8. Weathering Mechanics",te:"8. శిలా శైథిల్యం"},p:{en:"Frost expands ~9%; Hydrolysis turns granite feldspar to clay; Carbonation carves limestone karst.",te:"మంచు విఘటనం ~9%; హైడ్రోలిసిస్ → బంకమన్ను; కార్బోనేషన్ → కార్స్ట్."}},
+ {code:"Da-Pen · Pe-End · Ki-Ped",t:{en:"9. Three Cycle End-Forms",te:"9. మూడు చక్ర అంతిమ రూపాలు"},p:{en:"Davis (1899) → Peneplain; Penck (1924) → Endrumpf; King → Pediplain + Bornhardt; Hack → Dynamic Eq.",te:"డేవిస్ పెనిప్లెయిన్, పెంక్ ఎండ్రంఫ్, కింగ్ పెడిప్లెయిన్, హాక్ సమతుల్యత."}},
+ {code:"Strahler Rb = 3–5",t:{en:"10. Drainage Law Rule",te:"10. స్ట్రాలర్ విభజన నిష్పత్తి"},p:{en:"Horton Bifurcation Ratio (Nu / Nu+1) stays 3–5 in uniform strata; spikes &gt;6 signal active fault control.",te:"ఏకరూప బేసిన్లలో <i>R</i><sub>b</sub> 3–5; &gt;6 అంటే భ్రంశ ప్రభావం."}},
+ {code:"Till-Drum · Melt-Esker",t:{en:"11. Glacial Till vs Meltwater",te:"11. హిమ టిల్ vs నీటి పొరలు"},p:{en:"Unsorted Ice Till = Moraine & Drumlin; Sorted Meltwater = Esker (sinuous ridge), Kame & Outwash.",te:"డ్రమ్లిన్/మొరైన్ = క్రమరహిత టిల్; ఎస్కర్/కేమ్ = కరిగిన నీటి పొరలు."}},
+ {code:"Yar-Vert · Zeu-Hor · Bar-Down",t:{en:"12. Arid Aeolian Triplet",te:"12. పవన భూస్వరూప త్రయం"},p:{en:"Yardang cuts vertical beds; Zeugen caps horizontal beds; Barchan dune horns point DOWNWIND.",te:"యార్డాంగ్ నిలువు పొరలు; జ్యూగెన్ సమాంతర కప్పు; బార్కాన్ గాలి దిశ కొమ్ములు."}},
+ {code:"Ca-Ar-St · Do-Uv-Po",t:{en:"13. Wave vs Karst Series",te:"13. తీర & కార్స్ట్ శ్రేణి"},p:{en:"Waves: Cave→Arch→Stack→Stump; Karst hollows expand: Doline→Uvala→Polje.",te:"గుహ→ఆర్చ్→స్టాక్→స్టంప్; డోలిన్→యువాల→పోల్జే."}},
+ {code:"Wa–Fr–De–Wa (1942)",t:{en:"14. Wood's 4 Slope Elements",te:"14. వుడ్ 4 వాలు భాగాలు"},p:{en:"Waxing (Creep) → Free Face (Fall) → Debris (25°–35° Talus) → Waning Pediment (Sheetwash).",te:"వాక్సింగ్ → ఫ్రీ ఫేస్ → డెబ్రిస్ → వానింగ్."}},
+ {code:"Bhabar-Lose · Dip-Slide",t:{en:"15. Applied Geomorphology",te:"15. అనువర్తిత భూస్వరూపం"},p:{en:"Bhabar gravels recharge groundwater, Dip-slopes risk roadslides, Chambal needs check-dams, Chorley '62 = Open Basin.",te:"భాబర్ నీటి ఇంకడం, రాతివాలు కొండచరియలు, చంబల్ చెక్‌డ్యాములు & చోర్లీ ఓపెన్ సిస్టమ్."}}
+];
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--indigo)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("south");if(mapsPlayed)playLinks();
+ drawMapSvg();selTier(curTier);renderLocChart();if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.15});
+ co.observe($("#locChart"));
+ const ids=["maps","pillars","sector","conflicts","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"unit28-endogenic-geomorphology":"unit28-exogenic-applied-geomorphology")+".svg")));
+ // studio controls
+ $("#uPreset").addEventListener("change",e=>{S.preset=e.target.value;studioSync()});
+ $("#uStage").addEventListener("input",e=>{S.stage=+e.target.value;studioSync()});
+ $("#uResis").addEventListener("input",e=>{S.resis=+e.target.value;studioSync()});
+ $("#tgGrid").addEventListener("click",()=>{S.grid=!S.grid;studioSync()});
+ $("#tgLabs").addEventListener("click",()=>{S.labs=!S.labs;studioSync()});
+ $("#btnKing").addEventListener("click",()=>{S.preset="slope_models";S.stage=65;S.resis=1.5;studioSync();toast("⛰️ King Parallel Retreat @ Stage 65%!")});
+ $("#btnShadow").addEventListener("click",()=>{S.preset="seismic_shadow";S.stage=69;studioSync();toast("🌍 Locked inside 105°–145° Seismic Shadow Zone!")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`unit28-${S.preset}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>

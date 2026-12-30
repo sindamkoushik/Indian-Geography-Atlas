@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Indian Geography Atlas | భారత భూగోళశాస్త్ర సమగ్ర అట్లాస్ (32 Units)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg-deep:#060913;
+  --bg-card:rgba(15,23,42,.78);
+  --bg-panel:rgba(15,23,42,.88);
+  --gold:#f5b942;
+  --gold-soft:#fde68a;
+  --title-gold:#fef3c7;
+  --saffron:#f97316;
+  --emerald:#10b981;
+  --sky:#38bdf8;
+  --ink:#f1f5f9;
+  --muted:#94a3b8;
+  --line:rgba(245,185,66,.22);
+  --line-soft:rgba(148,163,184,.18);
+  --shadow:0 20px 50px rgba(0,0,0,.55);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Inter','Noto Sans Telugu',system-ui,-apple-system,sans-serif;
+  background:var(--bg-deep);
+  color:var(--ink);
+  min-height:100vh;
+  overflow-x:hidden;
+  line-height:1.55;
+}
+h1,h2,h3,.font-display{font-family:'Cinzel','Noto Sans Telugu',serif}
+.te-font{font-family:'Noto Sans Telugu','Inter',sans-serif}
+
+/* ═════════ FIXED CARTOGRAPHIC INDIA MAP BACKDROP ═════════ */
+#india-map-bg{
+  position:fixed;inset:0;z-index:0;
+  pointer-events:none;
+  transition:filter .45s ease,opacity .45s ease;
+  background:
+    radial-gradient(circle at 50% 42%,rgba(24,39,74,.55) 0%,rgba(9,14,30,.92) 62%,#060913 100%);
+}
+#india-map-bg svg{width:100%;height:100%;display:block}
+body.map-focus-mode #india-map-bg{pointer-events:auto;z-index:35;background:rgba(6,9,19,.97)}
+body.map-focus-mode #app-shell{opacity:.07;pointer-events:none;filter:blur(2px)}
+body.map-focus-mode .map-overlay-scrim{opacity:0}
+
+.map-overlay-scrim{
+  position:fixed;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(6,9,19,.52) 0%,rgba(6,9,19,.24) 40%,rgba(6,9,19,.72) 100%);
+  transition:opacity .4s ease;
+}
+
+.map-pin-group{cursor:pointer;pointer-events:auto}
+.map-pin-dot{transform-box:fill-box;transform-origin:center;transition:transform .18s ease}
+.map-pin-hover-ring{opacity:0;transition:opacity .18s ease}
+.map-pin-group:hover .map-pin-dot{transform:scale(1.24)}
+.map-pin-group:hover .map-pin-hover-ring{opacity:.92}
+.map-pin-pulse{animation:pinPulse 2.4s infinite ease-out;transform-box:fill-box;transform-origin:center;pointer-events:none}
+@keyframes pinPulse{
+  0%{opacity:.85;transform:scale(1)}
+  75%{opacity:0;transform:scale(2.1)}
+  100%{opacity:0;transform:scale(2.2)}
+}
+
+/* ═════════ BOTTOM-RIGHT MAP HUD & MAP FOCUS CONTROLS ═════════ */
+#map-hud{
+  position:fixed;right:20px;bottom:20px;z-index:45;
+  display:flex;align-items:center;gap:12px;
+  padding:11px 15px;border-radius:14px;
+  background:rgba(10,16,32,.92);
+  border:1px solid rgba(245,185,66,.45);
+  backdrop-filter:blur(12px);
+  box-shadow:0 12px 32px rgba(0,0,0,.65);
+  max-width:min(92vw,470px);
+}
+#map-focus-bar{
+  position:fixed;top:18px;left:50%;transform:translateX(-50%);z-index:46;
+  display:none;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;
+  padding:8px 14px;border-radius:999px;
+  background:rgba(10,16,32,.94);border:1px solid rgba(245,185,66,.45);
+  backdrop-filter:blur(12px);box-shadow:0 12px 30px rgba(0,0,0,.65);
+  max-width:min(94vw,860px);
+}
+body.map-focus-mode #map-focus-bar{display:flex}
+.map-layer-btn{
+  border:1px solid var(--line-soft);background:rgba(6,9,19,.8);color:#cbd5e1;
+  border-radius:999px;padding:5px 11px;font-size:11.5px;font-weight:600;cursor:pointer;transition:.2s ease;
+}
+.map-layer-btn:hover,.map-layer-btn.active{background:var(--gold);color:#060913;border-color:transparent}
+.map-focus-exit{
+  border:1px solid rgba(249,115,22,.5);background:rgba(249,115,22,.16);color:#fdba74;
+  border-radius:999px;padding:5px 12px;font-size:11.5px;font-weight:700;cursor:pointer;
+}
+.map-focus-exit:hover{background:var(--saffron);color:#060913}
+.hud-dot{width:9px;height:9px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold);flex-shrink:0}
+.hud-text{font-size:12px;line-height:1.35;color:var(--ink)}
+.hud-text strong{color:var(--title-gold);display:block;font-size:12.5px}
+.hud-btn{
+  border:1px solid rgba(245,185,66,.45);background:rgba(245,185,66,.14);color:var(--title-gold);
+  border-radius:9px;padding:6px 10px;font-size:11.5px;font-weight:600;cursor:pointer;white-space:nowrap;
+  transition:.2s ease;
+}
+.hud-btn:hover{background:var(--gold);color:#060913}
+
+/* ═════════ APP SHELL ═════════ */
+#app-shell{position:relative;z-index:10;transition:opacity .35s ease,filter .35s ease}
+.container{max-width:1280px;margin:0 auto;padding:0 20px}
+
+/* ═════════ STICKY TOP HEADER ═════════ */
+.top-header{
+  position:sticky;top:0;z-index:30;
+  background:rgba(6,9,19,.86);
+  backdrop-filter:blur(14px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:14px 20px;max-width:1280px;margin:0 auto;flex-wrap:wrap;
+}
+.brand{display:flex;align-items:center;gap:14px;min-width:240px}
+.brand-seal{
+  width:46px;height:46px;border-radius:12px;display:grid;place-items:center;flex-shrink:0;
+  background:linear-gradient(135deg,rgba(245,185,66,.22),rgba(249,115,22,.16));
+  border:1px solid rgba(245,185,66,.5);box-shadow:0 0 22px rgba(245,185,66,.18);
+}
+.brand-title{font-size:clamp(1.05rem,2vw,1.42rem);color:var(--title-gold);letter-spacing:.03em;line-height:1.15}
+.brand-sub{font-size:12.5px;color:var(--gold-soft);opacity:.88;margin-top:2px}
+.header-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+.progress-pill{
+  display:flex;align-items:center;gap:10px;
+  padding:7px 13px;border-radius:12px;
+  background:rgba(15,23,42,.85);border:1px solid var(--line);font-size:12.5px;
+}
+.progress-bar-wrap{width:84px;height:7px;background:rgba(148,163,184,.2);border-radius:99px;overflow:hidden}
+.progress-bar-fill{height:100%;width:0%;background:linear-gradient(90deg,var(--gold),var(--emerald));transition:width .35s ease}
+
+.hdr-btn{
+  display:inline-flex;align-items:center;gap:6px;
+  padding:8px 13px;border-radius:11px;font-size:12.5px;font-weight:600;
+  background:rgba(15,23,42,.85);color:var(--ink);border:1px solid var(--line);
+  cursor:pointer;transition:.2s ease;
+}
+.hdr-btn:hover,.hdr-btn.active{border-color:var(--gold);background:rgba(245,185,66,.18);color:var(--title-gold)}
+
+/* ═════════ HERO BANNER ═════════ */
+.hero{padding:30px 0 18px}
+.hero-card{
+  background:linear-gradient(135deg,rgba(15,23,42,.86),rgba(9,14,30,.9));
+  border:1px solid var(--line);border-radius:22px;padding:24px 26px;
+  box-shadow:var(--shadow);backdrop-filter:blur(12px);
+  display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+}
+.hero-badge{
+  display:inline-flex;align-items:center;gap:8px;font-size:11.5px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;
+  color:var(--gold);background:rgba(245,185,66,.11);border:1px solid rgba(245,185,66,.32);
+  padding:4px 11px;border-radius:999px;margin-bottom:10px;
+}
+.hero h2{font-size:clamp(1.35rem,2.6vw,1.95rem);color:var(--title-gold);margin-bottom:6px}
+.hero p{max-width:740px;color:#cbd5e1;font-size:14px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(92px,1fr));gap:10px}
+.stat-box{
+  padding:11px 14px;border-radius:14px;text-align:center;
+  background:rgba(6,9,19,.72);border:1px solid var(--line-soft);
+}
+.stat-box strong{display:block;font-size:1.35rem;color:var(--gold);font-family:'Cinzel',serif}
+.stat-box span{font-size:11px;color:var(--muted)}
+
+/* ═════════ CONTROLS & FILTER PANEL ═════════ */
+.controls-panel{
+  background:var(--bg-panel);border:1px solid var(--line);border-radius:18px;
+  padding:16px 18px;margin-bottom:24px;backdrop-filter:blur(12px);box-shadow:var(--shadow);
+}
+.controls-top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.search-wrap{position:relative;flex:1 1 280px;min-width:220px}
+.search-wrap svg{position:absolute;left:13px;top:50%;transform:translateY(-50%);width:16px;height:16px;color:var(--muted);pointer-events:none}
+#searchInput{
+  width:100%;padding:10px 14px 10px 38px;border-radius:11px;
+  background:rgba(6,9,19,.84);border:1px solid var(--line-soft);color:var(--ink);font-size:13.5px;
+  outline:none;transition:.2s ease;
+}
+#searchInput:focus{border-color:var(--gold);box-shadow:0 0 0 3px rgba(245,185,66,.14)}
+
+.view-tabs{display:inline-flex;background:rgba(6,9,19,.8);border:1px solid var(--line-soft);border-radius:11px;padding:3px;gap:3px}
+.view-tab{
+  border:none;background:transparent;color:var(--muted);font-size:12.5px;font-weight:600;
+  padding:7px 13px;border-radius:8px;cursor:pointer;transition:.2s ease;
+}
+.view-tab.active{background:var(--gold);color:#060913}
+
+.filter-select{
+  background:rgba(6,9,19,.84);color:var(--ink);border:1px solid var(--line-soft);
+  border-radius:10px;padding:9px 12px;font-size:12.5px;cursor:pointer;
+}
+.btn-flip-all{
+  background:rgba(56,189,248,.12);color:#bae6fd;border:1px solid rgba(56,189,248,.35);
+  border-radius:10px;padding:9px 12px;font-size:12px;font-weight:600;cursor:pointer;transition:.2s ease;
+}
+.btn-flip-all:hover{background:rgba(56,189,248,.24);color:#fff}
+.btn-reset{
+  background:rgba(249,115,22,.12);color:#fdba74;border:1px solid rgba(249,115,22,.35);
+  border-radius:10px;padding:9px 12px;font-size:12px;font-weight:600;cursor:pointer;transition:.2s ease;
+}
+.btn-reset:hover{background:rgba(249,115,22,.26);color:#fff}
+
+.part-pills{display:flex;gap:8px;overflow-x:auto;padding-top:13px;margin-top:13px;border-top:1px solid var(--line-soft);scrollbar-width:thin}
+.part-pill{
+  flex:0 0 auto;border:1px solid var(--line-soft);background:rgba(6,9,19,.7);color:#cbd5e1;
+  padding:6px 13px;border-radius:999px;font-size:12px;font-weight:600;cursor:pointer;transition:.2s ease;white-space:nowrap;
+}
+.part-pill:hover{border-color:var(--gold);color:var(--title-gold)}
+.part-pill.active{background:linear-gradient(135deg,var(--gold),var(--saffron));color:#060913;border-color:transparent}
+
+/* ═════════ SECTION HEADERS & CARDS GRID ═════════ */
+.part-section{margin-bottom:34px}
+.part-heading{
+  display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding-bottom:10px;margin-bottom:16px;border-bottom:1px solid var(--line);
+}
+.part-heading h3{font-size:clamp(1.08rem,2vw,1.34rem);color:var(--title-gold)}
+.part-heading span{font-size:12.5px;color:var(--gold-soft);opacity:.85}
+
+.cards-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+@media(max-width:1024px){.cards-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cards-grid{grid-template-columns:1fr}}
+
+.unit-card{
+  background:var(--bg-card);border:1px solid var(--line-soft);border-radius:18px;
+  overflow:hidden;display:flex;flex-direction:column;backdrop-filter:blur(10px);
+  box-shadow:0 12px 30px rgba(0,0,0,.42);transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease;
+}
+.unit-card:hover{transform:translateY(-4px);border-color:rgba(245,185,66,.55);box-shadow:0 20px 44px rgba(0,0,0,.6)}
+.unit-card.completed{border-color:rgba(16,185,129,.55)}
+
+/* ═════════ 3D FLIP MEDIA STAGE (FRONT ARTWORK <-> BACK INDIA MAP) ═════════ */
+.card-flip-stage{
+  position:relative;height:194px;perspective:1100px;background:#060913;
+  border-bottom:1px solid var(--line-soft);user-select:none;
+}
+.card-flip-inner{
+  position:relative;width:100%;height:100%;
+  transform-style:preserve-3d;transition:transform .62s cubic-bezier(.22,.82,.28,1);
+}
+.unit-card.flipped .card-flip-inner{transform:rotateY(180deg)}
+
+.card-face{
+  position:absolute;inset:0;width:100%;height:100%;
+  backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;
+}
+.card-face-front{transform:rotateY(0deg);z-index:2;background:#081022}
+.front-inline-art{position:absolute;inset:0;z-index:1;pointer-events:none}
+.front-inline-art svg{width:100%;height:100%;display:block}
+.card-face-front img{position:relative;z-index:2;width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease}
+.unit-card:hover .card-face-front img{transform:scale(1.04)}
+.face-vignette{
+  position:absolute;inset:0;z-index:3;
+  background:linear-gradient(180deg,rgba(6,9,19,.52) 0%,rgba(6,9,19,.08) 45%,rgba(6,9,19,.78) 100%);
+  pointer-events:none;
+}
+
+.card-face-back{
+  transform:rotateY(180deg);
+  background:radial-gradient(circle at 38% 50%,#122142 0%,#080f20 68%,#060913 100%);
+}
+.card-face-back svg{width:100%;height:100%;display:block}
+
+.badge-tl,.badge-tr,.badge-bl,.flip-toggle-btn{position:absolute;z-index:5}
+.badge-tl{
+  top:10px;left:10px;padding:3px 9px;border-radius:8px;font-size:11px;font-weight:700;
+  background:rgba(6,9,19,.82);color:var(--gold);border:1px solid rgba(245,185,66,.4);backdrop-filter:blur(6px);
+}
+.badge-tr{
+  top:10px;right:10px;padding:3px 8px;border-radius:8px;font-size:10.5px;font-weight:600;
+  background:rgba(6,9,19,.78);color:#e2e8f0;border:1px solid rgba(148,163,184,.3);
+}
+.badge-bl{
+  bottom:10px;left:10px;padding:3px 9px;border-radius:999px;font-size:10.5px;font-weight:600;
+  background:rgba(15,23,42,.82);color:var(--gold-soft);border:1px solid rgba(245,185,66,.3);
+  max-width:56%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+}
+.flip-toggle-btn{
+  bottom:9px;right:9px;
+  display:inline-flex;align-items:center;gap:5px;
+  padding:5px 9px;border-radius:9px;font-size:10.8px;font-weight:700;cursor:pointer;
+  background:rgba(6,9,19,.88);color:var(--title-gold);
+  border:1px solid rgba(245,185,66,.52);backdrop-filter:blur(8px);
+  box-shadow:0 4px 12px rgba(0,0,0,.45);transition:.2s ease;
+}
+.flip-toggle-btn:hover{background:var(--gold);color:#060913}
+
+/* ═════════ CARD BODY & ACTIONS ═════════ */
+.card-body{padding:15px 16px 16px;display:flex;flex-direction:column;flex:1}
+.card-title{font-size:1rem;font-weight:700;color:var(--title-gold);line-height:1.3;margin-bottom:3px}
+.card-te{font-size:12.8px;color:var(--gold-soft);font-weight:600;margin-bottom:8px;opacity:.92}
+.card-desc{font-size:12.4px;color:#cbd5e1;line-height:1.48;margin-bottom:12px;flex:1}
+.card-meta{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:11px;color:var(--muted);
+  margin-bottom:11px;padding-top:8px;border-top:1px solid rgba(148,163,184,.12);
+}
+.live-chip{
+  display:inline-flex;align-items:center;gap:4px;padding:2px 7px;border-radius:6px;
+  background:rgba(16,185,129,.12);color:#6ee7b7;border:1px solid rgba(16,185,129,.3);font-weight:600;
+}
+
+.card-actions{display:flex;align-items:center;gap:8px}
+.btn-open{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  padding:8px 12px;border-radius:10px;font-size:12.5px;font-weight:700;text-decoration:none;
+  background:linear-gradient(135deg,var(--gold),var(--saffron));color:#060913;
+  transition:filter .2s ease,transform .15s ease;
+}
+.btn-open:hover{filter:brightness(1.08);transform:translateY(-1px)}
+.btn-info{
+  padding:8px 11px;border-radius:10px;font-size:12px;font-weight:600;cursor:pointer;
+  background:rgba(15,23,42,.88);color:var(--ink);border:1px solid var(--line-soft);transition:.2s ease;
+}
+.btn-info:hover{border-color:var(--gold);color:var(--title-gold)}
+.btn-check{
+  width:34px;height:34px;border-radius:10px;font-size:15px;font-weight:700;cursor:pointer;
+  display:grid;place-items:center;background:rgba(15,23,42,.88);color:var(--muted);
+  border:1px solid var(--line-soft);transition:.2s ease;
+}
+.btn-check:hover{border-color:var(--emerald);color:#6ee7b7}
+.unit-card.completed .btn-check{background:rgba(16,185,129,.22);border-color:var(--emerald);color:#6ee7b7}
+
+/* ═════════ TIMELINE VIEW ═════════ */
+.timeline-list{position:relative;padding-left:28px;display:flex;flex-direction:column;gap:16px}
+.timeline-list::before{
+  content:"";position:absolute;left:9px;top:6px;bottom:6px;width:2px;
+  background:linear-gradient(180deg,var(--gold),var(--emerald),var(--sky));
+}
+.tl-item{
+  position:relative;background:var(--bg-card);border:1px solid var(--line-soft);border-radius:16px;
+  padding:15px 18px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+}
+.tl-dot{
+  position:absolute;left:-25px;top:22px;width:12px;height:12px;border-radius:50%;
+  background:var(--gold);border:2px solid #060913;box-shadow:0 0 10px var(--gold);
+}
+.tl-item.completed .tl-dot{background:var(--emerald);box-shadow:0 0 10px var(--emerald)}
+
+/* ═════════ FOLDER MANAGEMENT TABLE VIEW ═════════ */
+.table-wrap{
+  background:var(--bg-card);border:1px solid var(--line);border-radius:18px;overflow:hidden;
+  box-shadow:var(--shadow);
+}
+.table-toolbar{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding:14px 18px;border-bottom:1px solid var(--line-soft);
+}
+.table-scroll{overflow-x:auto}
+table.atlas-table{width:100%;border-collapse:collapse;font-size:12.8px;text-align:left}
+.atlas-table th{
+  background:rgba(6,9,19,.85);color:var(--gold);font-weight:700;padding:11px 14px;white-space:nowrap;
+  border-bottom:1px solid var(--line);
+}
+.atlas-table td{padding:10px 14px;border-bottom:1px solid rgba(148,163,184,.12);vertical-align:middle}
+.atlas-table tr:hover td{background:rgba(245,185,66,.05)}
+.code-pill{
+  font-family:ui-monospace,Consolas,monospace;font-size:11.5px;
+  background:rgba(6,9,19,.85);border:1px solid var(--line-soft);padding:3px 7px;border-radius:6px;color:#fde68a;
+}
+
+/* ═════════ INFO MODAL ═════════ */
+.modal-backdrop{
+  position:fixed;inset:0;z-index:60;background:rgba(3,6,14,.82);backdrop-filter:blur(8px);
+  display:none;align-items:center;justify-content:center;padding:18px;
+}
+.modal-backdrop.open{display:flex}
+.modal-card{
+  width:min(760px,100%);max-height:92vh;overflow-y:auto;
+  background:#0b1224;border:1px solid rgba(245,185,66,.45);border-radius:20px;
+  box-shadow:0 28px 65px rgba(0,0,0,.78);padding:20px 22px;
+}
+.modal-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+@media(max-width:680px){.modal-grid{grid-template-columns:1fr}}
+.modal-pane{border:1px solid var(--line-soft);border-radius:14px;overflow:hidden;background:#060913}
+.modal-pane-cap{padding:6px 10px;font-size:11px;font-weight:700;color:var(--gold);background:rgba(15,23,42,.9);border-bottom:1px solid var(--line-soft)}
+.modal-pane img,.modal-pane svg{width:100%;height:175px;object-fit:cover;display:block}
+.modal-close{
+  border:1px solid var(--line-soft);background:rgba(15,23,42,.9);color:var(--ink);
+  width:34px;height:34px;border-radius:10px;font-size:18px;cursor:pointer;
+}
+
+/* ═════════ FOOTER & TOAST ═════════ */
+footer{
+  margin-top:40px;border-top:1px solid var(--line);
+  background:rgba(6,9,19,.9);padding:26px 0 88px;color:var(--muted);font-size:12.5px;
+}
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translateX(-50%);z-index:80;
+  background:#0f172a;color:var(--title-gold);border:1px solid var(--gold);
+  padding:9px 16px;border-radius:11px;font-size:12.5px;font-weight:600;
+  box-shadow:0 12px 28px rgba(0,0,0,.6);pointer-events:none;
+}
+.empty-box{
+  text-align:center;padding:42px 20px;background:var(--bg-card);border:1px solid var(--line);border-radius:18px;
+}
+.hidden{display:none!important}
+</style>
+</head>
+<body>
+
+<!-- ═══ FIXED INTERACTIVE CARTOGRAPHIC INDIA MAP BACKDROP ═══ -->
+<div id="india-map-bg" aria-hidden="true"></div>
+<div class="map-overlay-scrim"></div>
+
+<!-- ═══ MAP FOCUS MODE TOP LAYER BAR ═══ -->
+<div id="map-focus-bar" role="toolbar" aria-label="Cartographic map layer controls">
+  <span style="font-size:11.5px;font-weight:700;color:var(--gold);padding:0 4px">🧭 India Atlas Layers:</span>
+  <button class="map-layer-btn active" data-layer="all" type="button">All Details</button>
+  <button class="map-layer-btn" data-layer="physio" type="button">Mountains &amp; Rivers</button>
+  <button class="map-layer-btn" data-layer="borders" type="button">Borders, Seas &amp; GQ</button>
+  <button class="map-layer-btn" data-layer="pins" type="button">32 Unit Pins</button>
+  <button class="map-focus-exit" id="btnExitMapFocusBar" type="button">← Back to Cards</button>
+</div>
+
+<!-- ═══ BOTTOM-RIGHT MAP HUD ═══ -->
+<div id="map-hud">
+  <span class="hud-dot"></span>
+  <div class="hud-text">
+    <strong id="hudTitle">India Cartographic Atlas · 32 Modules</strong>
+    <span id="hudSub">Hover or click any golden coordinate pin · పిన్‌పై క్లిక్ చేయండి</span>
+  </div>
+  <button class="hud-btn hidden" id="btnHudModal" type="button">Unit Info</button>
+  <button class="hud-btn" id="btnHudOpen" type="button">Explore Map</button>
+</div>
+
+<!-- ═══ MAIN APP SHELL ═══ -->
+<div id="app-shell">
+  <header class="top-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-seal" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="13" stroke="#f5b942" stroke-width="1.6"/>
+            <polygon points="16,4 19,13 28,16 19,19 16,28 13,19 4,16 13,13" fill="#f5b942" fill-opacity="0.88"/>
+            <circle cx="16" cy="16" r="2.5" fill="#060913"/>
+          </svg>
+        </div>
+        <div>
+          <h1 class="brand-title">Indian Geography Atlas</h1>
+          <div class="brand-sub te-font">భారత భూగోళశాస్త్ర సమగ్ర అట్లాస్ · Interactive Bilingual Study Hub</div>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <div class="progress-pill" title="Overall Hub Completion">
+          <span>Completed: <strong id="doneCount" style="color:var(--title-gold)">0 / 32</strong></span>
+          <div class="progress-bar-wrap"><div class="progress-bar-fill" id="doneBar"></div></div>
+        </div>
+        <button class="hdr-btn" id="btnExploreMap" type="button">🗺️ Explore Map</button>
+        <button class="hdr-btn" id="btnTargetMode" type="button">Target: <span id="targetLabel">New Tab</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-card">
+        <div>
+          <div class="hero-badge">Parts 1–9 · UPSC · TSPSC · APPSC · SSC Complete Coverage</div>
+          <h2>From Kanyakumari to Karakoram — Every Unit Illustrated &amp; Mapped</h2>
+          <p>Browse all <strong>32 self-contained bilingual (English + Telugu) HTML modules</strong>. Each card carries a custom front illustration and flips to reveal a <strong>unit-specific Geographical Map of India</strong> on its back side.</p>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-box"><strong>32</strong><span>HTML Modules</span></div>
+          <div class="stat-box"><strong>32</strong><span>Art + Map Cards</span></div>
+          <div class="stat-box"><strong>9</strong><span>Syllabus Parts</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-panel" aria-label="Search, view and part filters">
+      <div class="controls-top">
+        <div class="search-wrap">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+          <input id="searchInput" type="search" placeholder="Search unit, topic, state, river, Telugu title (e.g., Monsoon, గంగా, GIS, Part 8)...">
+        </div>
+
+        <div class="view-tabs" role="tablist">
+          <button class="view-tab active" data-view="cards" type="button">Cards</button>
+          <button class="view-tab" data-view="timeline" type="button">Timeline</button>
+          <button class="view-tab" data-view="table" type="button">Folder Table</button>
+        </div>
+
+        <select id="statusFilter" class="filter-select" aria-label="Completion status filter">
+          <option value="all">All Statuses</option>
+          <option value="pending">Pending Only</option>
+          <option value="completed">Completed Only</option>
+        </select>
+
+        <button id="btnFlipAll" class="btn-flip-all" type="button">🗺️ Flip All: India Maps</button>
+        <button id="btnResetProgress" class="btn-reset" type="button">Reset</button>
+      </div>
+
+      <div class="part-pills" id="partPills"></div>
+    </section>
+
+    <div id="contentRoot"></div>
+  </main>
+
+  <footer>
+    <div class="container" style="display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap">
+      <div>
+        <strong style="color:var(--title-gold)">Indian Geography Atlas · భారత భూగోళశాస్త్ర సమగ్ర అట్లాస్</strong>
+        <p style="margin-top:4px">Bilingual English–Telugu self-contained learning suite for competitive exams. Individual quiz &amp; topic mastery saved directly in each unit's browser storage.</p>
+      </div>
+      <div style="text-align:right">
+        <p>Cartographic Projection: Equirectangular India Reference</p>
+        <p class="te-font" style="color:var(--gold-soft)">ఆఫ్‌లైన్ పఠనానికి అనుకూలం · 32 HTML మాడ్యూల్స్</p>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<!-- ═══ UNIT DETAILS MODAL (ART + BACK INDIA MAP PREVIEW) ═══ -->
+<div class="modal-backdrop" id="unitModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <div style="display:flex;align-items:flex-start;justify-content:space-between;gap:12px">
+      <div>
+        <div id="modalBadge" style="font-size:11.5px;color:var(--gold);font-weight:700;margin-bottom:4px"></div>
+        <h3 id="modalTitle" style="font-size:1.3rem;color:var(--title-gold)"></h3>
+        <div id="modalTe" class="te-font" style="font-size:14px;color:var(--gold-soft);margin-top:2px"></div>
+      </div>
+      <button class="modal-close" id="btnCloseModal" type="button" aria-label="Close modal">×</button>
+    </div>
+
+    <div class="modal-grid">
+      <div class="modal-pane">
+        <div class="modal-pane-cap">🖼️ Front Image · యూనిట్ చిత్రం</div>
+        <div id="modalFrontStage" style="position:relative;height:175px;background:#081022;overflow:hidden">
+          <div id="modalFrontFallback" class="front-inline-art"></div>
+          <img id="modalFrontImg" src="" alt="" style="position:relative;z-index:2;width:100%;height:100%;object-fit:cover;display:block">
+        </div>
+      </div>
+      <div class="modal-pane">
+        <div class="modal-pane-cap">🗺️ Back Side · Geographical India Map</div>
+        <div id="modalBackMap"></div>
+      </div>
+    </div>
+
+    <p id="modalDesc" style="font-size:13.5px;color:#cbd5e1;margin-bottom:14px"></p>
+
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 12px;border-radius:12px;background:#060913;border:1px solid var(--line-soft);margin-bottom:16px">
+      <div>
+        <span style="font-size:11px;color:var(--muted);display:block">Linked HTML Module Filename</span>
+        <code id="modalFile" style="font-size:12.5px;color:var(--gold-soft)"></code>
+      </div>
+      <button id="btnCopyFile" class="hdr-btn" type="button">Copy Filename</button>
+    </div>
+
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap">
+      <button id="btnModalToggleDone" class="hdr-btn" type="button">Toggle Completed</button>
+      <a id="btnModalOpen" class="btn-open" href="#" style="flex:0 0 auto;padding:10px 18px">Open HTML File →</a>
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+
+/* ═════════ PARTS METADATA (PARTS 1–9) ═════════ */
+const PARTS=[
+  {id:"all",label:"All Parts (32)",te:"అన్ని భాగాలు (32)"},
+  {id:1,label:"Part 1: Foundations & Physiography",te:"భాగం 1: ప్రాథమికాలు & భౌతిక స్వరూపం"},
+  {id:2,label:"Part 2: Climate, Soils, Forests & Ecology",te:"భాగం 2: శీతోష్ణస్థితి, నేలలు & అడవులు"},
+  {id:3,label:"Part 3: Resources, Minerals, Energy & Agri",te:"భాగం 3: వనరులు, ఖనిజాలు, శక్తి & వ్యవసాయం"},
+  {id:4,label:"Part 4: Industry, Transport & Trade",te:"భాగం 4: పరిశ్రమలు, రవాణా & వాణిజ్యం"},
+  {id:5,label:"Part 5: Population, Settlement & Regional",te:"భాగం 5: జనాభా, నివాసాలు, సంస్కృతి & రాజకీయ"},
+  {id:6,label:"Part 6: Environment, Disasters & Issues",te:"భాగం 6: పర్యావరణం, విపత్తులు & సమకాలీన"},
+  {id:7,label:"Part 7: India Map Practice",te:"భాగం 7: భారతదేశ మ్యాప్ అభ్యాసం"},
+  {id:8,label:"Part 8: AP & Telangana State Atlas",te:"భాగం 8: ఆంధ్రప్రదేశ్ & తెలంగాణ భూగోళం"},
+  {id:9,label:"Part 9: UPSC Optional Advanced",te:"భాగం 9: UPSC ఆప్షనల్ ఉన్నత మాడ్యూల్స్"}
+];
+
+/* ═════════ COMPLETE 32-MODULE INVENTORY ═════════ */
+const UNITS=[
+  {id:1,code:"U01",part:1,lat:25.4,lon:81.8,loc:"Prayagraj · 82°30'E",en:"Introduction to Geography & Core Concepts",te:"భూగోళశాస్త్రం పరిచయం & భౌగోళిక భావనలు",file:"unit-01-intro-geography.html",pfx:"geo1_",desc:"Branches, determinism vs possibilism, latitude/longitude graticule, Earth motions, and Indian geography scope.",map:{mode:"graticule",lbl:"India 68°7'E–97°25'E · 8°4'N–37°6'N",teLbl:"భారత అక్షాంశ–రేఖాంశ జాలం",pts:[[23.5,77.4,"Tropic 23°30'N"],[25.1,82.6,"82°30'E IST"]]}},
+  {id:2,code:"U02",part:1,lat:25.1,lon:82.6,loc:"Mirzapur IST Meridian",en:"Location, Extent & Borders of India",te:"భారతదేశ భౌగోళిక స్థానం & సరిహద్దులు",file:"unit-02-location-extent.html",pfx:"geo2_",desc:"3.287M sq km area, 15,106.7 km land borders (7 nations), 7,516.6 km coastline, extreme points & IST meridian.",map:{mode:"borders",lbl:"7 Land Borders · Extreme Compass Points",teLbl:"7 భూసరిహద్దులు & తీరరేఖ",pts:[[35.5,76.5,"Indira Col"],[8.1,77.5,"Kanyakumari"],[23.7,68.2,"Guhar Moti"],[28.0,97.4,"Kibithu"]]}},
+  {id:3,code:"U03",part:1,lat:19.0,lon:75.5,loc:"Deccan & Dharwar Shield",en:"Geological Structure & Evolution of India",te:"భారతదేశ భూగర్భ నిర్మాణం & పరిణామం",file:"unit-03-geological-structure.html",pfx:"geo3_",desc:"Archaean–Dharwar craton, Cuddapah & Vindhyan systems, Gondwana coal seams, Deccan Traps & Himalayan orogeny.",map:{mode:"geology",lbl:"Cratons, Gondwana & Deccan Traps",teLbl:"ప్రాచీన శిలలు & దక్కన్ లావా",pts:[[15.4,75.0,"Dharwar"],[20.5,75.5,"Deccan Trap"],[23.6,85.5,"Gondwana"],[30.5,79.0,"Tethys Fold"]]}},
+  {id:4,code:"U04",part:1,lat:30.5,lon:79.2,loc:"Himalayas to Peninsula",en:"Physiographic Divisions of India",te:"భారతదేశ భౌతిక విభాగాలు",file:"unit-04-physiographic-divisions.html",pfx:"geo4_",desc:"6 macro physiographic units: Himalayas, Indo-Gangetic Plains, Peninsular Plateau, Thar Desert, Coasts & Islands.",map:{mode:"physio",lbl:"Himalayas · Plains · Plateau · Coasts",teLbl:"హిమాలయాలు–మైదానాలు–పీఠభూమి",pts:[[33.8,76.5,"Himalayas"],[26.5,81.0,"Great Plain"],[19.5,77.0,"Deccan"],[12.0,92.7,"Islands"]]}},
+  {id:5,code:"U05",part:1,lat:25.3,lon:83.0,loc:"Ganga–Brahmaputra",en:"Drainage & River Geography of India",te:"భారతదేశ నదీ వ్యవస్థలు & జలవిభాజకాలు",file:"unit-05-drainage-river-geography.html",pfx:"geo5_",desc:"Himalayan antecedent vs Peninsular consequent drainage, Panch Prayag, river basins, lagoons & inter-linking.",map:{mode:"rivers",lbl:"Indus · Ganga · Brahmaputra · Deccan",teLbl:"ప్రధాన నదీ వ్యవస్థలు",pts:[[31.5,75.0,"Indus"],[26.0,83.5,"Ganga"],[26.5,92.5,"Brahmaputra"],[17.5,81.5,"Godavari"]]}},
+
+  {id:6,code:"U06",part:2,lat:10.5,lon:76.3,loc:"Kerala Monsoon Gate",en:"Climate & Monsoon Dynamics of India",te:"భారతదేశ శీతోష్ణస్థితి & రుతుపవన గతిశీలత",file:"unit-06-climate-monsoon.html",pfx:"geo6_",desc:"ITCZ shift, Tibetan Plateau jet stream, El Niño/IOD, SW & NE monsoons, Western Disturbances & Koppen zones.",map:{mode:"monsoon",lbl:"SW Monsoon Jun 1 · NE Retreat",teLbl:"నైరుతి–ఈశాన్య రుతుపవన మార్గాలు",pts:[[9.9,76.3,"Kerala Jun 1"],[19.1,72.9,"Konkan Branch"],[22.5,88.4,"Bay Branch"],[13.0,80.2,"NE Monsoon"]]}},
+  {id:7,code:"U07",part:2,lat:23.2,lon:77.4,loc:"Alluvial & Regur Belts",en:"Soils of India & Land Conservation",te:"భారతదేశ నేలలు & భూసంరక్షణ",file:"unit-07-soils-of-india.html",pfx:"geo7_",desc:"ICAR 8 soil orders: Alluvial (Bhangar/Khadar), Black Regur, Red & Yellow, Laterite, Arid, Saline & degradation control.",map:{mode:"soils",lbl:"Alluvial · Black Regur · Red · Laterite",teLbl:"ఒండ్రు–నల్లరేగడి–ఎర్ర–లాటరైట్",pts:[[27.0,80.0,"Alluvial"],[20.5,75.8,"Black Regur"],[15.0,78.5,"Red Soil"],[26.8,70.9,"Arid Thar"]]}},
+  {id:8,code:"U08",part:2,lat:22.0,lon:88.9,loc:"Sundarbans & W.Ghats",en:"Natural Vegetation & Forest Resources",te:"సహజ వృక్షజాలం & అటవీ వనరులు",file:"unit-08-natural-vegetation-forests.html",pfx:"geo8_",desc:"Champion–Seth forest types, ISFR 2023 (25.17% Forest+Tree cover), Sundarbans–Coringa mangroves & MISHTI.",map:{mode:"forests",lbl:"Evergreen · Deciduous · Mangroves",teLbl:"సతతహరిత–ఆకురాల్చు–మడ అడవులు",pts:[[11.0,76.5,"W.Ghats"],[22.0,89.0,"Sundarbans"],[23.0,81.0,"Teak/Sal"],[26.5,93.5,"NE Canopy"]]}},
+  {id:9,code:"U09",part:2,lat:11.4,lon:76.7,loc:"Nilgiri Biosphere",en:"Biodiversity, Wildlife & Protected Network",te:"జీవవైవిధ్యం & వన్యప్రాణి సంరక్షణ",file:"unit-09-biodiversity-wildlife.html",pfx:"geo9_",desc:"4 biodiversity hotspots, 18 Biosphere Reserves, 58 Tiger Reserves, Project Elephant/Cheetah (Kuno) & 103 Ramsar sites.",map:{mode:"bio",lbl:"4 Hotspots · 18 BRs · 58 Tigers",teLbl:"జీవవైవిధ్య కేంద్రాలు & రిజర్వులు",pts:[[11.4,76.6,"Nilgiri BR"],[25.7,77.1,"Kuno"],[26.6,93.4,"Kaziranga"],[19.8,85.3,"Chilika"]]}},
+
+  {id:10,code:"U10",part:3,lat:22.8,lon:79.5,loc:"Central Resource Core",en:"Natural Resources & Classification",te:"సహజ వనరులు & వర్గీకరణ",file:"unit-10-natural-resources.html",pfx:"geo10_",desc:"Renewable/non-renewable taxonomy, land-use statistics, water footprints, circular economy & SDG resource balance.",map:{mode:"resources",lbl:"Land · Water · Forest · Marine Nexus",teLbl:"భూమి–జల–అటవీ–సముద్ర వనరులు",pts:[[22.8,79.5,"Land Core"],[17.0,82.5,"Bay Marine"],[31.0,77.0,"Hydel Arc"],[24.0,72.0,"Solar West"]]}},
+  {id:11,code:"U11",part:3,lat:22.6,lon:85.8,loc:"Chotanagpur Heartland",en:"Mineral Resources & Metallogenic Belts",te:"ఖనిజ వనరులు & ఖనిజ మండలాలు",file:"unit-11-mineral-resources.html",pfx:"geo11_",desc:"Iron ore (Bailadila/Kudremukh), manganese, bauxite, copper (Khetri/Malanjkhand), gold, rare earths & critical minerals.",map:{mode:"minerals",lbl:"NE Plateau · Central · Southern Belts",teLbl:"ఛోటానాగ్‌పూర్–మధ్య–దక్షిణ ఖనిజాలు",pts:[[22.8,85.8,"Chotanagpur"],[18.7,81.2,"Bailadila"],[27.9,75.8,"Khetri"],[15.2,76.9,"Bellary"]]}},
+  {id:12,code:"U12",part:3,lat:27.5,lon:71.9,loc:"Bhadla & Energy Grid",en:"Energy Resources & Clean Transition",te:"శక్తి వనరులు & హరిత ఇంధన పరివర్తన",file:"unit-12-energy-resources.html",pfx:"geo12_",desc:"Jharia–Talcher coal, Mumbai High oil/KG basin gas, 7 nuclear plants, 500 GW 2030 non-fossil & Green Hydrogen.",map:{mode:"energy",lbl:"Coal · Offshore Oil · Solar · Nuclear",teLbl:"బొగ్గు–చమురు–సౌర–అణు విద్యుత్",pts:[[23.8,86.4,"Jharia Coal"],[19.4,71.3,"Mumbai High"],[27.5,71.9,"Bhadla Solar"],[8.2,77.7,"Kudankulam"]]}},
+  {id:13,code:"U13",part:3,lat:30.9,lon:75.8,loc:"Punjab–Haryana Granary",en:"Agriculture, Cropping & Green Revolution",te:"వ్యవసాయం, పంటల సరళి & హరిత విప్లవం",file:"unit-13-agriculture-cropping.html",pfx:"geo13_",desc:"Kharif/Rabi/Zaid seasons, 15 agro-climatic zones, rice–wheat–millets (Shree Anna), MSP, e-NAM & Rainbow revolutions.",map:{mode:"agri",lbl:"Wheat West · Rice East · Millets Dry",teLbl:"వరి–గోధుమ–చిరుధాన్య పంట మండలాలు",pts:[[30.8,75.8,"Wheat Belt"],[22.5,87.5,"Rice Delta"],[18.5,75.5,"Cotton/Jowar"],[10.2,77.0,"Spices/Tea"]]}},
+  {id:14,code:"U14",part:3,lat:31.4,lon:76.4,loc:"Bhakra & River Basins",en:"Irrigation & Water Resource Management",te:"నీటిపారుదల & జల వనరుల నిర్వహణ",file:"unit-14-irrigation-water-management.html",pfx:"geo14_",desc:"Canal/tubewell/tank shares, PMKSY Per Drop More Crop, drip micro-irrigation, Ken–Betwa link & Polavaram–Kaleshwaram.",map:{mode:"water",lbl:"Canals · Ken-Betwa · Godavari-Krishna",teLbl:"కాలువలు–ఆనకట్టలు–సూక్ష్మ సాగు",pts:[[31.4,76.4,"Bhakra"],[24.6,79.9,"Ken-Betwa"],[17.2,81.6,"Polavaram"],[11.4,77.8,"Mettur"]]}},
+  {id:15,code:"U15",part:3,lat:22.5,lon:72.9,loc:"Anand & Maritime Coasts",en:"Animal Husbandry, Dairy & Fisheries",te:"పశుసంవర్ధక, పాల ఉత్పత్తి & మత్స్య సంపద",file:"unit-15-animal-husbandry-fisheries-allied.html",pfx:"geo15_",desc:"Operation Flood (#1 milk globally), 20th Livestock Census, Rashtriya Gokul Mission, Blue Revolution & PMMSY marine clusters.",map:{mode:"allied",lbl:"Milk Belt · Coastal Blue Economy",teLbl:"పాల ఉత్పత్తి & నీలి విప్లవ తీరాలు",pts:[[22.5,72.9,"Anand Dairy"],[28.5,77.8,"N.Dairy"],[16.9,82.3,"AP Aquacult"],[9.9,76.3,"Kochi Marine"]]}},
+
+  {id:16,code:"U16",part:4,lat:19.1,lon:73.1,loc:"Mumbai–Pune & Dholera",en:"Industrial Geography & Manufacturing Corridors",te:"భారత పారిశ్రామిక భూగోళశాస్త్రం",file:"unit-16-industrial-geography.html",pfx:"geo16_",desc:"Weber siting, Rourkela/Bhilai/Durgapur/Vizag steel, pharma/IT/auto clusters, ISM chip fabs & 11 NICDC smart corridors.",map:{mode:"industry",lbl:"8 Industrial Regions · 11 NICDC Nodes",teLbl:"8 పారిశ్రామిక మండలాలు & కారిడార్లు",pts:[[19.1,73.1,"Mumbai-Pune"],[22.8,86.2,"Jamshedpur"],[13.0,77.6,"Blr-Chennai"],[22.3,72.2,"Dholera Chip"]]}},
+  {id:17,code:"U17",part:4,lat:25.4,lon:78.6,loc:"Jhansi GQ Junction",en:"Transport, Communication & Trade",te:"రవాణా, కమ్యూనికేషన్ & విదేశీ వాణిజ్యం",file:"unit-17-transport-trade.html",pfx:"geo17_",desc:"NH-44/NH-27/GQ, ~99% electrified rail & 18th Zone SCoR (Vizag), EDFC/WDFC, 13 Major Ports (+Vadhavan) & NW-1/2.",map:{mode:"transport",lbl:"GQ Spine · EDFC/WDFC · 13 Major Ports",teLbl:"హైవేలు–DFC–ప్రధాన ఓడరేవులు",pts:[[25.4,78.6,"Jhansi NS-EW"],[19.0,73.0,"JNPT/Vadhavan"],[17.7,83.3,"Vizag SCoR"],[22.6,88.3,"Kolkata NW-1"]]}},
+
+  {id:18,code:"U18",part:5,lat:26.8,lon:80.9,loc:"Ganga Demographic Belt",en:"Population Geography of India",te:"భారతదేశ జనాభా భూగోళశాస్త్రం",file:"unit-18-population-geography.html",pfx:"geo18_",desc:"Census 2011 benchmarks, density contrasts (Bihar 1,106 vs Arunachal 17), TFR 2.0 replacement, literacy & sex ratio.",map:{mode:"pop",lbl:"High-Density Plains vs Low Rim",teLbl:"జనాభా సాంద్రత & వృద్ధి వ్యత్యాసాలు",pts:[[26.8,80.9,"UP/Bihar Hub"],[10.0,76.3,"Kerala High Lit"],[28.2,94.7,"Arunachal 17"],[19.1,72.9,"Mumbai Metro"]]}},
+  {id:19,code:"U19",part:5,lat:28.6,lon:77.2,loc:"Delhi NCR–Tier Cities",en:"Settlement Geography (Rural & Urban)",te:"మానవ నివాసాల భూగోళశాస్త్రం",file:"unit-19-settlement-geography.html",pfx:"geo19_",desc:"Compact/dispersed/hamleted villages, Statutory vs Census towns (31.16% urban), megacities, Smart Cities & AMRUT 2.0.",map:{mode:"settle",lbl:"Megacities · Smart Cities · Rural Types",teLbl:"గ్రామీణ–పట్టణ నివాస నమూనాలు",pts:[[28.6,77.2,"Delhi NCR"],[19.1,72.9,"Mumbai UA"],[13.0,77.6,"Bengaluru"],[22.6,88.4,"Kolkata"]]}},
+  {id:20,code:"U20",part:5,lat:15.3,lon:76.5,loc:"Cultural & Heritage Core",en:"Cultural, Social & Linguistic Geography",te:"సాంస్కృతిక, సామాజిక & భాషా భూగోళశాస్త్రం",file:"unit-20-cultural-geography.html",pfx:"geo20_",desc:"4 linguistic families (Indo-Aryan, Dravidian, Austroasiatic, Sino-Tibetan), 8th Schedule, 75 PVTGs & UNESCO sites.",map:{mode:"culture",lbl:"4 Language Families · Tribal Belts",teLbl:"4 భాషా కుటుంబాలు & సాంస్కృతిక కేంద్రాలు",pts:[[25.3,83.0,"Indo-Aryan"],[14.5,77.5,"Dravidian"],[23.0,85.0,"Austroasiatic"],[25.6,91.9,"Sino-Tibetan"]]}},
+  {id:21,code:"U21",part:5,lat:21.1,lon:79.1,loc:"Nagpur Central Node",en:"Regional Geography of India",te:"భారతదేశ ప్రాంతీయ భూగోళశాస్త్రం",file:"unit-21-regional-geography.html",pfx:"geo21_",desc:"R.L. Singh 4 Macro / 28 Meso regions, 5 Zonal Councils + NEC, North–South–East–West–NE–Islands comparative profiles.",map:{mode:"regions",lbl:"6 Macro Regions & Zonal Councils",teLbl:"మహా ప్రాంతాలు & జోనల్ కౌన్సిళ్లు",pts:[[28.6,77.2,"North Zone"],[21.1,79.1,"Central Hub"],[22.6,88.4,"East Zone"],[13.0,80.2,"South Zone"]]}},
+  {id:22,code:"U22",part:5,lat:34.2,lon:77.6,loc:"Leh–Himalayan Frontier",en:"Political Geography & Strategic Borders",te:"రాజకీయ భూగోళశాస్త్రం & సరిహద్దులు",file:"unit-22-political-geography.html",pfx:"geo22_",desc:"28 States + 8 UTs, Art. 3 reorganisation, Radcliffe/McMahon/LAC/LoC boundaries, ILP states & UNCLOS 200 NM EEZ.",map:{mode:"politics",lbl:"LoC · LAC · McMahon · 200 NM EEZ",teLbl:"సరిహద్దు రేఖలు & సముద్ర ఆర్థిక మండలం",pts:[[34.2,77.6,"LAC/LoC"],[28.1,95.5,"McMahon"],[24.0,88.8,"Radcliffe"],[10.0,74.0,"200 NM EEZ"]]}},
+  {id:23,code:"U23",part:5,lat:20.8,lon:84.5,loc:"Purvodaya & ADP Belt",en:"Regional Development & Balanced Planning",te:"ప్రాంతీయ అభివృద్ధి & సమతుల్య ప్రణాళిక",file:"unit-23-regional-development.html",pfx:"geo23_",desc:"Growth Pole & Core-Periphery theories, HADP/TSP/PESA/PM-JANMAN, 112 Aspirational Districts & 513 Blocks.",map:{mode:"dev",lbl:"Purvodaya · 112 ADP · HADP/TSP Belts",teLbl:"వెనుకబడిన & గిరిజన అభివృద్ధి ప్రాంతాలు",pts:[[20.8,84.5,"Purvodaya"],[30.5,78.5,"HADP Hill"],[22.5,81.5,"Tribal TSP"],[17.8,82.5,"ADP Araku"]]}},
+
+  {id:24,code:"U24",part:6,lat:26.6,lon:93.4,loc:"Kaziranga & Ramsar",en:"Environmental Geography of India",te:"భారతదేశ పర్యావరణ భూగోళశాస్త్రం",file:"unit-24-environmental-geography.html",pfx:"geo24_",desc:"Terrestrial/aquatic ecosystems, ecological succession, NCAP airsheds, 103 Ramsar sites, WPA/EPA/NGT & Panchamrit.",map:{mode:"env",lbl:"Ecological Biomes · 103 Ramsar Sites",teLbl:"పర్యావరణ వ్యవస్థలు & చట్టాలు",pts:[[11.0,77.0,"TN Ramsar Peak"],[26.6,93.4,"Kaziranga"],[16.6,81.2,"Kolleru"],[28.6,77.2,"NCAP Focus"]]}},
+  {id:25,code:"U25",part:6,lat:23.2,lon:69.7,loc:"Bhuj Zone V & Coasts",en:"Disaster Geography of India",te:"భారతదేశ విపత్తు భూగోళశాస్త్రం",file:"unit-25-disaster-geography.html",pfx:"geo25_",desc:"58.6% seismic Zones II–V, INCOIS tsunami ITEWC (Hyderabad), 12.6% landslides, floodplains, cyclones, NDRF & DM Act.",map:{mode:"disaster",lbl:"Seismic Zones · Cyclone East · Floods",teLbl:"భూకంప–వరద–తుఫాను విపత్తు మండలాలు",pts:[[23.2,69.7,"Bhuj Zone V"],[26.1,91.7,"NE Zone V"],[19.8,85.8,"Odisha Cyclone"],[17.4,78.4,"INCOIS ITEWC"]]}},
+  {id:26,code:"U26",part:6,lat:12.9,lon:77.6,loc:"Cauvery–Urban Heat",en:"Contemporary Issues in Indian Geography",te:"భారత భూగోళశాస్త్రంలో సమకాలీన అంశాలు",file:"unit-26-contemporary-issues.html",pfx:"geo26_",desc:"+0.7°C warming, CGWB 60.47% groundwater stress, 296 PRS rivers, Art. 262 water tribunals, solar/H2 & PM Gati Shakti.",map:{mode:"issues",lbl:"GW Dark Zones · Climate · Water Basins",teLbl:"భూగర్భజల కొరత & వాతావరణ సవాళ్లు",pts:[[30.9,75.8,"GW Over-Ext"],[12.3,76.6,"Cauvery Art 262"],[27.5,79.0,"296 PRS Check"],[23.5,69.5,"Khavda Hybrid"]]}},
+
+  {id:27,code:"U27",part:7,lat:11.7,lon:92.7,loc:"All-India 64 Pins",en:"India Map Practice & Location Learning",te:"భారతదేశ మ్యాప్ అభ్యాసం & స్థానాల గుర్తింపు",file:"unit-27-india-map-practice.html",pfx:"geo27_",desc:"Master all-India map locator across mountain ranges, peaks, passes, dams, biosphere reserves, nuclear plants & corridors.",map:{mode:"practice",lbl:"64 Exam Pinpoints A–H Across India",teLbl:"పరీక్షల 64 ముఖ్య మ్యాప్ స్థానాలు",pts:[[34.2,75.5,"Passes/Peaks"],[23.6,85.5,"Ore/Steel"],[17.7,83.3,"Major Ports"],[11.7,92.7,"Islands"]]}},
+
+  {id:28,code:"P8",part:8,lat:16.9,lon:80.1,loc:"Telangana & AP Dual",en:"State Geography: Andhra Pradesh & Telangana",te:"రాష్ట్ర భూగోళశాస్త్రం: ఆంధ్రప్రదేశ్ & తెలంగాణ",file:"part-8-state-geography-ap-telangana.html",pfx:"geoP8_",desc:"Telangana 33 districts & AP 26 districts, Godavari–Krishna–Penna projects (Polavaram/Kaleshwaram), minerals & corridors.",map:{mode:"apts",lbl:"Telangana (33) + Andhra Pradesh (26)",teLbl:"తెలంగాణ & ఆంధ్రప్రదేశ్ జిల్లాలు–నదులు",pts:[[17.4,78.5,"Hyderabad"],[18.8,79.8,"Kaleshwaram"],[16.5,80.6,"Amaravati"],[17.7,83.3,"Visakhapatnam"]]}},
+
+  {id:29,code:"U28",part:9,lat:32.2,lon:78.1,loc:"Spiti–Himalaya Belt",en:"Advanced Physical Geography (UPSC Optional)",te:"ఉన్నత భౌతిక భూగోళశాస్త్రం (UPSC ఆప్షనల్)",file:"unit-28-advanced-physical-geography.html",pfx:"geoU28_",desc:"Airy/Pratt isostasy, Wegener drift, plate tectonics, Davis/Penck/King slope cycles & applied Indian geomorphology.",map:{mode:"advphys",lbl:"Himalayan Subduction & Escarpments",teLbl:"ప్లేట్ టెక్టానిక్స్ & భూస్వరూప చక్రాలు",pts:[[32.2,78.1,"Himalaya Collision"],[24.5,78.0,"Chambal Badlands"],[18.0,73.5,"W.Ghat Escarp"],[18.2,83.0,"Borra Karst"]]}},
+  {id:30,code:"U29",part:9,lat:10.6,lon:72.6,loc:"Arabian Sea & Jets",en:"Advanced Climatology & Oceanography",te:"ఉన్నత వాతావరణ & సముద్ర శాస్త్రం",file:"unit-29-advanced-climatology-oceanography.html",pfx:"geoU29_",desc:"Atmospheric heat budget, tri-cellular circulation, Rossby/TEJ jets, Indian Ocean gyres, ENSO–MJO & coral bleaching.",map:{mode:"advocean",lbl:"Indian Ocean Gyres · MJO · TEJ Belt",teLbl:"జెట్ స్ట్రీమ్స్ & హిందూ మహాసముద్ర ప్రవాహాలు",pts:[[10.6,72.6,"Lakshadweep"],[29.0,78.0,"STJ Axis"],[14.0,85.0,"Bay Cyclogenesis"],[9.2,79.2,"Gulf of Mannar"]]}},
+  {id:31,code:"U30",part:9,lat:13.0,lon:80.2,loc:"Chennai–Bengaluru",en:"Advanced Human & Economic Geography",te:"ఉన్నత మానవ & ఆర్థిక భూగోళశాస్త్రం",file:"unit-30-advanced-human-economic-geography.html",pfx:"geoU30_",desc:"Dichotomies, Quantitative/Radical paradigms, Von Thunen rings, Weber triangle, Christaller Central Place & World-Systems.",map:{mode:"advecon",lbl:"Christaller Nodes · Growth Poles",teLbl:"ప్రాదేశిక ఆర్థిక & స్థాన నమూనాలు",pts:[[28.6,77.2,"Tier-1 NCR"],[19.1,72.9,"Tier-1 West"],[13.0,80.2,"CBIC Pole"],[22.6,88.4,"East Pole"]]}},
+  {id:32,code:"U31",part:9,lat:30.3,lon:78.0,loc:"IIRS Dehradun & NRSC",en:"Geographical Techniques & Research Methods",te:"భౌగోళిక సాంకేతికతలు & పరిశోధన పద్ధతులు",file:"unit-31-geographical-techniques-research-methods.html",pfx:"geoU31_",desc:"Map projections, Survey of India RF scales, Bhuvan/ISRO IRS LISS–Cartosat, NDVI/LiDAR, GIS vector–raster & NavIC.",map:{mode:"gis",lbl:"IIRS Dehradun · NRSC · Sriharikota",teLbl:"GIS–రిమోట్ సెన్సింగ్–NavIC కేంద్రాలు",pts:[[30.3,78.0,"IIRS Dehradun"],[17.4,78.5,"NRSC Hyd"],[13.7,80.2,"ISRO SHAR"],[23.0,72.6,"SAC Ahmedabad"]]}}
+];
+
+/* ═════════ INDIA MAP POLYGON & PROJECTION HELPERS ═════════ */
+const INDIA_POLY=[[35.5,74.5],[37.0,76.2],[34.5,78.5],[32.0,78.8],[30.5,80.3],[28.0,83.5],[27.7,88.2],[27.8,92.2],[28.9,96.0],[27.2,97.2],[24.0,94.3],[22.0,92.8],[23.8,91.3],[25.2,91.9],[25.8,89.8],[24.5,88.6],[21.8,89.0],[19.8,85.8],[16.6,82.3],[13.1,80.3],[8.1,77.5],[9.9,76.2],[15.4,73.8],[19.1,72.8],[21.6,72.6],[20.7,70.9],[23.6,68.4],[24.5,71.0],[27.5,69.6],[30.0,73.9],[32.6,74.5],[34.3,73.9]];
+const AN_POLY=[[13.4,92.9],[12.3,92.7],[11.5,92.6],[10.6,92.5],[9.1,92.8],[7.0,93.8]];
+const LK_PTS=[[11.2,72.7],[10.6,72.6],[10.1,73.6],[8.3,73.0]];
+
+// Project (lat,lon) -> Mini card-back SVG space (India crisp on left, legend on right, viewBox 0 0 320 185)
+function pMini(lat,lon){
+  const x=14+((lon-67.5)/30.8)*138;
+  const y=12+((37.6-lat)/31.4)*161;
+  return [Number(x.toFixed(1)),Number(y.toFixed(1))];
+}
+// Project (lat,lon) -> Fullscreen Background Cartographic Map (viewBox 0 0 1400 900)
+function pBg(lat,lon){
+  const x=340+((lon-67.5)/31.0)*700;
+  const y=70+((37.6-lat)/31.4)*745;
+  return [Number(x.toFixed(1)),Number(y.toFixed(1))];
+}
+const INDIA_MINI_D="M "+INDIA_POLY.map(p=>pMini(p[0],p[1]).join(",")).join(" L ")+" Z";
+const INDIA_BG_D="M "+INDIA_POLY.map(p=>pBg(p[0],p[1]).join(",")).join(" L ")+" Z";
+
+// Guaranteed zero-network inline front illustration per unit (unique gradient IDs per unit, acts as instant visible base behind <img>)
+function renderUnitFrontArt(u,scope="card"){
+  const id=`uf_${scope}_${u.id}`;
+  const mode=u.map.mode;
+  const palettes={
+    graticule:["#17254a","#f5b942","#38bdf8"],borders:["#13294b","#f5b942","#f97316"],
+    geology:["#241628","#f97316","#f5b942"],physio:["#141e3b","#fef3c7","#10b981"],
+    rivers:["#0c2240","#f5b942","#38bdf8"],monsoon:["#112242","#38bdf8","#fbbf24"],
+    soils:["#29180d","#d97706","#10b981"],forests:["#082422","#10b981","#f5b942"],
+    bio:["#0f282a","#34d399","#f5b942"],resources:["#10243d","#38bdf8","#10b981"],
+    minerals:["#1d1629","#f59e0b","#f97316"],energy:["#15213d","#fbbf24","#38bdf8"],
+    agri:["#0c241d","#10b981","#fbbf24"],water:["#0a213d","#38bdf8","#fde68a"],
+    allied:["#0e2438","#38bdf8","#f5b942"],industry:["#1b1b30","#f97316","#38bdf8"],
+    transport:["#0f1f3d","#f5b942","#38bdf8"],pop:["#1a1e3c","#f5b942","#38bdf8"],
+    settle:["#161b33","#f5b942","#10b981"],culture:["#261932","#f5b942","#f97316"],
+    regions:["#14223d","#f5b942","#10b981"],politics:["#181b32","#f97316","#38bdf8"],
+    dev:["#102138","#10b981","#f5b942"],env:["#0b2629","#34d399","#38bdf8"],
+    disaster:["#29131f","#f97316","#38bdf8"],issues:["#122338","#38bdf8","#10b981"],
+    practice:["#172442","#f5b942","#10b981"],apts:["#231b3b","#f5b942","#38bdf8"],
+    advphys:["#18162e","#f5b942","#f97316"],advocean:["#0d2240","#38bdf8","#f5b942"],
+    advecon:["#17203d","#f5b942","#10b981"],gis:["#0e2240","#38bdf8","#f5b942"]
+  };
+  const [c1,c2,c3]=palettes[mode]||["#14213d","#f5b942","#38bdf8"];
+  let motif="";
+  if(mode==="graticule"||mode==="borders"||mode==="practice"){
+    motif=`<circle cx="240" cy="112" r="68" fill="none" stroke="${c2}" stroke-width="2" opacity="0.8"/>
+           <ellipse cx="240" cy="112" rx="68" ry="26" fill="none" stroke="${c3}" stroke-width="1.3" opacity="0.7"/>
+           <ellipse cx="240" cy="112" rx="28" ry="68" fill="none" stroke="${c2}" stroke-width="1.3" opacity="0.7"/>
+           <polygon points="115,65 123,88 146,96 123,104 115,127 107,104 84,96 107,88" fill="${c2}" opacity="0.85"/>`;
+  }else if(mode==="rivers"||mode==="water"||mode==="apts"){
+    motif=`<path d="M200 0 C190 55, 220 95, 195 140 C170 175, 120 190, 75 225" fill="none" stroke="${c2}" stroke-width="5"/>
+           <path d="M200 75 C225 125, 255 165, 315 225" fill="none" stroke="${c3}" stroke-width="4"/>
+           <path d="M0 175 Q180 148 400 178 L400 225 L0 225 Z" fill="#071d36" stroke="${c3}" stroke-width="1.5"/>`;
+  }else if(mode==="monsoon"||mode==="advocean"||mode==="disaster"){
+    motif=`<path d="M25 185 C95 145, 165 105, 235 80" fill="none" stroke="${c2}" stroke-width="4.5" stroke-linecap="round"/>
+           <path d="M55 205 C135 165, 205 125, 290 95" fill="none" stroke="${c3}" stroke-width="3.5" stroke-linecap="round"/>
+           <circle cx="290" cy="78" r="36" fill="${c1}" stroke="${c2}" stroke-width="2"/>`;
+  }else if(mode==="forests"||mode==="bio"||mode==="env"||mode==="agri"){
+    motif=`<path d="M0 165 Q130 120 260 165 T400 148 L400 225 L0 225 Z" fill="#062920" stroke="${c2}" stroke-width="2"/>
+           <circle cx="135" cy="112" r="46" fill="#082420" stroke="${c2}" stroke-width="1.8"/>
+           <circle cx="215" cy="95" r="54" fill="#0a2e25" stroke="${c3}" stroke-width="1.8"/>
+           <path d="M215 118 L215 215 M215 168 Q185 198 170 220 M215 168 Q245 198 260 220" stroke="${c3}" stroke-width="2.5" fill="none"/>`;
+  }else if(mode==="industry"||mode==="transport"||mode==="settle"||mode==="energy"){
+    motif=`<path d="M40 195 Q200 45 360 195" fill="none" stroke="${c2}" stroke-width="4"/>
+           <rect x="75" y="95" width="38" height="110" fill="#0f172a" stroke="${c3}" stroke-width="1.8"/>
+           <rect x="285" y="75" width="44" height="130" fill="#0f172a" stroke="${c2}" stroke-width="1.8"/>
+           <line x1="25" y1="125" x2="375" y2="125" stroke="#fef3c7" stroke-width="2.2"/>`;
+  }else if(mode==="minerals"||mode==="geology"||mode==="soils"||mode==="physio"||mode==="advphys"){
+    motif=`<polygon points="0,165 75,85 135,125 205,52 275,115 340,72 400,120 400,225 0,225" fill="#0e1629" stroke="${c2}" stroke-width="2"/>
+           <path d="M195 225 L185 170 L210 135 L195 95" fill="none" stroke="${c3}" stroke-width="3.5"/>`;
+  }else{
+    motif=`<polygon points="200,45 275,95 275,165 200,205 125,165 125,95" fill="none" stroke="${c2}" stroke-width="2"/>
+           <circle cx="200" cy="125" r="44" fill="none" stroke="${c3}" stroke-width="1.8" stroke-dasharray="6 4"/>
+           <circle cx="200" cy="125" r="14" fill="${c2}" opacity="0.8"/>`;
+  }
+  return `<svg viewBox="0 0 400 225" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="${id}_bg" cx="50%" cy="45%" r="72%"><stop offset="0%" stop-color="${c1}"/><stop offset="100%" stop-color="#060913"/></radialGradient>
+    </defs>
+    <rect width="400" height="225" fill="url(#${id}_bg)"/>
+    <g stroke="${c2}" stroke-opacity="0.1" stroke-width="0.8">
+      <line x1="0" y1="60" x2="400" y2="60"/><line x1="0" y1="120" x2="400" y2="120"/><line x1="0" y1="180" x2="400" y2="180"/>
+      <line x1="100" y1="0" x2="100" y2="225"/><line x1="200" y1="0" x2="200" y2="225"/><line x1="300" y1="0" x2="300" y2="225"/>
+    </g>
+    ${motif}
+  </svg>`;
+}
+
+// Wrap long caption lines cleanly inside right spatial legend box
+function wrapSvgText(txt,maxLen){
+  const words=String(txt).split(" "),lines=[];let cur="";
+  for(const w of words){
+    if((cur+" "+w).trim().length>maxLen){if(cur)lines.push(cur);cur=w;}
+    else{cur=(cur+" "+w).trim();}
+  }
+  if(cur)lines.push(cur);
+  return lines.slice(0,2);
+}
+
+// Mode-specific geographical India map layers rendered onto the back side of EVERY unit card
+function renderUnitBackIndiaMap(u,scope="card"){
+  const m=u.map;
+  const pts=m.pts.map(pt=>{
+    const [cx,cy]=pMini(pt[0],pt[1]);
+    return {cx,cy,label:pt[2]};
+  });
+  // Base geographical context layers (Himalayas, Ghats, Rivers, Sri Lanka outline)
+  const baseHim=[[35.2,74.8],[32.8,77.5],[29.8,80.5],[27.8,88.0],[28.2,94.5]].map(p=>pMini(p[0],p[1]).join(",")).join(" L ");
+  const baseWg=[[20.4,73.3],[15.5,74.0],[11.0,76.5],[8.5,77.4]].map(p=>pMini(p[0],p[1]).join(",")).join(" L ");
+  const baseEg=[[19.2,84.6],[16.4,80.6],[13.4,79.3],[11.4,77.2]].map(p=>pMini(p[0],p[1]).join(",")).join(" L ");
+  const baseGan=[[30.5,79.0],[26.8,81.0],[25.3,85.5],[22.0,89.0]].map(p=>pMini(p[0],p[1]).join(",")).join(" L ");
+  const baseGod=[[19.9,73.7],[18.5,78.5],[16.8,82.1]].map(p=>pMini(p[0],p[1]).join(",")).join(" L ");
+  const sriLanka="M "+[[9.8,80.2],[8.6,81.2],[6.2,81.2],[6.0,80.2],[7.9,79.8]].map(p=>pMini(p[0],p[1]).join(",")).join(" L ")+" Z";
+
+  let overlay="";
+  if(m.mode==="graticule"||m.mode==="borders"||m.mode==="practice"){
+    const [ix1,iy1]=pMini(23.5,67.8),[ix2,iy2]=pMini(23.5,98.0);
+    const [mx1,my1]=pMini(37.2,82.5),[mx2,my2]=pMini(7.5,82.5);
+    overlay=`<line x1="${ix1}" y1="${iy1}" x2="${ix2}" y2="${iy2}" stroke="#f5b942" stroke-width="1.1" stroke-dasharray="3 2" opacity="0.88"/>
+             <line x1="${mx1}" y1="${my1}" x2="${mx2}" y2="${my2}" stroke="#f97316" stroke-width="1.2" stroke-dasharray="4 2" opacity="0.9"/>`;
+  }else if(m.mode==="rivers"||m.mode==="water"){
+    const r1=[[32.5,77.5],[30.5,75.0],[27.0,70.5]].map(p=>pMini(p[0],p[1]).join(",")).join(" L ");
+    const r3=[[28.8,95.2],[26.6,92.5],[25.0,89.8]].map(p=>pMini(p[0],p[1]).join(",")).join(" L ");
+    const r5=[[17.9,73.7],[16.4,78.6],[15.9,80.9]].map(p=>pMini(p[0],p[1]).join(",")).join(" L ");
+    const r6=[[22.7,81.7],[21.9,74.5],[21.7,72.6]].map(p=>pMini(p[0],p[1]).join(",")).join(" L ");
+    overlay=`<path d="M ${r1} M ${baseGan} M ${r3} M ${baseGod} M ${r5} M ${r6}" fill="none" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/>`;
+  }else if(m.mode==="monsoon"||m.mode==="advocean"){
+    const s1=pMini(7.0,72.0),s2=pMini(12.5,75.8),s3=pMini(21.0,72.0),b1=pMini(9.0,85.0),b2=pMini(22.5,89.2),b3=pMini(26.5,81.5);
+    overlay=`<path d="M ${s1[0]} ${s1[1]} Q ${s2[0]-10} ${s2[1]} ${s3[0]} ${s3[1]}" fill="none" stroke="#38bdf8" stroke-width="1.6" stroke-dasharray="3 2"/>
+             <path d="M ${b1[0]} ${b1[1]} Q ${b2[0]} ${b2[1]} ${b3[0]} ${b3[1]}" fill="none" stroke="#10b981" stroke-width="1.6" stroke-dasharray="3 2"/>`;
+  }else if(m.mode==="physio"||m.mode==="advphys"||m.mode==="geology"){
+    const dec=pMini(18.8,76.5),thar=pMini(26.8,71.2);
+    overlay=`<path d="M ${baseHim}" fill="none" stroke="#f5b942" stroke-width="2.3" opacity="0.9"/>
+             <path d="M ${baseWg}" fill="none" stroke="#f97316" stroke-width="1.9" opacity="0.9"/>
+             <path d="M ${baseEg}" fill="none" stroke="#f5b942" stroke-width="1.4" stroke-dasharray="3 2" opacity="0.8"/>
+             <ellipse cx="${dec[0]}" cy="${dec[1]}" rx="16" ry="20" fill="#f5b942" fill-opacity="0.16" stroke="#f5b942" stroke-width="0.9"/>
+             <ellipse cx="${thar[0]}" cy="${thar[1]}" rx="10" ry="11" fill="#d97706" fill-opacity="0.2" stroke="#fbbf24" stroke-width="0.8"/>`;
+  }else if(m.mode==="transport"||m.mode==="industry"){
+    const [dl,mub,che,kol]=[pMini(28.6,77.2),pMini(19.1,72.9),pMini(13.0,80.2),pMini(22.6,88.4)];
+    overlay=`<polygon points="${dl[0]},${dl[1]} ${mub[0]},${mub[1]} ${che[0]},${che[1]} ${kol[0]},${kol[1]}" fill="none" stroke="#f5b942" stroke-width="1.45" opacity="0.9"/>
+             <line x1="${pMini(34.0,74.8)[0]}" y1="${pMini(34.0,74.8)[1]}" x2="${pMini(8.2,77.5)[0]}" y2="${pMini(8.2,77.5)[1]}" stroke="#38bdf8" stroke-width="1.15" stroke-dasharray="3 2"/>
+             <line x1="${pMini(23.5,69.5)[0]}" y1="${pMini(23.5,69.5)[1]}" x2="${pMini(24.8,92.8)[0]}" y2="${pMini(24.8,92.8)[1]}" stroke="#38bdf8" stroke-width="1.15" stroke-dasharray="3 2"/>`;
+  }else if(m.mode==="apts"){
+    const [apX,apY]=pMini(16.6,79.8);
+    overlay=`<ellipse cx="${apX}" cy="${apY}" rx="15" ry="18" fill="#10b981" fill-opacity="0.3" stroke="#34d399" stroke-width="1.6"/>`;
+  }else if(m.mode==="politics"){
+    const eez=[[22.5,67.2],[14.0,71.8],[6.2,77.4],[11.5,82.5],[20.5,88.2]].map(p=>pMini(p[0],p[1]).join(",")).join(" L ");
+    overlay=`<path d="M ${eez}" fill="none" stroke="#38bdf8" stroke-width="1.4" stroke-dasharray="3 2"/>`;
+  }else{
+    overlay=pts.slice(0,3).map((p,k)=>`<circle cx="${p.cx}" cy="${p.cy}" r="${12-k*2}" fill="#f5b942" fill-opacity="0.15" stroke="#f5b942" stroke-opacity="0.55" stroke-width="0.9"/>`).join("");
+  }
+
+  const anPts=AN_POLY.map(p=>pMini(p[0],p[1])).map(c=>`<circle cx="${c[0]}" cy="${c[1]}" r="1.4" fill="#f5b942" opacity="0.85"/>`).join("");
+  const lkPts=LK_PTS.map(p=>pMini(p[0],p[1])).map(c=>`<circle cx="${c[0]}" cy="${c[1]}" r="1.2" fill="#38bdf8" opacity="0.88"/>`).join("");
+  const [arX,arY]=pMini(14.5,70.2),[bbX,bbY]=pMini(14.5,86.5);
+
+  const pinsHtml=pts.map(p=>`
+    <g>
+      <circle cx="${p.cx}" cy="${p.cy}" r="3.4" fill="#060913" stroke="#10b981" stroke-width="1.5"/>
+      <circle cx="${p.cx}" cy="${p.cy}" r="1.4" fill="#fef3c7"/>
+    </g>`).join("");
+
+  const legendRows=pts.map((p,idx)=>`
+    <g transform="translate(170 ${56+idx*22})">
+      <circle cx="4" cy="4" r="2.8" fill="#10b981" stroke="#fef3c7" stroke-width="0.8"/>
+      <text x="12" y="7" fill="#e2e8f0" font-size="8.2" font-weight="600" font-family="Inter,sans-serif">${esc(p.label)}</text>
+    </g>`).join("");
+
+  const capLines=wrapSvgText(m.lbl,30);
+  const capSvg=capLines.map((ln,i)=>`<tspan x="170" dy="${i===0?0:9.5}">${esc(ln)}</tspan>`).join("");
+  const gradId=`mFill-${scope}-${u.id}`;
+
+  return `<svg viewBox="0 0 320 185" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Geographical Map of India for ${esc(u.en)}">
+    <defs>
+      <linearGradient id="${gradId}" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#17284a"/><stop offset="100%" stop-color="#0a1326"/></linearGradient>
+    </defs>
+    <rect width="320" height="185" fill="#060913"/>
+    <g stroke="#f5b942" stroke-opacity="0.11" stroke-width="0.6">
+      <line x1="12" y1="45" x2="156" y2="45"/><line x1="12" y1="92" x2="156" y2="92"/><line x1="12" y1="140" x2="156" y2="140"/>
+      <line x1="56" y1="12" x2="56" y2="174"/><line x1="104" y1="12" x2="104" y2="174"/>
+    </g>
+    <text x="${arX-14}" y="${arY}" fill="#38bdf8" fill-opacity="0.48" font-size="5.2" font-style="italic" font-family="Inter,sans-serif">Arabian Sea</text>
+    <text x="${bbX-10}" y="${bbY}" fill="#38bdf8" fill-opacity="0.48" font-size="5.2" font-style="italic" font-family="Inter,sans-serif">Bay of Bengal</text>
+    <path d="${sriLanka}" fill="#0c1528" stroke="#64748b" stroke-opacity="0.5" stroke-width="0.8"/>
+    <path d="${INDIA_MINI_D}" fill="url(#${gradId})" stroke="#f5b942" stroke-width="1.35" stroke-linejoin="round"/>
+    <!-- Subtle base relief + rivers for cartographic depth -->
+    <path d="M ${baseHim}" fill="none" stroke="#fef3c7" stroke-opacity="0.22" stroke-width="1.3"/>
+    <path d="M ${baseWg} M ${baseEg}" fill="none" stroke="#f5b942" stroke-opacity="0.2" stroke-width="1"/>
+    <path d="M ${baseGan} M ${baseGod}" fill="none" stroke="#38bdf8" stroke-opacity="0.28" stroke-width="0.9"/>
+    ${anPts}${lkPts}${overlay}${pinsHtml}
+    <!-- Mini Compass N -->
+    <g transform="translate(22 24)" opacity="0.72">
+      <polygon points="0,-6 2.5,2 0,0 -2.5,2" fill="#f5b942"/><text x="-2.2" y="-7.5" fill="#fde68a" font-size="5" font-family="Cinzel,serif">N</text>
+    </g>
+    <rect x="162" y="12" width="149" height="161" rx="9" fill="#0c1528" fill-opacity="0.92" stroke="#f5b942" stroke-opacity="0.32" stroke-width="0.9"/>
+    <text x="170" y="27" fill="#f5b942" font-size="7.4" font-weight="700" font-family="Cinzel,serif" letter-spacing="0.4">${esc(u.code)} · INDIA MAP KEY</text>
+    <text x="170" y="39" fill="#fde68a" font-size="7.6" font-weight="600" font-family="Noto Sans Telugu,Inter,sans-serif">${esc(m.teLbl)}</text>
+    <line x1="170" y1="46" x2="303" y2="46" stroke="#f5b942" stroke-opacity="0.22" stroke-width="0.7"/>
+    ${legendRows}
+    <text x="170" y="${capLines.length>1?154:162}" fill="#94a3b8" font-size="7.0" font-family="Inter,sans-serif">${capSvg}</text>
+  </svg>`;
+}
+
+/* ═════════ PERSISTENCE & TELEMETRY ═════════ */
+const STATE_KEY="geoAtlas_hub_v1";
+function loadHubState(){
+  try{
+    const raw=localStorage.getItem(STATE_KEY);
+    if(!raw)return {done:[],target:"_blank"};
+    const p=JSON.parse(raw);
+    return {done:Array.isArray(p.done)?p.done.filter(n=>Number.isInteger(n)):[],target:p.target==="_self"?"_self":"_blank"};
+  }catch(e){return {done:[],target:"_blank"}}
+}
+let hub=loadHubState();
+function saveHubState(){
+  try{localStorage.setItem(STATE_KEY,JSON.stringify(hub))}catch(e){}
+}
+
+// Safely inspect per-unit localStorage study progress without mutating any module state
+function getModuleTelemetry(u){
+  let topicDone=0,bestScore=null;
+  try{
+    const dRaw=localStorage.getItem(u.pfx+"done");
+    if(dRaw){const arr=JSON.parse(dRaw);if(Array.isArray(arr))topicDone=arr.length;}
+    const bRaw=localStorage.getItem(u.pfx+"best");
+    if(bRaw!==null){const n=JSON.parse(bRaw);if(typeof n==="number"&&Number.isFinite(n))bestScore=n;}
+  }catch(e){}
+  return {topicDone,bestScore};
+}
+
+let activePart="all",activeView="cards",activeStatus="all",searchTerm="",allFlipped=false,modalUnitId=null,mapLayer="all",hudSelectedUid=null;
+
+function showToast(msg){
+  const old=$(".toast");if(old)old.remove();
+  const el=document.createElement("div");el.className="toast";el.textContent=msg;document.body.appendChild(el);
+  setTimeout(()=>{el.remove()},2300);
+}
+
+/* ═════════ RENDER RICH DETAILED CARTOGRAPHIC INDIA MAP BACKDROP ═════════ */
+function renderBackdropMap(){
+  const host=$("#india-map-bg");
+  const showPhysio=(mapLayer==="all"||mapLayer==="physio");
+  const showBorders=(mapLayer==="all"||mapLayer==="borders");
+
+  // Graduated Lat/Lon graticule grid across India
+  let grid="";
+  [8,12,16,20,24,28,32,36].forEach(lat=>{
+    const [x1,y1]=pBg(lat,66.0),[x2,y2]=pBg(lat,99.5);
+    grid+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#f5b942" stroke-opacity="0.11" stroke-width="1"/>
+           <text x="${x1+8}" y="${y1-4}" fill="#f5b942" fill-opacity="0.38" font-size="10.5" font-family="Inter,sans-serif">${lat}°N</text>`;
+  });
+  [70,75,80,85,90,95].forEach(lon=>{
+    const [x1,y1]=pBg(38.0,lon),[x2,y2]=pBg(5.8,lon);
+    grid+=`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="#f5b942" stroke-opacity="0.11" stroke-width="1"/>
+           <text x="${x1+5}" y="${y2-8}" fill="#f5b942" fill-opacity="0.38" font-size="10.5" font-family="Inter,sans-serif">${lon}°E</text>`;
+  });
+
+  // Labeled Tropic of Cancer (23°30'N) & IST Standard Meridian (82°30'E)
+  const [tx1,ty1]=pBg(23.5,66.0),[tx2,ty2]=pBg(23.5,99.5);
+  const [mx1,my1]=pBg(38.0,82.5),[mx2,my2]=pBg(5.8,82.5);
+
+  // Island archipelagos & Sri Lanka reference outline
+  const anSvg=AN_POLY.map(p=>pBg(p[0],p[1])).map(c=>`<circle cx="${c[0]}" cy="${c[1]}" r="4.8" fill="#16284c" stroke="#f5b942" stroke-width="1.3"/>`).join("");
+  const lkSvg=LK_PTS.map(p=>pBg(p[0],p[1])).map(c=>`<circle cx="${c[0]}" cy="${c[1]}" r="3.6" fill="#16284c" stroke="#38bdf8" stroke-width="1.2"/>`).join("");
+  const sriPath="M "+[[9.8,80.2],[8.6,81.2],[6.2,81.2],[6.0,80.2],[7.9,79.8]].map(p=>pBg(p[0],p[1]).join(",")).join(" L ")+" Z";
+
+  // Layer 1: Detailed Physiography, Mountain Ranges, Deserts & Rivers
+  const polyPath=pts=>"M "+pts.map(p=>pBg(p[0],p[1]).join(",")).join(" L ");
+  const karakoram=polyPath([[35.8,74.2],[35.6,76.8],[34.8,78.5]]);
+  const himalayaArc=polyPath([[35.0,74.2],[33.2,76.8],[31.0,78.6],[29.5,80.8],[27.9,85.0],[27.6,88.6],[27.8,92.5],[28.8,95.8]]);
+  const purvanchal=polyPath([[27.3,96.4],[25.8,95.0],[24.1,93.8],[22.6,92.9]]);
+  const aravalli=polyPath([[24.2,72.6],[25.6,73.9],[26.9,75.4],[28.4,77.1]]);
+  const vindhya=polyPath([[22.6,74.8],[23.2,77.5],[24.2,80.6],[24.8,83.2]]);
+  const satpura=polyPath([[21.5,73.8],[21.4,76.5],[22.2,78.8],[22.7,81.6]]);
+  const wGhats=polyPath([[20.5,73.4],[17.8,73.7],[15.2,74.2],[12.5,75.6],[10.4,76.8],[8.4,77.4]]);
+  const eGhats=polyPath([[19.8,84.4],[18.1,82.8],[16.4,80.2],[13.8,79.2],[11.5,77.8]]);
+
+  const [tharX,tharY]=pBg(27.0,71.2),[decX,decY]=pBg(18.8,76.5),[cnpX,cnpY]=pBg(23.2,85.0),[apX,apY]=pBg(16.6,79.8);
+  const peakDefs=[
+    [35.9,76.5,"K2 (8,611m)"],[27.7,88.1,"Kangchenjunga"],[30.4,79.9,"Nanda Devi"],
+    [24.6,72.8,"Guru Shikhar"],[22.4,78.4,"Dhupgarh"],[10.2,77.1,"Anamudi (2,695m)"],[18.2,82.8,"Jindhagada"]
+  ];
+  const peaksSvg=peakDefs.map(pk=>{
+    const [px,py]=pBg(pk[0],pk[1]);
+    return `<polygon points="${px},${py-5} ${px+4},${py+3} ${px-4},${py+3}" fill="#fde68a" stroke="#060913" stroke-width="0.6"/>
+            <text x="${px+6}" y="${py+2}" fill="#fde68a" fill-opacity="0.72" font-size="8.2" font-family="Inter,sans-serif">${esc(pk[2])}</text>`;
+  }).join("");
+
+  // 9 Major Rivers & 7 Signature Lakes
+  const indusR=polyPath([[34.4,78.4],[34.0,75.2],[31.8,73.8],[27.2,69.5]]);
+  const sutlejR=polyPath([[31.8,78.8],[31.1,76.3],[30.0,73.9]]);
+  const gangaR=polyPath([[30.8,79.0],[28.5,78.1],[26.4,80.3],[25.4,83.0],[25.3,87.4],[22.0,89.0]]);
+  const yamunaR=polyPath([[30.9,78.4],[28.6,77.2],[27.2,78.0],[25.4,81.8]]);
+  const brahmaR=polyPath([[29.2,95.4],[27.5,94.6],[26.2,91.7],[25.2,89.8],[23.5,90.4]]);
+  const narmadaR=polyPath([[22.7,81.7],[22.8,78.0],[21.8,73.0]]);
+  const tapiR=polyPath([[21.8,78.2],[21.1,75.2],[21.1,72.7]]);
+  const mahanadiR=polyPath([[20.6,81.9],[21.5,83.9],[20.3,86.6]]);
+  const godavR=polyPath([[19.9,73.7],[19.0,77.8],[18.8,79.9],[16.8,82.2]]);
+  const krishR=polyPath([[17.9,73.7],[16.5,77.2],[16.5,79.9],[15.8,80.9]]);
+  const kaveriR=polyPath([[12.4,75.5],[12.2,77.4],[11.1,79.8]]);
+
+  const riverLabels=[[32.6,75.8,"Indus"],[26.2,83.8,"Ganga"],[26.6,92.8,"Brahmaputra"],[22.4,75.8,"Narmada"],[18.7,79.2,"Godavari"],[16.2,78.2,"Krishna"],[11.3,78.4,"Kaveri"]];
+  const riverLblSvg=riverLabels.map(r=>{
+    const [rx,ry]=pBg(r[0],r[1]);
+    return `<text x="${rx}" y="${ry-4}" fill="#7dd3fc" fill-opacity="0.72" font-size="8.5" font-style="italic" font-family="Inter,sans-serif">${esc(r[2])}</text>`;
+  }).join("");
+
+  const lakes=[[34.3,74.6,"Wular"],[26.9,75.1,"Sambhar"],[24.5,93.8,"Loktak"],[19.7,85.4,"Chilika"],[16.6,81.2,"Kolleru"],[13.6,80.2,"Pulicat"],[9.6,76.4,"Vembanad"]];
+  const lakesSvg=lakes.map(l=>{
+    const [lx,ly]=pBg(l[0],l[1]);
+    return `<ellipse cx="${lx}" cy="${ly}" rx="4.5" ry="2.5" fill="#38bdf8" fill-opacity="0.55" stroke="#bae6fd" stroke-width="0.7"/>
+            <text x="${lx+6}" y="${ly+2.5}" fill="#bae6fd" fill-opacity="0.7" font-size="7.5" font-family="Inter,sans-serif">${esc(l[2])}</text>`;
+  }).join("");
+
+  const physioLayer=`<g opacity="${showPhysio?1:0.08}" style="transition:opacity .3s ease">
+    <ellipse cx="${tharX}" cy="${tharY}" rx="34" ry="44" fill="#d97706" fill-opacity="0.1" stroke="#fbbf24" stroke-opacity="0.25" stroke-dasharray="3 3"/>
+    <ellipse cx="${decX}" cy="${decY}" rx="68" ry="86" fill="#f5b942" fill-opacity="0.06"/>
+    <ellipse cx="${cnpX}" cy="${cnpY}" rx="36" ry="24" fill="#f97316" fill-opacity="0.08" stroke="#f97316" stroke-opacity="0.25" stroke-dasharray="2 2"/>
+    <ellipse cx="${apX}" cy="${apY}" rx="42" ry="46" fill="#10b981" fill-opacity="0.07" stroke="#34d399" stroke-opacity="0.28" stroke-dasharray="3 3"/>
+    <path d="${karakoram} ${himalayaArc} ${purvanchal}" fill="none" stroke="#f5b942" stroke-opacity="0.48" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="${aravalli} ${vindhya} ${satpura}" fill="none" stroke="#d97706" stroke-opacity="0.45" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="${wGhats}" fill="none" stroke="#f97316" stroke-opacity="0.46" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="${eGhats}" fill="none" stroke="#f5b942" stroke-opacity="0.38" stroke-width="2.2" stroke-dasharray="8 4" stroke-linecap="round"/>
+    <path d="${indusR} ${sutlejR} ${gangaR} ${yamunaR} ${brahmaR} ${narmadaR} ${tapiR} ${mahanadiR} ${godavR} ${krishR} ${kaveriR}" fill="none" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1.8" stroke-linecap="round"/>
+    ${peaksSvg}${riverLblSvg}${lakesSvg}
+  </g>`;
+
+  // Layer 2: Borders, Neighbours, Seas, Channels & Golden Quadrilateral Trunk Frame
+  const gqCoords=[[28.6,77.2],[19.1,72.9],[13.0,80.2],[22.6,88.4]].map(p=>pBg(p[0],p[1]).join(",")).join(" ");
+  const nsLine=polyPath([[34.1,74.8],[25.4,78.6],[17.4,78.5],[13.0,77.6],[8.1,77.5]]);
+  const ewLine=polyPath([[21.6,69.6],[25.4,78.6],[24.8,92.8]]);
+  const geoLabels=[
+    [29.5,69.5,"PAKISTAN (Radcliffe)",10],[33.5,83.5,"TIBET / CHINA (LAC)",10.5],[28.4,84.5,"NEPAL",9],[27.6,90.4,"BHUTAN",8.5],
+    [24.2,90.4,"BANGLADESH",9],[22.8,95.4,"MYANMAR",9.5],[7.8,81.2,"SRI LANKA",8.5],
+    [15.0,69.5,"ARABIAN SEA",12],[14.5,87.5,"BAY OF BENGAL",12],[6.8,78.5,"INDIAN OCEAN",11.5],
+    [9.6,79.5,"Palk Strait",8],[10.3,92.7,"10° Channel",8],[8.5,73.1,"8° / 9° Ch.",8],[22.8,69.2,"Gulf of Kutch",7.8]
+  ];
+  const geoLblSvg=geoLabels.map(g=>{
+    const [gx,gy]=pBg(g[0],g[1]);
+    return `<text x="${gx}" y="${gy}" text-anchor="middle" fill="${g[2].includes('SEA')||g[2].includes('BAY')||g[2].includes('OCEAN')||g[2].includes('Ch')||g[2].includes('Strait')||g[2].includes('Gulf')?'#38bdf8':'#94a3b8'}" fill-opacity="0.62" font-size="${g[3]}" font-weight="600" letter-spacing="0.8" font-family="Cinzel,Inter,sans-serif">${esc(g[2])}</text>`;
+  }).join("");
+
+  const bordersLayer=`<g opacity="${showBorders?1:0.08}" style="transition:opacity .3s ease">
+    <polygon points="${gqCoords}" fill="none" stroke="#f5b942" stroke-opacity="0.34" stroke-width="1.6" stroke-dasharray="6 4"/>
+    <path d="${nsLine} ${ewLine}" fill="none" stroke="#fbbf24" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="4 4"/>
+    ${geoLblSvg}
+  </g>`;
+
+  const pins=UNITS.map(u=>{
+    const [cx,cy]=pBg(u.lat,u.lon);
+    const isDone=hub.done.includes(u.id);
+    const fill=isDone?"#10b981":"#f5b942";
+    const isSel=hudSelectedUid===u.id;
+    return `<g class="map-pin-group" data-uid="${u.id}" transform="translate(${cx} ${cy})">
+      <circle r="15" fill="transparent"/>
+      ${isDone?'<circle r="12" fill="#10b981" fill-opacity="0.32" class="map-pin-pulse"/>':""}
+      ${isSel?'<circle r="15" fill="none" stroke="#fef3c7" stroke-width="1.5" stroke-dasharray="3 2"/>':""}
+      <circle class="map-pin-hover-ring" r="12.5" fill="none" stroke="#fde68a" stroke-width="1.5"/>
+      <g class="map-pin-dot">
+        <circle r="7.5" fill="#060913" stroke="${fill}" stroke-width="2.2"/>
+        <circle r="3" fill="#fef3c7"/>
+      </g>
+      <text x="10.5" y="3.5" fill="#fef3c7" fill-opacity="0.92" font-size="10.2" font-weight="700" font-family="Inter,sans-serif">${esc(u.code)}</text>
+    </g>`;
+  }).join("");
+
+  host.innerHTML=`<svg viewBox="0 0 1400 900" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <radialGradient id="indiaGlow" cx="50%" cy="46%" r="50%"><stop offset="0%" stop-color="#1e3461" stop-opacity="0.86"/><stop offset="100%" stop-color="#0b1326" stop-opacity="0.94"/></radialGradient>
+    </defs>
+    <!-- Ornate Double Cartographic Frame -->
+    <rect x="18" y="16" width="1364" height="868" fill="none" stroke="#f5b942" stroke-opacity="0.28" stroke-width="1.6"/>
+    <rect x="25" y="23" width="1350" height="854" fill="none" stroke="#f5b942" stroke-opacity="0.14" stroke-width="0.9"/>
+    ${grid}
+    <!-- Labeled Tropic & IST Meridian -->
+    <line x1="${tx1}" y1="${ty1}" x2="${tx2}" y2="${ty2}" stroke="#f97316" stroke-opacity="0.38" stroke-width="1.5" stroke-dasharray="7 5"/>
+    <text x="${tx1+58}" y="${ty1-6}" fill="#fdba74" fill-opacity="0.72" font-size="9.5" font-weight="600" font-family="Inter,sans-serif">TROPIC OF CANCER · 23°30'N</text>
+    <line x1="${mx1}" y1="${my1}" x2="${mx2}" y2="${my2}" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="7 5"/>
+    <text x="${mx1+6}" y="${my2-18}" fill="#7dd3fc" fill-opacity="0.72" font-size="9.5" font-weight="600" font-family="Inter,sans-serif">IST 82°30'E</text>
+
+    <!-- Sri Lanka Reference & India Polygon -->
+    <path d="${sriPath}" fill="#0c1528" fill-opacity="0.85" stroke="#64748b" stroke-opacity="0.55" stroke-width="1.3"/>
+    <path d="${INDIA_BG_D}" fill="url(#indiaGlow)" stroke="#f5b942" stroke-opacity="0.68" stroke-width="2.3" stroke-linejoin="round"/>
+    ${anSvg}${lkSvg}
+    ${physioLayer}
+    ${bordersLayer}
+
+    <!-- Top-Left Atlas Title Cartouche -->
+    <g transform="translate(46 42)">
+      <rect width="265" height="92" rx="12" fill="#091020" fill-opacity="0.88" stroke="#f5b942" stroke-opacity="0.45" stroke-width="1.2"/>
+      <text x="16" y="25" fill="#f5b942" font-size="11.5" font-weight="700" font-family="Cinzel,serif" letter-spacing="1.2">BHĀRATA · INDIA ATLAS</text>
+      <text x="16" y="43" fill="#fde68a" font-size="11.5" font-weight="600" font-family="Noto Sans Telugu,Inter,sans-serif">భారతదేశ భౌగోళిక సమగ్ర అట్లాస్</text>
+      <line x1="16" y1="51" x2="249" y2="51" stroke="#f5b942" stroke-opacity="0.28" stroke-width="0.8"/>
+      <text x="16" y="66" fill="#cbd5e1" font-size="9.2" font-family="Inter,sans-serif">8°4'N–37°6'N · 68°7'E–97°25'E · 3.287M sq km</text>
+      <text x="16" y="81" fill="#94a3b8" font-size="8.8" font-family="Inter,sans-serif">28 States · 8 UTs · 15,106.7 km Land · 7,516.6 km Coast</text>
+    </g>
+
+    <!-- Bottom-Left Map Legend & Scale Bar -->
+    <g transform="translate(46 695)">
+      <rect width="248" height="162" rx="12" fill="#091020" fill-opacity="0.86" stroke="#f5b942" stroke-opacity="0.38" stroke-width="1"/>
+      <text x="14" y="22" fill="#f5b942" font-size="10.2" font-weight="700" font-family="Cinzel,serif" letter-spacing="0.8">CARTOGRAPHIC LEGEND</text>
+      <line x1="14" y1="30" x2="234" y2="30" stroke="#f5b942" stroke-opacity="0.25" stroke-width="0.8"/>
+      <line x1="16" y1="45" x2="40" y2="45" stroke="#f5b942" stroke-width="3"/><text x="48" y="48.5" fill="#e2e8f0" font-size="9.2" font-family="Inter,sans-serif">Mountain Ranges &amp; Ghats</text>
+      <line x1="16" y1="64" x2="40" y2="64" stroke="#38bdf8" stroke-width="2"/><text x="48" y="67.5" fill="#e2e8f0" font-size="9.2" font-family="Inter,sans-serif">Major Rivers &amp; Channels</text>
+      <polygon points="28,76 32,84 24,84" fill="#fde68a"/><text x="48" y="84" fill="#e2e8f0" font-size="9.2" font-family="Inter,sans-serif">Highest Peaks &amp; Passes</text>
+      <circle cx="28" cy="100" r="5" fill="#060913" stroke="#f5b942" stroke-width="2"/><text x="48" y="103.5" fill="#e2e8f0" font-size="9.2" font-family="Inter,sans-serif">Active Unit Module Pin (U01–U31)</text>
+      <circle cx="28" cy="119" r="5" fill="#060913" stroke="#10b981" stroke-width="2"/><text x="48" y="122.5" fill="#6ee7b7" font-size="9.2" font-family="Inter,sans-serif">Completed Module Pin</text>
+      <g transform="translate(16 146)">
+        <line x1="0" y1="0" x2="140" y2="0" stroke="#f5b942" stroke-width="2"/>
+        <line x1="0" y1="-4" x2="0" y2="4" stroke="#f5b942" stroke-width="1.4"/><line x1="70" y1="-4" x2="70" y2="4" stroke="#f5b942" stroke-width="1.4"/><line x1="140" y1="-4" x2="140" y2="4" stroke="#f5b942" stroke-width="1.4"/>
+        <text x="0" y="-6" fill="#fde68a" font-size="8.5" font-family="Inter,sans-serif">0        250        500 km</text>
+      </g>
+    </g>
+
+    <!-- Ornate Compass Rose Top-Right -->
+    <g transform="translate(1285 115)" opacity="0.78">
+      <circle r="46" fill="none" stroke="#f5b942" stroke-width="1.3"/>
+      <circle r="34" fill="none" stroke="#f5b942" stroke-opacity="0.45" stroke-dasharray="4 3"/>
+      <polygon points="0,-54 9,-9 54,0 9,9 0,54 -9,9 -54,0 -9,-9" fill="#f5b942" fill-opacity="0.22" stroke="#f5b942" stroke-width="1.4"/>
+      <polygon points="0,-32 6,-6 32,0 6,6 0,32 -6,6 -32,0 -6,-6" transform="rotate(45)" fill="none" stroke="#fde68a" stroke-width="1"/>
+      <text x="-4" y="-60" fill="#fef3c7" font-size="11.5" font-weight="700" font-family="Cinzel,serif">N</text>
+    </g>
+    ${pins}
+  </svg>`;
+
+  // Wire pin hover/click on backdrop map
+  $$(".map-pin-group").forEach(g=>{
+    g.addEventListener("mouseenter",()=>{
+      const u=UNITS.find(x=>x.id===Number(g.dataset.uid));
+      if(!u)return;
+      hudSelectedUid=u.id;
+      $("#hudTitle").textContent=`${u.code}: ${u.en}`;
+      $("#hudSub").textContent=`📍 ${u.loc} · ${u.map.lbl} · ${u.te}`;
+      $("#btnHudModal").classList.remove("hidden");
+    });
+    g.addEventListener("click",()=>{
+      const uid=Number(g.dataset.uid);
+      hudSelectedUid=uid;
+      openUnitModal(uid);
+    });
+  });
+}
+
+/* ═════════ FILTERING & RENDERING ═════════ */
+function getFilteredUnits(){
+  const q=searchTerm.trim().toLowerCase();
+  return UNITS.filter(u=>{
+    if(activePart!=="all"&&u.part!==Number(activePart))return false;
+    const isDone=hub.done.includes(u.id);
+    if(activeStatus==="completed"&&!isDone)return false;
+    if(activeStatus==="pending"&&isDone)return false;
+    if(!q)return true;
+    const hay=`${u.code} ${u.en} ${u.te} ${u.desc} ${u.loc} ${u.file} ${u.map.lbl} ${u.map.teLbl}`.toLowerCase();
+    return hay.includes(q);
+  });
+}
+
+function renderPartPills(){
+  $("#partPills").innerHTML=PARTS.map(p=>{
+    const active=String(activePart)===String(p.id)?"active":"";
+    return `<button class="part-pill ${active}" data-part="${esc(p.id)}" type="button">${esc(p.label)}</button>`;
+  }).join("");
+  $$("#partPills .part-pill").forEach(btn=>{
+    btn.addEventListener("click",()=>{
+      activePart=btn.dataset.part;
+      renderPartPills();
+      renderMain();
+    });
+  });
+}
+
+function updateProgressUI(){
+  const c=hub.done.length;
+  $("#doneCount").textContent=`${c} / ${UNITS.length}`;
+  $("#doneBar").style.width=`${Math.round((c/UNITS.length)*100)}%`;
+  $("#targetLabel").textContent=hub.target==="_blank"?"New Tab":"Same Tab";
+}
+
+function renderCardsView(list){
+  const root=$("#contentRoot");
+  const partGroups=PARTS.filter(p=>p.id!=="all");
+  let html="";
+  partGroups.forEach(pg=>{
+    const items=list.filter(u=>u.part===pg.id);
+    if(!items.length)return;
+    html+=`<section class="part-section">
+      <div class="part-heading">
+        <h3>${esc(pg.label)}</h3>
+        <span class="te-font">${esc(pg.te)} · ${items.length} Module${items.length>1?"s":""}</span>
+      </div>
+      <div class="cards-grid">
+        ${items.map(u=>{
+          const isDone=hub.done.includes(u.id);
+          const tel=getModuleTelemetry(u);
+          const flippedClass=allFlipped?"flipped":"";
+          const targetAttr=hub.target==="_blank"?`target="_blank" rel="noopener noreferrer"`:`target="_self"`;
+          const liveBadge=tel.topicDone>0||tel.bestScore!==null
+            ?`<span class="live-chip">${tel.topicDone?`${tel.topicDone}T `:""}${tel.bestScore!==null?`Best ${tel.bestScore}`:""}</span>`
+            :`<span>Click flip for India map</span>`;
+          return `<article class="unit-card ${isDone?"completed":""} ${flippedClass}" data-uid="${u.id}">
+            <div class="card-flip-stage">
+              <div class="card-flip-inner">
+                <div class="card-face card-face-front">
+                  <div class="front-inline-art">${renderUnitFrontArt(u,"card")}</div>
+                  <div class="face-vignette"></div>
+                  <span class="badge-tl">${esc(u.code)}</span>
+                  <span class="badge-tr">Part ${u.part}</span>
+                  <span class="badge-bl">📍 ${esc(u.loc)}</span>
+                </div>
+                <div class="card-face card-face-back">
+                  ${renderUnitBackIndiaMap(u,"card")}
+                </div>
+              </div>
+              <button class="flip-toggle-btn" type="button" data-flip="${u.id}" aria-pressed="${allFlipped}">
+                ${allFlipped?"🖼️ Front: Art":"🗺️ Back: India Map"}
+              </button>
+            </div>
+            <div class="card-body">
+              <h4 class="card-title">${esc(u.en)}</h4>
+              <div class="card-te te-font">${esc(u.te)}</div>
+              <p class="card-desc">${esc(u.desc)}</p>
+              <div class="card-meta">
+                <span>${esc(u.map.lbl)}</span>
+                ${liveBadge}
+              </div>
+              <div class="card-actions">
+                <a class="btn-open" href="${esc(u.file)}" ${targetAttr}>Open Unit →</a>
+                <button class="btn-info" type="button" data-info="${u.id}">Info</button>
+                <button class="btn-check" type="button" data-done="${u.id}" title="Toggle completion">${isDone?"✓":"○"}</button>
+              </div>
+            </div>
+          </article>`;
+        }).join("")}
+      </div>
+    </section>`;
+  });
+  root.innerHTML=html;
+
+
+
+  // Bind Flip (clicking stage or button), Info, and Complete toggles
+  $$(".card-flip-stage").forEach(stage=>{
+    stage.style.cursor="pointer";
+    stage.addEventListener("click",()=>{
+      const card=stage.closest(".unit-card");
+      const btn=stage.querySelector("[data-flip]");
+      const nowFlipped=card.classList.toggle("flipped");
+      btn.setAttribute("aria-pressed",String(nowFlipped));
+      btn.textContent=nowFlipped?"🖼️ Front: Art":"🗺️ Back: India Map";
+    });
+  });
+  $$("[data-info]").forEach(btn=>btn.addEventListener("click",()=>openUnitModal(Number(btn.dataset.info))));
+  $$("[data-done]").forEach(btn=>btn.addEventListener("click",()=>toggleDone(Number(btn.dataset.done))));
+}
+
+function renderTimelineView(list){
+  const targetAttr=hub.target==="_blank"?`target="_blank" rel="noopener noreferrer"`:`target="_self"`;
+  $("#contentRoot").innerHTML=`<div class="timeline-list">
+    ${list.map(u=>{
+      const isDone=hub.done.includes(u.id);
+      return `<div class="tl-item ${isDone?"completed":""}">
+        <span class="tl-dot"></span>
+        <div style="flex:1 1 380px">
+          <div style="font-size:11.5px;color:var(--gold);font-weight:700">${esc(u.code)} · Part ${u.part} · 📍 ${esc(u.loc)}</div>
+          <div style="font-size:1rem;font-weight:700;color:var(--title-gold);margin:2px 0">${esc(u.en)}</div>
+          <div class="te-font" style="font-size:13px;color:var(--gold-soft)">${esc(u.te)}</div>
+          <p style="font-size:12.5px;color:#cbd5e1;margin-top:5px">${esc(u.desc)}</p>
+        </div>
+        <div style="display:flex;align-items:center;gap:8px">
+          <button class="btn-info" type="button" data-info="${u.id}">Map &amp; Info</button>
+          <a class="btn-open" href="${esc(u.file)}" ${targetAttr} style="flex:0 0 auto;padding:8px 14px">Open →</a>
+          <button class="btn-check" type="button" data-done="${u.id}">${isDone?"✓":"○"}</button>
+        </div>
+      </div>`;
+    }).join("")}
+  </div>`;
+  $$("[data-info]").forEach(btn=>btn.addEventListener("click",()=>openUnitModal(Number(btn.dataset.info))));
+  $$("[data-done]").forEach(btn=>btn.addEventListener("click",()=>toggleDone(Number(btn.dataset.done))));
+}
+
+function renderTableView(list){
+  const targetAttr=hub.target==="_blank"?`target="_blank" rel="noopener noreferrer"`:`target="_self"`;
+  $("#contentRoot").innerHTML=`<div class="table-wrap">
+    <div class="table-toolbar">
+      <div>
+        <strong style="color:var(--title-gold)">Folder Management &amp; File Index</strong>
+        <span style="font-size:12px;color:var(--muted);margin-left:8px">${list.length} matching HTML files</span>
+      </div>
+      <button class="hdr-btn" id="btnCopyMarkdown" type="button">Copy Full Table (Markdown)</button>
+    </div>
+    <div class="table-scroll">
+      <table class="atlas-table">
+        <thead><tr><th>Code</th><th>Part</th><th>English &amp; Telugu Title</th><th>Artwork</th><th>Linked HTML Filename</th><th>Status</th><th>Action</th></tr></thead>
+        <tbody>
+          ${list.map(u=>{
+            const isDone=hub.done.includes(u.id);
+            return `<tr>
+              <td><strong style="color:var(--gold)">${esc(u.code)}</strong></td>
+              <td>Part ${u.part}</td>
+              <td><div style="font-weight:600;color:var(--title-gold)">${esc(u.en)}</div><div class="te-font" style="font-size:11.5px;color:var(--gold-soft)">${esc(u.te)}</div></td>
+              <td><span class="code-pill">${esc(u.img)}</span></td>
+              <td><span class="code-pill">${esc(u.file)}</span></td>
+              <td>${isDone?'<span style="color:#34d399;font-weight:700">✓ Done</span>':'<span style="color:var(--muted)">Pending</span>'}</td>
+              <td><a href="${esc(u.file)}" ${targetAttr} style="color:var(--gold);font-weight:700;text-decoration:none">Open →</a></td>
+            </tr>`;
+          }).join("")}
+        </tbody>
+      </table>
+    </div>
+  </div>`;
+  $("#btnCopyMarkdown").addEventListener("click",()=>{
+    const md=["| Code | Part | Unit Title | HTML File | Image |","|---|---|---|---|---|"]
+      .concat(list.map(u=>`| ${u.code} | Part ${u.part} | ${u.en} (${u.te}) | \`${u.file}\` | \`${u.img}\` |`)).join("\n");
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(md).then(()=>showToast("Copied Markdown table to clipboard!"));
+    }else{showToast("Clipboard unavailable in this browser.");}
+  });
+}
+
+function renderMain(){
+  updateProgressUI();
+  const list=getFilteredUnits();
+  if(!list.length){
+    $("#contentRoot").innerHTML=`<div class="empty-box">
+      <h3 style="color:var(--title-gold);margin-bottom:6px">No matching modules found</h3>
+      <p style="color:var(--muted);font-size:13px;margin-bottom:14px">Try clearing search terms or switching Part / Status filters.</p>
+      <button class="hdr-btn" id="btnClearFilters" type="button">Clear All Filters</button>
+    </div>`;
+    $("#btnClearFilters").addEventListener("click",()=>{
+      searchTerm="";activePart="all";activeStatus="all";
+      $("#searchInput").value="";$("#statusFilter").value="all";
+      renderPartPills();renderMain();
+    });
+    return;
+  }
+  if(activeView==="cards")renderCardsView(list);
+  else if(activeView==="timeline")renderTimelineView(list);
+  else renderTableView(list);
+}
+
+function toggleDone(uid){
+  const idx=hub.done.indexOf(uid);
+  if(idx>=0)hub.done.splice(idx,1);
+  else hub.done.push(uid);
+  saveHubState();
+  renderBackdropMap();
+  renderMain();
+}
+
+function openUnitModal(uid){
+  const u=UNITS.find(x=>x.id===uid);if(!u)return;
+  modalUnitId=uid;
+  const isDone=hub.done.includes(uid);
+  $("#modalBadge").textContent=`${u.code} · Part ${u.part} · 📍 ${u.loc}`;
+  $("#modalTitle").textContent=u.en;
+  $("#modalTe").textContent=u.te;
+  $("#modalFrontFallback").innerHTML=renderUnitFrontArt(u,"modal");
+  const mImg=$("#modalFrontImg");
+  if(mImg){mImg.style.display="none";mImg.removeAttribute("src");mImg.alt=`${u.en} front illustration`;}
+  $("#modalBackMap").innerHTML=renderUnitBackIndiaMap(u,"modal");
+  $("#modalDesc").textContent=u.desc;
+  $("#modalFile").textContent=u.file;
+  const openBtn=$("#btnModalOpen");
+  openBtn.href=u.file;
+  if(hub.target==="_blank"){openBtn.target="_blank";openBtn.rel="noopener noreferrer";}
+  else{openBtn.target="_self";openBtn.removeAttribute("rel");}
+  $("#btnModalToggleDone").textContent=isDone?"✓ Marked Completed (Click to Undo)":"○ Mark Unit Completed";
+  $("#unitModal").classList.add("open");
+}
+
+function closeModal(){
+  $("#unitModal").classList.remove("open");
+  modalUnitId=null;
+}
+
+/* ═════════ GLOBAL EVENT WIRING ═════════ */
+$("#searchInput").addEventListener("input",e=>{searchTerm=e.target.value;renderMain();});
+$("#statusFilter").addEventListener("change",e=>{activeStatus=e.target.value;renderMain();});
+$$(".view-tab").forEach(tab=>{
+  tab.addEventListener("click",()=>{
+    $$(".view-tab").forEach(t=>t.classList.remove("active"));
+    tab.classList.add("active");
+    activeView=tab.dataset.view;
+    renderMain();
+  });
+});
+
+$("#btnFlipAll").addEventListener("click",()=>{
+  allFlipped=!allFlipped;
+  $("#btnFlipAll").textContent=allFlipped?"🖼️ Flip All: Artwork":"🗺️ Flip All: India Maps";
+  if(activeView!=="cards"){
+    activeView="cards";
+    $$(".view-tab").forEach(t=>t.classList.toggle("active",t.dataset.view==="cards"));
+  }
+  renderMain();
+});
+
+$("#btnTargetMode").addEventListener("click",()=>{
+  hub.target=hub.target==="_blank"?"_self":"_blank";
+  saveHubState();
+  renderMain();
+  showToast(`Links will now open in ${hub.target==="_blank"?"New Tab":"Same Tab"}`);
+});
+
+let resetArmed=false,resetTimer=null;
+$("#btnResetProgress").addEventListener("click",()=>{
+  if(!resetArmed){
+    resetArmed=true;
+    $("#btnResetProgress").textContent="Confirm Reset?";
+    showToast("Click Reset again within 3s to clear hub completion");
+    resetTimer=setTimeout(()=>{resetArmed=false;$("#btnResetProgress").textContent="Reset";},3000);
+    return;
+  }
+  clearTimeout(resetTimer);resetArmed=false;$("#btnResetProgress").textContent="Reset";
+  hub.done=[];
+  saveHubState();
+  renderBackdropMap();
+  renderMain();
+  showToast("Hub completion progress reset.");
+});
+
+function toggleExploreMap(){
+  const on=document.body.classList.toggle("map-focus-mode");
+  $("#india-map-bg").setAttribute("aria-hidden",on?"false":"true");
+  $("#btnExploreMap").classList.toggle("active",on);
+  $("#btnExploreMap").textContent=on?"← Exit Map Focus":"🗺️ Explore Map";
+  $("#btnHudOpen").textContent=on?"Exit Map":"Explore Map";
+}
+$("#btnExploreMap").addEventListener("click",toggleExploreMap);
+$("#btnHudOpen").addEventListener("click",toggleExploreMap);
+$("#btnExitMapFocusBar").addEventListener("click",toggleExploreMap);
+$("#btnHudModal").addEventListener("click",()=>{if(hudSelectedUid!==null)openUnitModal(hudSelectedUid);});
+$$(".map-layer-btn").forEach(btn=>{
+  btn.addEventListener("click",()=>{
+    $$(".map-layer-btn").forEach(b=>b.classList.remove("active"));
+    btn.classList.add("active");
+    mapLayer=btn.dataset.layer;
+    renderBackdropMap();
+  });
+});
+
+$("#btnCloseModal").addEventListener("click",closeModal);
+$("#unitModal").addEventListener("click",e=>{if(e.target===$("#unitModal"))closeModal();});
+$("#btnModalToggleDone").addEventListener("click",()=>{
+  if(modalUnitId===null)return;
+  toggleDone(modalUnitId);
+  openUnitModal(modalUnitId);
+});
+$("#btnCopyFile").addEventListener("click",()=>{
+  if(modalUnitId===null)return;
+  const u=UNITS.find(x=>x.id===modalUnitId);if(!u)return;
+  if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(u.file).then(()=>showToast(`Copied: ${u.file}`));
+  }
+});
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape"){
+    if($("#unitModal").classList.contains("open"))closeModal();
+    else if(document.body.classList.contains("map-focus-mode"))toggleExploreMap();
+  }
+});
+
+renderBackdropMap();
+renderPartPills();
+renderMain();
+</script>
+</body>
+</html>

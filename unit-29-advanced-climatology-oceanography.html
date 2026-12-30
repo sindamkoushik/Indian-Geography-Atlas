@@ -1,0 +1,1552 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="day" data-lang="both">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'none'; base-uri 'none'; form-action 'none';">
+<title>Vāyu-Sāgara — Unit 29: Advanced Climatology &amp; Oceanography (UPSC Optional) | ఉన్నత వాతావరణ &amp; సముద్ర శాస్త్రం</title>
+<meta name="description" content="Bilingual English-Telugu UPSC Geography Optional atlas for Unit 29 Advanced Climatology and Oceanography: Atmospheric Layers, NASA Heat Budget (29%/23%/48%), Tricellular Circulation, Jets, Air Masses & Fronts, Tropical vs Temperate Cyclones, Monsoon Theories (Halley/Yin/Flohn/Koteswaram TEJ), Koppen vs Thornthwaite, Hypsographic Curve, 35 PSU Salinity, Currents & AMOC, Tides, Coral Reefs (Darwin/Daly/Murray), UNCLOS 200 NM & CIOB Nodules, and ENSO Bjerknes Feedback.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,900&family=Manrope:wght@400;500;700;800&family=Noto+Sans+Telugu:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* ═════════ PALETTE — Abyssal ocean indigo, Troposphere gold, Coral terracotta, Upwelling teal, Monsoon olive ═════════ */
+:root{
+  --bg:#f5f6f9; --bg2:#e4e8f0; --surface:#ffffff; --surface2:#eef1f6; --overlay:rgba(255,255,255,.93);
+  --ink:#141b29; --ink-soft:#414d63; --ink-faint:#6f7c94; --line:rgba(20,27,41,.15);
+  --gold:#c47a0e; --brick:#b83c2a; --indigo:#1b4b8a; --teal:#0d7a69; --olive:#4f6d24; --slate:#4a5a6e;
+  --success:#0d7a69; --warn:#c47a0e; --danger:#b83c2a; --info:#1b4b8a;
+  --c-1:#1b4b8a; --c-2:#c47a0e; --c-3:#0d7a69; --c-4:#b83c2a;
+  --c-5:#4f6d24; --c-6:#5c3c8a; --c-7:#7a4e26; --c-8:#4a5a6e;
+  --shadow:0 10px 28px rgba(20,27,41,.10); --shadow-lg:0 26px 62px rgba(20,27,41,.17);
+  --r:18px; --hh:66px;
+  --grad-hero:linear-gradient(135deg,#081326 0%,#1b4b8a 30%,#0d7a69 58%,#c47a0e 82%,#b83c2a 100%);
+  --grad-fire:linear-gradient(120deg,#1b4b8a,#0d7a69);
+  --grad-cool:linear-gradient(120deg,#c47a0e,#b83c2a);
+  --grad-dawn:linear-gradient(120deg,#5c3c8a,#1b4b8a 54%,#0d7a69);
+  --grain:.05;
+}
+[data-theme="night"]{
+  --bg:#090d14; --bg2:#04060a; --surface:#121924; --surface2:#0d131c; --overlay:rgba(18,25,36,.94);
+  --ink:#edf1f8; --ink-soft:#b0bdd1; --ink-faint:#707e96; --line:rgba(237,241,248,.16);
+  --gold:#ffc44d; --brick:#ff826c; --indigo:#7ab2ff; --teal:#4de2c7; --olive:#a2cc5e; --slate:#9db1c7;
+  --success:#4de2c7; --warn:#ffc44d; --danger:#ff826c; --info:#7ab2ff;
+  --c-1:#7ab2ff; --c-2:#ffc44d; --c-3:#4de2c7; --c-4:#ff826c;
+  --c-5:#a2cc5e; --c-6:#cc99f4; --c-7:#dfa972; --c-8:#9db1c7;
+  --shadow:0 10px 30px rgba(0,0,0,.5); --shadow-lg:0 26px 62px rgba(0,0,0,.66);
+  --grad-hero:linear-gradient(135deg,#050c19 0%,#123768 30%,#08584a 58%,#794908 82%,#782419 100%);
+  --grain:.08;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + 20px)}
+body{font-family:'Manrope','Noto Sans Telugu','Nirmala UI','Gautami',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden;transition:background .5s,color .5s}
+h1,h2,h3,h4,.display{font-family:'Fraunces','Noto Sans Telugu','Nirmala UI',serif;line-height:1.26}
+.te{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif;line-height:1.9;display:block;font-size:.9em;color:var(--ink-soft)}
+.te-font{font-family:'Noto Sans Telugu','Nirmala UI','Gautami','Manrope',sans-serif}
+[data-lang="en"] .te{display:none!important}
+[data-lang="te"] .en{display:none!important}
+[data-lang="te"] .te{font-size:1em;color:inherit}
+h1 .te,h2 .te{color:var(--indigo)}
+a{color:var(--indigo)}
+::selection{background:var(--gold);color:#141b29}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px;border-radius:6px}
+::-webkit-scrollbar{width:13px;height:13px}
+::-webkit-scrollbar-track{background:var(--bg2)}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,var(--indigo),var(--teal),var(--gold));border-radius:9px;border:3px solid var(--bg2)}
+*{scrollbar-width:thin;scrollbar-color:var(--indigo) var(--bg2)}
+.grain{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:var(--grain);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.62'/%3E%3C/svg%3E")}
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.ob{position:absolute;border-radius:50%;filter:blur(98px);opacity:.26;will-change:transform}
+.ob.o1{width:540px;height:540px;background:radial-gradient(circle,var(--indigo),transparent 70%);top:-160px;left:-140px;animation:g1 32s ease-in-out infinite alternate}
+.ob.o2{width:460px;height:460px;background:radial-gradient(circle,var(--teal),transparent 70%);top:32%;right:-170px;animation:g2 36s ease-in-out infinite alternate}
+.ob.o3{width:440px;height:440px;background:radial-gradient(circle,var(--gold),transparent 70%);bottom:-180px;left:24%;animation:g3 42s ease-in-out infinite alternate}
+.ob.o4{width:380px;height:380px;background:radial-gradient(circle,var(--brick),transparent 70%);top:64%;left:-140px;animation:g1 48s ease-in-out infinite alternate-reverse}
+@keyframes g1{to{transform:translate(130px,100px) scale(1.16)}}
+@keyframes g2{to{transform:translate(-150px,-80px) scale(.88)}}
+@keyframes g3{to{transform:translate(100px,-120px) scale(1.12)}}
+.wrap{max-width:1280px;margin:0 auto;padding:0 22px;position:relative;z-index:2}
+
+/* ═════════ HEADER ═════════ */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hh);background:var(--overlay);backdrop-filter:blur(15px);-webkit-backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
+.pbar{position:absolute;left:0;bottom:-3px;height:3px;width:0;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold),var(--brick),var(--olive));transition:width .1s linear}
+.hdr-in{max-width:1460px;margin:0 auto;height:var(--hh);display:flex;align-items:center;gap:10px;padding:0 18px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);flex-shrink:0}
+.bmark{width:38px;height:38px;border-radius:11px;background:var(--grad-hero);display:grid;place-items:center;color:#fff;font-size:18px;box-shadow:var(--shadow);flex-shrink:0}
+.brand b{font-family:'Fraunces',serif;font-size:1.02rem;display:block;line-height:1.2}
+.brand small{display:block;font-size:.59rem;color:var(--ink-faint);letter-spacing:.14em;text-transform:uppercase;line-height:1.3}
+.nav{display:flex;gap:1px;margin-left:2px}
+.nav a{font-size:.71rem;font-weight:800;color:var(--ink-soft);text-decoration:none;padding:7px 8px;border-radius:9px;white-space:nowrap;transition:.2s}
+.nav a:hover{color:var(--ink);background:var(--surface2)}
+.nav a.active{color:#fff;background:var(--grad-fire)}
+.tools{margin-left:auto;display:flex;align-items:center;gap:6px}
+.sbox{position:relative;display:flex;align-items:center}
+.sbox input{width:155px;padding:8px 28px 8px 30px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.78rem;transition:width .3s,border .2s}
+.sbox input:focus{width:215px;border-color:var(--indigo);outline:none}
+.sbox .si{position:absolute;left:11px;font-size:.8rem;opacity:.6;pointer-events:none}
+.sbox .sc{position:absolute;right:6px;border:0;background:var(--line);color:var(--ink);width:19px;height:19px;border-radius:50%;cursor:pointer;font-size:.66rem;display:none;line-height:1}
+.sbox.has .sc{display:block}
+.scount{position:absolute;top:calc(100% + 7px);right:0;background:var(--indigo);color:#fff;font-size:.65rem;font-weight:800;padding:3px 10px;border-radius:99px;box-shadow:var(--shadow);display:none;white-space:nowrap}
+.sbox.has .scount{display:block}
+.lseg{display:flex;border:1px solid var(--line);border-radius:99px;overflow:hidden;background:var(--surface2)}
+.lseg button{border:0;background:transparent;color:var(--ink-soft);font:inherit;font-size:.7rem;font-weight:800;padding:7px 9px;cursor:pointer;transition:.2s}
+.lseg button[aria-pressed="true"]{background:var(--grad-fire);color:#fff}
+.ib{width:36px;height:36px;border-radius:10px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);cursor:pointer;font-size:.94rem;display:grid;place-items:center;transition:.2s;flex-shrink:0}
+.ib:hover{border-color:var(--indigo);transform:translateY(-1px)}
+.ib[aria-pressed="true"]{background:var(--grad-cool);color:#fff;border-color:transparent}
+.mbtn{display:none}.mpanel,.srow{display:none}
+
+/* ═════════ HERO ═════════ */
+.hero{position:relative;padding:calc(var(--hh) + 50px) 0 26px;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:var(--grad-hero);opacity:.10;z-index:0}
+[data-theme="night"] .hero-bg{opacity:.44}
+.hgrid{display:grid;grid-template-columns:1.2fr .92fr;gap:38px;align-items:center}
+.kick{display:inline-flex;align-items:center;gap:8px;font-size:.67rem;font-weight:800;letter-spacing:.21em;text-transform:uppercase;color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border:1px solid color-mix(in srgb,var(--indigo) 36%,transparent);padding:6px 14px;border-radius:99px}
+.hero h1{font-size:clamp(2.05rem,4.4vw,3.4rem);font-weight:900;margin:17px 0 6px;letter-spacing:-.5px}
+.hero h1 .gr{background:linear-gradient(100deg,var(--indigo),var(--teal) 36%,var(--gold) 68%,var(--brick));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .tl{font-size:clamp(1.05rem,2.1vw,1.45rem);color:var(--indigo);font-weight:700;margin-bottom:13px}
+.lede{color:var(--ink-soft);max-width:58ch;font-size:.95rem}
+.cta{display:flex;flex-wrap:wrap;gap:11px;margin-top:23px}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;cursor:pointer;font:inherit;font-weight:800;font-size:.85rem;padding:12px 19px;border-radius:13px;text-decoration:none;transition:.22s}
+.b1{background:var(--grad-fire);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--indigo) 36%,transparent)}
+.b1:hover{transform:translateY(-2px)}
+.b2{background:var(--grad-cool);color:#fff;box-shadow:0 10px 24px color-mix(in srgb,var(--gold) 34%,transparent)}
+.b2:hover{transform:translateY(-2px)}
+.b3{background:var(--surface);color:var(--ink);border:1px solid var(--line)}
+.b3:hover{border-color:var(--indigo);transform:translateY(-2px)}
+.chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:24px}
+.chip-s{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:8px 14px;font-size:.74rem;font-weight:700;color:var(--ink-soft);box-shadow:var(--shadow)}
+.chip-s b{color:var(--ink);font-size:.92rem;margin-right:5px}
+.stage{position:relative;display:grid;place-items:center;min-height:366px}
+.ring{position:absolute;width:min(398px,88%);aspect-ratio:1;border-radius:50%;border:2px dashed color-mix(in srgb,var(--indigo) 52%,transparent);animation:spin 72s linear infinite}
+.ring.r2{width:min(310px,70%);border-color:color-mix(in srgb,var(--gold) 52%,transparent);animation-direction:reverse;animation-duration:54s}
+@keyframes spin{to{transform:rotate(360deg)}}
+.ved{position:relative;width:min(330px,84%);background:linear-gradient(155deg,var(--surface),var(--surface2));border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow-lg);padding:14px;animation:bob 8.5s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+.ved svg{width:100%;height:auto;display:block}
+.ftag{position:absolute;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:11px;padding:6px 12px;font-size:.69rem;font-weight:800;animation:bob 7.5s ease-in-out infinite}
+.ftag.f1{top:2%;left:-3%;color:var(--indigo);animation-delay:.5s}
+.ftag.f2{bottom:6%;right:-3%;color:var(--teal);animation-delay:1.5s}
+.ftag.f3{top:44%;right:-8%;color:var(--brick);animation-delay:2.4s}
+.ftag.f4{bottom:26%;left:-7%;color:var(--gold);animation-delay:3.2s}
+.dash{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin:32px 0 6px}
+.dt{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:15px 17px;display:flex;align-items:center;gap:13px;box-shadow:var(--shadow)}
+.dt .di{width:43px;height:43px;border-radius:12px;display:grid;place-items:center;font-size:1.15rem;color:#fff;flex-shrink:0}
+.dt b{font-size:1.18rem;font-family:'Fraunces',serif;display:block;line-height:1.2}
+.dt span{font-size:.69rem;color:var(--ink-soft);font-weight:700}
+.pring{transform:rotate(-90deg)}
+.pring .rb{stroke:var(--line)}
+.pring .rf{stroke:url(#rg);stroke-linecap:round;transition:stroke-dashoffset .85s cubic-bezier(.2,.7,.2,1)}
+.dreset{grid-column:1/-1;display:flex;justify-content:flex-end}
+.lbtn{border:0;background:none;color:var(--ink-soft);font:inherit;font-size:.71rem;font-weight:700;cursor:pointer;text-decoration:underline dotted}
+.lbtn:hover{color:var(--danger)}
+
+/* ═════════ SECTIONS ═════════ */
+section{padding:56px 0;position:relative}
+.shead{margin-bottom:28px;max-width:910px}
+.shead h2{font-size:clamp(1.55rem,3.1vw,2.35rem);font-weight:900;margin:12px 0 4px}
+.shead .te{font-size:clamp(1rem,1.9vw,1.26rem)}
+.shead p{color:var(--ink-soft);font-size:.9rem;margin-top:8px}
+.rule{display:flex;gap:5px;margin:14px 0 0;height:9px}
+.rule i{border-radius:2px;background:var(--grad-fire)}
+.rule i:nth-child(1){flex:5}.rule i:nth-child(2){flex:3}.rule i:nth-child(3){flex:1}
+.rule.cool i{background:var(--grad-cool)}
+.rule.dawn i{background:var(--grad-dawn)}
+.rv{opacity:0;transform:translateY(26px)}
+.rv.in{opacity:1;transform:none;transition:opacity .72s cubic-bezier(.2,.7,.2,1) var(--d,0s),transform .72s cubic-bezier(.2,.7,.2,1) var(--d,0s)}
+
+/* ═════════ MIND MAPS ═════════ */
+.maps{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mcard{background:var(--surface);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);overflow:hidden}
+.mhead{display:flex;align-items:center;gap:11px;padding:15px 19px;border-bottom:1px solid var(--line)}
+.mdot{width:12px;height:12px;border-radius:3px;flex-shrink:0}
+.mhead h3{font-size:1rem;flex:1}.mhead h3 .te{font-size:.78rem}
+.mdl{border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.69rem;font-weight:800;padding:7px 12px;border-radius:9px;cursor:pointer;transition:.2s;white-space:nowrap}
+.mdl:hover{border-color:var(--indigo);color:var(--indigo)}
+.mbody{padding:7px}.mbody svg{width:100%;height:auto;display:block}
+.mnode{cursor:pointer;transition:transform .25s;transform-box:fill-box;transform-origin:center}
+.mnode:hover{transform:scale(1.06)}
+.mnode:focus-visible{outline:none}
+.mnode:focus-visible rect{stroke:var(--gold);stroke-width:3.4}
+.mlink{fill:none;stroke-width:2.4;opacity:.72;transition:stroke-dashoffset 1.15s ease var(--d,0s)}
+.mhint{padding:0 19px 13px;font-size:.69rem;color:var(--ink-soft);font-weight:700}
+
+/* ═════════ TOPIC CARDS ═════════ */
+.tgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.tc{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:20px 22px;box-shadow:var(--shadow);position:relative;overflow:hidden;transition:transform .25s,box-shadow .25s,border-color .25s}
+.tc::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--acc,var(--grad-fire))}
+.tc:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.tc.done{border-color:color-mix(in srgb,var(--success) 55%,var(--line))}
+.tc.flash{animation:fl 1.7s ease}
+@keyframes fl{0%,60%{box-shadow:0 0 0 4px var(--gold),var(--shadow-lg)}100%{box-shadow:var(--shadow)}}
+.ttop{display:flex;align-items:flex-start;gap:12px;margin-bottom:9px}
+.tnum{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:900;font-size:.92rem;color:#fff;background:var(--acc,var(--grad-fire));flex-shrink:0}
+.ttl{flex:1}.ttl h3{font-size:1.02rem}.ttl .te{font-size:.8rem}
+.tacts{display:flex;gap:6px}
+.tstar,.tchk{border:1px solid var(--line);background:var(--surface2);width:31px;height:31px;border-radius:9px;cursor:pointer;font-size:.82rem;display:grid;place-items:center;transition:.2s;color:var(--ink-soft)}
+.tstar:hover{border-color:var(--gold);color:var(--gold)}
+.tstar[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#fff}
+.tchk:hover{border-color:var(--success);color:var(--success)}
+.tchk[aria-pressed="true"]{background:var(--success);border-color:var(--success);color:#fff}
+.tf{list-style:none;margin:5px 0 0}
+.tf li{position:relative;padding:7px 0 7px 22px;font-size:.85rem;border-top:1px dashed var(--line)}
+.tf li:first-child{border-top:0}
+.tf li::before{content:"◆";position:absolute;left:2px;top:8px;font-size:.64rem;color:var(--indigo)}
+.tf .te{font-size:.79rem}
+.tip{margin-top:11px;background:color-mix(in srgb,var(--success) 10%,transparent);border:1px solid color-mix(in srgb,var(--success) 34%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.tip b{color:var(--success);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn{margin-top:9px;background:color-mix(in srgb,var(--gold) 15%,transparent);border:1px dashed color-mix(in srgb,var(--gold) 62%,transparent);border-radius:11px;padding:9px 13px;font-size:.77rem}
+.mn b{color:var(--warn);font-size:.65rem;letter-spacing:.12em;text-transform:uppercase;display:block}
+.mn .code{font-family:'Fraunces',serif;font-weight:900;color:var(--indigo)}
+.stamp{position:absolute;top:14px;right:58px;font-size:.59rem;font-weight:900;letter-spacing:.14em;color:var(--success);border:2px solid var(--success);border-radius:7px;padding:2px 8px;transform:rotate(6deg);opacity:0;transition:.3s;pointer-events:none}
+.tc.done .stamp{opacity:.9}
+.empty{display:none;background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:32px;text-align:center;color:var(--ink-soft);font-weight:700;grid-column:1/-1}
+.empty.show{display:block}
+.toolbar{position:sticky;top:calc(var(--hh) + 8px);z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px;background:var(--overlay);backdrop-filter:blur(10px);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin-bottom:19px;box-shadow:var(--shadow)}
+.toolbar .tl{font-size:.67rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);margin-right:3px}
+.chip{border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft);font:inherit;font-size:.72rem;font-weight:800;padding:6px 13px;border-radius:99px;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--indigo);color:var(--ink)}
+.chip.active{background:var(--grad-fire);color:#fff;border-color:transparent}
+.tcount{margin-left:auto;font-size:.7rem;font-weight:800;color:var(--ink-soft)}
+
+/* ═════════ RAIL / FLOW / EXPLORERS ═════════ */
+.rail{display:flex;gap:11px;overflow-x:auto;padding:6px 2px 15px;scroll-snap-type:x mandatory}
+.rbtn{scroll-snap-align:start;flex:0 0 198px;border:1px solid var(--line);background:var(--surface);border-radius:16px;padding:13px;cursor:pointer;font:inherit;text-align:left;color:var(--ink);transition:.22s;position:relative;overflow:hidden}
+.rbtn::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--rc)}
+.rbtn:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rbtn.active{border-color:var(--rc);box-shadow:0 0 0 2px var(--rc),var(--shadow)}
+.rbtn .ri{font-size:1.2rem}
+.rbtn b{display:block;font-size:.84rem;margin-top:5px;font-family:'Fraunces',serif}
+.rbtn .te{font-size:.71rem}
+.rbtn small{display:block;font-size:.64rem;color:var(--ink-soft);font-weight:800;margin-top:4px}
+.rdetail{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--rc,var(--indigo));border-radius:var(--r);padding:22px 24px;box-shadow:var(--shadow);animation:fade .45s ease}
+@keyframes fade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+.rdetail h3{font-size:1.16rem;margin-bottom:3px}
+.rd-d{font-size:.71rem;font-weight:900;letter-spacing:.1em;color:var(--rc,var(--indigo));text-transform:uppercase}
+.rd-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:14px}
+.ec{background:var(--surface2);border:1px solid var(--line);border-radius:12px;padding:13px 15px}
+.ec h4{font-size:.67rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:7px}
+.ec p{font-size:.83rem}
+.flow{display:flex;flex-wrap:wrap;align-items:stretch;gap:8px;margin-top:8px}
+.fstep{flex:1 1 140px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:13px 15px;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.fstep::before{content:"";position:absolute;top:0;left:0;right:0;height:5px;background:var(--fc)}
+.fstep b{font-family:'Fraunces',serif;font-size:.88rem;display:block}
+.fstep .te{font-size:.74rem}
+.fstep p{font-size:.76rem;color:var(--ink-soft);margin-top:6px}
+.fstep .fk{display:inline-block;margin-top:8px;font-size:.62rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:var(--fc);background:color-mix(in srgb,var(--fc) 13%,transparent);border:1px solid color-mix(in srgb,var(--fc) 40%,transparent);padding:3px 9px;border-radius:99px}
+.farrow{align-self:center;color:var(--gold);font-weight:900;font-size:1.2rem}
+
+.expwrap{display:grid;grid-template-columns:1fr 355px;gap:18px;align-items:start}
+.expsvg{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--surface2);box-shadow:var(--shadow)}
+.expsvg svg{width:100%;height:auto;display:block}
+.expinfo{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--ec,var(--indigo));border-radius:16px;padding:19px 21px;box-shadow:var(--shadow);animation:fade .4s}
+.expinfo h3{font-size:1.14rem}
+.expinfo .ev-tag{font-size:.74rem;font-weight:900;color:var(--ec,var(--indigo));letter-spacing:.08em;text-transform:uppercase}
+.expinfo p{font-size:.83rem;margin-top:9px}
+.izone{cursor:pointer;transition:opacity .2s}.izone:hover{opacity:.85}
+
+/* ═════════ STUDIO (HEAT BUDGET, TRICELLULAR, ENSO & OCEAN THERMOCLINE LAB) ═════════ */
+.lab{display:grid;grid-template-columns:334px 1fr;gap:20px;align-items:start}
+.lab-ctrl{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);position:sticky;top:calc(var(--hh) + 16px);max-height:calc(100vh - var(--hh) - 34px);overflow-y:auto}
+.lab-ctrl h3{font-size:1rem;margin-bottom:4px}
+.lab-ctrl>p{font-size:.73rem;color:var(--ink-soft);margin-bottom:14px}
+.ctrl{margin-bottom:12px}
+.ctrl label{display:flex;justify-content:space-between;align-items:baseline;font-size:.7rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;color:var(--ink-soft);margin-bottom:6px;gap:8px}
+.ctrl label .val{font-family:'Fraunces',serif;font-size:.9rem;color:var(--indigo);text-transform:none;letter-spacing:0}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:7px;border-radius:99px;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:21px;height:21px;border-radius:50%;background:var(--surface);border:3px solid var(--indigo);cursor:grab;box-shadow:var(--shadow);transition:.15s}
+select{width:100%;padding:9px 12px;border-radius:11px;border:1px solid var(--line);background:var(--surface2);color:var(--ink);font:inherit;font-size:.81rem}
+.toggles{display:grid;gap:7px;margin:13px 0}
+.tg{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:.76rem;font-weight:700;border:1px solid var(--line);border-radius:11px;padding:8px 12px;background:var(--surface2);cursor:pointer;color:var(--ink);font-family:inherit;text-align:left}
+.tg .sw{width:38px;height:21px;border-radius:99px;background:var(--line);position:relative;transition:.24s;flex-shrink:0}
+.tg .sw::after{content:"";position:absolute;top:3px;left:3px;width:15px;height:15px;border-radius:50%;background:var(--surface);transition:.24s;box-shadow:0 1px 3px rgba(0,0,0,.3)}
+.tg[aria-pressed="true"] .sw{background:var(--indigo)}
+.tg[aria-pressed="true"] .sw::after{left:20px}
+.lab-actions{display:flex;flex-wrap:wrap;gap:7px;margin-top:6px}
+.lab-actions .btn{padding:9px 13px;font-size:.75rem}
+.lab-view{background:var(--surface);border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow)}
+.readouts{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:15px}
+.ro{background:var(--surface2);border:1px solid var(--line);border-radius:13px;padding:11px 13px;text-align:center}
+.ro b{display:block;font-family:'Fraunces',serif;font-size:1.01rem;line-height:1.25;color:var(--indigo)}
+.ro span{font-size:.6rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft)}
+.canvasbox{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#081322;position:relative}
+.canvasbox canvas{width:100%;height:auto;display:block;aspect-ratio:16/10}
+.verdict{margin-top:13px;border-radius:13px;padding:12px 16px;font-size:.83rem;border:1px solid var(--line);border-left:5px solid var(--info);background:var(--surface2)}
+.verdict.good{border-left-color:var(--success)}
+.verdict.warn{border-left-color:var(--warn)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.lg{font-size:.67rem;font-weight:800;padding:4px 11px;border-radius:99px;border:1px solid var(--line);background:var(--surface2);color:var(--ink-soft)}
+
+/* ═════════ CHARTS / GRIDS / QUIZ / FLASHCARDS ═════════ */
+.chart{display:grid;gap:9px;margin-top:8px}
+.cbar{display:grid;grid-template-columns:206px 1fr 84px;gap:11px;align-items:center}
+.cbar .cl{font-size:.81rem;font-weight:800}.cbar .cl .te{font-size:.71rem}
+.ctrack{height:26px;border-radius:8px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;position:relative;display:flex;align-items:center}
+.cfill{height:100%;width:0;border-radius:7px 0 0 7px;background:var(--cc);transition:width 1.1s cubic-bezier(.2,.7,.2,1) var(--cd,0s);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;flex-shrink:0;overflow:hidden}
+.cfill span{font-size:.66rem;font-weight:900;color:#fff;white-space:nowrap}
+.crole-out{font-size:.66rem;font-weight:800;color:var(--ink-soft);white-space:nowrap;padding-left:8px;overflow:hidden;text-overflow:ellipsis}
+.cbar .cn{font-family:'Fraunces',serif;font-weight:900;font-size:.85rem;color:var(--cc);text-align:right;white-space:nowrap}
+.termgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.term{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow);border-left:5px solid var(--tc);transition:.2s}
+.term:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.term b{font-family:'Fraunces',serif;font-size:.98rem;color:var(--tc);display:block}
+.term .te{font-size:.76rem}
+.term p{font-size:.78rem;margin-top:6px}
+
+.qshell{display:grid;grid-template-columns:1.5fr .82fr;gap:20px;align-items:start}
+.qmain{background:var(--surface);border:1px solid var(--line);border-radius:22px;padding:26px;box-shadow:var(--shadow)}
+.qtop{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.qprog{flex:1;height:8px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden}
+.qprog i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));transition:width .4s}
+.qcnt{font-size:.72rem;font-weight:900;color:var(--ink-soft);white-space:nowrap}
+.qtxt{font-size:1.05rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif;margin-bottom:15px}
+.qtxt .te{font-size:.88rem;font-weight:700}
+.qopts{display:grid;gap:9px}
+.qo{display:flex;align-items:center;gap:12px;text-align:left;border:1.5px solid var(--line);background:var(--surface2);border-radius:13px;padding:11px 15px;font:inherit;font-size:.86rem;color:var(--ink);cursor:pointer;transition:.18s}
+.qo .ql{width:27px;height:27px;border-radius:8px;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:900;font-size:.75rem;flex-shrink:0}
+.qo:hover:not(:disabled){border-color:var(--indigo);transform:translateX(4px)}
+.qo:disabled{cursor:default}
+.qo.ok{border-color:var(--success);background:color-mix(in srgb,var(--success) 14%,var(--surface2))}
+.qo.ok .ql{background:var(--success);color:#fff;border-color:var(--success)}
+.qo.no{border-color:var(--danger);background:color-mix(in srgb,var(--danger) 12%,var(--surface2));animation:shk .4s}
+.qo.no .ql{background:var(--danger);color:#fff;border-color:var(--danger)}
+@keyframes shk{0%,100%{transform:translateX(0)}25%{transform:translateX(-6px)}75%{transform:translateX(6px)}}
+.qex{display:none;margin-top:13px;border-radius:12px;padding:11px 15px;font-size:.81rem;border:1px solid var(--line);background:var(--surface2);border-left:5px solid var(--info)}
+.qex.show{display:block;animation:fade .4s}
+.qacts{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}
+.qside{display:grid;gap:13px}
+.qscore{background:var(--grad-hero);color:#fff;border-radius:22px;padding:23px;box-shadow:var(--shadow-lg);text-align:center}
+.qscore .big{font-family:'Fraunces',serif;font-size:2.5rem;font-weight:900;line-height:1.1}
+.qscore small{opacity:.86;font-weight:700;font-size:.71rem;letter-spacing:.1em;text-transform:uppercase}
+.qinfo{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:15px 17px;font-size:.78rem;box-shadow:var(--shadow)}
+.qinfo b{color:var(--gold)}
+.qres{display:none;text-align:center;padding:8px 0}
+.qres.show{display:block;animation:fade .5s}
+.qres .qe{font-size:2.9rem}
+.qres h3{font-size:1.44rem;margin:7px 0}
+.qrbar{height:12px;border-radius:99px;background:var(--surface2);border:1px solid var(--line);overflow:hidden;margin:13px auto;max-width:340px}
+.qrbar i{display:block;height:100%;background:linear-gradient(90deg,var(--indigo),var(--teal),var(--gold));width:0;transition:width 1s ease .3s}
+.qrev{text-align:left;margin-top:17px;display:grid;gap:8px}
+.qri{border:1px solid var(--line);border-left:5px solid var(--danger);border-radius:11px;padding:10px 14px;font-size:.77rem;background:var(--surface2)}
+
+.fcshell{display:grid;grid-template-columns:1fr 314px;gap:21px;align-items:start}
+.fcstage{perspective:1500px}
+.fcc{position:relative;height:314px;cursor:pointer;transform-style:preserve-3d;transition:transform .66s cubic-bezier(.3,.8,.3,1)}
+.fcc.flip{transform:rotateY(180deg)}
+.fcf{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:22px;padding:27px;display:flex;flex-direction:column;justify-content:center;box-shadow:var(--shadow-lg);overflow:auto;border:1px solid var(--line)}
+.fcfront{background:linear-gradient(152deg,var(--surface),var(--surface2))}
+.fcfront::before{content:"";position:absolute;top:0;left:0;right:0;height:6px;background:var(--grad-fire)}
+.fcback{background:var(--grad-hero);color:#fff;transform:rotateY(180deg)}
+.fcback .te{color:#ffe6c4}
+.fcl{font-size:.61rem;font-weight:900;letter-spacing:.2em;text-transform:uppercase;opacity:.66;margin-bottom:9px}
+.fct{font-size:1.06rem;font-weight:800;font-family:'Fraunces','Noto Sans Telugu',serif}
+.fct .te{font-size:.89rem;font-weight:700}
+.fcback .fct{font-size:.94rem}
+.fcknown{position:absolute;top:15px;right:17px;background:var(--success);color:#fff;font-size:.59rem;font-weight:900;padding:3px 10px;border-radius:99px;display:none}
+.fcc.known .fcknown{display:block}
+.fcctl{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px;align-items:center}
+.fcctl .btn{padding:10px 15px;font-size:.77rem}
+.fccnt{margin-left:auto;font-size:.75rem;font-weight:900;color:var(--ink-soft)}
+.fcside{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:19px;box-shadow:var(--shadow)}
+.fcside h3{font-size:.92rem;margin-bottom:10px}
+.fcdots{display:flex;flex-wrap:wrap;gap:6px}
+.fcd{width:26px;height:26px;border-radius:8px;border:1px solid var(--line);background:var(--surface2);font-size:.6rem;font-weight:900;color:var(--ink-soft);cursor:pointer;display:grid;place-items:center;transition:.2s}
+.fcd:hover{border-color:var(--indigo)}
+.fcd.cur{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+.fcd.known{background:var(--success);color:#fff;border-color:var(--success)}
+.fchint{margin-top:13px;font-size:.7rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:11px}
+kbd{background:var(--surface2);border:1px solid var(--line);border-bottom-width:2px;border-radius:5px;padding:1px 6px;font-size:.66rem;font-family:inherit;font-weight:800}
+
+/* ═════════ TABLES / MNEMONICS / FOOTER ═════════ */
+.tw{overflow-x:auto;border-radius:16px;border:1px solid var(--line);box-shadow:var(--shadow);background:var(--surface)}
+table{width:100%;border-collapse:collapse;font-size:.81rem;min-width:660px}
+th{background:var(--grad-fire);color:#fff;text-align:left;padding:12px 14px;font-size:.69rem;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
+tbody tr:nth-child(even){background:var(--surface2)}
+tbody tr:hover{background:color-mix(in srgb,var(--gold) 12%,var(--surface))}
+td .te{font-size:.75rem}
+.mgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:21px}
+.mc{background:var(--surface);border:1px dashed color-mix(in srgb,var(--gold) 64%,var(--line));border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);position:relative}
+.mc::before{content:"💡";position:absolute;top:-12px;left:14px;background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1px 7px;font-size:.77rem}
+.mc h4{font-size:.75rem;color:var(--warn);letter-spacing:.06em;text-transform:uppercase;margin:4px 0 6px}
+.mc p{font-size:.8rem}
+.mc .code{font-family:'Fraunces',serif;font-weight:900;color:var(--indigo);font-size:.93rem}
+.strat{margin-top:25px;background:var(--grad-hero);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:var(--shadow-lg)}
+.strat h3{font-size:1.17rem;margin-bottom:12px}
+.strat ol{padding-left:22px;display:grid;gap:8px;font-size:.86rem}
+.strat .te{color:#ffe6c4}
+footer{background:var(--bg2);border-top:1px solid var(--line);padding:34px 0 42px;margin-top:28px;position:relative;z-index:2}
+.fgrid{display:flex;flex-wrap:wrap;gap:17px;align-items:center;justify-content:space-between}
+footer p{font-size:.76rem;color:var(--ink-soft)}
+.fbrand{font-family:'Fraunces',serif;font-weight:900;font-size:1.02rem;color:var(--ink)}
+.fab{position:fixed;right:21px;bottom:21px;z-index:55;width:49px;height:49px;border-radius:15px;border:0;background:var(--grad-fire);color:#fff;font-size:1.14rem;cursor:pointer;box-shadow:var(--shadow-lg);opacity:0;pointer-events:none;transform:translateY(16px);transition:.3s}
+.fab.show{opacity:1;pointer-events:auto;transform:none}
+.fab:hover{transform:translateY(-3px)}
+.twrap{position:fixed;left:21px;bottom:21px;z-index:70;display:grid;gap:8px}
+.toast{background:var(--ink);color:var(--bg);font-size:.78rem;font-weight:800;padding:11px 17px;border-radius:12px;box-shadow:var(--shadow-lg);animation:tin .35s cubic-bezier(.2,.9,.3,1.2);max-width:340px}
+.toast.out{animation:tout .3s forwards}
+@keyframes tin{from{opacity:0;transform:translateY(14px) scale(.94)}to{opacity:1;transform:none}}
+@keyframes tout{to{opacity:0;transform:translateY(10px)}}
+
+/* ═════════ RESPONSIVE ═════════ */
+@media (max-width:1300px){
+  .nav{display:none}.mbtn{display:grid}
+  .mpanel{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:59;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow-lg);max-height:0;overflow:hidden;transition:max-height .35s ease}
+  .mpanel.open{max-height:540px;overflow-y:auto}
+  .mpanel nav{display:grid;padding:13px 20px 19px;gap:3px}
+  .mpanel a{padding:11px 14px;border-radius:11px;text-decoration:none;color:var(--ink);font-weight:800;font-size:.87rem}
+  .mpanel a:hover,.mpanel a.active{background:var(--surface2);color:var(--indigo)}
+  .maps,.tgrid,.qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .lab-ctrl{position:static;max-height:none}
+  .hgrid{grid-template-columns:1fr}
+  .stage{min-height:300px;order:-1}
+  .dash{grid-template-columns:1fr 1fr}
+  .mgrid,.termgrid{grid-template-columns:1fr 1fr}
+  .rd-cols{grid-template-columns:1fr}
+  .readouts{grid-template-columns:1fr 1fr}
+  .farrow{display:none}
+}
+@media (max-width:720px){
+  .sbox{display:none}.stoggle{display:grid}
+  .srow{display:block;position:fixed;top:var(--hh);left:0;right:0;z-index:58;background:var(--surface);border-bottom:1px solid var(--line);padding:0 16px;max-height:0;overflow:hidden;transition:max-height .3s,padding .3s}
+  .srow.open{max-height:72px;padding:12px 16px}
+  .srow .sbox{display:flex;width:100%}
+  .srow .sbox input,.srow .sbox input:focus{width:100%}
+  .mgrid,.dash,.termgrid{grid-template-columns:1fr}
+  .lseg button{padding:7px 7px;font-size:.65rem}
+  .brand small{display:none}
+  section{padding:42px 0}
+  .fcc{height:358px}
+  .toolbar{position:static}
+  .fstep{flex:1 1 100%}
+  .cbar{grid-template-columns:120px 1fr 74px;gap:8px}
+  .cbar .cl{font-size:.74rem}
+}
+@media (min-width:721px){.srow{display:none}.stoggle{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.001s!important;transition-duration:.001s!important;scroll-behavior:auto!important}.rv{opacity:1;transform:none}}
+@media print{
+  .hdr,.mpanel,.srow,.fab,.twrap,.orbs,.grain,.cta,.toolbar,.lab-actions,.qacts,.fcctl,.mdl,.dreset,.tacts,.toggles{display:none!important}
+  body{background:#fff;color:#111}
+  .hero{padding-top:18px}
+  .tc,.mcard,.mc,.lab-view,.lab-ctrl,.rdetail,.expinfo{box-shadow:none;break-inside:avoid}
+  .tgrid,.maps{grid-template-columns:1fr 1fr}
+  .rv{opacity:1!important;transform:none!important}
+  section{padding:16px 0}
+  .qshell,.fcshell,.lab,.expwrap{grid-template-columns:1fr}
+  .canvasbox{display:none}
+}
+</style>
+</head>
+<body>
+<div class="orbs" aria-hidden="true"><div class="ob o1"></div><div class="ob o2"></div><div class="ob o3"></div><div class="ob o4"></div></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <div class="hdr-in">
+    <a class="brand" href="#top" aria-label="Vayu-Sagara — home">
+      <span class="bmark">🌀</span>
+      <span><b>Vāyu-Sāgara</b><small>Unit 29 · Climate &amp; Oceans</small></span>
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#maps" data-spy="maps">Mind Maps</a>
+      <a href="#pillars" data-spy="pillars">Atmos &amp; Cyclones</a>
+      <a href="#sector" data-spy="sector">Monsoon &amp; Oceans</a>
+      <a href="#conflicts" data-spy="conflicts">Reefs, Law &amp; ENSO</a>
+      <a href="#studio" data-spy="studio">Climate Lab</a>
+      <a href="#practice" data-spy="practice">Quiz</a>
+      <a href="#cards" data-spy="cards">Cards</a>
+      <a href="#revision" data-spy="revision">Revision</a>
+    </nav>
+    <div class="tools">
+      <div class="sbox" id="sbMain"><span class="si">🔍</span><input type="search" id="sMain" placeholder="Search TEJ, AMOC, 35 PSU…" aria-label="Search syllabus"><button class="sc" id="cMain" aria-label="Clear search">✕</button><span class="scount" id="nMain"></span></div>
+      <button class="ib stoggle" id="sToggle" aria-label="Toggle search">🔍</button>
+      <div class="lseg" role="group" aria-label="Language mode">
+        <button data-lb="both" aria-pressed="true">EN+తె</button>
+        <button data-lb="en" aria-pressed="false">EN</button>
+        <button data-lb="te" aria-pressed="false">తె</button>
+      </div>
+      <button class="ib" id="soundBtn" aria-label="Toggle sound" aria-pressed="true">🔔</button>
+      <button class="ib" id="themeBtn" aria-label="Toggle daylight or night theme">🌙</button>
+      <button class="ib" id="printBtn" aria-label="Print study guide">🖨️</button>
+      <button class="ib mbtn" id="menuBtn" aria-label="Menu" aria-expanded="false">☰</button>
+    </div>
+  </div>
+  <div class="pbar" id="pbar"></div>
+</header>
+
+<div class="srow" id="sRow"><div class="sbox" id="sbMob"><span class="si">🔍</span><input type="search" id="sMob" placeholder="Search Flohn, Koppen, CIOB…"><button class="sc" id="cMob" aria-label="Clear">✕</button><span class="scount" id="nMob"></span></div></div>
+<div class="mpanel" id="mPanel"><nav aria-label="Mobile menu"><a href="#maps">Mind Maps · మ్యాప్‌లు</a><a href="#pillars">Atmosphere &amp; Cyclones · వాతావరణం</a><a href="#sector">Monsoon &amp; Oceans · రుతుపవనాలు–సముద్రాలు</a><a href="#conflicts">Reefs, Law &amp; ENSO · పగడాలు–ENSO</a><a href="#studio">Climate Lab · సిమ్యులేటర్</a><a href="#practice">Quiz · క్విజ్ (18)</a><a href="#cards">Flashcards · ఫ్లాష్‌కార్డ్‌లు</a><a href="#revision">Revision · పునశ్చరణ</a></nav></div>
+
+<!-- ═════════ HERO ═════════ -->
+<div class="hero" id="top">
+  <div class="hero-bg"></div>
+  <div class="wrap">
+    <div class="hgrid">
+      <div>
+        <span class="kick rv">Part 9 · UPSC Geography Optional · Unit 29: Advanced Climatology &amp; Oceanography (15 Topics)</span>
+        <h1 class="rv" style="--d:.07s">Climatology <span class="gr">&amp; Oceanography</span></h1>
+        <p class="tl te-font rv" style="--d:.13s">ఉష్ణ బడ్జెట్, త్రి-కణ ప్రసరణ, జెట్ స్ట్రీమ్స్, కోటేశ్వరం TEJ–రుతుపవనాలు, సముద్ర లవణీయత, AMOC &amp; ENSO బ్జెర్క్‌నెస్ ఫీడ్‌బ్యాక్</p>
+        <p class="lede rv" style="--d:.19s">
+          <span class="en">Designed for <b>UPSC Geography Optional Paper I &amp; Prelims/Mains</b>: master all <b>15 topics</b> — <b>Atmospheric Structure</b>, <b>NASA Earth Heat Budget (29% albedo / 23% atmos / 48% surface)</b>, <b>Tricellular Circulation &amp; Rossby Jets</b>, <b>Air Masses &amp; Polar Front Cyclones</b>, <b>Halley/Yin/Flohn/Koteswaram Monsoon</b>, <b>Köppen vs Thornthwaite</b>, <b>Hypsographic Ocean Bathymetry (+840m / -3,800m)</b>, <b>35 PSU Salinity &amp; AMOC Currents</b>, <b>Waves/Tides</b>, <b>Darwin/Daly Coral Reefs</b>, <b>UNCLOS 200 NM EEZ &amp; CIOB Nodules</b>, and <b>ENSO Bjerknes Coupling</b>.</span>
+          <span class="te"><b>UPSC భూగోళశాస్త్రం ఆప్షనల్ &amp; ప్రిలిమ్స్</b> కోసం మొత్తం <b>15 అంశాలు</b>: వాతావరణ పొరలు, <b>భూమి ఉష్ణ బడ్జెట్ (29% అల్బెడో / 48% ఉపరితలం)</b>, త్రి-కణ ప్రసరణ, వాయురాశులు–తుఫానులు, <b>ఫ్లోన్–యిన్–కోటేశ్వరం TEJ రుతుపవన సిద్ధాంతాలు</b>, కొప్పెన్–థోర్న్త్‌వెయిట్, సముద్ర అడుగుభాగం (హిప్సోగ్రాఫిక్ వక్రం), <b>35 PSU లవణీయత &amp; AMOC ప్రవాహాలు</b>, అలలు–పోటుపాట్లు, డార్విన్ పగడాలు, <b>UNCLOS 200 NM &amp; CIOB మాంగనీస్ నాడ్యూల్స్</b> మరియు <b>ENSO–IOD</b>.</span>
+        </p>
+        <div class="cta rv" style="--d:.26s">
+          <a class="btn b1" href="#studio">🌀 Interactive Climate &amp; Ocean Lab <span class="te">వాతావరణ–సముద్ర ల్యాబ్</span></a>
+          <a class="btn b2" href="#maps">🧠 Mind Maps <span class="te">మైండ్ మ్యాప్‌లు</span></a>
+          <a class="btn b3" href="#practice">📝 Take the Quiz</a>
+        </div>
+        <div class="chips rv" style="--d:.32s">
+          <span class="chip-s"><b>15 Topics</b>Climate + Ocean</span>
+          <span class="chip-s"><b>29/23/48</b>NASA Energy Budget</span>
+          <span class="chip-s"><b>35 PSU</b>Mean Ocean Salinity</span>
+          <span class="chip-s"><b>TEJ · STJ</b>Koteswaram Monsoon</span>
+          <span class="chip-s"><b>200 NM EEZ</b>UNCLOS &amp; CIOB</span>
+        </div>
+      </div>
+      <div class="stage rv" style="--d:.2s" aria-hidden="true">
+        <div class="ring"></div><div class="ring r2"></div>
+        <div class="ved">
+          <svg viewBox="0 0 300 300" role="img" aria-label="Unit 29 Coupled Ocean-Atmosphere Wheel linking Radiation Budget, Tricellular Winds, Cyclones & Monsoon, Abyssal Salinity & Currents, and ENSO & UNCLOS Resources">
+            <text x="150" y="22" text-anchor="middle" font-size="10.1" font-weight="900" fill="var(--indigo)" letter-spacing=".8">CLIMATE &amp; OCEANS · వాతావరణ–సముద్రం</text>
+            <circle cx="150" cy="152" r="95" fill="none" stroke="var(--indigo)" stroke-width="2" stroke-dasharray="5 4"/>
+            <circle cx="150" cy="60" r="25" fill="#c47a0e"/><text x="150" y="59" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">ENERGY</text><text x="150" y="70" text-anchor="middle" font-size="6.2" fill="#ffe6c4">29 · 23 · 48%</text>
+            <circle cx="240" cy="122" r="25" fill="#1b4b8a"/><text x="240" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">WINDS</text><text x="240" y="132" text-anchor="middle" font-size="6.2" fill="#ffe6c4">3 Cells · Jets</text>
+            <circle cx="206" cy="226" r="25" fill="#4f6d24"/><text x="206" y="225" text-anchor="middle" font-size="6.6" font-weight="900" fill="#fff">MONSOON</text><text x="206" y="236" text-anchor="middle" font-size="6.2" fill="#ffe6c4">TEJ · Koppen</text>
+            <circle cx="94" cy="226" r="25" fill="#0d7a69"/><text x="94" y="225" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">OCEANS</text><text x="94" y="236" text-anchor="middle" font-size="6.2" fill="#ffe6c4">35 PSU · AMOC</text>
+            <circle cx="60" cy="122" r="25" fill="#b83c2a"/><text x="60" y="121" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">COUPLED</text><text x="60" y="132" text-anchor="middle" font-size="6.2" fill="#ffe6c4">ENSO · CIOB</text>
+            <circle cx="150" cy="152" r="36" fill="#5c3c8a" stroke="#fff" stroke-width="2"/>
+            <text x="150" y="149" text-anchor="middle" font-size="6.8" font-weight="900" fill="#fff">COUPLED</text>
+            <text x="150" y="162" text-anchor="middle" font-size="6.4" font-weight="700" fill="#ffe6c4">FLUID SYSTEM</text>
+            <text x="150" y="286" text-anchor="middle" font-size="7.7" font-weight="800" fill="var(--ink-soft)">FLOHN · KOTESWARAM · THORNTHWAITE · BJERKNES</text>
+          </svg>
+        </div>
+        <span class="ftag f1">29 / 23 / 48 Budget</span>
+        <span class="ftag f2">TEJ · STJ · Rossby</span>
+        <span class="ftag f3">35 PSU · AMOC</span>
+        <span class="ftag f4">ENSO · UNCLOS</span>
+      </div>
+    </div>
+
+    <div class="dash rv" style="--d:.1s">
+      <div class="dt">
+        <svg class="pring" width="50" height="50" viewBox="0 0 60 60" aria-hidden="true">
+          <defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1b4b8a"/><stop offset="1" stop-color="#0d7a69"/></linearGradient></defs>
+          <circle class="rb" cx="30" cy="30" r="26" fill="none" stroke-width="6"/>
+          <circle class="rf" id="ringF" cx="30" cy="30" r="26" fill="none" stroke-width="6" stroke-dasharray="163.36" stroke-dashoffset="163.36"/>
+        </svg>
+        <div><b id="dRev">0 / 16</b><span>Revised · పునశ్చరించినవి</span></div>
+      </div>
+      <div class="dt"><span class="di" style="background:var(--grad-cool)">★</span><div><b id="dMark">0</b><span>Bookmarks · బుక్‌మార్క్‌లు</span></div></div>
+      <div class="dt"><span class="di" style="background:var(--grad-fire)">🏆</span><div><b id="dBest">—</b><span>Best quiz · ఉత్తమ స్కోరు</span></div></div>
+      <div class="dt"><span class="di" style="background:linear-gradient(135deg,var(--gold),var(--brick))">🃏</span><div><b id="dKnown">0 / 18</b><span>Cards known · తెలిసినవి</span></div></div>
+      <div class="dreset"><button class="lbtn" id="resetAll">Reset all progress · ప్రగతి రీసెట్</button></div>
+    </div>
+  </div>
+</div>
+
+<!-- ═════════ MIND MAPS ═════════ -->
+<section id="maps">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick">Visual Memory · దృశ్య జ్ఞాపకం</span>
+      <h2>Two Interactive Mind Maps <span class="te">రెండు ఇంటరాక్టివ్ మైండ్ మ్యాప్‌లు</span></h2>
+      <p><span class="en">Left: Advanced Climatology (Topics 1–8) — Atmospheric Structure, Global Heat Budget (29%/23%/48%), Pressure &amp; Tricellular Winds, Jet Streams, Air Masses &amp; Cyclones, Halley–Flohn–Koteswaram Monsoon &amp; Köppen/Thornthwaite Classifications. Right: Advanced Oceanography &amp; Coupled Systems (Topics 9–15) — Hypsographic Curve, 35 PSU Salinity &amp; Thermocline, Gyres &amp; AMOC, Tides, Darwin/Daly Coral Reefs, UNCLOS 200 NM &amp; CIOB Nodules, and ENSO Bjerknes Coupling.</span>
+      <span class="te">ఎడమ: వాతావరణ శాస్త్రం (1–8 అంశాలు) — ఉష్ణ బడ్జెట్, త్రి-కణ ప్రసరణ, జెట్ స్ట్రీమ్స్, తుఫానులు, కోటేశ్వరం TEJ రుతుపవనాలు &amp; కొప్పెన్/థోర్న్త్‌వెయిట్. కుడి: సముద్ర శాస్త్రం (9–15 అంశాలు) — హిప్సోగ్రాఫిక్ వక్రం, 35 PSU లవణీయత, AMOC ప్రవాహాలు, పోటుపాట్లు, పగడాలు, UNCLOS–CIOB &amp; ENSO.</span></p>
+    </div>
+    <div class="maps">
+      <div class="mcard rv" style="--d:.05s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-cool)"></span><h3>Advanced Climatology: Energy, Jets, Cyclones &amp; Monsoon (1–8) <span class="te">వాతావరణ శాస్త్రం: ఉష్ణ బడ్జెట్, జెట్ స్ట్రీమ్స్ &amp; రుతుపవనాలు</span></h3><button class="mdl" data-dl="master">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapMaster" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Advanced climatology atmospheric layers heat budget pressure belts winds cyclones monsoon theories and climate classification mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → topic card / explorer · నోడ్ క్లిక్ → అంశం</p>
+      </div>
+      <div class="mcard rv" style="--d:.12s">
+        <div class="mhead"><span class="mdot" style="background:var(--grad-fire)"></span><h3>Oceanography, Coral Reefs, Law &amp; ENSO Coupling (9–15) <span class="te">సముద్ర శాస్త్రం: లవణీయత, AMOC, పగడాలు &amp; ENSO</span></h3><button class="mdl" data-dl="south">⬇ SVG</button></div>
+        <div class="mbody"><svg id="mapSouth" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 780" role="img" aria-label="Advanced oceanography seafloor salinity currents waves tides coral reefs marine resources and ENSO ocean-atmosphere interaction mind map"></svg></div>
+        <p class="mhint">🖱️ Click a node → table / chart · నోడ్ క్లిక్ → ప్యానెల్</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 1–6: ATMOSPHERE, HEAT BUDGET, WINDS, FRONTS & CYCLONES ═════════ -->
+<section id="pillars">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 34%,transparent)">Topics 1–6 · వాతావరణం, ఉష్ణ బడ్జెట్, త్రి-కణ ప్రసరణ, వాయురాశులు & తుఫానులు</span>
+      <h2>Atmospheric Structure, Heat Budget, Winds &amp; Cyclones <span class="te">వాతావరణ నిర్మాణం, ఉష్ణ సమతుల్యత, గ్రహ పవనాలు &amp; తుఫానులు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+      <p><span class="en">Click any pillar of the 4-Layer Fluid Earth Architecture (<b>ATMOS_BUDGET</b> Composition &amp; Heat → <b>DYNAMICS_MONSOON</b> Winds, Cyclones &amp; Climate → <b>OCEAN_PHYSICS</b> Hypsography, 35 PSU &amp; AMOC → <b>REEFS_TELECONNECT</b> Corals, UNCLOS 200 NM &amp; ENSO) to inspect exact mechanisms.</span>
+      <span class="te">క్రింది 4-స్థాయి వాతావరణ–సముద్ర వ్యవస్థపై (<b>ATMOS_BUDGET, DYNAMICS_MONSOON, OCEAN_PHYSICS, REEFS_TELECONNECT</b>) క్లిక్ చేసి వివరాలు చూడండి.</span></p>
+    </div>
+
+    <div class="expwrap">
+      <div class="expsvg rv"><svg id="mapSvg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 420" role="img" aria-label="Interactive 4-tier Fluid Earth architecture: Atmosphere & Energy Budget, Planetary Winds & Monsoon, Ocean Bathymetry & Currents, and Reefs, Maritime Law & ENSO"></svg></div>
+      <div class="expinfo rv" id="mapInfo" style="--d:.06s"></div>
+    </div>
+
+    <div class="shead rv" style="margin-top:30px;margin-bottom:12px"><h2 style="font-size:1.26rem">📊 Verified Dry Air Gases &amp; NASA Planetary Heat Budget (%) <span class="te">శుద్ధ వాయు మిశ్రమం &amp; NASA భూమి ఉష్ణ బడ్జెట్ శాతాలు (%)</span></h2></div>
+    <div class="chart rv" id="locChart"></div>
+
+    <div class="toolbar rv" style="margin-top:26px">
+      <span class="tl">Filter</span>
+      <button class="chip active" data-f="all">All 16 cards</button>
+      <button class="chip" data-f="marked">★ Bookmarked</button>
+      <button class="chip" data-f="pending">○ Pending</button>
+      <button class="chip" data-f="done">✓ Revised</button>
+      <span class="tcount" id="tCount"></span>
+    </div>
+    <div class="tgrid" id="gridPillars"></div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 7–11: MONSOON, CLASSIFICATION, OCEAN FLOOR, SALINITY & CURRENTS ═════════ -->
+<section id="sector">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--gold);background:color-mix(in srgb,var(--gold) 14%,transparent);border-color:color-mix(in srgb,var(--gold) 40%,transparent)">Topics 7–11 · రుతుపవన సిద్ధాంతాలు, కొప్పెన్–థోర్న్త్‌వెయిట్, సముద్రగర్భం, లవణీయత & ప్రవాహాలు</span>
+      <h2>Monsoon Theories, Climate Schemes &amp; Physical Oceanography <span class="te">రుతుపవనాలు, శీతోష్ణస్థితి వర్గీకరణ, సముద్ర భూతలం &amp; ప్రవాహాలు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="rail rv" id="rRail" role="tablist" aria-label="8 advanced climatology and oceanography panels"></div>
+    <div class="rdetail rv" id="rDetail" style="--d:.06s"></div>
+
+    <div class="tgrid" id="gridSector" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🌧️ Evolution of Indian Monsoon Theories &amp; Climate Classifications <span class="te">భారత రుతుపవన సిద్ధాంతాలు &amp; శీతోష్ణస్థితి వర్గీకరణ పట్టిక</span></h2></div>
+    <div class="tw rv"><table id="physTable"><thead><tr><th>Theorist / Scheme · సిద్ధాంతకర్త</th><th>Year &amp; Focus · సంవత్సరం</th><th>Core Mechanism / Indices · ప్రధాన సూత్రం</th><th>Optional Verdict / Indian Link · విశిష్టత</th></tr></thead><tbody></tbody></table></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🌊 Ocean Basin Gyres, Salinity Belts &amp; Bathymetric Architecture <span class="te">సముద్ర ప్రవాహ వలయాలు, లవణీయత &amp; సముద్రగర్భ పట్టిక</span></h2></div>
+    <div class="tw rv"><table id="infraTable"><thead><tr><th>Oceanic System · వ్యవస్థ</th><th>Warm / High Values · ఉష్ణ / అధిక విలువలు</th><th>Cold / Low Values · శీతల / తక్కువ విలువలు</th><th>Climatic &amp; Biological Effect · ప్రభావం</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ TOPICS 12–16: TIDES, REEFS, RESOURCES, UNCLOS & ENSO ═════════ -->
+<section id="conflicts">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--teal);background:color-mix(in srgb,var(--teal) 12%,transparent);border-color:color-mix(in srgb,var(--teal) 34%,transparent)">Topics 12–16 · అలలు–పోటుపాట్లు, పగడాలు, UNCLOS–CIOB వనరులు & ENSO–వాతావరణ మార్పు</span>
+      <h2>Waves, Tides, Coral Reefs, UNCLOS Law &amp; ENSO Coupling <span class="te">పోటుపాట్లు, పగడపు దీవులు, సముద్ర వనరులు &amp; ENSO సంధానం</span></h2>
+      <div class="rule cool" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+
+    <div class="flow rv" id="planFlow"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">🔑 High-Yield Climate &amp; Ocean Contrast Pairs <span class="te">కీలక వాతావరణ–సముద్ర శాస్త్ర వ్యత్యాసాలు</span></h2></div>
+    <div class="termgrid rv" id="propGrid"></div>
+
+    <div class="tgrid" id="gridConflicts" style="margin-top:24px"></div>
+
+    <div class="shead rv" style="margin-top:28px;margin-bottom:12px"><h2 style="font-size:1.26rem">⚖️ UNCLOS Zones, Coral Reef Theories &amp; Coupled Climate Indices <span class="te">UNCLOS సముద్ర మండలాలు, పగడపు సిద్ధాంతాలు &amp; ENSO సూచికలు</span></h2></div>
+    <div class="tw rv"><table id="borderTable"><thead><tr><th>Concept / Law · అంశం</th><th>Quantitative Threshold · పరిమితి</th><th>Physical / Legal Mechanism · ప్రక్రియ</th><th>Indian / Global Case · ఉదాహరణ</th></tr></thead><tbody></tbody></table></div>
+  </div>
+</section>
+
+<!-- ═════════ INTERACTIVE CLIMATOLOGY & OCEANOGRAPHY LAB ═════════ -->
+<section id="studio">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Interactive Climate–Ocean Studio · వాతావరణ &amp; సముద్ర ప్రయోగశాల</span>
+      <h2>Heat Budget, Tricellular Winds, ENSO Walker &amp; Thermocline Lab <span class="te">ఉష్ణ బడ్జెట్, త్రి-కణ ప్రసరణ, ENSO &amp; థర్మోక్లైన్ సిమ్యులేటర్</span></h2>
+      <p><span class="en">Explore 4 live physical fluid models: <b>Earth Heat Budget (Albedo vs Greenhouse Trap)</b>, <b>Tricellular Meridional Wind Belts (Seasonal ITCZ Shift)</b>, <b>ENSO Walker Circulation (La Niña ↔ El Niño Thermocline)</b>, and <b>Ocean Bathymetry &amp; Thermocline–Salinity Structure</b>. Adjust forcing sliders to inspect physical responses!</span>
+      <span class="te">భూమి ఉష్ణ బడ్జెట్, త్రి-కణ పవన మండలాలు, ENSO వాకర్ ప్రసరణ (లా నినా ↔ ఎల్ నినో) మరియు సముద్ర థర్మోక్లైన్–సముద్రగర్భ ప్రొఫైళ్లను ప్రత్యక్షంగా పరిశీలించండి.</span></p>
+    </div>
+
+    <div class="lab rv">
+      <div class="lab-ctrl">
+        <h3>🎛️ Fluid Earth Controls <span class="te">వాతావరణ–సముద్ర నియంత్రణలు</span></h3>
+        <p>Select a simulator model and tune planetary albedo, ITCZ latitude shift, ENSO phase, or ocean mixing depth.</p>
+        <div class="ctrl">
+          <label for="uPreset">Atmosphere–Ocean Model · నమూనా</label>
+          <select id="uPreset">
+            <option value="heat_budget">Global Heat Budget (29% Albedo · 23% Atm · 48% Surf)</option>
+            <option value="tricellular">Tricellular Circulation &amp; Jet Streams (Hadley/Ferrel/Polar)</option>
+            <option value="enso_walker">Walker Circulation &amp; ENSO (La Niña ↔ El Niño)</option>
+            <option value="ocean_profile">Ocean Thermocline Profile &amp; Hypsographic Tiers</option>
+          </select>
+        </div>
+        <div class="ctrl"><label for="uStage"><span id="lblStage">Planetary Albedo / Primary Driver</span> <span class="val" id="vStage">29%</span></label><input type="range" id="uStage" min="0" max="100" step="1" value="40"></div>
+        <div class="ctrl"><label for="uForce"><span id="lblForce">GHG Trapping / Gradient Strength</span> <span class="val" id="vForce">1.0×</span></label><input type="range" id="uForce" min="0.5" max="2.0" step="0.1" value="1.0"></div>
+        <div class="toggles">
+          <button class="tg" id="tgGrid" aria-pressed="true"><span>Show Reference Grid &amp; Tropopause / Thermocline · గ్రిడ్ &amp; సరిహద్దులు</span><span class="sw"></span></button>
+          <button class="tg" id="tgLabs" aria-pressed="true"><span>Show Process Arrows &amp; Theoretical Labels · ప్రవాహ బాణాలు &amp; పేర్లు</span><span class="sw"></span></button>
+        </div>
+        <div class="lab-actions">
+          <button class="btn b1" id="btnElNino">🌡️ El Niño Mode (Weak Trades)</button>
+          <button class="btn b3" id="btnMonsoon">🌧️ Summer ITCZ (+23°N Shift)</button>
+          <button class="btn b3" id="studioExport">⬇ PNG</button>
+        </div>
+      </div>
+
+      <div class="lab-view">
+        <div class="readouts">
+          <div class="ro"><b id="roMode">Heat Budget</b><span>Active System · వ్యవస్థ</span></div>
+          <div class="ro"><b id="roParam">29%</b><span>Primary Driver · కారకం</span></div>
+          <div class="ro"><b id="roMetric">—</b><span>Key Output · ఫలితం</span></div>
+          <div class="ro"><b id="roKey">—</b><span>Physical Law · సూత్రం</span></div>
+        </div>
+        <div class="canvasbox"><canvas id="climCanvas" aria-label="Interactive climatology and oceanography canvas displaying heat budget, tricellular winds, ENSO Walker thermocline, and ocean depth profiles"></canvas></div>
+        <div class="verdict good" id="studioNote"></div>
+        <div class="legend" id="studioLegend"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ QUIZ ═════════ -->
+<section id="practice">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Exam Practice · పరీక్షా సాధన (18 Questions)</span>
+      <h2>18 Bilingual Climatology &amp; Oceanography MCQs <span class="te">18 ద్విభాషా వాతావరణ &amp; సముద్ర పరీక్షా ప్రశ్నలు</span></h2>
+      <div class="rule dawn" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="qshell rv">
+      <div class="qmain">
+        <div id="qPlay">
+          <div class="qtop"><div class="qprog"><i id="qBar"></i></div><span class="qcnt" id="qCnt">1 / 18</span></div>
+          <div class="qtxt" id="qTxt"></div>
+          <div class="qopts" id="qOpts"></div>
+          <div class="qex" id="qEx"></div>
+          <div class="qacts"><button class="btn b1" id="qNext" style="display:none">Next →</button><button class="btn b3" id="qRestart">↺ Restart</button></div>
+        </div>
+        <div class="qres" id="qRes">
+          <div class="qe" id="qrE">🏆</div><h3 id="qrT"></h3><p class="te" id="qrTt"></p><p id="qrS"></p>
+          <div class="qrbar"><i id="qrBar"></i></div>
+          <div class="qacts" style="justify-content:center"><button class="btn b1" id="qRetry">Try again · మళ్లీ</button><button class="btn b2" id="qShuf">🔀 Shuffle</button></div>
+          <div class="qrev" id="qrRev"></div>
+        </div>
+      </div>
+      <aside class="qside">
+        <div class="qscore"><small>Live score · ప్రస్తుత స్కోరు</small><div class="big" id="qLive">0</div><small id="qLiveSub">of 18</small></div>
+        <div class="qinfo">🏅 <b>Best score:</b> <span id="qBest">—</span><p style="margin-top:8px">Drills NASA Earth energy budget (29/23/48), atmospheric layers, tricellular cells, STJ/TEJ/Rossby waves, Bergeron–Findeisen process, Bjerknes cyclones, Halley/Yin/Flohn/Koteswaram monsoon, Köppen vs Thornthwaite, hypsography, 35 PSU salinity, AMOC, spring/neap tides, Darwin/Daly reefs, UNCLOS 200 NM EEZ, CIOB nodules &amp; ENSO–IOD.</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ FLASHCARDS ═════════ -->
+<section id="cards">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Active Recall · ఫ్లాష్‌కార్డ్‌లు</span>
+      <h2>18 Climatology &amp; Oceanography Flashcards <span class="te">18 రివిజన్ ఫ్లాష్‌కార్డ్‌లు</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="fcshell rv">
+      <div class="fcstage">
+        <div class="fcc" id="fcCard" tabindex="0" role="button" aria-label="Flashcard — click or press Space to flip">
+          <span class="fcknown">KNOWN ✓</span>
+          <div class="fcf fcfront"><span class="fcl">Front · ప్రశ్న (click / Space to flip)</span><div class="fct" id="fcF"></div></div>
+          <div class="fcf fcback"><span class="fcl">Back · సమాధానం</span><div class="fct" id="fcB"></div></div>
+        </div>
+        <div class="fcctl">
+          <button class="btn b3" id="fcPrev">← Prev</button><button class="btn b1" id="fcFlip">↻ Flip</button><button class="btn b3" id="fcNext">Next →</button>
+          <button class="btn b2" id="fcKnow">✓ I know this</button><button class="btn b3" id="fcShuf">🔀 Shuffle</button>
+          <span class="fccnt" id="fcCnt">1 / 18</span>
+        </div>
+      </div>
+      <aside class="fcside">
+        <h3>Card Navigator · కార్డులు</h3>
+        <div class="fcdots" id="fcDots"></div>
+        <p class="fchint">Shortcuts: <kbd>←</kbd> <kbd>→</kbd> navigate, <kbd>Space</kbd> flip.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ═════════ REVISION + MNEMONICS ═════════ -->
+<section id="revision">
+  <div class="wrap">
+    <div class="shead rv">
+      <span class="kick" style="color:var(--indigo);background:color-mix(in srgb,var(--indigo) 12%,transparent);border-color:color-mix(in srgb,var(--indigo) 36%,transparent)">Final 15-Minute Sheet · తుది పునశ్చరణ</span>
+      <h2>Master Concept Table &amp; 15 Memory Mnemonics <span class="te">మాస్టర్ పట్టిక &amp; 15 మెమరీ ట్రిక్స్</span></h2>
+      <div class="rule" aria-hidden="true"><i></i><i></i><i></i></div>
+    </div>
+    <div class="tw rv"><table id="masterTable"><thead><tr><th>#</th><th>Unit 29 Theme · అంశం</th><th>Optional Bullseye · పరీక్షా సారాంశం</th></tr></thead><tbody></tbody></table></div>
+    <div class="mgrid" id="mnGrid"></div>
+    <div class="strat rv">
+      <h3>🏆 UPSC Geography Optional Paper-I Fluid Earth Strategy <span class="te">వాతావరణ &amp; సముద్ర శాస్త్రంలో పూర్తి మార్కుల వ్యూహం</span></h3>
+      <ol>
+        <li><b>Lead Energy Answers with Exact Budget Split:</b> Quote 100 units incoming shortwave = <b>29% planetary albedo + 23% atmospheric absorption + 48% surface absorption</b>, emphasizing that latent heat &amp; greenhouse back-radiation close the balance. <span class="te">100 యూనిట్లలో 29% అల్బెడో, 23% వాతావరణం, 48% భూమి శోషణ విభజనతో సమాధానం రాయండి.</span></li>
+        <li><b>Synthesize Monsoon Evolution Chronologically:</b> Trace Halley (1686 thermal) → Yin (1949 STJ north jump) → Flohn (1951 dynamic ITCZ shift) → Koteswaram (1958 Tibetan Plateau &amp; <b>TEJ</b>) → MJO/IOD/ENSO modulation. <span class="te">హాలీ నుండి యిన్ (1949), ఫ్లోన్ (1951), కోటేశ్వరం TEJ (1958) వరకు రుతుపవన సిద్ధాంత క్రమాన్ని చూపండి.</span></li>
+        <li><b>Contrast Tropical vs Extratropical Cyclones Systematically:</b> Warm-core latent-heat eye (≥27°C ocean, dies over land) vs Cold-core baroclinic polar-front wave (Bjerknes, thrives over winter continents &amp; mid-latitudes). <span class="te">ఉష్ణమండల (వార్మ్-కోర్, ≥27°C) vs సమశీతోష్ణ (కోల్డ్-కోర్, ఫ్రంటల్) తుఫానులను పట్టికతో పోల్చండి.</span></li>
+        <li><b>Pair Thornthwaite (1948) with Köppen (1936):</b> Contrast Köppen's simple <i>T/P</i> vegetation proxies with Thornthwaite's water-balance <b>Potential Evapotranspiration (PET)</b> &amp; Moisture Index. <span class="te">కొప్పెన్ ఉష్ణోగ్రత–వర్షపాత పద్ధతిని థోర్న్త్‌వెయిట్ PET జల సంతులనంతో పోల్చండి.</span></li>
+        <li><b>Link Ocean Bathymetry, Salinity &amp; AMOC:</b> Cite bimodal hypsographic peaks (+840 m / -3,800 m), <b>35 PSU</b> salinity variations, Ekman coastal upwelling, and freshwater melt risks to the <b>AMOC</b> thermohaline conveyor. <span class="te">హిప్సోగ్రాఫిక్ వక్రం, 35 PSU లవణీయత, ఎక్‌మన్ అప్‌వెల్లింగ్ &amp; AMOC ప్రవాహాలను జతచేయండి.</span></li>
+        <li><b>Finish with UNCLOS, CIOB &amp; Bjerknes Feedback:</b> Anchor applied ocean governance in <b>200 NM EEZ</b>, India's <b>CIOB polymetallic nodules (Ni, Cu, Co at 4,000–6,000 m)</b>, and coupled <b>ENSO–IOD</b> anomalies. <span class="te">UNCLOS 200 నాటికల్ మైళ్ల EEZ, CIOB నాడ్యూల్స్ &amp; ENSO బ్జెర్క్‌నెస్ ఫీడ్‌బ్యాక్‌తో ముగించండి.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap fgrid">
+    <div><span class="fbrand">Vāyu-Sāgara · Indian Geography Syllabus Atlas (Unit 29)</span><p>Part 9 Advanced Climatology &amp; Oceanography (UPSC Optional) · Self-contained, offline-ready, print-friendly.</p></div>
+    <p><kbd>←</kbd> <kbd>→</kbd> flip deck · <kbd>Esc</kbd> clear search · <a href="#top">Back to top ↑</a></p>
+  </div>
+</footer>
+<button class="fab" id="fab" aria-label="Scroll to top">↑</button>
+<div class="twrap" id="twrap" aria-live="polite"></div>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[m]));
+const PFX="geoU29_";
+const store={get:(k,d)=>{try{const v=localStorage.getItem(PFX+k);return v===null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem(PFX+k,JSON.stringify(v))}catch(e){}},arr:(k)=>{const v=store.get(k,[]);return Array.isArray(v)?v.filter(x=>typeof x==="string"||typeof x==="number"):[]},en:(k,a,d)=>{const v=store.get(k,d);return a.includes(v)?v:d},num:(k,d)=>{const v=store.get(k,d);return typeof v==="number"&&Number.isFinite(v)?v:d},bool:(k,d)=>{const v=store.get(k,d);return typeof v==="boolean"?v:d}};
+function cssv(n){return getComputedStyle(document.documentElement).getPropertyValue(n).trim()}
+function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function bi(x){if(x==null)return"";if(typeof x==="string")return x;const en=x.en??"",te=x.te??"";return`<span class="en">${en}</span><span class="te">${te||en}</span>`}
+function tbi(e,t){return lang==="te"?t:e}
+function toast(msg){const el=document.createElement("div");el.className="toast";el.textContent=msg;$("#twrap").appendChild(el);setTimeout(()=>{el.classList.add("out");setTimeout(()=>el.remove(),320)},2600)}
+function dlSvg(svg,name){try{const b=new Blob([new XMLSerializer().serializeToString(svg)],{type:"image/svg+xml"}),u=URL.createObjectURL(b),a=document.createElement("a");a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1000);toast("⬇ SVG downloaded")}catch(e){toast("Export failed")}}
+
+let lang=store.en("lang",["both","en","te"],"both"),theme=store.en("theme",["day","night"],"day"),soundOn=store.bool("sound",true);
+let filter="all",term="",marks=new Set(store.arr("marks")),done=new Set(store.arr("done")),known=new Set(store.arr("known")),best=store.num("best",null);
+let mapsPlayed=false,chartPlayed=false,cardsInView=false,curTier="ATMOS_BUDGET";
+const S={preset:"heat_budget",stage:40,force:1.0,grid:true,labs:true};
+
+/* ═════════ TOPIC DATA (16 CARDS · UNIT 29 TOPICS 1–15 + SYNTHESIS) ═════════ */
+const TOPICS=[
+{id:"t1",sec:"pillars",n:"01",c:"--c-1",cat:"Atmosphere",
+ t:{en:"Atmospheric Composition & Thermal Structure (Topic 1)",te:"వాతావరణ మిశ్రమం & ఉష్ణ పొరల నిర్మాణం"},
+ f:[{en:"<b>Homosphere Composition (&lt;80 km):</b> <b>Nitrogen (78.08%)</b>, <b>Oxygen (20.95%)</b>, <b>Argon (0.93%)</b>, CO<sub>2</sub> (~0.042% variable greenhouse driver), plus water vapour (0–4%, absorbs LW radiation) and aerosols (CCN).",te:"<b>సమజాతి మండలం:</b> నైట్రోజన్ <b>78.08%</b>, ఆక్సిజన్ <b>20.95%</b>, ఆర్గాన్ <b>0.93%</b>, CO<sub>2</sub> (~0.042%), నీటి ఆవిరి &amp; ఏరోసోల్స్."},
+    {en:"<b>5 Thermal Layers:</b> <b>Troposphere</b> (~8 km poles to ~18 km equator; lapse rate 6.5°C/km) → <b>Stratosphere</b> (15–50 km, O<sub>3</sub> UV absorption heats upward) → <b>Mesosphere</b> (50–80 km, coldest ~-90°C) → <b>Thermosphere/Ionosphere</b> (auroras, radio waves) → <b>Exosphere</b>.",te:"<b>5 పొరలు:</b> ట్రోపోస్ఫియర్ (వెదర్ పొర, 6.5°C/కి.మీ) → స్ట్రాటోస్ఫియర్ (ఓజోన్) → మీసోస్ఫియర్ (చల్లని పొర) → థర్మోస్ఫియర్ (అయానోస్ఫియర్) → ఎక్సోస్ఫియర్."},
+    {en:"<b>Heterosphere (&gt;80 km):</b> Gravitationally stratified shells of N<sub>2</sub>, atomic O, He, and H layers.",te:"<b>విజాతి మండలం (&gt;80 కి.మీ):</b> గురుత్వాకర్షణ ఆధారంగా విడిపోయిన N<sub>2</sub>, O, He, H పొరలు."}],
+ tip:{en:"Troposphere holds ~75–80% of atmospheric mass and nearly all weather/moisture; Stratopause warms due to ozone exothermic UV absorption.",te:"వాతావరణ ద్రవ్యరాశిలో ~80% ట్రోపోస్ఫియర్‌లోనే ఉంది; ఓజోన్ UV శోషణ వల్ల స్ట్రాటోస్ఫియర్ వేడెక్కుతుంది."},
+ mn:{code:"T–S–M–T–E · 78–21–0.9",te:"ట్రో–స్ట్రా–మీ–థర్మో–ఎక్సో",en:"Troposphere, Stratosphere, Mesosphere, Thermosphere, Exosphere; Dry air 78.08% N₂ + 20.95% O₂."}},
+
+{id:"t2",sec:"pillars",n:"02",c:"--c-2",cat:"Heat Budget",
+ t:{en:"Global Energy Budget, Albedo & Greenhouse Effect (Topic 2)",te:"భూమి ఉష్ణ బడ్జెట్, అల్బెడో & గ్రీన్‌హౌస్ ప్రభావం"},
+ f:[{en:"<b>NASA Solar Partition (100 Units Incoming):</b> <b>~29% Planetary Albedo</b> (reflected directly by clouds, snow/ice, aerosols &amp; surfaces), <b>~23% Absorbed by Atmosphere</b> (ozone, dust, water vapour, clouds), and <b>~48% Absorbed by Earth's Surface</b>.",te:"<b>NASA ఉష్ణ విభజన (100 యూనిట్లు):</b> <b>~29% అల్బెడో</b> (మేఘాలు/మంచు ప్రతిఫలనం), <b>~23% వాతావరణ శోషణ</b>, <b>~48% భూఉపరితల శోషణ</b>."},
+    {en:"<b>Longwave Output & Latent Transfer:</b> Surface returns energy via <b>latent heat of evaporation</b>, sensible thermals, and longwave IR radiation trapped selectively by H<sub>2</sub>O, CO<sub>2</sub>, CH<sub>4</sub> &amp; N<sub>2</sub>O, keeping mean Earth surface ~+15°C instead of -18°C.",te:"<b>దీర్ఘతరంగ సమతుల్యత:</b> బాష్పీభవన గుప్తోష్ణం &amp; గ్రీన్‌హౌస్ వాయువుల వల్ల భూమి సగటు ఉష్ణోగ్రత -18°C నుండి ~+15°C వద్ద స్థిరంగా ఉంటుంది."},
+    {en:"<b>Latitudinal Surplus–Deficit:</b> Tropics (~35°N–35°S) enjoy net radiation surplus while higher latitudes run radiative deficits; planetary winds (~75%) and ocean currents (~25%) export heat poleward.",te:"<b>అక్షాంశ ఉష్ణ బదిలీ:</b> 35°N–35°S మధ్య ఉష్ణ మిగులు ఉండి, గాలులు &amp; సముద్ర ప్రవాహాలు ధ్రువాలకు వేడిని చేరవేస్తాయి."}],
+ tip:{en:"Quote NASA CERES figures (29% albedo + 23% atmosphere + 48% surface = 100%) and note winds/currents balance the 35° surplus–deficit!",te:"29% అల్బెడో + 23% వాతావరణం + 48% భూమి శోషణ = 100% గణాంకాలను ఖచ్చితంగా రాయండి."},
+ mn:{code:"29 Alb · 23 Atm · 48 Surf",te:"29 ప్రతిఫలనం · 23 గాలి · 48 భూమి",en:"29% reflected + 23% atmospheric absorption + 48% surface absorption = 100% solar input."}},
+
+{id:"t3",sec:"pillars",n:"03",c:"--c-3",cat:"Pressure & Cells",
+ t:{en:"Atmospheric Pressure Belts & Tricellular Circulation (Topic 3)",te:"పీడన మేఖలలు & త్రి-కణ ప్రసరణ (హాడ్లీ–ఫెర్రెల్–ధ్రువ)"},
+ f:[{en:"<b>7 Pressure Belts:</b> <b>Thermally induced</b> Equatorial Low (<b>ITCZ / Doldrums</b>) &amp; Polar Highs; <b>Dynamically induced</b> Subtropical Highs (~30°N/S <b>Horse Latitudes</b> via upper sinking) &amp; Subpolar Lows (~60°N/S dynamic convergence/uplift).",te:"<b>7 పీడన మేఖలలు:</b> ఉష్ణజనిత భూమధ్యరేఖ అల్పపీడనం (ITCZ) &amp; ధ్రువ అధికపీడనం; గతిశీల ఉప-ఉష్ణమండల అధికపీడనం (30°) &amp; ఉప-ధ్రువ అల్పపీడనం (60°)."},
+    {en:"<b>Tricellular Meridional Model:</b> <b>Hadley Cell</b> (0°–30°, direct thermal engine), <b>Ferrel Cell</b> (30°–60°, thermally indirect eddy-driven cell), and <b>Polar Cell</b> (60°–90°, direct polar subsidence).",te:"<b>త్రి-కణ ప్రసరణ:</b> హాడ్లీ కణం (0°–30° ప్రత్యక్ష ఉష్ణ), ఫెర్రెల్ కణం (30°–60° పరోక్ష), ధ్రువ కణం (60°–90°)."},
+    {en:"<b>Seasonal Cellular Migration:</b> Belts migrate ~5°–10° (up to ~20°–25°N over Asia/India during June solstice) breaking unbroken belts into seasonal pressure cells (Aleutian/Icelandic Lows, Azores/Hawaiian Highs).",te:"<b>రుతుపవన స్థానభ్రంశం:</b> సూర్యుని గమనంతో పీడన మేఖలలు ~5°–10° (భారతంలో ~25°N వరకు) కదులుతాయి."}],
+ tip:{en:"Classic UPSC trap: Subtropical Highs (30°) & Subpolar Lows (60°) are DYNAMICALLY created by subsidence/convergence, NOT simple surface temperature!",te:"30° ఉప-ఉష్ణమండల అధికపీడనం & 60° ఉప-ధ్రువ అల్పపీడనం ఉష్ణం వల్ల కాదు, గాలి కదలికల (Dynamic) వల్ల ఏర్పడతాయి."},
+ mn:{code:"0-Th · 30-Dy · 60-Dy · 90-Th",te:"0°/90° ఉష్ణ · 30°/60° గతిశీల",en:"0° & 90° are Thermal pressure belts; 30° Horse Latitudes & 60° Subpolar Lows are Dynamic."}},
+
+{id:"t4",sec:"pillars",n:"04",c:"--c-6",cat:"Winds & Jets",
+ t:{en:"Planetary Winds, Geostrophic Balance & Jet Streams (Topic 4)",te:"గ్రహ పవనాలు, జియోస్ట్రోఫిక్ సంతులనం & జెట్ స్ట్రీమ్స్"},
+ f:[{en:"<b>Force Triad & Geostrophic Wind:</b> Pressure Gradient Force (PGF) accelerates air; <b>Coriolis Force</b> (2&Omega;<i>v</i> sin &phi;, zero at equator) deflects right in NH, left in SH; aloft where friction vanishes, PGF balances Coriolis yielding parallel <b>Geostrophic Winds</b>.",te:"<b>పవన బలాలు:</b> పీడన ప్రవణత + కొరియోలిస్ బలం (భూమధ్యరేఖ వద్ద శూన్యం); ఎత్తులో ఘర్షణ లేకపోవడంతో ఐసోబార్లకు సమాంతరంగా జియోస్ట్రోఫిక్ పవనాలు వీస్తాయి."},
+    {en:"<b>Planetary Wind Belts:</b> NE/SE <b>Trade Winds</b> feeding ITCZ; mid-latitude <b>Westerlies</b> ('Roaring 40s, Furious 50s, Screaming 60s' in SH oceans); Polar Easterlies; plus diurnal/seasonal land-sea &amp; valley-mountain breezes.",te:"<b>గ్రహ పవనాలు:</b> వ్యాపార పవనాలు (Trades), పశ్చిమ పవనాలు (దక్షిణార్ధగోళంలో రోరింగ్ 40s) &amp; ధ్రువ తూర్పు పవనాలు."},
+    {en:"<b>Rossby Waves & Jet Streams:</b> High-velocity upper-tropospheric rivers: <b>Subtropical Westerly Jet (STJ, ~30°, thermal/angular momentum)</b>, meandering <b>Polar Front Jet (PFJ, ~40°–60°, baroclinic Rossby waves)</b>, summer <b>Tropical Easterly Jet (TEJ)</b>, &amp; cross-equatorial <b>Somali Findlater Jet</b>.",te:"<b>జెట్ స్ట్రీమ్స్:</b> ఉప-ఉష్ణమండల పశ్చిమ జెట్ (STJ), ధ్రువ ఫ్రంటల్ జెట్ (PFJ — రాస్బీ తరంగాలు), TEJ &amp; సోమాలి జెట్."}],
+ tip:{en:"Meandering Rossby waves in the Polar Front Jet steer temperate cyclones, cold snaps (polar vortex), and European/North American heat domes.",te:"PFJ లోని రాస్బీ తరంగాలు సమశీతోష్ణ తుఫానులు, చలి గాలులు & హీట్ వేవ్స్‌ను నియంత్రిస్తాయి."},
+ mn:{code:"PGF + Cor = Geostrophic",te:"PGF + కొరియోలిస్ = జియోస్ట్రోఫిక్",en:"Aloft without surface friction, PGF = Coriolis yields parallel Geostrophic Jets (STJ, PFJ, TEJ)."}},
+
+{id:"t5",sec:"pillars",n:"05",c:"--c-5",cat:"Air Masses & Fronts",
+ t:{en:"Air Masses, Frontogenesis & Bergeron Precipitation (Topic 5)",te:"వాయురాశులు, ఫ్రంటోజెనెసిస్ & బెర్గెరాన్ అవపాత సిద్ధాంతం"},
+ f:[{en:"<b>Air Mass Source Regions & Classes:</b> Uniform vast surfaces (Siberia, Sahara, oceans) impart homogeneous T/humidity: <b>cP, cT</b> (dry continental) vs <b>mP, mT</b> (moist maritime), plus stable cA/AA polar/Antarctic domes.",te:"<b>వాయురాశులు:</b> ఒకే ఉష్ణోగ్రత–తేమ లక్షణాలున్న విశాల ప్రాంతాల నుండి పుడతాయి: cP, cT (పొడి) vs mP, mT (తేమ)."},
+    {en:"<b>Fronts & Frontolysis:</b> Sloping transition zone between contrasting air masses — <b>Cold Front</b> (steep slope ~1:50, cumulonimbus squalls), <b>Warm Front</b> (gentle ~1:200, layered nimbostratus drizzle), <b>Stationary Front</b>, &amp; <b>Occluded Front</b> (cold undercuts warm, terminating cyclone).",te:"<b>వాతావరణ అంచులు (Fronts):</b> కోల్డ్ ఫ్రంట్ (నిటారు వాలు, తీవ్ర వర్షం), వార్మ్ ఫ్రంట్ (మెల్లని వాలు), ఆక్లూడెడ్ ఫ్రంట్."},
+    {en:"<b>Precipitation Physics:</b> Adiabatic cooling &amp; <b>Bergeron–Findeisen Ice-Crystal Process</b> (supercooled droplets evaporate onto ice crystals since saturation vapour pressure over ice &lt; water in mid-latitude clouds) vs warm-cloud <b>Collision–Coalescence</b> in tropics.",te:"<b>వర్షపాత భౌతికశాస్త్రం:</b> మధ్య అక్షాంశ మేఘాల్లో బెర్గెరాన్–ఫిండైసెన్ మంచు-స్ఫటిక ప్రక్రియ; ఉష్ణమండలంలో కొలిజన్–కోలెసెన్స్ ప్రక్రియ."}],
+ tip:{en:"Bergeron–Findeisen works because saturation vapour pressure over ice is LOWER than over supercooled water at identical sub-zero temperatures.",te:"0°C కంటే తక్కువ ఉష్ణోగ్రత వద్ద మంచుపై సంతృప్త ఆవిరి పీడనం నీటి కంటే తక్కువ ఉండటం వల్లే బెర్గెరాన్ ప్రక్రియ జరుగుతుంది."},
+ mn:{code:"cP-mT · Ice < Water SVP",te:"cP-mT · మంచు ఆవిరి పీడనం తక్కువ",en:"Cold front = steep (~1:50) squalls; Warm = gentle (~1:200); Bergeron relies on lower ice SVP."}},
+
+{id:"t6",sec:"pillars",n:"06",c:"--c-4",cat:"Cyclones",
+ t:{en:"Tropical vs Temperate (Bjerknes Polar Front) Cyclones (Topic 6)",te:"ఉష్ణమండల vs సమశీతోష్ణ తుఫానులు (బ్జెర్క్‌నెస్ సిద్ధాంతం)"},
+ f:[{en:"<b>Tropical Cyclones (Warm-Core Latent Engines):</b> Form at <b>5°–20°</b> over warm seas (<b>≥27°C</b>, 60 m depth), high Coriolis (absent 0°–5° equator), low vertical wind shear, &amp; pre-existing low vorticity; descending clear <b>Eye</b> ringed by intense <b>Eyewall</b>; steer west→recurve; decay over land.",te:"<b>ఉష్ణమండల తుఫానులు:</b> 5°–20° మధ్య ≥27°C వెచ్చని సముద్రంపై గుప్తోష్ణ శక్తితో పుడతాయి; మధ్యలో ప్రశాంత కన్ను (Eye) &amp; ఐవాల్; భూమిపైకి రాగానే బలహీనపడతాయి."},
+    {en:"<b>Temperate / Extratropical Cyclones (Bjerknes Polar Front Theory):</b> Form at <b>35°–65°</b> along baroclinic polar front waves where warm mT wedges over cold cP; driven by horizontal temperature contrast &amp; upper-level jet divergence; span <b>1,000–2,000 km</b> over both land and sea.",te:"<b>సమశీతోష్ణ తుఫానులు:</b> బ్జెర్క్‌నెస్ పోలార్ ఫ్రంట్ సిద్ధాంతం ప్రకారం 35°–65° మధ్య ఉష్ణోగ్రత వ్యత్యాసం &amp; జెట్ స్ట్రీమ్ వల్ల భూమి–సముద్రం రెండింటిపై 1,000–2,000 కి.మీ విస్తరిస్తాయి."},
+    {en:"<b>Indian Cyclones & Anticyclones:</b> Bay of Bengal generates ~4× more cyclones than Arabian Sea (warmer river-freshened surface, weak shear, Pacific typhoon remnants), though warming Arabian Sea is intensifying post-monsoon storms.",te:"<b>భారత తుఫానులు:</b> బంగాళాఖాతంలో అరేబియా సముద్రం కంటే ~4 రెట్లు ఎక్కువ తుఫానులు పుడతాయి."}],
+ tip:{en:"Always pair Energy Source: Tropical = Latent heat of condensation over warm ocean (dissolves inland); Temperate = Baroclinic thermal contrast + fronts.",te:"ఉష్ణమండల తుఫాను శక్తి = సముద్ర గుప్తోష్ణం; సమశీతోష్ణ తుఫాను శక్తి = ఫ్రంటల్ ఉష్ణ వ్యత్యాసం."},
+ mn:{code:"Trop ≥27°C Eye · Temp 35–65° Front",te:"ఉష్ణ ≥27°C కన్ను · సమశీతోష్ణ ఫ్రంట్",en:"Tropical = warm core (5°–20°, >=27C); Temperate = cold core baroclinic Bjerknes fronts (35°–65°)."}},
+
+{id:"t7",sec:"sector",n:"07",c:"--c-2",cat:"Monsoon Theories",
+ t:{en:"Monsoon Theories: Halley, Yin, Flohn & Koteswaram (Topic 7)",te:"భారత రుతుపవన సిద్ధాంతాలు: హాలీ, యిన్, ఫ్లోన్ & కోటేశ్వరం TEJ"},
+ f:[{en:"<b>Classical Thermal Model (Edmund Halley, 1686):</b> Planetary-scale seasonal land-sea breeze caused by differential specific heat heating of Asian continent vs Indian Ocean; ignores upper air, ITCZ, &amp; abrupt burst.",te:"<b>హాలీ ఉష్ణ సిద్ధాంతం (1686):</b> ఆసియా భూభాగం &amp; హిందూ మహాసముద్రం మధ్య ఉష్ణ వ్యత్యాసం వల్ల భారీ భూ-సముద్ర పవనాలుగా భావించారు."},
+    {en:"<b>Dynamic & Upper-Air Revolution (Yin 1949 & Flohn 1951):</b> <b>Hermann Flohn (1951)</b> linked monsoon onset to seasonal planetary migration of the <b>ITCZ</b> (equatorial westerlies invading north); <b>M.T. Yin (1949)</b> proved the abrupt Indian monsoon 'burst' triggers only when the Subtropical Westerly Jet (STJ) jumps north of Tibet.",te:"<b>ఫ్లోన్ (1951) &amp; యిన్ (1949):</b> ఫ్లోన్ ITCZ గతిశీల కదలికను, యిన్ ఉప-ఉష్ణమండల పశ్చిమ జెట్ (STJ) టిబెట్ ఉత్తరానికి జరగడం వల్ల రుతుపవన విస్ఫోటనం జరుగుతుందని చూపారు."},
+    {en:"<b>Koteswaram (1958) & Modern Factors:</b> <b>Dr. P. Koteswaram</b> established the heated <b>Tibetan Plateau</b> (~4.5 km high thermal anticyclone) driving the upper-tropospheric <b>Tropical Easterly Jet (TEJ)</b> southward toward Mascarene High (~25°S), aided by cross-equatorial <b>Somali Jet</b> &amp; 30–60 day <b>MJO</b> pulses.",te:"<b>కోటేశ్వరం (1958) TEJ:</b> వేడెక్కిన టిబెట్ పీఠభూమి నుండి పుట్టే <b>ట్రాపికల్ ఈస్టర్లీ జెట్ (TEJ)</b> &amp; మస్కరీన్ అధికపీడనం నైరుతి రుతుపవనాలను నడిపిస్తాయి."}],
+ tip:{en:"Complete UPSC Monsoon synthesis links STJ retreat north of Tibet (Yin) + ITCZ advance (Flohn) + Tibetan Plateau / TEJ (Koteswaram) + Mascarene–Somali loop.",te:"టిబెట్ ఉత్తరానికి STJ వెళ్లడం + ITCZ కదలిక + కోటేశ్వరం TEJ + సోమాలి జెట్ లను కలిపి వివరించండి."},
+ mn:{code:"Ha-86 → Yi-49 → Fl-51 → Ko-58",te:"హాలీ → యిన్ STJ → ఫ్లోన్ ITCZ → కోటేశ్వరం TEJ",en:"Halley Thermal → Yin STJ Jump → Flohn ITCZ Shift → Koteswaram Tibetan Plateau TEJ."}},
+
+{id:"t8",sec:"sector",n:"08",c:"--c-3",cat:"Climate Classes",
+ t:{en:"Climate Classification: Köppen vs Thornthwaite (Topic 8)",te:"శీతోష్ణస్థితి వర్గీకరణ: కొప్పెన్ వర్సెస్ థోర్న్త్‌వెయిట్"},
+ f:[{en:"<b>Wladimir Köppen (1900 / 1936):</b> Empirical system pairing monthly Temperature (T) &amp; Precipitation (P) with De Candolle vegetation belts: <b>A</b> (Tropical, coldest month ≥18°C), <b>B</b> (Dry aridity formula, evaporation &gt; precip), <b>C</b> (Mesothermal), <b>D</b> (Microthermal), <b>E</b> (Polar, warmest &lt;10°C) + H highland.",te:"<b>కొప్పెన్ (1936):</b> A (ఉష్ణ ≥18°C), B (శుష్క), C (మధ్యస్థ), D (శీతల), E (ధ్రువ &lt;10°C); భారత్‌లో Aw, Amw, BShw, BWhw, Cwg రకాలు."},
+    {en:"<b>Indian Köppen Mapping:</b> <b>Amw</b> (West Coast monsoon), <b>As</b> (Coromandel winter rain!), <b>Aw</b> (Peninsular savanna), <b>BShw/BWhw</b> (Steppe/Thar), <b>Cwg</b> (Indo-Gangetic plain), <b>Dfc/Et/E</b> (NE Arunachal &amp; Himalayas).",te:"<b>భారత కొప్పెన్ ప్రాంతాలు:</b> Amw (పశ్చిమ తీరం), As (కోరమండల్ — శీతాకాల వర్షం), Aw (ద్వీపకల్పం), Cwg (గంగా మైదానం), E (హిమాలయాలు)."},
+    {en:"<b>C.W. Thornthwaite (1931 / 1948):</b> Evolved from 1931 empirical <b>P/E &amp; T/E</b> indices to the 1948 rational water-budget using <b>Potential Evapotranspiration (PET)</b> and Moisture Index (<i>I</i><sub>m</sub>) — vastly superior for agronomy &amp; hydrology.",te:"<b>థోర్న్త్‌వెయిట్ (1948):</b> 1931 P/E–T/E సూచికల నుండి 1948లో <b>పొటెన్షియల్ ఇవాపోట్రాన్స్‌పిరేషన్ (PET)</b> &amp; తేమ సూచికకు అభివృద్ధి చేశారు."}],
+ tip:{en:"Köppen As (dry summer, winter NE-monsoon peak) uniquely marks Tamil Nadu's Coromandel coast on Indian climate maps!",te:"తమిళనాడు కోరమండల్ తీరం వేసవిలో పొడిగా ఉండి శీతాకాలంలో వర్షాలు పొందడం వల్ల కొప్పెన్ 'As' వర్గంలో ఉంటుంది."},
+ mn:{code:"A≥18 · E<10 · PET-48",te:"A≥18 · E<10 · PET-48",en:"Köppen A (all >=18C), E (warmest <10C), India Coromandel = As; Thornthwaite 1948 uses PET."}},
+
+{id:"t9",sec:"sector",n:"09",c:"--c-1",cat:"Ocean Floor",
+ t:{en:"Ocean-Floor Topography & Hypsographic Curve (Topic 9)",te:"సముద్రగర్భ భూస్వరూపం & హిప్సోగ్రాఫిక్ వక్రం"},
+ f:[{en:"<b>4 Major Bathymetric Divisions:</b> (1) <b>Continental Shelf</b> (&lt;200 m, ~7.5% ocean area, gentle &lt;1°, oil/fisheries), (2) <b>Continental Slope</b> (2°–5°, incised by turbidity <b>Submarine Canyons</b> → Abyssal Fans), (3) <b>Abyssal Plains</b> (3,000–6,000 m, flat sediment ooze + seamounts/guyots), (4) <b>Oceanic Ridges &amp; Trenches</b> (Mariana ~10,984 m).",te:"<b>4 సముద్ర అడుగు భాగాలు:</b> ఖండపు అంచు (షెల్ఫ్ &lt;200 మీ, చమురు/చేపలు), ఖండపు వాలు (సబ్‌మెరైన్ కాన్యన్లు), అగాధ మైదానాలు (3,000–6,000 మీ), శిఖరాలు &amp; కందకాలు."},
+    {en:"<b>Hypsographic Curve (Bimodal Crust):</b> Plots Earth's area vs altitude/depth revealing two distinct structural plateaus: <b>Continental Platform (~+840 m mean elevation)</b> and <b>Ocean Basin (~-3,800 m mean depth)</b>, reflecting sialic vs basaltic crustal buoyancy.",te:"<b>హిప్సోగ్రాఫిక్ వక్రం:</b> ఖండ సగటు ఎత్తు ~+840 మీ &amp; సముద్ర అగాధ లోతు ~-3,800 మీ వద్ద రెండు ప్రధాన శిఖరాలను చూపుతుంది."},
+    {en:"<b>Indian Ocean Relief:</b> Characterized by inverted-Y <b>Mid-Indian, Carlsberg &amp; Southeast Indian Ridges</b>, seismic fracture <b>Ninety East Ridge</b>, Sunda/Java Trench (~7,450 m), and vast Bengal &amp; Indus abyssal submarine fans.",te:"<b>హిందూ మహాసముద్రం:</b> కార్ల్స్‌బర్గ్ రిడ్జ్, 90° తూర్పు రిడ్జ్, సుండా/జావా కందకం &amp; బెంగాల్–సింధు అగాధ విసనకర్రలు."}],
+ tip:{en:"Submarine canyons on the continental slope are mainly carved by dense sediment-laden turbidity currents during sea-level lowstands.",te:"ఖండపు వాలుపై లోతైన జలాంతర్గత లోయలు (Submarine canyons) బురద ప్రవాహాల (Turbidity currents) వల్ల ఏర్పడతాయి."},
+ mn:{code:"+840 vs -3,800 · Turbidity",te:"+840 మీ vs -3,800 మీ",en:"Hypsographic curve peaks at +840 m land vs -3,800 m seafloor; turbidity currents carve canyons."}},
+
+{id:"t10",sec:"sector",n:"10",c:"--c-7",cat:"Temp & Salinity",
+ t:{en:"Ocean Temperature, Thermocline, Salinity (35 PSU) & Density (Topic 10)",te:"సముద్ర ఉష్ణోగ్రత, థర్మోక్లైన్ & 35 PSU లవణీయత"},
+ f:[{en:"<b>Vertical Temperature Layers:</b> Sunlit mixed <b>Epilimnion</b> (~0–200 m), sharp cooling gradient <b>Thermocline</b> (~200–1,000 m, absent in polar seas), and frigid uniform deep layer (~1–4°C); density-barrier <b>Pycnocline</b> blocks vertical nutrient mixing.",te:"<b>నిలువు ఉష్ణోగ్రత పొరలు:</b> వెచ్చని పై పొర → వేగంగా చల్లబడే <b>థర్మోక్లైన్</b> (~200–1,000 మీ, ధ్రువాల్లో ఉండదు) → లోతైన చల్లని పొర (1–4°C)."},
+    {en:"<b>Salinity Budget (Mean ~35 PSU):</b> Dissolved salts (NaCl 77.8%, MgCl<sub>2</sub> 10.9%) average <b>35 PSU (g/kg)</b>; <b>maxima (~37–41 PSU) occur in subtropical ~20°–30° belts &amp; Red Sea/Mediterranean</b> (high evaporation, low runoff), while equatorial ITCZ rain belts (~34 PSU) &amp; polar/Baltic Seas (&lt;10 PSU) stay brackish.",te:"<b>లవణీయత (సగటు 35 PSU):</b> అత్యధిక లవణీయత భూమధ్యరేఖ వద్ద కాకుండా ఉప-ఉష్ణమండల 20°–30° అధికపీడన మేఖలలు &amp; ఎర్రసముద్రంలో (~40 PSU) ఉంటుంది."},
+    {en:"<b>Indian Seas Contrast:</b> Arabian Sea has higher salinity (~36 PSU — dry desert air, intense evaporation, little runoff) than Bay of Bengal (~30–34 PSU — massive Ganga–Brahmaputra–Godavari river discharge &amp; heavy monsoon rains).",te:"<b>అరేబియా vs బంగాళాఖాతం:</b> అధిక బాష్పీభవనం వల్ల అరేబియా సముద్రంలో (~36 PSU) లవణీయత ఎక్కువ; భారీ నదీ జలాల వల్ల బంగాళాఖాతంలో తక్కువ."}],
+ tip:{en:"Always remember: Maximum ocean surface salinity sits in SUBTROPICAL 20°–30° evaporation belts (NOT the Equator, where heavy ITCZ rains dilute surface water).",te:"గరిష్ట లవణీయత భూమధ్యరేఖ వద్ద కాకుండా 20°–30° ఉప-ఉష్ణమండల బాష్పీభవన మండలాల్లో ఉంటుంది."},
+ mn:{code:"35 PSU · 20–30° Max · Arab>BoB",te:"35 PSU · 20–30° అధికం · అరేబియా>బంగాళాఖాతం",en:"Mean = 35 PSU; Subtropical 20–30° = peak salinity; Arabian Sea saltier than Bay of Bengal."}},
+
+{id:"t11",sec:"sector",n:"11",c:"--c-8",cat:"Ocean Currents",
+ t:{en:"Ocean Currents, Ekman Upwelling & AMOC Conveyor (Topic 11)",te:"సముద్ర ప్రవాహాలు, ఎక్‌మన్ అప్‌వెల్లింగ్ & AMOC"},
+ f:[{en:"<b>Gyre Drivers & Western Intensification:</b> Trade winds &amp; westerlies + Coriolis (clockwise NH, anti-clockwise SH) + Earth's eastward rotation squeeze narrow, fast <b>Western Boundary Warm Currents</b> (Gulf Stream, Kuroshio, Agulhas) vs broad, slow <b>Eastern Boundary Cold Currents</b> (Canary, California, Peru/Humboldt, Benguela).",te:"<b>ప్రవాహ వలయాలు:</b> ఉత్తరార్ధగోళంలో సవ్యదిశ, దక్షిణార్ధగోళంలో అపసవ్య దిశలో తిరుగుతాయి; పశ్చిమ అంచుల వెచ్చని ప్రవాహాలు (గల్ఫ్ స్ట్రీమ్, కురోషియో) వేగవంతమైనవి."},
+    {en:"<b>Ekman Spiral & Upwelling Deserts:</b> Net Ekman transport moves 90° to wind direction (right NH / left SH), pulling deep cold nutrient-rich water upward along Peru &amp; Benguela coasts — fuelling anchor fisheries while chilling overlying air into coastal fog deserts (Atacama/Namib).",te:"<b>ఎక్‌మన్ అప్‌వెల్లింగ్:</b> గాలికి 90° కోణంలో నీరు కదలడం వల్ల లోపలి చల్లని పోషక జలాలు పైకి వచ్చి పెరూ మత్స్య సంపదను, అటకామా/నమీబ్ ఎడారులను సృష్టిస్తాయి."},
+    {en:"<b>Indian Reversal & AMOC Conveyor:</b> North Indian Ocean currents reverse semi-annually with NE vs SW Monsoons! Globally, North Atlantic cold salty sinking powers the <b>AMOC (Atlantic Meridional Overturning Circulation)</b> conveyor belt.",te:"<b>హిందూ మహాసముద్రం &amp; AMOC:</b> ఉత్తర హిందూ మహాసముద్ర ప్రవాహాలు రుతుపవనాలతో దిశ మారుస్తాయి; ప్రపంచవ్యాప్తంగా AMOC ఉష్ణ ప్రసరణకు కీలకం."}],
+ tip:{en:"North Indian Ocean is the ONLY major ocean basin whose surface current gyre completely reverses direction twice yearly following monsoon winds.",te:"రుతుపవనాల వల్ల ఏడాదికి రెండుసార్లు పూర్తిగా ప్రవాహ దిశ మార్చుకునే ఏకైక మహాసముద్రం ఉత్తర హిందూ మహాసముద్రం."},
+ mn:{code:"WBC Fast-Warm · N.Ind Reverse",te:"పశ్చిమం వెచ్చనిది · ఉత్తర హిందూ మలుపు",en:"Western boundary = warm/fast (Gulf/Kuroshio); Eastern = cold upwelling (Peru/Canary); AMOC = Thermohaline."}},
+
+{id:"t12",sec:"conflicts",n:"12",c:"--c-1",cat:"Waves & Tides",
+ t:{en:"Ocean Waves, Spring/Neap Tides & Tidal Theories (Topic 12)",te:"సముద్ర అలలు, పోటుపాట్లు & సిద్ధాంతాలు"},
+ f:[{en:"<b>Wave Physics & Shoaling:</b> Deep-water orbital waves feel bottom at depth &lt;<i>L</i>/2; wavelength shrinks, wave steepness grows (&gt;1:7) → spilling/plunging <b>breakers &amp; swash/backwash</b>; seismic displacement generates fast long-wavelength <b>Tsunamis</b>.",te:"<b>అలల నిర్మాణం:</b> లోతు &lt;<i>L</i>/2 వద్ద అలల ఎత్తు పెరిగి తీరంపై పగిలిపోతాయి; భూకంపాల వల్ల సునామీలు పుడతాయి."},
+    {en:"<b>Tidal Mechanics:</b> Moon exerts ~2.2× stronger tide-generating force than Sun due to inverse-cube distance (1/<i>r</i><sup>3</sup>); <b>Spring Tides</b> (~20% higher, Sun–Earth–Moon Syzygy at Full/New Moon) vs <b>Neap Tides</b> (Quadrature 90° at 1st/3rd quarters); diurnal, semi-diurnal &amp; mixed regimes.",te:"<b>పోటుపాట్లు:</b> సూర్యుని కంటే చంద్రుని ఆటుపోటు బలం ~2.2 రెట్లు ఎక్కువ; అమావాస్య/పౌర్ణమి నాడు పెద్ద పోట్లు (Spring), అష్టమి నాడు చిన్న పోట్లు (Neap)."},
+    {en:"<b>3 Classic Tidal Theories:</b> Newton's <b>Equilibrium Theory</b> (1687), Laplace's <b>Dynamic Theory</b> (ocean inertia + Coriolis amphidromic nodes), and Whewell's <b>Progressive Wave Theory</b>; max range at Bay of Fundy (~16 m) &amp; India's Gulf of Khambhat (~11 m).",te:"<b>3 సిద్ధాంతాలు:</b> న్యూటన్ సమతుల్యత, లాప్లాస్ గతిశీల సిద్ధాంతం (యాంఫిడ్రోమిక్ బిందువులు) &amp; వీవెల్ ప్రోగ్రెసివ్ వేవ్; భారత్‌లో ఖంభాత్ గల్ఫ్ అత్యధికం."}],
+ tip:{en:"Tidal force varies inversely with distance CUBED (1/r³), explaining why the small nearby Moon dominates the massive distant Sun!",te:"ఆటుపోటు బలం దూరపు ఘనానికి (1/r³) విలోమానుపాతంలో ఉంటుంది కాబట్టి చంద్రుని ప్రభావం సూర్యుని కంటే రెట్టింపు ఉంటుంది."},
+ mn:{code:"1/r³ Moon · Syz-Spring · Quad-Neap",te:"1/r³ చంద్రుడు · సిజిగీ-స్ప్రింగ్ · క్వాడ్-నీప్",en:"Syzygy (0°/180°) = Spring Tide; Quadrature (90°) = Neap Tide; Laplace adds Amphidromic rotation."}},
+
+{id:"t13",sec:"conflicts",n:"13",c:"--c-4",cat:"Coral Reefs",
+ t:{en:"Coral Reefs, Formation Theories & Bleaching Crisis (Topic 13)",te:"పగడపు దీవులు, నిర్మాణ సిద్ధాంతాలు & బ్లీచింగ్ సంక్షోభం"},
+ f:[{en:"<b>Ecological Requirements:</b> Symbiotic polyps + photosynthetic <b>Zooxanthellae</b> thrive in warm shallow clear salty seas: <b>20°–25°C</b>, depth &lt;50–70 m (sunlit photic zone), normal <b>32–36 PSU</b> salinity, sediment-free waters.",te:"<b>పగడపు ఆవాసాలు:</b> 20°–25°C ఉష్ణోగ్రత, 50–70 మీ లోతు, మంచినీరు/బురద లేని స్వచ్ఛమైన సముద్రపు నీటిలో జూక్సాంథెల్లీ ఆల్గేతో కలిసి జీవిస్తాయి."},
+    {en:"<b>3 Classic Genetic Theories (Fringing → Barrier → Atoll):</b> <b>Charles Darwin's Subsidence Theory</b> (gradual island sinking + upward coral growth), <b>John Murray's Standstill Theory</b> (submarine banks build upward on stationary bed), &amp; <b>R.A. Daly's Glacial Control Theory</b> (Pleistocene sea-level drop planed benches + post-glacial melt re-growth).",te:"<b>3 సిద్ధాంతాలు:</b> చార్లెస్ డార్విన్ భూమి కుంగిపోయే సిద్ధాంతం, జాన్ ముర్రే స్థిరతల సిద్ధాంతం &amp; ఆర్.ఎ. డాలీ హిమయుగ సముద్ర మట్ట సిద్ధాంతం."},
+    {en:"<b>Bleaching & Indian Reefs:</b> Thermal marine heatwaves (&gt;+1°C anomaly) expel zooxanthellae turning skeletons white; India's 4 major reef hubs: Gulf of Mannar, Gulf of Kachchh, Lakshadweep (atolls), &amp; Andaman–Nicobar.",te:"<b>బ్లీచింగ్ &amp; భారత పగడాలు:</b> సముద్ర వేడి వల్ల ఆల్గే వెళ్లిపోయి పగడాలు తెల్లబడతాయి; భారత్‌లో 4 ప్రాంతాలు: మన్నార్, కచ్, లక్షద్వీప్ &amp; A&amp;N."}],
+ tip:{en:"Always distinguish Darwin (Subsiding volcanic basement) vs Daly (Eustatic sea-level rise on wave-cut Pleistocene platforms).",te:"డార్విన్ = ద్వీపం మునగడం; డాలీ = హిమయుగం తర్వాత సముద్ర మట్టం పెరగడం — ఈ తేడా స్పష్టంగా రాయండి."},
+ mn:{code:"Da-Sub · Mu-Stand · Daly-Ice",te:"డార్విన్-మునిగే · ముర్రే-స్థిర · డాలీ-మంచు",en:"Darwin = Subsidence; Murray = Standstill bank; Daly = Glacial sea-level control; Bleaching = lost Zooxanthellae."}},
+
+{id:"t14",sec:"conflicts",n:"14",c:"--c-7",cat:"Law & Resources",
+ t:{en:"Marine Resources, UNCLOS 200 NM EEZ & CIOB Nodules (Topic 14)",te:"సముద్ర వనరులు, UNCLOS 200 NM & CIOB నాడ్యూల్స్"},
+ f:[{en:"<b>UNCLOS Maritime Zones (1982 / 1994):</b> <b>Territorial Sea (12 NM</b>, full sovereignty + innocent passage), <b>Contiguous Zone (24 NM</b>, customs/fiscal enforcement), <b>Exclusive Economic Zone — EEZ (200 NM</b>, sovereign resource exploration/conservation), &amp; High Seas / International Seabed ('The Area' via ISA).",te:"<b>UNCLOS మండలాలు:</b> ప్రాదేశిక సముద్రం (12 NM), ఆనుకుని ఉన్న మండలం (24 NM), ప్రత్యేక ఆర్థిక మండలం <b>EEZ (200 NM)</b> &amp; అంతర్జాతీయ సముద్రగర్భం (ISA)."},
+    {en:"<b>Deep-Sea Polymetallic Nodules:</b> Potato-sized Fe–Mn concretions lying at <b>4,000–6,000 m</b> abyssal depths enriched in <b>Nickel, Copper, Cobalt &amp; Molybdenum</b>; India holds pioneer ISA exploration rights in the <b>Central Indian Ocean Basin (CIOB)</b> ('Deep Ocean Mission / Samudrayaan').",te:"<b>పాలీమెటాలిక్ నాడ్యూల్స్:</b> 4,000–6,000 మీ లోతులో నికెల్, రాగి, కోబాల్ట్ కలిగి ఉంటాయి; భారత్‌కు <b>సెంట్రల్ ఇండియన్ ఓషన్ బేసిన్ (CIOB)</b>లో హక్కులు ఉన్నాయి."},
+    {en:"<b>Energy & Marine Stressors:</b> Offshore petroleum, KG Basin <b>Gas Hydrates</b>, OTEC/tidal energy; threatened by hypoxia 'dead zones', persistent microplastics, ballast invasives, and <b>Ocean Acidification (pH drop ~30% H<sup>+</sup> rise)</b>.",te:"<b>శక్తి &amp; సముద్ర కాలుష్యం:</b> ఆఫ్‌షోర్ చమురు, గ్యాస్ హైడ్రేట్లు; మైక్రోప్లాస్టిక్స్, డెడ్ జోన్లు &amp; సముద్ర ఆమ్లీకరణ ప్రధాన సమస్యలు."}],
+ tip:{en:"Link India's 'Deep Ocean Mission' directly to CIOB polymetallic nodule mining (4,000–6,000 m depth) and ISA UNCLOS governance.",te:"భారత 'డీప్ ఓషన్ మిషన్' & 'సముద్రయాన్'లను CIOB మాంగనీస్ నాడ్యూల్స్ & ISA నియమాలతో కలపండి."},
+ mn:{code:"12–24–200 NM · CIOB Ni-Cu-Co",te:"12–24–200 NM · CIOB ని-కా-కో",en:"UNCLOS: 12 NM Territorial, 24 NM Contiguous, 200 NM EEZ; CIOB deep nodules = Ni, Cu, Co."}},
+
+{id:"t15",sec:"conflicts",n:"15",c:"--c-6",cat:"ENSO & Climate",
+ t:{en:"ENSO, Bjerknes Feedback, IOD & Climate Change (Topic 15)",te:"ENSO, బ్జెర్క్‌నెస్ ఫీడ్‌బ్యాక్, IOD & శీతోష్ణస్థితి మార్పు"},
+ f:[{en:"<b>Walker Circulation & Bjerknes Feedback:</b> Normally SE trades pile warm water in the West Pacific Warm Pool (Indonesia uplift, high rain) while steepening the East Pacific thermocline for Peru cold upwelling. <b>Jacob Bjerknes</b> proved SST gradients and trade winds amplify each other in positive feedback.",te:"<b>వాకర్ ప్రసరణ &amp; బ్జెర్క్‌నెస్ ఫీడ్‌బ్యాక్:</b> వ్యాపార పవనాలు పశ్చిమ పసిఫిక్‌కు వెచ్చని నీటిని నెట్టి, తూర్పున పెరూ వద్ద చల్లని నీటిని పైకి తెస్తాయి."},
+    {en:"<b>El Niño vs La Niña & Indian Ocean Dipole (IOD):</b> During <b>El Niño</b>, trades weaken, warm pool sloshes east, Peru upwelling collapses &amp; Indian monsoon often weakens (unless countered by <b>Positive IOD</b> — warmer Western Indian Ocean off Somalia/Africa vs cooler Sumatra/Indonesia!).",te:"<b>ఎల్ నినో vs లా నినా &amp; IOD:</b> ఎల్ నినో వల్ల భారత రుతుపవనం బలహీనపడవచ్చు, కానీ <b>పాజిటివ్ IOD</b> (పశ్చిమ హిందూ సముద్రం వెచ్చబడటం) దీనిని సమతుల్యం చేయగలదు."},
+    {en:"<b>Anthropogenic Sea-Level & Stratosphere Shifts:</b> Warming drives thermal steric expansion (~50% recent sea-level rise) + Greenland/Antarctic glacier melt; tropospheric warming pairs with stratospheric cooling &amp; Arctic Amplification.",te:"<b>వాతావరణ మార్పు:</b> సముద్ర ఉష్ణ విస్తరణ + మంచు కరగడం వల్ల సముద్ర మట్టం పెరుగుదల, ఆర్కిటిక్ ఆంప్లిఫికేషన్ &amp; ట్రోపోస్ఫియర్ వేడెక్కడం."}],
+ tip:{en:"Always mention Positive IOD as a vital counterweight explaining why major El Niño years (e.g., 1997) did NOT automatically trigger Indian drought!",te:"1997 వంటి తీవ్ర ఎల్ నినో సంవత్సరాల్లోనూ 'పాజిటివ్ IOD' వల్ల భారతదేశంలో కరువు రాలేదని తప్పక రాయండి."},
+ mn:{code:"El = Weak Trade · +IOD = Rain",te:"ఎల్ నినో = బలహీన పవనాలు · +IOD = వర్షం",en:"Bjerknes links SST + Trade Winds; El Niño weakens monsoon unless Positive IOD cools East IO."}},
+
+{id:"t16",sec:"conflicts",n:"16",c:"--c-5",cat:"Exam Synthesis",
+ t:{en:"UPSC Optional Fluid-Earth Synthesis & Feedback Loops",te:"UPSC ఆప్షనల్ సమన్వయం: వాతావరణ–సముద్ర అనుసంధానం"},
+ f:[{en:"<b>Coupled Energy–Circulation–Ocean Engine:</b> Equatorial solar surplus (48% surface absorption) drives Hadley cells &amp; Trade Winds → piles tropical ocean gyres westward → feeds ENSO/IOD/TEJ → distributes heat &amp; precipitation across Köppen/Thornthwaite biomes.",te:"<b>సమగ్ర యంత్రాంగం:</b> భూమధ్యరేఖ సౌర శక్తి → హాడ్లీ &amp; వ్యాపార పవనాలు → సముద్ర ప్రవాహ వలయాలు → ENSO/IOD/TEJ రుతుపవనాలు."},
+    {en:"<b>Cross-Disciplinary Indian Examples:</b> Cite Bay of Bengal cyclone intensification (Topic 6), Koteswaram TEJ &amp; Somalian Jet (Topic 7), Koppen 'As' Tamil Nadu (Topic 8), Arabian vs BoB salinity (Topic 10), Gulf of Khambhat tides (Topic 12), and CIOB nodules (Topic 14).",te:"<b>భారత ఉదాహరణలు:</b> బంగాళాఖాత తుఫానులు, కోటేశ్వరం TEJ, కొప్పెన్ 'As' తమిళనాడు, అరేబియా లవణీయత, ఖంభాత్ పోటుపాట్లు &amp; CIOB."},
+    {en:"<b>Diagram-First Precision:</b> Draw clean labelled schematics — Energy Budget arrows (29/23/48), Tricellular 0°–90° cross-section, Cyclonic occlusion, Hypsographic curve (+840/-3800), and Walker–ENSO thermocline tilt.",te:"<b>పటాల ప్రణాళిక:</b> ఉష్ణ బడ్జెట్, త్రి-కణ ప్రసరణ, హిప్సోగ్రాఫిక్ వక్రం &amp; వాకర్ థర్మోక్లైన్ వాలు రేఖాచిత్రాలు గీయండి."}],
+ tip:{en:"Pairing Thornthwaite's water-balance PET with India's monsoon/ENSO drought vulnerability wins top UPSC Paper-I & II crossover marks.",te:"థోర్న్త్‌వెయిట్ PET జల సంతులనాన్ని భారత రుతుపవన–ENSO కరువులతో కలపడం వల్ల పేపర్-1, 2 లో అధిక మార్కులు వస్తాయి."},
+ mn:{code:"48% → Hadley → Gyre → ENSO",te:"48% శక్తి → హాడ్లీ → ప్రవాహం → ENSO",en:"Solar Budget → Planetary Winds → Ocean Gyres/Salinity → Coupled Teleconnections & UNCLOS."}}
+];
+
+const KEYS={
+ t1:{en:"N₂ 78.08%, O₂ 20.95%, Ar 0.93%; Tropo (6.5°C/km)→Strato (O₃)→Meso (-90°C)→Thermo",te:"N₂ 78.08%, O₂ 20.95%; ట్రోపో–స్ట్రాటో (O₃)–మీసో–థర్మో పొరలు"},
+ t2:{en:"NASA Energy Split: 29% Albedo + 23% Atmos + 48% Surface; 35°N–S heat surplus export",te:"29% అల్బెడో + 23% వాతావరణం + 48% ఉపరితలం = 100%"},
+ t3:{en:"Thermal (0° ITCZ, 90° Polar High) vs Dynamic (30° ST High, 60° SP Low); 3 cells",te:"0°/90° ఉష్ణ vs 30°/60° గతిశీల పీడన మేఖలలు; హాడ్లీ–ఫెర్రెల్–ధ్రువ"},
+ t4:{en:"Coriolis + PGF = Geostrophic aloft; Roaring 40s; Rossby PFJ, STJ, TEJ & Somali Jet",te:"జియోస్ట్రోఫిక్ పవనాలు; రాస్బీ తరంగాలు, PFJ, STJ, TEJ & సోమాలి జెట్"},
+ t5:{en:"cP/mP/cT/mT air masses; Cold (1:50) vs Warm (1:200) fronts; Bergeron Ice < Water SVP",te:"వాయురాశులు; కోల్డ్/వార్మ్/ఆక్లూడెడ్ ఫ్రంట్లు; బెర్గెరాన్ మంచు ప్రక్రియ"},
+ t6:{en:"Tropical (warm core, ≥27°C, 5–20°, Eye) vs Temperate (cold core, Bjerknes fronts)",te:"ఉష్ణమండల (≥27°C, కన్ను) vs సమశీతోష్ణ (బ్జెర్క్‌నెస్ పోలార్ ఫ్రంట్)"},
+ t7:{en:"Halley (1686) → Yin (1949 STJ jump) → Flohn (1951 ITCZ) → Koteswaram (1958 TEJ)",te:"హాలీ → యిన్ (1949 STJ) → ఫ్లోన్ (ITCZ) → కోటేశ్వరం (1958 TEJ)"},
+ t8:{en:"Köppen (T/P veg: A≥18°C, E<10°C, TN 'As') vs Thornthwaite (1948 rational PET)",te:"కొప్పెన్ (A/B/C/D/E, తమిళనాడు 'As') vs థోర్న్త్‌వెయిట్ PET"},
+ t9:{en:"Shelf→Slope (Canyons)→Abyssal Plains→Trenches; Bimodal Hypsography (+840/-3,800 m)",te:"షెల్ఫ్–వాలు–అగాధం–కందకం; +840 మీ / -3,800 మీ హిప్సోగ్రాఫిక్ వక్రం"},
+ t10:{en:"Thermocline (200–1,000 m); 35 PSU mean (20–30° & Red Sea peak); Arabian > BoB",te:"థర్మోక్లైన్; సగటు 35 PSU; అరేబియా (>36) vs బంగాళాఖాతం (<34)"},
+ t11:{en:"Warm fast WBC (Gulf/Kuroshio) vs Cold upwelling EBC; N. Indian reversal & AMOC",te:"పశ్చిమ వెచ్చని ప్రవాహాలు vs తూర్పు అప్‌వెల్లింగ్; ఉత్తర హిందూ మలుపు & AMOC"},
+ t12:{en:"Moon 1/r³ (~2.2× Sun); Spring (Syzygy) vs Neap; Laplace Dynamic & Khambhat ~11 m",te:"చంద్రుని 1/r³ బలం; స్ప్రింగ్–నీప్; లాప్లాస్ గతిశీల సిద్ధాంతం & ఖంభాత్"},
+ t13:{en:"20–25°C Zooxanthellae; Darwin Subsidence, Murray Standstill & Daly Ice; 4 Indian reefs",te:"డార్విన్, ముర్రే & డాలీ సిద్ధాంతాలు; బ్లీచింగ్; భారత్‌లో 4 పగడపు ప్రాంతాలు"},
+ t14:{en:"UNCLOS: 12 NM Terr, 24 NM Contig, 200 NM EEZ; CIOB Ni–Cu–Co nodules (4–6 km)",te:"UNCLOS 12–24–200 NM EEZ; CIOB మాంగనీస్ నాడ్యూల్స్ & ఆమ్లీకరణ"},
+ t15:{en:"Walker Circulation + Bjerknes SST–Wind feedback; El Niño vs +IOD & sea-level steric rise",te:"వాకర్ ప్రసరణ, బ్జెర్క్‌నెస్ ఫీడ్‌బ్యాక్, ఎల్ నినో vs +IOD & సముద్ర మట్టం"},
+ t16:{en:"Coupled Solar Surplus→Winds/Jets→Ocean Gyres/Salinity→ENSO/IOD–Monsoon synthesis",te:"సౌర శక్తి → గాలులు/జెట్లు → సముద్ర ప్రవాహాలు → ENSO–రుతుపవన సమన్వయం"}
+};
+
+/* ═════════ 4-TIER ARCHITECTURE EXPLORER ═════════ */
+const TIER_DATA={
+ ATMOS_BUDGET:{c:"--gold",tag:"Topics 1–2 · Composition, Thermal Layers & Planetary Radiative Flux",t:{en:"Atmospheric Structure & Energy Budget",te:"వాతావరణ పొరలు & ఉష్ణ బడ్జెట్"},
+  b:{en:"<b>Dry Air:</b> N<sub>2</sub> <b>78.08%</b>, O<sub>2</sub> <b>20.95%</b>, Ar <b>0.93%</b>, CO<sub>2</sub> ~0.042%. <b>NASA Heat Budget (100 units):</b> <b>~29%</b> planetary albedo, <b>~23%</b> absorbed by atmosphere, <b>~48%</b> absorbed at Earth's surface; returned via latent/sensible heat &amp; IR greenhouse trapping maintaining +15°C.",
+     te:"<b>వాయు మిశ్రమం:</b> N<sub>2</sub> 78.08%, O<sub>2</sub> 20.95%. <b>NASA ఉష్ణ బడ్జెట్:</b> 29% అల్బెడో + 23% వాతావరణం + 48% భూమి శోషణ = 100%; గ్రీన్‌హౌస్ ప్రభావం సగటు ఉష్ణోగ్రతను +15°C వద్ద ఉంచుతుంది."}},
+ DYNAMICS_MONSOON:{c:"--indigo",tag:"Topics 3–8 · Tricellular Winds, Jets, Cyclones, Monsoon & Climate",t:{en:"Circulation, Cyclones & Monsoon Dynamics",te:"పవనాలు, తుఫానులు, రుతుపవనాలు & వర్గీకరణ"},
+  b:{en:"<b>Circulation:</b> Hadley/Ferrel/Polar cells; Dynamic 30° Highs &amp; 60° Lows; Geostrophic Rossby Jets (STJ, PFJ, TEJ). <b>Cyclones:</b> Tropical warm-core (&ge;27°C) vs Bjerknes cold-core polar fronts. <b>Monsoon:</b> Halley (1686) → Yin (1949 STJ) → Flohn (1951 ITCZ) → Koteswaram (1958 Tibetan Plateau &amp; TEJ). <b>Classes:</b> Köppen (A–E, TN 'As') vs Thornthwaite (1948 PET).",
+     te:"<b>ప్రసరణ &amp; తుఫానులు:</b> త్రి-కణ ప్రసరణ, రాస్బీ జెట్ స్ట్రీమ్స్; వార్మ్-కోర్ ఉష్ణమండల vs ఫ్రంటల్ తుఫానులు. <b>రుతుపవనాలు:</b> హాలీ → యిన్ (1949 STJ) → ఫ్లోన్ (ITCZ) → కోటేశ్వరం (1958 TEJ). <b>వర్గీకరణ:</b> కొప్పెన్ vs థోర్న్త్‌వెయిట్ PET."}},
+ OCEAN_PHYSICS:{c:"--teal",tag:"Topics 9–12 · Hypsographic Curve, Salinity, Currents & Tides",t:{en:"Ocean Topography, 35 PSU Salinity, AMOC & Tides",te:"సముద్రగర్భం, 35 PSU లవణీయత, AMOC & పోటుపాట్లు"},
+  b:{en:"<b>Bathymetry:</b> Bimodal Hypsographic Curve (+840 m continents vs -3,800 m ocean floor). <b>Salinity:</b> <b>35 PSU</b> mean; subtropical 20°–30° peaks &amp; Arabian Sea (&gt;36) &gt; Bay of Bengal (&lt;34). <b>Currents:</b> Western warm gyres (Gulf/Kuroshio), Ekman upwelling deserts, Indian reversal, &amp; <b>AMOC</b>. <b>Tides:</b> Moon 1/<i>r</i><sup>3</sup> force, Syzygy Spring vs Neap, Laplace dynamic amphidromes.",
+     te:"<b>సముద్ర భౌతికం:</b> +840/-3,800 మీ హిప్సోగ్రాఫిక్ వక్రం; <b>35 PSU</b> సగటు లవణీయత; అరేబియా &gt; బంగాళాఖాతం; ఎక్‌మన్ అప్‌వెల్లింగ్, AMOC &amp; 1/<i>r</i><sup>3</sup> చంద్రుని ఆటుపోటు బలం."}},
+ REEFS_TELECONNECT:{c:"--brick",tag:"Topics 13–15 · Coral Reefs, UNCLOS 200 NM, CIOB & ENSO Coupling",t:{en:"Coral Reefs, Marine Law & ENSO–IOD Systems",te:"పగడపు దీవులు, UNCLOS 200 NM & ENSO–IOD"},
+  b:{en:"<b>Coral Theories:</b> Darwin Subsidence, Murray Standstill, Daly Glacial sea-level control; heat bleaching expels zooxanthellae. <b>Law &amp; Minerals:</b> UNCLOS <b>12 NM Territorial, 24 NM Contiguous, 200 NM EEZ</b>; Deep-sea polymetallic nodules (Ni, Cu, Co at 4–6 km) in India's <b>CIOB</b>. <b>Coupling:</b> Walker cell, Bjerknes SST–Wind feedback, El Niño vs Positive IOD.",
+     te:"<b>పగడాలు &amp; చట్టం:</b> డార్విన్–ముర్రే–డాలీ సిద్ధాంతాలు; UNCLOS 12/24/<b>200 NM EEZ</b>; <b>CIOB</b> మాంగనీస్ నాడ్యూల్స్; వాకర్ ప్రసరణ, బ్జెర్క్‌నెస్ ఫీడ్‌బ్యాక్ &amp; ఎల్ నినో–IOD."}}
+};
+
+function drawMapSvg(){
+ const svg=$("#mapSvg"),surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const layers=[
+  {k:"ATMOS_BUDGET",y:38,h:78,c:cssv("--gold"),t:"ATMOS & HEAT · వాతావరణం & ఉష్ణ బడ్జెట్ (Topics 1–2)",d:"78.08% N₂, 20.95% O₂ · NASA 29% Albedo / 23% Atmos / 48% Surface · Greenhouse +15°C"},
+  {k:"DYNAMICS_MONSOON",y:128,h:78,c:cssv("--indigo"),t:"WINDS & MONSOON · పవనాలు & రుతుపవనాలు (Topics 3–8)",d:"Tricellular · Rossby Jets · Cyclones · Yin/Flohn/Koteswaram TEJ · Koppen vs Thornthwaite"},
+  {k:"OCEAN_PHYSICS",y:218,h:78,c:cssv("--teal"),t:"OCEAN PHYSICS · సముద్రగర్భం, 35 PSU & AMOC (Topics 9–12)",d:"+840/-3,800m Hypsography · Thermocline · Ekman Upwelling · N. Indian Reversal · Spring/Neap"},
+  {k:"REEFS_TELECONNECT",y:308,h:78,c:cssv("--brick"),t:"REEFS, LAW & ENSO · పగడాలు, UNCLOS & ENSO (Topics 13–15)",d:"Darwin/Daly Reefs · 200 NM EEZ & CIOB Nodules · Walker/Bjerknes El Niño vs +IOD"}
+ ];
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style><rect width="680" height="420" rx="16" fill="${surf}"/><text x="340" y="25" text-anchor="middle" font-size="11.5" font-weight="900" fill="${soft}" letter-spacing="1.2">CLICK ANY FLUID-EARTH TIER · స్థాయిని ఎంచుకోండి</text>`+
+  layers.map(l=>{const act=curTier===l.k;return`<g class="izone" data-tier="${l.k}" tabindex="0" role="button" aria-label="${l.t}">
+   <rect x="28" y="${l.y}" width="624" height="${l.h}" rx="14" fill="${act?l.c:surf}" fill-opacity="${act?".14":"1"}" stroke="${act?l.c:line}" stroke-width="${act?"3":"1.5"}"/>
+   <rect x="28" y="${l.y}" width="10" height="${l.h}" rx="5" fill="${l.c}"/>
+   <text x="52" y="${l.y+30}" font-size="13.8" font-weight="900" fill="${act?l.c:ink}">${l.t}</text>
+   <text x="52" y="${l.y+54}" font-size="11.1" font-weight="700" fill="${soft}">${l.d}</text></g>`}).join("")+
+  `<text x="340" y="407" text-anchor="middle" font-size="10.2" font-weight="800" fill="${ink}">COUPLED ATMOSPHERE–OCEAN ARCHITECTURE (UNIT 29: TOPICS 1–15)</text>`;
+ svg.querySelectorAll(".izone").forEach(z=>{
+  const pick=()=>selTier(z.dataset.tier);
+  z.addEventListener("click",pick);z.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick()}});
+ });
+}
+function selTier(k){
+ curTier=k;const d=TIER_DATA[k],el=$("#mapInfo");el.style.setProperty("--ec",cssv(d.c));
+ el.innerHTML=`<span class="ev-tag">${d.tag}</span><h3>${bi(d.t)}</h3><p>${bi(d.b)}</p>`;
+ drawMapSvg();
+}
+
+/* ═════════ BAR CHART (VERIFIED % GAS & NASA ENERGY SHARES) ═════════ */
+const BARS=[
+ {t:{en:"Dry Air Nitrogen (N₂)",te:"శుద్ధ గాలిలో నైట్రోజన్ (N₂)"},v:78.08,max:100,u:"%",c:"--c-1",r:"Homosphere carrier gas (<80 km)"},
+ {t:{en:"Surface Solar Absorption",te:"భూఉపరితల సౌర శక్తి శోషణ"},v:48.0,max:100,u:"%",c:"--c-4",r:"NASA CERES global surface heating"},
+ {t:{en:"Planetary Albedo Reflection",te:"భూమి గ్రహ అల్బెడో ప్రతిఫలనం"},v:29.0,max:100,u:"%",c:"--c-2",r:"Clouds, ice & aerosol reflection"},
+ {t:{en:"Atmospheric Solar Absorption",te:"వాతావరణ సౌర శక్తి శోషణ"},v:23.0,max:100,u:"%",c:"--c-6",r:"O₃, dust, clouds & water vapour"},
+ {t:{en:"Dry Air Oxygen (O₂)",te:"శుద్ధ గాలిలో ఆక్సిజన్ (O₂)"},v:20.95,max:100,u:"%",c:"--c-3",r:"Supports aerobic biosphere + O₃"}
+];
+function renderLocChart(){
+ $("#locChart").innerHTML=BARS.map((b,i)=>{const w=(b.v/b.max*100).toFixed(1),inside=b.v>=42;return`<div class="cbar"><div class="cl">${bi(b.t)}</div><div class="ctrack"><div class="cfill" data-w="${w}%" style="--cc:var(${b.c});--cd:${(i*.08).toFixed(2)}s">${inside?`<span>${b.r}</span>`:""}</div>${inside?"":`<span class="crole-out">${b.r}</span>`}</div><div class="cn" style="--cc:var(${b.c})">${b.v}${b.u}</div></div>`}).join("");
+}
+function playCharts(){$$(".cfill").forEach(f=>f.style.width=f.dataset.w)}
+
+/* ═════════ TOPIC CARDS + EXPLORER RAIL + TABLES + FLOW + CONTRASTS ═════════ */
+function renderTopics(){
+ const card=t=>`<article class="tc rv" id="${t.id}" data-cat="${esc(t.cat)}" style="--acc:var(${t.c})">
+  <span class="stamp">REVISED ✓</span>
+  <div class="ttop"><span class="tnum">${t.n}</span><div class="ttl"><h3>${bi(t.t)}</h3></div><div class="tacts"><button class="tstar" data-m="${t.id}" aria-pressed="${marks.has(t.id)}" aria-label="Bookmark">★</button><button class="tchk" data-d="${t.id}" aria-pressed="${done.has(t.id)}" aria-label="Mark revised">✓</button></div></div>
+  <ul class="tf">${t.f.map(x=>`<li>${bi(x)}</li>`).join("")}</ul>
+  <div class="tip"><b>🎯 Exam Bullseye · పరీక్షా లక్ష్యం</b>${bi(t.tip)}</div>
+  <div class="mn"><b>💡 Shortcut · జ్ఞాపక సూత్రం</b><span class="code">${t.mn.code}</span> — ${bi(t.mn)}</div></article>`;
+ ["pillars","sector","conflicts"].forEach(s=>{
+  const el=$(s==="pillars"?"#gridPillars":s==="sector"?"#gridSector":"#gridConflicts");
+  el.innerHTML=TOPICS.filter(t=>t.sec===s).map(card).join("");
+ });
+ $("#gridConflicts").insertAdjacentHTML("beforeend",`<div class="empty" id="emptyMsg">No cards match your filter/search. <button class="lbtn" id="clearEmpty">Reset filter</button></div>`);
+ $$("[data-m]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.m;marks.has(id)?marks.delete(id):marks.add(id);store.set("marks",[...marks]);syncCards();applyFilter();dash();toast(marks.has(id)?"★ Bookmarked · బుక్‌మార్క్":"☆ Removed")}));
+ $$("[data-d]").forEach(b=>b.addEventListener("click",()=>{const id=b.dataset.d;done.has(id)?done.delete(id):done.add(id);store.set("done",[...done]);syncCards();applyFilter();dash();if(done.has(id)){toast("✓ Revised! · పునశ్చరణ!");chime()}}));
+ $("#clearEmpty").addEventListener("click",()=>{filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()});
+ syncCards();
+}
+function syncCards(){$$(".tc").forEach(c=>{const id=c.id;c.classList.toggle("done",done.has(id));c.querySelector("[data-m]").setAttribute("aria-pressed",marks.has(id));c.querySelector("[data-d]").setAttribute("aria-pressed",done.has(id))})}
+function applyFilter(){
+ let vis=0;
+ $$(".tc").forEach(c=>{const id=c.id,okF=filter==="all"?true:filter==="marked"?marks.has(id):filter==="done"?done.has(id):!done.has(id);
+  const okS=!term||c.textContent.toLowerCase().includes(term);const show=okF&&okS;c.style.display=show?"":"none";if(show)vis++});
+ $("#emptyMsg").classList.toggle("show",vis===0);
+ $("#tCount").textContent=`Showing ${vis} / ${TOPICS.length} · (${done.size} revised)`;
+ ["Main","Mob"].forEach(w=>{const sb=$("#sb"+w),nm=$("#n"+w);if(sb){sb.classList.toggle("has",!!term);if(nm)nm.textContent=term?`${vis} hit${vis===1?"":"s"}`:""}});
+}
+
+const RAIL=[
+ {i:"☀️",c:"--c-2",t:{en:"1–2. Atmos & Heat Budget",te:"1–2. వాతావరణం & ఉష్ణ బడ్జెట్"},sub:"29 / 23 / 48 NASA",
+  k1:{en:"Composition & Layers",te:"మిశ్రమం & పొరలు"},v1:{en:"78.08% N₂, 20.95% O₂; Tropo (6.5°C/km)→Strato (O₃ warming)→Meso (-90°C)→Ionosphere.",te:"78.08% N₂, 20.95% O₂; ట్రోపో–స్ట్రాటో (O₃)–మీసో–థర్మో పొరలు."},
+  k2:{en:"Radiative Balance",te:"వికిరణ సమతుల్యత"},v2:{en:"100 solar units = 29% reflected albedo + 23% atmospheric absorption + 48% surface heating; LW IR keeps Earth ~+15°C.",te:"29% అల్బెడో + 23% వాతావరణం + 48% ఉపరితలం; గ్రీన్‌హౌస్ +15°C నిలుపుతుంది."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Latitudes below 35° run energy surpluses exported poleward ~75% by atmospheric circulation & ~25% by ocean currents.",te:"35° లోపు అదనపు వేడిని ~75% గాలులు, ~25% సముద్ర ప్రవాహాలు ధ్రువాలకు మోస్తాయి."}},
+ {i:"💨",c:"--c-1",t:{en:"3–4. Circulation & Jets",te:"3–4. త్రి-కణం & జెట్ స్ట్రీమ్స్"},sub:"Hadley · Rossby · STJ",
+  k1:{en:"7 Belts & 3 Cells",te:"పీడన మేఖలలు & 3 కణాలు"},v1:{en:"Thermal (0° ITCZ, 90° Polar Highs) vs Dynamic (30° Horse Latitudes, 60° Subpolar Lows); Hadley, indirect Ferrel, Polar.",te:"0°/90° ఉష్ణ, 30°/60° గతిశీల మేఖలలు; హాడ్లీ, ఫెర్రెల్ & ధ్రువ కణాలు."},
+  k2:{en:"Geostrophic Jets",te:"జియోస్ట్రోఫిక్ జెట్ స్ట్రీమ్స్"},v2:{en:"Aloft PGF = Coriolis yields parallel flow; meandering Rossby waves drive Polar Front Jet, STJ, TEJ & Somali Jet.",te:"ఘర్షణ లేని పైభాగంలో PGF = కొరియోలిస్ వల్ల రాస్బీ తరంగాలు, PFJ, STJ, TEJ వీస్తాయి."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Zero Coriolis at the equator explains why geostrophic balance fails within ~5° of 0° latitude.",te:"భూమధ్యరేఖ వద్ద కొరియోలిస్ శూన్యం కాబట్టి 0°–5° మధ్య తుఫానులు & జియోస్ట్రోఫిక్ సమతుల్యత ఉండవు."}},
+ {i:"⛈️",c:"--c-4",t:{en:"5–6. Fronts & Cyclones",te:"5–6. ఫ్రంట్లు & తుఫానులు"},sub:"Bergeron · Bjerknes",
+  k1:{en:"Air Masses & Bergeron",te:"వాయురాశులు & బెర్గెరాన్"},v1:{en:"cP/mP/cT/mT fronts; Bergeron–Findeisen ice growth thrives because saturation vapour pressure over ice < supercooled water.",te:"మంచుపై ఆవిరి పీడనం నీటి కంటే తక్కువ ఉండటంతో బెర్గెరాన్ వర్షపాతం జరుగుతుంది."},
+  k2:{en:"Cyclone Contrast",te:"తుఫానుల పోలిక"},v2:{en:"Tropical warm-core (>=27°C sea, eye/eyewall, dies inland) vs Temperate Bjerknes front wave (baroclinic 35°–65°, vast reach).",te:"ఉష్ణమండల (వార్మ్-కోర్, ≥27°C) vs సమశీతోష్ణ (కోల్డ్-కోర్, బ్జెర్క్‌నెస్ ఫ్రంట్)."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Bay of Bengal hosts ~4× as many cyclones as the Arabian Sea due to warmer stratified waters & low shear.",te:"బంగాళాఖాతంలో అరేబియా కంటే ~4 రెట్లు ఎక్కువ తుఫానులు పుడతాయి."}},
+ {i:"🌧️",c:"--c-5",t:{en:"7–8. Monsoon & Climate",te:"7–8. రుతుపవనాలు & వర్గీకరణ"},sub:"Yin · Flohn · TEJ · PET",
+  k1:{en:"Monsoon Synthesis",te:"రుతుపవన సిద్ధాంతాలు"},v1:{en:"Halley (1686 thermal) → Yin (1949 STJ north jump) → Flohn (1951 ITCZ) → Koteswaram (1958 Tibetan Plateau + TEJ).",te:"హాలీ → యిన్ (1949 STJ) → ఫ్లోన్ (ITCZ) → కోటేశ్వరం (1958 టిబెట్–TEJ)."},
+  k2:{en:"Köppen vs Thornthwaite",te:"కొప్పెన్ vs థోర్న్త్‌వెయిట్"},v2:{en:"Köppen A–E relies on monthly T & P (India Coromandel = 'As'); Thornthwaite (1948) calculates Potential Evapotranspiration (PET).",te:"కొప్పెన్ నెలవారీ T/P ఆధారంగా ('As' కోరమండల్); థోర్న్త్‌వెయిట్ PET ఆధారితం."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Active/break monsoon spells tie tightly to the 30–60 day eastward-propagating Madden–Julian Oscillation (MJO).",te:"రుతుపవనాల క్రియాశీల/విరామ దశలు 30–60 రోజుల MJO తరంగాలతో అనుసంధానమై ఉంటాయి."}},
+ {i:"🌊",c:"--c-3",t:{en:"9–10. Floor & Salinity",te:"9–10. సముద్రగర్భం & లవణీయత"},sub:"+840/-3,800 · 35 PSU",
+  k1:{en:"Bathymetry & Curve",te:"హిప్సోగ్రాఫిక్ వక్రం"},v1:{en:"Shelf (<200m) → Slope (turbidity canyons) → Abyssal plain → Trench; bimodal peaks at +840 m land & -3,800 m floor.",te:"+840 మీ ఖండ ఎత్తు & -3,800 మీ సముద్ర అగాధంతో ద్వంద్వ హిప్సోగ్రాఫిక్ వక్రం."},
+  k2:{en:"Salinity & Thermocline",te:"లవణీయత & థర్మోక్లైన్"},v2:{en:"Mean ~35 PSU; peak in subtropical 20°–30° & Red Sea (~40 PSU); Arabian Sea (~36 PSU) saltier than Bay of Bengal.",te:"సగటు 35 PSU; 20°–30° & ఎర్రసముద్రంలో అధికం; అరేబియా > బంగాళాఖాతం."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Polar oceans lack a permanent thermocline because surface waters stay near freezing (~0° to -1.8°C) year-round.",te:"ధ్రువ సముద్రాల్లో ఉపరితల నీరు ఎల్లప్పుడూ శీతలంగా ఉండటంతో థర్మోక్లైన్ పొర ఏర్పడదు."}},
+ {i:"🌀",c:"--c-8",t:{en:"11–12. Currents & Tides",te:"11–12. ప్రవాహాలు & పోటుపాట్లు"},sub:"AMOC · Ekman · 1/r³",
+  k1:{en:"Currents & AMOC",te:"ప్రవాహాలు & AMOC"},v1:{en:"Fast warm western currents (Gulf/Kuroshio) vs upwelling eastern deserts; N. Indian monsoon reversal & Atlantic AMOC conveyor.",te:"పశ్చిమ వెచ్చని ప్రవాహాలు vs తూర్పు అప్‌వెల్లింగ్ ఎడారులు; ఉత్తర హిందూ మలుపు & AMOC."},
+  k2:{en:"Tidal Forces & Theories",te:"పోటుపాట్ల సిద్ధాంతాలు"},v2:{en:"Moon's 1/r³ gradient is ~2.2× Sun's; Syzygy Spring vs Neap tides; Newton Equilibrium, Laplace Dynamic (amphidromes) & Whewell.",te:"చంద్రుని 1/r³ బలం; స్ప్రింగ్ vs నీప్; న్యూటన్, లాప్లాస్ & వీవెల్ సిద్ధాంతాలు."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Cold Labrador–Warm Gulf Stream confluence off Newfoundland generates dense fogs & premier fishing banks.",te:"న్యూఫౌండ్‌ల్యాండ్ వద్ద లాబ్రడార్–గల్ఫ్ స్ట్రీమ్ కలయిక పొగమంచు & మత్స్య బ్యాంకులను ఇస్తుంది."}},
+ {i:"🪸",c:"--c-6",t:{en:"13–14. Reefs & UNCLOS",te:"13–14. పగడాలు & UNCLOS"},sub:"Darwin · 200 NM · CIOB",
+  k1:{en:"Coral Reef Theories",te:"పగడపు నిర్మాణ సిద్ధాంతాలు"},v1:{en:"Fringing→Barrier→Atoll explained by Darwin (island subsidence), Murray (standstill banks) & Daly (glacial sea-level drop).",te:"డార్విన్ కుంగిపోయే సిద్ధాంతం, ముర్రే స్థిరతల సిద్ధాంతం & డాలీ హిమయుగ సిద్ధాంతం."},
+  k2:{en:"UNCLOS & CIOB Resources",te:"సముద్ర చట్టం & CIOB"},v2:{en:"12 NM Territorial, 24 NM Contiguous, 200 NM EEZ; ISA polymetallic nodules (Ni, Cu, Co at 4–6 km) in India's CIOB.",te:"12/24/200 NM EEZ; సెంట్రల్ ఇండియన్ ఓషన్ బేసిన్ (CIOB) లో Ni–Cu–Co నాడ్యూల్స్."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Lakshadweep is built entirely on coral atolls, whereas Andaman–Nicobar hosts fringing/barrier volcanic reefs.",te:"లక్షద్వీప్ పూర్తిగా అటోల్ పగడపు దీవులతో, A&N అగ్నిపర్వత అంచు పగడాలతో నిర్మితమైంది."}},
+ {i:"🌐",c:"--c-7",t:{en:"15. ENSO, IOD & Warming",te:"15. ENSO, IOD & ఉష్ణోగ్రత మార్పు"},sub:"Walker · Bjerknes · pH",
+  k1:{en:"Bjerknes Positive Loop",te:"బ్జెర్క్‌నెస్ ఫీడ్‌బ్యాక్"},v1:{en:"East–West Pacific SST contrast drives Trade Winds & Walker cell; upwelling strengthens SST gradient in positive Bjerknes loop.",te:"తూర్పు–పశ్చిమ పసిఫిక్ SST వ్యత్యాసం వాకర్ ప్రసరణను బలోపేతం చేస్తుంది."},
+  k2:{en:"El Niño vs Positive IOD",te:"ఎల్ నినో vs పాజిటివ్ IOD"},v2:{en:"El Niño flattens thermocline & often weakens Indian monsoon, whereas Positive IOD warms western IO fueling Indian rains.",te:"ఎల్ నినో రుతుపవనాన్ని బలహీనపరిస్తే, పాజిటివ్ IOD భారత వర్షాలకు తోడ్పడుతుంది."},
+  k3:{en:"Exam Anchor",te:"పరీక్షా గుర్తింపు"},v3:{en:"Oceans absorb >90% of anthropogenic excess heat; CO₂ uptake causes carbonic-acid Ocean Acidification threatening reefs.",te:"మానవజనిత అదనపు వేడిలో 90% పైగా సముద్రాలే గ్రహిస్తాయి; CO₂ ఆమ్లీకరణ పగడాలను దెబ్బతీస్తుంది."}}
+];
+function renderExplorers(){
+ $("#rRail").innerHTML=RAIL.map((r,i)=>`<button class="rbtn${i===0?" active":""}" data-ri="${i}" role="tab" aria-selected="${i===0}" style="--rc:var(${r.c})"><span class="ri">${r.i}</span><b>${bi(r.t)}</b><small>${r.sub}</small></button>`).join("");
+ const showR=i=>{const r=RAIL[i];$$(".rbtn").forEach((b,j)=>{b.classList.toggle("active",j===i);b.setAttribute("aria-selected",j===i)});
+  $("#rDetail").style.setProperty("--rc",cssv(r.c));
+  $("#rDetail").innerHTML=`<span class="rd-d">${r.sub}</span><h3>${r.i} ${bi(r.t)}</h3><div class="rd-cols"><div class="ec"><h4>${bi(r.k1)}</h4><p>${bi(r.v1)}</p></div><div class="ec"><h4>${bi(r.k2)}</h4><p>${bi(r.v2)}</p></div><div class="ec"><h4>${bi(r.k3)}</h4><p>${bi(r.v3)}</p></div></div>`;};
+ $$(".rbtn").forEach(b=>b.addEventListener("click",()=>showR(+b.dataset.ri)));showR(0);
+
+ const PHYS_ROWS=[
+  [{en:"Edmund Halley",te:"ఎడ్మండ్ హాలీ"},{en:"1686 · Thermal Concept",te:"1686 · ఉష్ణ సిద్ధాంతం"},{en:"Continental land-sea specific heat differential drives giant summer–winter monsoon breezes",te:"ఆసియా–హిందూ మహాసముద్ర ఉష్ణ వ్యత్యాసం వల్ల భారీ భూ-సముద్ర పవనాలు"},{en:"Fails to explain upper-air shifts, ITCZ & sudden burst",te:"ఎగువ వాతావరణ మార్పులు, ఆకస్మిక ఆరంభాన్ని వివరించలేదు"}],
+  [{en:"M.T. Yin & H. Flohn",te:"ఎం.టి. యిన్ & హెచ్. ఫ్లోన్"},{en:"1949–1951 · Dynamic Upper Air",te:"1949–1951 · గతిశీల సిద్ధాంతం"},{en:"Yin linked onset burst to STJ jump north of Tibet; Flohn mapped seasonal planetary ITCZ shift",te:"టిబెట్ ఉత్తరానికి STJ జంప్ (యిన్) & ITCZ కదలిక (ఫ్లోన్)"},{en:"Landmark shift from surface thermal to dynamic aerology",te:"ఉపరితల సిద్ధాంతం నుండి ఎగువ వాతావరణ శాస్త్రం వైపు మార్పు"}],
+  [{en:"P. Koteswaram",te:"పి. కోటేశ్వరం"},{en:"1958 · Tibetan Heat & TEJ",te:"1958 · టిబెట్ & TEJ"},{en:"Summer heating of Tibetan Plateau (~4.5 km) builds upper anticyclone driving Tropical Easterly Jet (TEJ)",te:"వేడెక్కిన టిబెట్ పీఠభూమి ట్రాపికల్ ఈస్టర్లీ జెట్ (TEJ) ను నడిపిస్తుంది"},{en:"Core pillar of modern Indian Monsoon forecasting",te:"ఆధునిక భారత రుతుపవన అంచనాకు ప్రధాన ఆధారం"}],
+  [{en:"Wladimir Köppen",te:"వ్లాదిమిర్ కొప్పెన్"},{en:"1900/1936 · Empirical Vegetation",te:"1900/1936 · అనుభావిక వర్గీకరణ"},{en:"5 belts (A–E) defined by mean monthly T & P limits (A≥18°C, E<10°C, B aridity)",te:"నెలవారీ T, P విలువలతో A–E 5 ప్రధాన శీతోష్ణస్థితి వర్గాలు"},{en:"Coromandel Coast unique 'As' winter-rain type in India",te:"భారత కోరమండల్ తీరం ప్రత్యేక 'As' వర్గంలో ఉంటుంది"}],
+  [{en:"C.W. Thornthwaite",te:"సి.డబ్ల్యు. థోర్న్త్‌వెయిట్"},{en:"1931/1948 · Rational PET Water Balance",te:"1948 · PET జల సంతులనం"},{en:"Uses Potential Evapotranspiration (PET), Thermal Efficiency & Moisture Index (Im)",te:"పొటెన్షియల్ ఇవాపోట్రాన్స్‌పిరేషన్ (PET) & తేమ సూచిక"},{en:"Bridges energy budget directly to crop hydrology",te:"ఉష్ణ బడ్జెట్‌ను వ్యవసాయ జలశాస్త్రంతో కలుపుతుంది"}]
+ ];
+ $("#physTable tbody").innerHTML=PHYS_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const INFRA_ROWS=[
+  [{en:"North & South Atlantic",te:"ఉత్తర–దక్షిణ అట్లాంటిక్"},{en:"Gulf Stream, North Atlantic Drift, Brazil Current (Warm)",te:"గల్ఫ్ స్ట్రీమ్, ఉత్తర అట్లాంటిక్ డ్రిఫ్ట్, బ్రెజిల్"},{en:"Labrador, East Greenland, Canary, Benguela (Cold)",te:"లాబ్రడార్, కెనరీ, బెంజులా"},{en:"Warms NW Europe; Namib desert upwelling; Grand Banks fisheries",te:"పశ్చిమ ఐరోపా వెచ్చదనం, నమీబ్ ఎడారి & గ్రాండ్ బ్యాంక్స్"}],
+  [{en:"North & South Pacific",te:"ఉత్తర–దక్షిణ పసిఫిక్"},{en:"Kuroshio, East Australian Current (Warm)",te:"కురోషియో, తూర్పు ఆస్ట్రేలియా"},{en:"Oyashio, California, Peru/Humboldt (Cold)",te:"ఒయాషియో, కాలిఫోర్నియా, పెరూ/హంభోల్ట్"},{en:"Atacama fog desert; ENSO upwelling collapse off South America",te:"అటకామా ఎడారి & ENSO మత్స్య మార్పులు"}],
+  [{en:"Indian Ocean System",te:"హిందూ మహాసముద్రం"},{en:"Agulhas, Mozambique, SW Monsoon Somali Drift (Warm)",te:"అగుల్హాస్, మొజాంబిక్, SW సోమాలి ప్రవాహం"},{en:"West Australian Current (Cold), Somali seasonal upwelling",te:"పశ్చిమ ఆస్ట్రేలియా (శీతల)"},{en:"Only ocean reversing northern gyre twice yearly with monsoons",te:"రుతుపవనాలతో ప్రవాహ దిశ మార్చుకునే ఏకైక సముద్రం"}],
+  [{en:"Salinity Extremes (35 PSU)",te:"లవణీయత వ్యత్యాసాలు"},{en:"Red Sea (~40–41 PSU), Mediterranean (~38–39 PSU), Arabian Sea (~36)",te:"ఎర్రసముద్రం (~40), మధ్యధరా (~38), అరేబియా (~36)"},{en:"Baltic Sea (<10 PSU), Arctic meltwater, Bay of Bengal (~30–34)",te:"బాల్టిక్ (<10), బంగాళాఖాతం (~30–34)"},{en:"Evaporation minus Precipitation + river inflow dictates PSU",te:"బాష్పీభవనం vs వర్షం/నదీ ప్రవాహాలు లవణీయతను నిర్దేశిస్తాయి"}],
+  [{en:"Deep Bathymetry Curve",te:"సముద్రగర్భ స్థలాకృతి"},{en:"Continental Shelf (<200m oil/fish) & +840 m mean land plateau",te:"షెల్ఫ్ (<200 మీ) & +840 మీ ఖండ సగటు"},{en:"Abyssal Plains (-3,800 m mean ocean) & Mariana Trench (~11 km)",te:"అగాధ మైదానాలు (-3,800 మీ) & మరియానా కందకం"},{en:"Bimodal crust proves felsic continents vs dense basaltic ocean",te:"ద్వంద్వ వక్రం ఖండ–సముద్ర శిలా వ్యత్యాసాన్ని చూపుతుంది"}]
+ ];
+ $("#infraTable tbody").innerHTML=INFRA_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const LAW_ROWS=[
+  [{en:"UNCLOS Maritime Zones",te:"UNCLOS సముద్ర మండలాలు"},{en:"12 NM Terr · 24 NM Contig · 200 NM EEZ",te:"12 NM ప్రాదేశిక · 24 NM ఆనుకుని · 200 NM EEZ"},{en:"Full sovereignty fades outward to resource-only sovereign rights in EEZ + ISA High Seas",te:"EEZలో ఆర్థిక హక్కులు, అంతర్జాతీయ లోతుల్లో ISA నిర్వహణ"},{en:"India's ~2.02–2.37 million sq km EEZ + Deep Ocean Mission",te:"భారత EEZ & డీప్ ఓషన్ మిషన్"}],
+  [{en:"CIOB Polymetallic Nodules",te:"CIOB మాంగనీస్ నాడ్యూల్స్"},{en:"4,000–6,000 m abyssal depth · Fe–Mn + Ni, Cu, Co, Mo",te:"4,000–6,000 మీ · Ni, Cu, Co, Mo"},{en:"Slow chemical precipitation of metal oxides around abyssal nuclei",te:"సముద్ర అడుగున లోహ ఆక్సైడ్ గడ్డలుగా నెమ్మదిగా ఏర్పడతాయి"},{en:"India pioneer contractor in Central Indian Ocean Basin",te:"సెంట్రల్ ఇండియన్ ఓషన్ బేసిన్ లో భారత తవ్వకం హక్కులు"}],
+  [{en:"Coral Reef Evolution Models",te:"పగడపు నిర్మాణ సిద్ధాంతాలు"},{en:"20°–25°C, <50–70 m, 32–36 PSU, clear photic water",te:"20°–25°C, <70 మీ లోతు, స్వచ్ఛ జలం"},{en:"Darwin (Subsidence), Murray (Standstill), Daly (Glacial sea-level platforms)",te:"డార్విన్ కుంగుదల, ముర్రే స్థిరత, డాలీ హిమయుగ నియంత్రణ"},{en:"Mannar, Kachchh, Lakshadweep (atolls) & A&N reefs",te:"మన్నార్, కచ్, లక్షద్వీప్ & A&N పగడపు దీవులు"}],
+  [{en:"ENSO & IOD Coupling",te:"ENSO & IOD సంధానం"},{en:"Walker cell E–W Pacific SST + Somali–Sumatra IOD gradient",te:"వాకర్ పసిఫిక్ SST & హిందూ సముద్ర IOD"},{en:"Bjerknes feedback couples ocean thermocline tilt directly with atmospheric trades",te:"బ్జెర్క్‌నెస్ ఫీడ్‌బ్యాక్ సముద్ర ఉష్ణోగ్రత–పవనాలను బంధిస్తుంది"},{en:"El Niño drought risk vs Positive IOD monsoon rescue",te:"ఎల్ నినో కరువును +IOD అడ్డుకోగలదు"}]
+ ];
+ $("#borderTable tbody").innerHTML=LAW_ROWS.map(r=>`<tr>${r.map((c,idx)=>`<td${idx===0?' style="font-weight:800;color:var(--indigo)"':""}>${bi(c)}</td>`).join("")}</tr>`).join("");
+
+ const STEPS=[
+  {c:"--c-2",t:{en:"1. Anchor Energy & Lapse",te:"1. ఉష్ణ బడ్జెట్ & పొరలు"},p:{en:"Lead with NASA 29/23/48 solar budget, latitudinal surplus &amp; tropospheric thermodynamics.",te:"29/23/48 ఉష్ణ బడ్జెట్ &amp; అక్షాంశ వేడి సమతుల్యతతో ప్రారంభించండి."},k:"Step 1"},
+  {c:"--c-1",t:{en:"2. Link Winds & Jets",te:"2. పవనాలు & జెట్ స్ట్రీమ్స్"},p:{en:"Show how Hadley/Ferrel cells + Rossby PFJ/STJ steer fronts, cyclones &amp; monsoon bursts.",te:"త్రి-కణ ప్రసరణ &amp; రాస్బీ/STJ/TEJ జెట్లను అనుసంధానించండి."},k:"Step 2"},
+  {c:"--c-3",t:{en:"3. Pair Ocean Structure",te:"3. సముద్రగర్భం & లవణీయత"},p:{en:"Cite +840/-3,800 m hypsography, 35 PSU salinity, Ekman upwelling &amp; AMOC.",te:"హిప్సోగ్రాఫిక్ వక్రం, 35 PSU, ఎక్‌మన్ &amp; AMOC లను జతచేయండి."},k:"Step 3"},
+  {c:"--c-6",t:{en:"4. Connect Teleconnections",te:"4. ENSO–IOD సంధానం"},p:{en:"Illustrate Walker cell thermocline tilt, Bjerknes feedback &amp; Positive IOD balance.",te:"వాకర్ థర్మోక్లైన్, బ్జెర్క్‌నెస్ &amp; పాజిటివ్ IOD వివరించండి."},k:"Step 4"},
+  {c:"--c-4",t:{en:"5. Apply Law & Reefs",te:"5. పగడాలు & UNCLOS"},p:{en:"Conclude with Darwin/Daly reefs, 200 NM EEZ, CIOB nodules &amp; marine acidification.",te:"డార్విన్–డాలీ పగడాలు, 200 NM EEZ &amp; CIOB నాడ్యూల్స్ తో ముగించండి."},k:"Step 5"}
+ ];
+ $("#planFlow").innerHTML=STEPS.map((s,i)=>`<div class="fstep" style="--fc:var(${s.c})"><b>${bi(s.t)}</b><p>${bi(s.p)}</p><span class="fk">${s.k}</span></div>${i<STEPS.length-1?'<span class="farrow" aria-hidden="true">→</span>':""}`).join("");
+
+ const PROPS=[
+  {c:"--c-1",t:{en:"Tropical vs Temperate Cyclones",te:"ఉష్ణమండల vs సమశీతోష్ణ తుఫాను"},p:{en:"<b>Tropical</b> (5°–20°): warm-core ocean latent-heat engine (&ge;27°C), clear Eye, decays inland. <b>Temperate</b> (35°–65°): cold-core Bjerknes frontal wave, spans 1,000–2,000 km over land/sea.",te:"ఉష్ణమండల తుఫానుకు సముద్ర గుప్తోష్ణం శక్తి (కన్ను); సమశీతోష్ణ తుఫానుకు ఫ్రంటల్ ఉష్ణ వ్యత్యాసం శక్తి."}},
+  {c:"--c-2",t:{en:"Köppen vs Thornthwaite (1948)",te:"కొప్పెన్ vs థోర్న్త్‌వెయిట్"},p:{en:"<b>Köppen</b> (empirical) pairs monthly T &amp; P with native vegetation (TN = As). <b>Thornthwaite</b> uses rational water-balance <b>Potential Evapotranspiration (PET)</b> &amp; Moisture Index.",te:"కొప్పెన్ = నెలవారీ T/P; థోర్న్త్‌వెయిట్ = PET జల సంతులన సూచిక."}},
+  {c:"--c-3",t:{en:"Western Warm vs Eastern Cold Currents",te:"పశ్చిమ వెచ్చని vs తూర్పు శీతల"},p:{en:"Planetary vorticity intensifies <b>fast, narrow Warm Western Boundary Currents</b> (Gulf Stream, Kuroshio) while <b>slow broad Cold Eastern Currents</b> trigger coastal fog deserts &amp; fisheries (Peru, Canary).",te:"పశ్చిమ అంచున వేగవంతమైన వెచ్చని ప్రవాహాలు; తూర్పు అంచున చల్లని అప్‌వెల్లింగ్ ప్రవాహాలు."}},
+  {c:"--c-4",t:{en:"Darwin vs Daly Coral Reefs",te:"డార్విన్ vs డాలీ పగడపు సిద్ధాంతం"},p:{en:"<b>Darwin</b> holds sea level fixed while volcanic islands slowly sink (Fringing→Barrier→Atoll). <b>Daly</b> links Pleistocene glaciation lowstands &amp; post-glacial sea-level rise.",te:"డార్విన్ = భూమి మునగడం; డాలీ = హిమయుగ సముద్ర మట్ట మార్పులు."}},
+  {c:"--c-5",t:{en:"Arabian Sea vs Bay of Bengal",te:"అరేబియా vs బంగాళాఖాతం"},p:{en:"<b>Arabian Sea</b> is saltier (~36 PSU) &amp; cooler via desert winds + Somali upwelling; <b>Bay of Bengal</b> is fresher (~30–34 PSU), stratified &amp; spawns ~4× more cyclones.",te:"అరేబియా లవణీయత ఎక్కువ; బంగాళాఖాతంలో తుఫానులు ~4 రెట్లు ఎక్కువ."}},
+  {c:"--c-6",t:{en:"El Niño vs Positive IOD",te:"ఎల్ నినో vs పాజిటివ్ IOD"},p:{en:"<b>El Niño</b> warms East Pacific suppressing Pacific Walker convection &amp; Indian monsoon; <b>Positive IOD</b> warms West Indian Ocean off Somalia, boosting moisture toward India.",te:"ఎల్ నినో కరువు ప్రమాదాన్ని పెంచితే, పాజిటివ్ IOD భారత వర్షాలకు సహాయపడుతుంది."}}
+ ];
+ $("#propGrid").innerHTML=PROPS.map(p=>`<div class="term" style="--tc:var(${p.c})"><b>${bi(p.t)}</b><p>${bi(p.p)}</p></div>`).join("");
+}
+
+/* ═════════ INTERACTIVE CLIMATOLOGY & OCEANOGRAPHY STUDIO ═════════ */
+let cv=null,ctx=null,CW=0,CH=0;
+function resizeCanvas(){
+ if(!cv)return;
+ const r=cv.getBoundingClientRect(),dpr=Math.min(window.devicePixelRatio||1,2);
+ CW=Math.max(320,Math.round(r.width));CH=Math.max(200,Math.round(CW*10/16));
+ cv.width=CW*dpr;cv.height=CH*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+ drawStudio();
+}
+function computeClim(){
+ const u=S.stage/100,f=S.force;
+ if(S.preset==="heat_budget"){
+  const alb=Math.round(15+u*35);
+  const atm=23;
+  const surf=Math.max(25,100-alb-atm);
+  const ghgBoost=Math.round((f-1.0)*14);
+  const temp=(15-(alb-29)*0.7+ghgBoost).toFixed(1);
+  const noteEn=`☀️ <b>Radiative Balance (Albedo ${alb}% · GHG ${f.toFixed(1)}×):</b> Out of 100 incoming solar units, <b>${alb}%</b> reflects to space, <b>${atm}%</b> warms the atmosphere, and <b>${surf}%</b> reaches the surface — stabilizing planetary temperature near <b>${temp}°C</b>.`;
+  const noteTe=`☀️ <b>ఉష్ణ సమతుల్యత (అల్బెడో ${alb}%):</b> 100 యూనిట్లలో <b>${alb}%</b> ప్రతిఫలనం, <b>${atm}%</b> వాతావరణం, <b>${surf}%</b> భూమి శోషణ — భూమి సగటు ఉష్ణోగ్రత ~<b>${temp}°C</b>.`;
+  return{mode:"Heat Budget",param:alb+"% Albedo",metric:`${surf}% Surf · ${temp}°C`,key:"29 / 23 / 48",noteEn,noteTe,cls:Math.abs(temp-15)<4?"good":"warn",alb,atm,surf,temp};
+ }
+ if(S.preset==="tricellular"){
+  const itcz=Math.round(-23+u*46);
+  const stjLat=Math.round(28+itcz*0.45);
+  const noteEn=`💨 <b>Tricellular Shift (ITCZ at ${itcz>=0?"+"+itcz:itcz}° Lat):</b> ${itcz>12?"<b>Boreal Summer Mode:</b> ITCZ climbs toward Northern India (~23°N), pushing STJ north of Tibet and activating Koteswaram's TEJ + SW Monsoon!":(itcz<-12?"<b>Austral Summer Mode:</b> ITCZ drops south, pulling NE Winter Monsoon & STJ over northern India!":"<b>Equinox Balance:</b> Hadley (0°–30°), indirect Ferrel (30°–60°), and Polar (60°–90°) cells remain nearly symmetric.")}`;
+  const noteTe=`💨 <b>త్రి-కణ కదలిక (ITCZ ${itcz>=0?"+"+itcz:itcz}°):</b> ${itcz>12?"ఉత్తరార్ధగోళ వేసవిలో ITCZ భారతంపైకి కదిలి కోటేశ్వరం TEJ &amp; నైరుతి రుతుపవనాన్ని తెస్తుంది.":(itcz<-12?"శీతాకాలంలో ఈశాన్య రుతుపవనం &amp; STJ ఉత్తర భారతంపైకి వస్తాయి.":"విషువత్తు వద్ద 3 కణాలు సమమితిలో ఉంటాయి.")}`;
+  return{mode:"Tricellular",param:`ITCZ ${itcz}°`,metric:`STJ ~${stjLat}°N`,key:"3 Cells · Jets",noteEn,noteTe,cls:"good",itcz,stjLat};
+ }
+ if(S.preset==="enso_walker"){
+  const phase=u<0.35?"La Niña (Strong Trades)":(u>0.65?"El Niño (Weak/Reversed)":"Neutral Walker");
+  const tiltDeg=Math.round((0.5-u)*28);
+  const noteEn=u>0.65?`🌡️ <b>El Niño Phase (Slider ${S.stage}% · Weakened Trades):</b> Bjerknes feedback weakens easterly trades; warm pool surges eastward, East Pacific thermocline deepens, Peru upwelling stalls &amp; Indian monsoon drought risk rises (unless Positive IOD intervenes).`:
+   u<0.35?`🌊 <b>La Niña Phase (Strong Trades):</b> Intense easterlies pile super-warm water in Indonesia, steepening East Pacific upwelling off Peru and reinforcing strong Indian summer monsoon!`:
+   `⚖️ <b>Neutral Walker Circulation:</b> Rising moist air over Indonesia–Australia descends cleanly over cool Peru upwelling water.`;
+  const noteTe=`🌀 <b>ENSO దశ (${phase}):</b> ${u>0.65?"బలహీన వ్యాపార పవనాలతో వెచ్చని నీరు తూర్పుకు వెళ్లి పెరూ అప్‌వెల్లింగ్ ఆగిపోతుంది; భారత రుతుపవనంపై ప్రతికూల ప్రభావం.":(u<0.35?"బలమైన పవనాలతో పెరూ వద్ద అప్‌వెల్లింగ్ పెరిగి భారత రుతుపవనానికి బలం చేకూరుతుంది.":"సాధారణ వాకర్ ప్రసరణ స్థితిలో ఉంది.")}`;
+  return{mode:"ENSO Walker",param:u<0.35?"La Niña":(u>0.65?"El Niño":"Neutral"),metric:`Tilt ${tiltDeg>0?"+"+tiltDeg:tiltDeg}°`,key:"Bjerknes Loop",noteEn,noteTe,cls:u>0.65?"warn":"good",phase,u};
+ }
+ const mixDepth=Math.round(120+u*280),surfTemp=(28-0.02*mixDepth*f).toFixed(1);
+ const noteEn=`🌊 <b>Ocean Profile (Mixed Layer ${mixDepth} m):</b> Sunlit upper mixed layer (~${surfTemp}°C) sits atop the steep <b>Thermocline (200–1,000 m)</b> density barrier above uniform <b>~2°C Abyssal Plain (-3,800 m mean depth)</b>.`;
+ const noteTe=`🌊 <b>సముద్ర లోతు ప్రొఫైల్ (${mixDepth} మీ మిక్స్‌డ్ పొర):</b> పై వెచ్చని పొర (~${surfTemp}°C) కింద వేగంగా ఉష్ణోగ్రత పడిపోయే <b>థర్మోక్లైన్</b> &amp; -3,800 మీ అగాధ మైదానం ఉన్నాయి.`;
+ return{mode:"Thermocline",param:mixDepth+" m Mix",metric:`SST ${surfTemp}°C`,key:"-3,800m · 35 PSU",noteEn,noteTe,cls:"good",mixDepth,surfTemp};
+}
+function drawStudio(){
+ if(!ctx)return;
+ const c=computeClim(),sc=CH/500;
+ ctx.fillStyle="#081322";ctx.fillRect(0,0,CW,CH);
+ if(S.grid){
+  ctx.strokeStyle="rgba(255,255,255,.07)";ctx.lineWidth=1;
+  for(let i=1;i<8;i++){const x=CW*i/8;ctx.beginPath();ctx.moveTo(x,0);ctx.lineTo(x,CH);ctx.stroke()}
+  for(let j=1;j<6;j++){const y=CH*j/6;ctx.beginPath();ctx.moveTo(0,y);ctx.lineTo(CW,y);ctx.stroke()}
+ }
+ if(S.preset==="heat_budget"){
+  const yTop=CH*.16,yAtm=CH*.44,ySurf=CH*.82;
+  ctx.fillStyle="rgba(27,75,138,.22)";ctx.fillRect(CW*.08,yAtm-.08*CH,CW*.84,CH*.16);
+  ctx.strokeStyle="#7ab2ff";ctx.beginPath();ctx.moveTo(CW*.08,ySurf);ctx.lineTo(CW*.92,ySurf);ctx.stroke();
+  const bar=(x,wFrac,col,y1,y2,lbl)=>{const bw=Math.max(10,wFrac*1.8);ctx.fillStyle=col;ctx.fillRect(x-bw/2,y1,bw,y2-y1);if(S.labs){ctx.fillStyle="#fff";ctx.font=`800 ${Math.max(9.5,11*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(lbl,x,y1-8*sc)}};
+  bar(CW*.22,c.alb,"#ffc44d",yTop,yAtm,`Albedo ${c.alb}% ↑`);
+  bar(CW*.45,c.atm,"#cc99f4",yTop,yAtm,`Atmos ${c.atm}%`);
+  bar(CW*.68,c.surf,"#ff826c",yTop,ySurf,`Surface ${c.surf}% ↓`);
+  bar(CW*.84,18*S.force,"#4de2c7",yAtm,ySurf,`GHG ${S.force.toFixed(1)}×`);
+  if(S.labs){ctx.fillStyle="#ffc44d";ctx.font=`900 ${Math.max(10,12*sc)}px Manrope,sans-serif`;ctx.textAlign="left";ctx.fillText(`Equilibrium Surface T ≈ ${c.temp}°C`,CW*.1,ySurf+22*sc)}
+ }else if(S.preset==="tricellular"){
+  const xL=CW*.10,xR=CW*.90,w=xR-xL,baseY=CH*.78,topY=CH*.25;
+  const shift=((c.itcz)/45)*0.12*w;
+  const eqX=CW*.50+shift;
+  // Ground + 0, 30N, 60N, 30S markers
+  ctx.strokeStyle="#7ab2ff";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(xL,baseY);ctx.lineTo(xR,baseY);ctx.stroke();
+  const loop=(x1,x2,col,lbl)=>{ctx.strokeStyle=col;ctx.lineWidth=2.5;ctx.strokeRect(Math.min(x1,x2),topY,Math.abs(x2-x1),baseY-topY);if(S.labs){ctx.fillStyle=col;ctx.font=`800 ${Math.max(9.5,11*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(lbl,(x1+x2)/2,(topY+baseY)/2)}};
+  loop(xL,xL+w*.16,"#4de2c7","Polar S");
+  loop(xL+w*.16,eqX-w*.17,"#7ab2ff","Ferrel S");
+  loop(eqX-w*.17,eqX,"#ffc44d","Hadley S");
+  loop(eqX,eqX+w*.17,"#ffc44d","Hadley N");
+  loop(eqX+w*.17,xR-w*.16,"#7ab2ff","Ferrel N");
+  loop(xR-w*.16,xR,"#4de2c7","Polar N");
+  ctx.beginPath();ctx.arc(eqX,baseY,6*sc,0,Math.PI*2);ctx.fillStyle="#ff826c";ctx.fill();
+  if(S.labs){ctx.fillStyle="#ff826c";ctx.font=`900 ${Math.max(10,11.5*sc)}px Manrope,sans-serif`;ctx.textAlign="center";ctx.fillText(`ITCZ (${c.itcz>=0?"+"+c.itcz:c.itcz}°)`,eqX,baseY+20*sc)}
+ }else if(S.preset==="enso_walker"){
+  const xL=CW*.12,xR=CW*.88,seaY=CH*.44,botY=CH*.82;
+  const thL=seaY+CH*(0.24-0.14*c.u),thR=seaY+CH*(0.06+0.18*c.u);
+  // Warm pool fill above thermocline
+  ctx.beginPath();ctx.moveTo(xL,seaY);ctx.lineTo(xR,seaY);ctx.lineTo(xR,thR);ctx.lineTo(xL,thL);ctx.closePath();
+  ctx.fillStyle="rgba(255,130,108,.48)";ctx.fill();ctx.strokeStyle="#ffc44d";ctx.lineWidth=2.5;ctx.stroke();
+  // Deep cold water
+  ctx.beginPath();ctx.moveTo(xL,thL);ctx.lineTo(xR,thR);ctx.lineTo(xR,botY);ctx.lineTo(xL,botY);ctx.closePath();
+  ctx.fillStyle="rgba(27,75,138,.52)";ctx.fill();
+  // Atmospheric Walker loop
+  const convX=xL+(xR-xL)*(0.12+c.u*0.48);
+  ctx.strokeStyle="#4de2c7";ctx.lineWidth=2.5;ctx.strokeRect(convX,CH*.17,CW*.26,seaY-CH*.17);
+  if(S.labs){
+   ctx.fillStyle="#fff";ctx.font=`800 ${Math.max(9.5,11*sc)}px Manrope,sans-serif`;
+   ctx.textAlign="left";ctx.fillText("Indonesia (West)",xL,seaY-8*sc);
+   ctx.textAlign="right";ctx.fillText("Peru Coast (East)",xR,seaY-8*sc);
+   ctx.textAlign="center";ctx.fillStyle="#4de2c7";ctx.fillText(`Walker Convection (${c.phase})`,convX+CW*.13,CH*.14);
+   ctx.fillStyle="#ffc44d";ctx.fillText("Thermocline Boundary",(xL+xR)/2,(thL+thR)/2+16*sc);
+  }
+ }else{
+  const x0=CW*.10,x1=CW*.90,yTop=CH*.18,yBot=CH*.84;
+  const thY=yTop+(c.mixDepth/450)*(yBot-yTop);
+  ctx.strokeStyle="rgba(77,226,199,.45)";ctx.setLineDash([5,4]);ctx.beginPath();ctx.moveTo(x0,thY);ctx.lineTo(x1,thY);ctx.stroke();ctx.setLineDash([]);
+  // Temp curve vs depth
+  ctx.strokeStyle="#ff826c";ctx.lineWidth=3.5;ctx.beginPath();
+  ctx.moveTo(x1-.08*CW,yTop);ctx.lineTo(x1-.10*CW,thY);ctx.bezierCurveTo(x1-.18*CW,thY+40*sc,x0+.15*CW,thY+70*sc,x0+.08*CW,yBot);ctx.stroke();
+  if(S.labs){
+   ctx.fillStyle="#ffc44d";ctx.font=`800 ${Math.max(10,11.5*sc)}px Manrope,sans-serif`;ctx.textAlign="left";
+   ctx.fillText(`Mixed Epilimnion (${c.surfTemp}°C · ${c.mixDepth} m)`,x0,yTop+16*sc);
+   ctx.fillStyle="#4de2c7";ctx.fillText("Thermocline / Pycnocline Gradient",x0,thY-7*sc);
+   ctx.fillStyle="#7ab2ff";ctx.fillText("Cold Abyssal Layer (~1–4°C · -3,800 m)",x0,yBot-10*sc);
+  }
+ }
+ ctx.fillStyle="rgba(255,255,255,.94)";ctx.font=`900 ${Math.max(12,14*sc)}px Fraunces,sans-serif`;ctx.textAlign="left";
+ ctx.fillText(tbi(`UNIT 29 LAB · ${c.mode.toUpperCase()}`,"యూనిట్ 29 ల్యాబ్ · వాతావరణ–సముద్ర సిమ్యులేటర్"),CW*.04,CH*.07);
+}
+function updateStudioUI(){
+ const c=computeClim();
+ const lblS=S.preset==="heat_budget"?"Planetary Albedo (%)":(S.preset==="tricellular"?"Solar ITCZ Shift (-23° to +23°)":(S.preset==="enso_walker"?"ENSO Phase (La Niña ↔ El Niño)":"Ocean Surface Mixing Depth"));
+ $("#lblStage").textContent=lblS;
+ $("#lblForce").textContent=S.preset==="heat_budget"?"Greenhouse Back-Radiation":"Gradient / Stratification";
+ $("#vStage").textContent=c.param;$("#vForce").textContent=S.force.toFixed(1)+"×";
+ $("#roMode").textContent=c.mode;$("#roParam").textContent=c.param;
+ $("#roMetric").textContent=c.metric;$("#roKey").textContent=c.key;
+ const note=$("#studioNote");note.className="verdict "+c.cls;note.innerHTML=lang==="te"?c.noteTe:c.noteEn;
+ $("#studioLegend").innerHTML=`<span class="lg">🌀 ${c.mode}</span><span class="lg">📊 ${c.metric}</span><span class="lg">📘 ${c.key}</span>`;
+}
+function studioSync(){$("#uPreset").value=S.preset;$("#uStage").value=S.stage;$("#uForce").value=S.force;$("#tgGrid").setAttribute("aria-pressed",S.grid);$("#tgLabs").setAttribute("aria-pressed",S.labs);updateStudioUI();drawStudio()}
+function initStudio(){cv=$("#climCanvas");ctx=cv.getContext("2d");resizeCanvas();window.addEventListener("resize",resizeCanvas);studioSync()}
+
+/* ═════════ MIND MAPS (NODE TITLE <= 21 EN CHARS) ═════════ */
+const MAPS={
+master:{center:{en:"CLIMATOLOGY (1–8)",te:"వాతావరణ శాస్త్రం (1–8)"},sub:"Heat 29/23/48 · Jets · Cyclones · Monsoon",c1:"--gold",c2:"--brick",nodes:[
+ {t:{en:"Air Layers & N₂/O₂",te:"వాతావరణ పొరలు & N₂/O₂"},s:{en:"78.08% N₂ · 20.95% O₂ · 5 Layers",te:"ట్రోపో–స్ట్రాటో (O₃)–మీసో–థర్మో"},tgt:"t1",c:"--c-1"},
+ {t:{en:"NASA 29/23/48 Budget",te:"NASA 29/23/48 బడ్జెట్"},s:{en:"Albedo, Surface & GHG Balance",te:"అల్బెడో & అక్షాంశ ఉష్ణ బదిలీ"},tgt:"t2",c:"--c-2"},
+ {t:{en:"3 Cells & Pressure",te:"పీడనం & త్రి-కణ ప్రసరణ"},s:{en:"Hadley, Ferrel, Polar · Dynamic",te:"30° అధిక & 60° అల్ప పీడనాలు"},tgt:"t3",c:"--c-3"},
+ {t:{en:"Jets & Geostrophic",te:"జెట్ స్ట్రీమ్స్ & రాస్బీ"},s:{en:"Coriolis · STJ · PFJ · Somali",te:"జియోస్ట్రోఫిక్ & రాస్బీ తరంగాలు"},tgt:"t4",c:"--c-6"},
+ {t:{en:"Air Masses & Bergeron",te:"వాయురాశులు & బెర్గెరాన్"},s:{en:"cP/mT Fronts · Ice < Water SVP",te:"కోల్డ్ vs వార్మ్ ఫ్రంట్ వర్షపాతం"},tgt:"t5",c:"--c-5"},
+ {t:{en:"Cyclones: Trop/Temp",te:"ఉష్ణ vs సమశీతోష్ణ"},s:{en:"Warm Eye ≥27°C vs Bjerknes Front",te:"బంగాళాఖాత తుఫానులు ~4× అధికం"},tgt:"t6",c:"--c-4"},
+ {t:{en:"Monsoon & TEJ Models",te:"రుతుపవన & TEJ సిద్ధాంతం"},s:{en:"Halley · Yin · Flohn · Koteswaram",te:"టిబెట్ పీఠభూమి & MJO"},tgt:"t7",c:"--c-7"},
+ {t:{en:"Koppen & Thornthwaite",te:"కొప్పెన్ & థోర్న్త్‌వెయిట్"},s:{en:"A–E (TN As) vs Rational PET",te:"నెలవారీ T/P vs జల సంతులనం"},tgt:"t8",c:"--c-8"}]},
+south:{center:{en:"OCEANS & ENSO (9–15)",te:"సముద్రాలు & ENSO (9–15)"},sub:"35 PSU · AMOC · 200 NM · Bjerknes",c1:"--indigo",c2:"--teal",nodes:[
+ {t:{en:"Ocean Floor & Curve",te:"సముద్రగర్భ స్థలాకృతి"},s:{en:"+840 vs -3,800m · Turbidity",te:"షెల్ఫ్, వాలు, అగాధం & కందకం"},tgt:"t9",c:"--c-1"},
+ {t:{en:"35 PSU & Thermocline",te:"35 PSU & థర్మోక్లైన్"},s:{en:"20–30° Peak · Arabian > BoB",te:"ఎర్రసముద్రం & పిక్నోక్లైన్"},tgt:"t10",c:"--c-7"},
+ {t:{en:"Gyres, Ekman & AMOC",te:"ప్రవాహాలు, ఎక్‌మన్ & AMOC"},s:{en:"WBC Warm vs Upwelling · Reversal",te:"ఉత్తర హిందూ మలుపు & కన్వేయర్"},tgt:"t11",c:"--c-8"},
+ {t:{en:"Tides & 1/r³ Moon",te:"పోటుపాట్లు & 1/r³ చంద్రుడు"},s:{en:"Spring/Neap · Laplace Dynamic",te:"ఖంభాత్ ~11 మీ & యాంఫిడ్రోమ్"},tgt:"t12",c:"--c-2"},
+ {t:{en:"Darwin & Daly Reefs",te:"పగడపు నిర్మాణ సిద్ధాంతం"},s:{en:"Fringing→Atoll · Bleaching",te:"డార్విన్, ముర్రే & డాలీ; 4 రీఫ్‌లు"},tgt:"t13",c:"--c-4"},
+ {t:{en:"UNCLOS & CIOB Nodules",te:"UNCLOS 200 NM & CIOB"},s:{en:"12/24/200 NM · Ni-Cu-Co 4–6 km",te:"డీప్ ఓషన్ మిషన్ & ఆమ్లీకరణ"},tgt:"t14",c:"--c-5"},
+ {t:{en:"ENSO Walker & +IOD",te:"ENSO వాకర్ & పాజిటివ్ IOD"},s:{en:"Bjerknes SST–Wind Coupling",te:"ఎల్ నినో vs +IOD & సముద్ర మట్టం"},tgt:"t15",c:"--c-6"},
+ {t:{en:"4-Layer Tiers & Chart",te:"4-స్థాయి & శాతాల చార్ట్"},s:{en:"Inspect Fluid Tiers & % Budget",te:"క్లిక్ చేసి % చార్ట్ చూడండి"},tgt:"locChart",c:"--c-3"}]}
+};
+function renderMap(k){
+ const svg=$(k==="master"?"#mapMaster":"#mapSouth"),d=MAPS[k],N=d.nodes.length;
+ const W=1100,H=780,cx=550,cy=390,rx=380,ry=282;
+ const surf=cssv("--surface"),ink=cssv("--ink"),soft=cssv("--ink-soft"),line=cssv("--line");
+ const cA=cssv(d.c1),cB=cssv(d.c2),showEn=lang!=="te",showTe=lang!=="en";
+ let paths="",nodes="";
+ d.nodes.forEach((n,i)=>{
+  const ang=(-90+i*(360/N))*Math.PI/180,x=cx+rx*Math.cos(ang),y=cy+ry*Math.sin(ang);
+  const col=cssv(n.c),mx=(cx+x)/2+(y-cy)*.11,my=(cy+y)/2-(x-cx)*.11;
+  paths+=`<path class="mlink" d="M ${cx} ${cy} Q ${mx} ${my} ${x} ${y}" stroke="${col}" style="--d:${(i*.07).toFixed(2)}s"/>`;
+  const w=228,h=84,sub=lang==="te"?n.s.te:n.s.en;
+  let txt=showEn&&showTe
+   ?`<text x="${x+4}" y="${y-17}" text-anchor="middle" font-size="14" font-weight="800" fill="${ink}">${n.t.en}</text><text x="${x+4}" y="${y+4}" text-anchor="middle" font-size="12" font-weight="700" fill="${col}">${n.t.te}</text><text x="${x+4}" y="${y+25}" text-anchor="middle" font-size="10" fill="${soft}">${sub}</text>`
+   :`<text x="${x+4}" y="${y-6}" text-anchor="middle" font-size="14.5" font-weight="800" fill="${ink}">${showEn?n.t.en:n.t.te}</text><text x="${x+4}" y="${y+17}" text-anchor="middle" font-size="10.8" fill="${soft}">${sub}</text>`;
+  nodes+=`<g class="mnode" data-tgt="${n.tgt}" tabindex="0" role="button" aria-label="${n.t.en}">
+   <rect x="${x-w/2}" y="${y-h/2}" width="${w}" height="${h}" rx="16" fill="${surf}" stroke="${col}" stroke-width="2.4"/>
+   <rect x="${x-w/2}" y="${y-h/2}" width="6" height="${h}" rx="3" fill="${col}"/>${txt}</g>`;
+ });
+ const cTxt=showEn&&showTe?`<text x="${cx}" y="${cy-11}" text-anchor="middle" font-size="16" font-weight="900" fill="#fff" font-family="Fraunces,serif">${d.center.en}</text><text x="${cx}" y="${cy+14}" text-anchor="middle" font-size="13" font-weight="700" fill="#ffe6c4">${d.center.te}</text><text x="${cx}" y="${cy+36}" text-anchor="middle" font-size="10" font-weight="700" fill="#fff" opacity=".88">${d.sub}</text>`
+  :`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="16" font-weight="900" fill="#fff" font-family="Fraunces,serif">${showEn?d.center.en:d.center.te}</text><text x="${cx}" y="${cy+22}" text-anchor="middle" font-size="10.5" font-weight="700" fill="#ffe6c4">${d.sub}</text>`;
+ svg.innerHTML=`<style>text{font-family:Manrope,'Noto Sans Telugu','Nirmala UI',sans-serif}</style>
+  <defs><linearGradient id="mg_${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${cA}"/><stop offset="1" stop-color="${cB}"/></linearGradient></defs>
+  <rect width="${W}" height="${H}" rx="20" fill="${surf}"/><circle cx="${cx}" cy="${cy}" r="132" fill="none" stroke="${line}" stroke-width="1.5" stroke-dasharray="4 7"/><circle cx="${cx}" cy="${cy}" r="205" fill="none" stroke="${line}" stroke-width="1" stroke-dasharray="2 9"/>
+  ${paths}<ellipse cx="${cx}" cy="${cy}" rx="150" ry="76" fill="url(#mg_${k})"/>${cTxt}${nodes}`;
+ svg.querySelectorAll(".mlink").forEach(p=>{const L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L});
+ svg.querySelectorAll(".mnode").forEach(g=>{
+  const go=()=>{const el=document.getElementById(g.dataset.tgt);if(!el)return;
+   if(el.classList.contains("tc")&&el.style.display==="none"){filter="all";term="";$("#sMain").value="";$("#sMob").value="";$$("[data-f]").forEach(x=>x.classList.toggle("active",x.dataset.f==="all"));applyFilter()}
+   el.scrollIntoView({behavior:"smooth",block:"center"});el.classList.remove("flash");void el.offsetWidth;el.classList.add("flash")};
+  g.addEventListener("click",go);g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go()}});
+ });
+}
+function playLinks(){$$(".mlink").forEach(p=>p.style.strokeDashoffset="0")}
+
+/* ═════════ QUIZ (18 QUESTIONS · BALANCED A=5, B=4, C=5, D=4) ═════════ */
+const QUIZ=[
+ {q:{en:"1. In NASA's Earth global energy budget (100 units incoming solar), how much is reflected by planetary albedo, absorbed by the atmosphere, and absorbed by the surface?",te:"1. NASA భూమి ఉష్ణ బడ్జెట్‌లో (100 యూనిట్ల సౌర వికిరణం) అల్బెడో, వాతావరణ శోషణ & ఉపరితల శోషణ వాటాలు ఏవి?"},
+  o:[{en:"50% Albedo · 10% Atmos · 40% Surface",te:"50% · 10% · 40%"},{en:"15% Albedo · 45% Atmos · 40% Surface",te:"15% · 45% · 40%"},{en:"29% Albedo · 23% Atmos · 48% Surface",te:"~29% అల్బెడో · ~23% వాతావరణం · ~48% ఉపరితలం"},{en:"10% Albedo · 10% Atmos · 80% Surface",te:"10% · 10% · 80%"}],a:2,
+  e:{en:"Satellite radiation budgets show ~29% reflected back (albedo), ~23% absorbed directly in the atmosphere, and ~48% absorbed at the surface.",te:"భూమి పైకి పడే 100 యూనిట్లలో ~29% ప్రతిఫలనం (అల్బెడో), ~23% వాతావరణం & ~48% భూమి శోషిస్తాయి."}},
+ {q:{en:"2. Which planetary pressure belts are DYNAMICALLY induced rather than strictly thermally caused?",te:"2. కిందివాటిలో ఏ పీడన మేఖలలు ఉష్ణ కారణాల కంటే గతిశీల (Dynamic) గాలి కదలికల వల్ల ఏర్పడతాయి?"},
+  o:[{en:"Subtropical Highs (~30°N/S) & Subpolar Lows (~60°N/S)",te:"ఉప-ఉష్ణమండల అధికపీడనం (30°) & ఉప-ధ్రువ అల్పపీడనం (60°)"},{en:"Equatorial ITCZ Low (0°) & Polar Highs (90°)",te:"భూమధ్యరేఖ & ధ్రువ మేఖలలు"},{en:"Only Equatorial Doldrums",te:"భూమధ్యరేఖ డోల్‌డ్రమ్స్ మాత్రమే"},{en:"Stratospheric Ozone Belt",te:"స్ట్రాటోస్ఫియర్ ఓజోన్"}],a:0,
+  e:{en:"0° Equatorial Low & 90° Polar Highs are thermal, whereas 30° Subtropical Highs (upper subsidence) and 60° Subpolar Lows (convergence/uplift) are dynamic.",te:"30° ఉప-ఉష్ణమండల అధికపీడనం & 60° ఉప-ధ్రువ అల్పపీడనం గతిశీల బలాల వల్ల ఏర్పడతాయి."}},
+ {q:{en:"3. Why does geostrophic balance (PGF = Coriolis) break down inside the equatorial ~0°–5° belt?",te:"3. భూమధ్యరేఖ ~0°–5° మధ్య జియోస్ట్రోఫిక్ సంతులనం (PGF = కొరియోలిస్) ఎందుకు పనిచేయదు?"},
+  o:[{en:"Pressure Gradient Force disappears near the Equator",te:"పీడన ప్రవణత ఉండదు"},{en:"Coriolis force is maximum at 0°",te:"కొరియోలిస్ బలం 0° వద్ద గరిష్టంగా ఉంటుంది"},{en:"Solar insolation hits zero at the Equator",te:"సౌరశక్తి శూన్యమవుతుంది"},{en:"Coriolis deflection vanishes toward zero at the Equator (sin 0° = 0)",te:"భూమధ్యరేఖ వద్ద కొరియోలిస్ బలం శూన్యం (sin 0° = 0) అవుతుంది"}],a:3,
+  e:{en:"Coriolis force is proportional to sin φ, becoming zero at 0° latitude — preventing geostrophic flow and tropical cyclone spin near the equator.",te:"కొరియోలిస్ బలం sin φ కి అనులోమానుపాతంలో ఉండి భూమధ్యరేఖ వద్ద శూన్యమవుతుంది."}},
+ {q:{en:"4. In Bergeron–Findeisen ice-crystal precipitation theory, why do ice crystals grow rapidly at the expense of supercooled water droplets?",te:"4. బెర్గెరాన్–ఫిండైసెన్ సిద్ధాంతంలో మంచు స్ఫటికాలు సూపర్‌కూల్డ్ నీటి బిందువుల ఖర్చుతో వేగంగా ఎందుకు పెరుగుతాయి?"},
+  o:[{en:"Ice crystals hold higher latent heat than vapour",te:"మంచుకు గుప్తోష్ణం ఎక్కువ"},{en:"Saturation vapour pressure over ICE is lower than over supercooled WATER at the same sub-zero temperature",te:"0°C కంటే తక్కువ ఉష్ణోగ్రత వద్ద మంచుపై సంతృప్త ఆవిరి పీడనం నీటి కంటే తక్కువగా ఉంటుంది"},{en:"Raindrops freeze into hail in tropical warm clouds",te:"ఉష్ణమండల మేఘాల్లో వడగళ్లు పడతాయి"},{en:"Oxygen ionizes droplet cores",te:"ఆక్సిజన్ అయనీకరణం చెందుతుంది"}],a:1,
+  e:{en:"Because saturation vapour pressure over ice is lower than over liquid water below 0°C, moisture diffuses from evaporating droplets onto ice crystals.",te:"మంచుపై ఆవిరి పీడనం నీటి కంటే తక్కువ ఉండటంతో తేమ బిందువుల నుండి మంచు స్ఫటికాలపైకి చేరుతుంది."}},
+ {q:{en:"5. Contrast P. Koteswaram (1958) and Hermann Flohn (1951) regarding the Indian Summer Monsoon:",te:"5. భారత నైరుతి రుతుపవనాలపై పి. కోటేశ్వరం (1958) మరియు హెర్మన్ ఫ్లోన్ (1951) ప్రతిపాదనల సరైన సారాంశం ఏది?"},
+  o:[{en:"Flohn emphasized seasonal planetary migration of ITCZ; Koteswaram identified heated Tibetan Plateau driving the upper Tropical Easterly Jet (TEJ)",te:"ఫ్లోన్ గతిశీల ITCZ కదలికను; కోటేశ్వరం టిబెట్ పీఠభూమి నుండి పుట్టే ట్రాపికల్ ఈస్టర్లీ జెట్ (TEJ) ను ప్రతిపాదించారు"},{en:"Both denied upper-air winds play any role in monsoons",te:"రెండూ ఎగువ గాలుల పాత్రను తిరస్కరించాయి"},{en:"Koteswaram placed the jet at Antarctica",te:"కోటేశ్వరం జెట్‌ను అంటార్కిటికాలో గుర్తించారు"},{en:"Flohn attributed monsoons solely to local sea breezes",te:"ఫ్లోన్ స్థానిక సముద్ర పవనాలే కారణమన్నారు"}],a:0,
+  e:{en:"Flohn formulated the dynamic ITCZ-shift model (1951), while Koteswaram (1958) linked the elevated Tibetan thermal anticyclone directly to the upper-tropospheric TEJ.",te:"ఫ్లోన్ ITCZ గతిశీలతను, కోటేశ్వరం వేడెక్కిన టిబెట్ & TEJ పాత్రను నిరూపించారు."}},
+ {q:{en:"6. Why do tropical cyclones require ocean SSTs ≥27°C and weaken rapidly after landfall, unlike temperate cyclones?",te:"6. సమశీతోష్ణ తుఫానులతో పోలిస్తే ఉష్ణమండల తుఫానులకు ≥27°C సముద్ర ఉష్ణోగ్రత ఎందుకు అవసరం మరియు తీరం దాటాక ఎందుకు బలహీనపడతాయి?"},
+  o:[{en:"They draw energy from horizontal cold fronts",te:"అవి కోల్డ్ ఫ్రంట్ల నుండి శక్తి పొందుతాయి"},{en:"They are powered primarily by latent heat of condensation of warm ocean moisture, which shuts off over land",te:"అవి వెచ్చని సముద్ర తేమ సాంద్రీకరణ గుప్తోష్ణంతో నడుస్తాయి; భూమిపైకి రాగానే తేమ సరఫరా ఆగిపోతుంది"},{en:"Continental mountains spin them faster",te:"పర్వతాలు వాటి వేగాన్ని పెంచుతాయి"},{en:"They occur strictly north of 60° latitude",te:"అవి 60° కంటే పైన మాత్రమే పుడతాయి"}],a:1,
+  e:{en:"Tropical cyclones are warm-core latent-heat engines fed by evaporation over >=27°C water; temperate cyclones rely on Bjerknes horizontal frontal temperature contrasts.",te:"ఉష్ణమండల తుఫానులకు ≥27°C సముద్రపు తేమ సాంద్రీకరణ గుప్తోష్ణమే ఇంధనం."}},
+ {q:{en:"7. Which Köppen climate symbol uniquely characterizes Tamil Nadu's Coromandel Coast, receiving winter NE monsoon rain with dry summers?",te:"7. వేసవిలో పొడిగా ఉండి శీతాకాల ఈశాన్య రుతుపవన వర్షాలు పొందే తమిళనాడు కోరమండల్ తీరాన్ని కొప్పెన్ ఏ సంకేతంతో సూచిస్తారు?"},
+  o:[{en:"Amw",te:"Amw"},{en:"Cwg",te:"Cwg"},{en:"Et",te:"Et"},{en:"As",te:"As"}],a:3,
+  e:{en:"Köppen 'As' designates Tropical Savannah with a dry summer (s) and winter rainfall peak — unique to the Coromandel coast of India.",te:"కొప్పెన్ 'As' సంకేతం వేసవి పొడిగా ఉండి శీతాకాలంలో వర్షాలు పొందే తమిళనాడు కోరమండల్ తీరాన్ని సూచిస్తుంది."}},
+ {q:{en:"8. How did C.W. Thornthwaite's 1948 climate classification fundamentally advance beyond Köppen?",te:"8. 1948లో సి.డబ్ల్యు. థోర్న్త్‌వెయిట్ శీతోష్ణస్థితి వర్గీకరణ కొప్పెన్ కంటే ఏ విధంగా మెరుగైనది?"},
+  o:[{en:"He introduced Potential Evapotranspiration (PET) and a Moisture Index balancing water supply against thermal energy demand",te:"ఉష్ణ అవసరానికి అనుగుణంగా నీటి లభ్యతను కొలిచే PET &amp; తేమ సూచికను ప్రవేశపెట్టారు"},{en:"He dropped temperature entirely from climate maps",te:"ఉష్ణోగ్రతను పూర్తిగా తొలగించారు"},{en:"He mapped only polar ice caps",te:"ధ్రువ మంచును మాత్రమే వర్గీకరించారు"},{en:"He used only atmospheric pressure",te:"పీడనాన్ని మాత్రమే వాడారు"}],a:0,
+  e:{en:"Thornthwaite (1948) quantified water availability vs evaporative demand via PET, making his scheme critical for agricultural hydrology.",te:"థోర్న్త్‌వెయిట్ PET ద్వారా నీటి అవసరాన్ని &amp; లభ్యతను గణించారు."}},
+ {q:{en:"9. What do the two distinct peaks of the Earth's Hypsographic Curve (+840 m and -3,800 m) scientifically signify?",te:"9. భూమి హిప్సోగ్రాఫిక్ వక్రంలోని రెండు స్పష్టమైన స్థాయులు (+840 మీ మరియు -3,800 మీ) దేనిని సూచిస్తాయి?"},
+  o:[{en:"Uniform Earth crustal thickness everywhere",te:"అంతటా సమాన భూపటల మందం"},{en:"Glacial sea-level oscillations during Holocene",te:"హోలోసీన్ సముద్ర మట్ట హెచ్చుతగ్గులు"},{en:"Earth's crust is bimodal: lighter thick granitic continents (~+840 m) vs denser thin basaltic ocean basins (~-3,800 m)",te:"భూపటలం ద్వంద్వ స్వభావం: తేలికపాటి గ్రానైట్ ఖండాలు (+840 మీ) vs సాంద్రమైన బసాల్ట్ సముద్రాలు (-3,800 మీ)"},{en:"Locations of oceanic trenches only",te:"సముద్ర కందకాల స్థానాలు మాత్రమే"}],a:2,
+  e:{en:"The hypsographic curve highlights two dominant planetary levels resulting from isostatic buoyancy contrast between sialic continental and basaltic oceanic crust.",te:"తక్కువ సాంద్రత ఖండాలు (+840 మీ) & అధిక సాంద్రత సముద్ర అగాధాలు (-3,800 మీ) ఉండటం వల్ల ద్వంద్వ హిప్సోగ్రాఫిక్ వక్రం ఏర్పడుతుంది."}},
+ {q:{en:"10. Why does maximum ocean surface salinity occur near 20°–30° subtropical latitudes (and the Red Sea) rather than at the cloudy Equator?",te:"10. భూమధ్యరేఖ వద్ద కాకుండా 20°–30° ఉప-ఉష్ణమండల అక్షాంశాలు & ఎర్రసముద్రంలో గరిష్ట లవణీయత ఎందుకు ఉంటుంది?"},
+  o:[{en:"Polar icebergs melt at 25° latitude",te:"ధ్రువ మంచు 25° వద్ద కరుగుతుంది"},{en:"Subtropical subsidence causes clear skies & intense evaporation exceeding rainfall, whereas equatorial ITCZ rains dilute surface salinity",te:"ఉప-ఉష్ణమండలంలో అధిక బాష్పీభవనం (తక్కువ వర్షం) ఉండగా, భూమధ్యరేఖ ITCZ లో భారీ వర్షాలు నీటిని పలుచన చేస్తాయి"},{en:"Rivers only empty into the Red Sea",te:"నదులు ఎర్రసముద్రంలోనే కలుస్తాయి"},{en:"Volcanoes dissolve salt strictly at 25°",te:"అగ్నిపర్వతాలు 25° వద్ద ఉప్పును కలుపుతాయి"}],a:1,
+  e:{en:"Global average salinity (~35 PSU) peaks in cloud-free subtropical belts (~20°–30°) and enclosed Red Sea (~40–41 PSU) where Evaporation >> Precipitation.",te:"20°–30° వద్ద అధిక బాష్పీభవనం వల్ల లవణీయత పెరుగుతుంది; భూమధ్యరేఖ వద్ద భారీ వర్షం వల్ల తగ్గుతుంది."}},
+ {q:{en:"11. Why does coastal upwelling along Peru and Namibia create both ultra-rich marine fisheries and arid fog deserts (Atacama/Namib)?",te:"11. పెరూ & నమీబియా తీరాల్లో సముద్ర అప్‌వెల్లింగ్ వల్ల సంపన్న మత్స్య సంపదతో పాటు ఎందుకు ఎడారులు (అటకామా/నమీబ్) ఏర్పడతాయి?"},
+  o:[{en:"Warm Gulf Stream currents heat the sand",te:"వెచ్చని గల్ఫ్ స్ట్రీమ్ ఇసుకను వేడి చేస్తుంది"},{en:"Tidal waves erode sand dunes inland",te:"అలలు ఇసుక దిబ్బలను లోపలికి తెస్తాయి"},{en:"Tectonic uplift dries aquifers",te:"భూఉన్నతి నీటిని ఆవిరి చేస్తుంది"},{en:"Ekman upwelling pulls cold nutrient-rich deep water (feeding plankton) while chilling overlying air, suppressing rain-producing convection",te:"ఎక్‌మన్ అప్‌వెల్లింగ్ లోపలి చల్లని పోషక జలాలను పైకి తెచ్చి చేపలను పెంచుతూ, గాలిని చల్లబరిచి వర్షం రాకుండా అడ్డుకుంటుంది"}],a:3,
+  e:{en:"Offshore Ekman transport brings nutrient-rich cold abyssal water up, boosting phytoplankton while thermally stabilizing coastal air into fog deserts.",te:"ఎక్‌మన్ అప్‌వెల్లింగ్ పోషకాలను తెచ్చి మత్స్య సంపదను ఇస్తుంది, కానీ చల్లని గాలి వర్షాన్ని అడ్డుకుని తీర ఎడారులను సృష్టిస్తుంది."}},
+ {q:{en:"12. Which physical law explains why the nearby Moon generates ~2.2× greater ocean tidal pull than the far more massive Sun?",te:"12. సూర్యుడు చాలా పెద్దదైనప్పటికీ, చంద్రుని ఆటుపోటు బలం ~2.2 రెట్లు ఎక్కువగా ఉండటానికి గల భౌతిక నియమం ఏది?"},
+  o:[{en:"Tidal-generating force varies inversely with the CUBE of distance (1/r³)",te:"ఆటుపోటు బలం దూరపు ఘనానికి (1/r³) విలోమానుపాతంలో ఉంటుంది"},{en:"Solar gravity cancels lunar pull at equinoctial noon",te:"సౌర గురుత్వాకర్షణ రద్దు అవుతుంది"},{en:"Ocean water is immune to solar radiation",te:"సముద్ర నీటిపై సూర్యుని ప్రభావం ఉండదు"},{en:"Tidal force varies proportionally with distance squared",te:"దూరపు వర్గానికి అనులోమానుపాతం"}],a:0,
+  e:{en:"Tidal force is a differential gravitational gradient proportional to M/r³; Earth's proximity to the Moon beats the Sun's mass (~27 million× larger mass divided by ~390³).",te:"ఆటుపోటు బలం 1/r³ ప్రకారం మారడం వల్ల దగ్గరలో ఉన్న చంద్రుని ప్రభావం ఎక్కువ."}},
+ {q:{en:"13. How do Charles Darwin's (1842) and R.A. Daly's coral reef theories differ on reef basement origins?",te:"13. పగడపు దీవుల నిర్మాణంపై చార్లెస్ డార్విన్ మరియు ఆర్.ఎ. డాలీ సిద్ధాంతాల మధ్య ప్రధాన వ్యత్యాసం ఏమిటి?"},
+  o:[{en:"Darwin proposed glacial cooling; Daly proposed ocean acidification",te:"డార్విన్ హిమ చల్లదనాన్ని; డాలీ ఆమ్లీకరణను చెప్పారు"},{en:"Darwin invoked gradual volcanic island SUBSIDENCE; Daly invoked Pleistocene GLACIAL sea-level drops planing platforms before post-glacial rise",te:"డార్విన్ అగ్నిపర్వత ద్వీపం నెమ్మదిగా మునగడం వల్ల అన్నారు; డాలీ ప్లీస్టోసీన్ హిమయుగ సముద్ర మట్ట మార్పుల వల్ల అన్నారు"},{en:"Both claimed coral reefs grow at 4,000 m abyssal trenches",te:"రెండూ 4,000 మీ లోతులో పగడాలు పెరుగుతాయన్నాయి"},{en:"Neither explained atolls",te:"ఏదీ అటోల్‌లను వివరించలేదు"}],a:1,
+  e:{en:"Darwin argued islands sink under steady sea level (Fringing→Barrier→Atoll); Daly linked wave-planed Pleistocene lowstand benches to Holocene meltwater rise.",te:"డార్విన్ భూమి మునగడాన్ని, డాలీ హిమయుగ సముద్ర మట్ట మార్పులను కారణాలుగా చూపారు."}},
+ {q:{en:"14. Under the 1982 UNCLOS treaty, what is the seaward extent of the Exclusive Economic Zone (EEZ) granting sovereign resource rights?",te:"14. 1982 UNCLOS సముద్ర చట్టం ప్రకారం, తీరప్రాంత దేశానికి వనరులపై సర్వస్వతంత్ర హక్కులు కల్పించే EEZ ఎంత దూరం విస్తరిస్తుంది?"},
+  o:[{en:"12 nautical miles",te:"12 నాటికల్ మైళ్లు"},{en:"24 nautical miles",te:"24 నాటికల్ మైళ్లు"},{en:"200 nautical miles from baseline",te:"బేస్‌లైన్ నుండి 200 నాటికల్ మైళ్లు"},{en:"500 nautical miles",te:"500 నాటికల్ మైళ్లు"}],a:2,
+  e:{en:"UNCLOS sets Territorial Sea = 12 NM, Contiguous Zone = 24 NM, and Exclusive Economic Zone (EEZ) = 200 NM; beyond lies the High Seas / Area.",te:"UNCLOS ప్రకారం EEZ 200 నాటికల్ మైళ్ల వరకు ఉంటుంది."}},
+ {q:{en:"15. India's Central Indian Ocean Basin (CIOB) pioneer exploration block under ISA primarily targets which deep-sea resource at 4,000–6,000 m depth?",te:"15. ISA కింద సెంట్రల్ ఇండియన్ ఓషన్ బేసిన్ (CIOB) లో 4,000–6,000 మీ లోతులో భారత్ అన్వేషిస్తున్న ప్రధాన ఖనిజ వనరు ఏది?"},
+  o:[{en:"Polymetallic (Manganese) Nodules rich in Ni, Cu, Co & Mo",te:"నికెల్, రాగి, కోబాల్ట్ కలిగి ఉన్న పాలీమెటాలిక్ నాడ్యూల్స్"},{en:"Coral limestone boulders",te:"పగడపు సున్నపురాళ్లు"},{en:"Continental alluvial bauxite",te:"ఖండపు బాక్సైట్"},{en:"Bituminous coal seams",te:"బిటుమినస్ బొగ్గు పొరలు"}],a:0,
+  e:{en:"Abyssal plains at 4,000–6,000 m across CIOB host Fe–Mn polymetallic nodules rich in Nickel, Copper, Cobalt & Molybdenum.",te:"4,000–6,000 మీ లోతులోని CIOB మైదానాల్లో Ni, Cu, Co, Mo కలిగిన పాలీమెటాలిక్ నాడ్యూల్స్ లభిస్తాయి."}},
+ {q:{en:"16. What does the 'Bjerknes Feedback' describe in tropical Pacific ENSO dynamics?",te:"16. ఉష్ణమండల పసిఫిక్ ENSO గతిశీలతలో 'బ్జెర్క్‌నెస్ ఫీడ్‌బ్యాక్' దేనిని వివరిస్తుంది?"},
+  o:[{en:"Coriolis force stopping ocean currents",te:"కొరియోలిస్ ప్రవాహాలను ఆపడం"},{en:"Thermal expansion of continental glaciers",te:"ఖండపు హిమ విస్తరణ"},{en:"Spring tide amplification by solar eclipses",te:"సూర్యగ్రహణం వల్ల పోటుపాట్లు"},{en:"Positive coupled loop where trade winds drive equatorial upwelling & SST gradients, which in turn amplify pressure gradients & winds",te:"వ్యాపార పవనాలు సముద్ర అప్‌వెల్లింగ్–SST వ్యత్యాసాన్ని, అది తిరిగి పీడన–పవనాలను బలోపేతం చేసే పరస్పర ఫీడ్‌బ్యాక్ వలయం"}],a:3,
+  e:{en:"Jacob Bjerknes discovered the self-reinforcing tropical ocean–atmosphere loop governing Walker circulation swings between La Niña and El Niño.",te:"సముద్ర ఉష్ణోగ్రత–వ్యాపార పవనాల మధ్య పరస్పర అనుకూల వలయాన్ని బ్జెర్క్‌నెస్ వివరించారు."}},
+ {q:{en:"17. How can a 'Positive Indian Ocean Dipole (IOD)' rescue Indian monsoon rainfall during an El Niño year?",te:"17. ఎల్ నినో సంవత్సరంలో కూడా 'పాజిటివ్ ఇండియన్ ఓషన్ డైపోల్ (IOD)' భారత రుతుపవన వర్షాలను ఎలా కాపాడగలదు?"},
+  o:[{en:"It freezes Bay of Bengal waters",te:"బంగాళాఖాతాన్ని గడ్డకట్టిస్తుంది"},{en:"Warmer Western Indian Ocean (off Africa) vs cooler Sumatra drives anomalous moisture-laden winds toward India",te:"పశ్చిమ హిందూ సముద్రం (ఆఫ్రికా సమీపం) వెచ్చగా, తూర్పున చల్లగా ఉండి భారతదేశం వైపు తేమ గాలులను పంపుతుంది"},{en:"It shifts Earth's axial tilt by 5°",te:"భూమి అక్షాన్ని 5° మారుస్తుంది"},{en:"It shuts down the Somali Jet",te:"సోమాలి జెట్‌ను ఆపివేస్తుంది"}],a:1,
+  e:{en:"A Positive IOD warms the western Indian Ocean relative to Sumatra/Indonesia, creating cross-basin moisture inflow into India despite Pacific El Niño subsidence.",te:"పాజిటివ్ IOD వల్ల పశ్చిమ హిందూ సముద్రం వేడెక్కి భారత్ వైపు అదనపు తేమ ప్రవాహాన్ని పంపుతుంది."}},
+ {q:{en:"18. Which ocean basin is the ONLY major basin whose surface current gyre reverses direction completely twice a year?",te:"18. సంవత్సరానికి రెండుసార్లు తన ఉపరితల ప్రవాహ దిశను పూర్తిగా మార్చుకునే ఏకైక ప్రధాన మహాసముద్ర బేసిన్ ఏది?"},
+  o:[{en:"North Atlantic Ocean",te:"ఉత్తర అట్లాంటిక్"},{en:"South Pacific Ocean",te:"దక్షిణ పసిఫిక్"},{en:"North Indian Ocean (under Monsoon wind reversal)",te:"ఉత్తర హిందూ మహాసముద్రం (రుతుపవన గాలుల వల్ల)"},{en:"Southern Circumpolar Ocean",te:"దక్షిణ మహాసముద్రం"}],a:2,
+  e:{en:"Enclosed to the north by Asia, the North Indian Ocean reverses its surface circulation between clockwise SW Monsoon and anti-clockwise NE Monsoon flows.",te:"ఆసియా ఖండం వల్ల ఉత్తర హిందూ మహాసముద్ర ప్రవాహాలు రుతుపవనాలతో ఏడాదికి రెండుసార్లు దిశ మారుతాయి."}}
+];
+
+/* ═════════ 18 FLASHCARDS ═════════ */
+const FC=[
+ {f:{en:"Dry air major gases + 5 atmospheric layers?",te:"శుద్ధ గాలిలోని వాయువులు & 5 వాతావరణ పొరలు?"},b:{en:"N₂ 78.08%, O₂ 20.95%, Ar 0.93%, CO₂ ~0.042%; Tropo (6.5°C/km) → Strato (O₃ heating) → Meso (-90°C) → Thermo/Iono → Exosphere.",te:"N₂ 78.08%, O₂ 20.95%; ట్రోపో–స్ట్రాటో (O₃)–మీసో (-90°C)–థర్మో–ఎక్సోస్ఫియర్."}},
+ {f:{en:"NASA Earth Heat Budget split (100 units solar input)?",te:"NASA భూమి ఉష్ణ బడ్జెట్ విభజన (100 యూనిట్లు)?"},b:{en:"29% Planetary Albedo reflection + 23% Atmospheric absorption + 48% Surface absorption; greenhouse IR trapping sustains mean ~+15°C.",te:"29% అల్బెడో ప్రతిఫలనం + 23% వాతావరణం + 48% ఉపరితల శోషణ; గ్రీన్‌హౌస్ వల్ల +15°C."}},
+ {f:{en:"Thermal vs Dynamic pressure belts + 3 meridional cells?",te:"ఉష్ణ vs గతిశీల పీడన మేఖలలు & 3 కణాలు?"},b:{en:"Thermal: 0° Equatorial ITCZ Low & 90° Polar Highs. Dynamic: 30° Subtropical Highs & 60° Subpolar Lows. Cells: Hadley, indirect Ferrel, Polar.",te:"0°/90° ఉష్ణ; 30°/60° గతిశీల. కణాలు: హాడ్లీ, పరోక్ష ఫెర్రెల్ & ధ్రువ కణం."}},
+ {f:{en:"Geostrophic wind, Rossby waves & 4 key Jet Streams?",te:"జియోస్ట్రోఫిక్ పవనం, రాస్బీ తరంగాలు & 4 జెట్ స్ట్రీమ్స్?"},b:{en:"Aloft without friction, PGF = Coriolis yields parallel geostrophic wind. Jets: Subtropical Westerly (STJ), Polar Front Jet (PFJ Rossby waves), TEJ, Somali Jet.",te:"ఘర్షణ లేక PGF = కొరియోలిస్ → జియోస్ట్రోఫిక్; STJ, PFJ (రాస్బీ), TEJ & సోమాలి జెట్."}},
+ {f:{en:"Bergeron–Findeisen precipitation mechanism?",te:"బెర్గెరాన్–ఫిండైసెన్ వర్షపాత ప్రక్రియ?"},b:{en:"In mixed ice/supercooled water clouds, saturation vapour pressure over ice < water, causing water droplets to evaporate and feed rapid ice-crystal growth.",te:"మంచుపై ఆవిరి పీడనం నీటి కంటే తక్కువగా ఉండటంతో నీటి బిందువులు ఆవిరై మంచు స్ఫటికాలను పెంచుతాయి."}},
+ {f:{en:"Tropical vs Temperate Cyclones (core, zone & fuel)?",te:"ఉష్ణమండల vs సమశీతోష్ణ తుఫానులు?"},b:{en:"Tropical: 5°–20°, >=27°C ocean latent heat, warm-core Eye, weakens over land. Temperate: 35°–65°, Bjerknes baroclinic polar front, cold-core, vast 1,000–2,000 km.",te:"ఉష్ణమండల: ≥27°C సముద్ర గుప్తోష్ణం, కన్ను; సమశీతోష్ణ: బ్జెర్క్‌నెస్ పోలార్ ఫ్రంట్."}},
+ {f:{en:"Four milestones of Indian Monsoon theory (Halley → Koteswaram)?",te:"భారత రుతుపవన సిద్ధాంత 4 దశలు?"},b:{en:"Halley (1686 thermal) → Yin (1949 STJ north jump) → Flohn (1951 dynamic ITCZ) → Koteswaram (1958 Tibetan Plateau thermal high + TEJ) + MJO/IOD.",te:"హాలీ (1686) → యిన్ (1949 STJ) → ఫ్లోన్ (1951 ITCZ) → కోటేశ్వరం (1958 TEJ)."}},
+ {f:{en:"Köppen vs Thornthwaite (1948) climate schemes?",te:"కొప్పెన్ vs థోర్న్త్‌వెయిట్ (1948) వర్గీకరణలు?"},b:{en:"Köppen pairs monthly T & P with vegetation (A>=18°C, E<10°C; Coromandel = As). Thornthwaite (1948) uses Potential Evapotranspiration (PET) & Moisture Index.",te:"కొప్పెన్ నెలవారీ T, P వాడగా (తమిళనాడు As); థోర్న్త్‌వెయిట్ PET జల సంతులనాన్ని వాడారు."}},
+ {f:{en:"Hypsographic Curve bimodal peaks & what causes submarine canyons?",te:"హిప్సోగ్రాఫిక్ వక్రం శిఖరాలు & సబ్‌మెరైన్ కాన్యన్లకు కారణం?"},b:{en:"Bimodal peaks: +840 m mean land & -3,800 m abyssal ocean floor (sialic vs basaltic buoyancy). Submarine canyons are carved mainly by turbidity currents.",te:"+840 మీ ఖండ ఎత్తు, -3,800 మీ అగాధ లోతు; టర్బిడిటీ ప్రవాహాలు జలాంతర్గత లోయలను చెక్కుతాయి."}},
+ {f:{en:"Mean ocean salinity, subtropical maximum & Arabian vs BoB contrast?",te:"సముద్ర సగటు లవణీయత, గరిష్ట స్థానం & అరేబియా vs బంగాళాఖాతం?"},b:{en:"Mean = 35 PSU; maximum in 20°–30° subtropics & Red Sea (~40 PSU). Arabian Sea (~36 PSU) is saltier than Bay of Bengal (~30–34 PSU, heavy river runoff).",te:"సగటు 35 PSU; 20–30° & ఎర్రసముద్రంలో గరిష్టం; అరేబియా (>36) బంగాళాఖాతం కంటే ఉప్పగా ఉంటుంది."}},
+ {f:{en:"Western Boundary vs Eastern Boundary Ocean Currents + AMOC?",te:"పశ్చిమ vs తూర్పు సముద్ర ప్రవాహాలు & AMOC?"},b:{en:"Western Boundary (Gulf Stream, Kuroshio) = narrow, fast, warm; Eastern Boundary (Peru, Canary, Benguela) = broad, slow, cold Ekman upwelling deserts. AMOC = Atlantic conveyor.",te:"పశ్చిమ ప్రవాహాలు వెచ్చగా వేగంగా; తూర్పు ప్రవాహాలు శీతల అప్‌వెల్లింగ్; AMOC = ఉష్ణ–లవణ కన్వేయర్."}},
+ {f:{en:"Moon 1/r³ tidal force, Spring vs Neap tides & 3 tidal theories?",te:"చంద్రుని 1/r³ ఆటుపోటు బలం, స్ప్రింగ్–నీప్ & 3 సిద్ధాంతాలు?"},b:{en:"Tidal pull scales as M/r³ (Moon ~2.2× Sun). Syzygy = Spring Tide; Quadrature 90° = Neap Tide. Theories: Newton Equilibrium, Laplace Dynamic (amphidromes), Whewell Wave.",te:"1/r³ నియమం; సిజిగీ = స్ప్రింగ్, క్వాడ్ = నీప్; న్యూటన్, లాప్లాస్ (యాంఫిడ్రోమ్) & వీవెల్."}},
+ {f:{en:"Darwin, Murray & Daly theories of Coral Reefs + India's 4 reefs?",te:"పగడపు నిర్మాణ 3 సిద్ధాంతాలు & భారత్ లోని 4 రీఫ్ ప్రాంతాలు?"},b:{en:"Darwin (Subsidence), Murray (Standstill banks), Daly (Glacial sea-level control). Indian hubs: Gulf of Mannar, Gulf of Kachchh, Lakshadweep (atolls), A&N Islands.",te:"డార్విన్ కుంగుదల, ముర్రే స్థిరత, డాలీ హిమయుగ నియంత్రణ; మన్నార్, కచ్, లక్షద్వీప్ & A&N."}},
+ {f:{en:"UNCLOS Maritime Zones & India's CIOB deep-sea nodules?",te:"UNCLOS సముద్ర మండలాలు & CIOB నాడ్యూల్స్?"},b:{en:"12 NM Territorial, 24 NM Contiguous, 200 NM EEZ; CIOB (Central Indian Ocean Basin, 4,000–6,000 m) yields ISA-regulated polymetallic nodules (Ni, Cu, Co, Mo).",te:"12/24/200 NM EEZ; CIOB లో 4,000–6,000 మీ లోతులో Ni, Cu, Co నాడ్యూల్స్ లభిస్తాయి."}},
+ {f:{en:"Walker Circulation & Bjerknes Feedback in ENSO?",te:"ENSO లో వాకర్ ప్రసరణ & బ్జెర్క్‌నెస్ ఫీడ్‌బ్యాక్?"},b:{en:"Trade winds drive West Pacific warm pool accumulation & East Pacific Peru upwelling, reinforcing E–W SST & pressure gradients in a positive coupled loop.",te:"వ్యాపార పవనాలు & సముద్ర SST వ్యత్యాసం ఒకదానికొకటి బలోపేతం చేసుకునే అనుకూల వలయం."}},
+ {f:{en:"El Niño vs Positive Indian Ocean Dipole (+IOD)?",te:"ఎల్ నినో vs పాజిటివ్ IOD ప్రభావం?"},b:{en:"El Niño shifts warm pool east weakening Walker convection & Indian monsoon; Positive IOD warms West Indian Ocean off Africa, steering moisture toward India.",te:"ఎల్ నినో వర్షాలను తగ్గిస్తే, పాజిటివ్ IOD భారతదేశానికి తేమ గాలులను అందించి కాపాడుతుంది."}},
+ {f:{en:"Why Polar Oceans lack a Thermocline & pycnocline barrier?",te:"ధ్రువ సముద్రాల్లో థర్మోక్లైన్ పొర ఎందుకు ఉండదు?"},b:{en:"Surface water stays cold (~0° to -1.8°C) close to abyssal temperatures year-round, producing an isothermal water column that permits vertical convective overturning.",te:"ఉపరితల & అగాధ జలాల ఉష్ణోగ్రత దాదాపు సమానంగా ఉండటంతో ధ్రువ ప్రాంతాల్లో థర్మోక్లైన్ ఏర్పడదు."}},
+ {f:{en:"Marine Acidification & Thermal Steric Sea-Level Rise?",te:"సముద్ర ఆమ్లీకరణ & స్టెరిక్ సముద్ర మట్ట పెరుగుదల?"},b:{en:"Oceans absorb ~1/4 anthropogenic CO₂ forming carbonic acid (lowering pH, harming coral skeletons), while >90% heat uptake causes thermal expansion (steric rise).",te:"CO₂ శోషణ వల్ల సముద్ర pH తగ్గి ఆమ్లీకరణం, వేడి వల్ల నీటి ఉష్ణ విస్తరణ (మట్టం పెరుగుదల) జరుగుతాయి."}}
+];
+
+/* ═════════ 15 MNEMONICS ═════════ */
+const MN=[
+ {code:"T–S–M–T–E (78–21)",t:{en:"1. Air Layers & Composition",te:"1. వాతావరణ పొరలు"},p:{en:"Troposphere–Stratosphere (O₃)–Mesosphere–Thermosphere–Exosphere; 78.08% N₂ + 20.95% O₂.",te:"ట్రోపో–స్ట్రాటో (O₃)–మీసో–థర్మో–ఎక్సో; 78.08% N₂ + 20.95% O₂."}},
+ {code:"29 Alb · 23 Atm · 48 Surf",t:{en:"2. NASA Earth Heat Budget",te:"2. NASA ఉష్ణ బడ్జెట్"},p:{en:"100 incoming solar = 29% planetary albedo + 23% atmospheric absorption + 48% surface absorption.",te:"29% ప్రతిఫలనం + 23% వాతావరణం + 48% ఉపరితలం = 100%."}},
+ {code:"0-Th · 30-Dy · 60-Dy · 90-Th",t:{en:"3. Pressure Belt Origins",te:"3. పీడన మేఖలల పుట్టుక"},p:{en:"Equatorial 0° & Polar 90° are Thermal; 30° Subtropical Highs & 60° Subpolar Lows are Dynamic.",te:"0°/90° ఉష్ణ; 30°/60° గతిశీల బలాల మేఖలలు."}},
+ {code:"Ice < Water SVP",t:{en:"4. Bergeron–Findeisen Law",te:"4. బెర్గెరాన్ ప్రక్రియ"},p:{en:"Lower saturation vapour pressure over ice pulls moisture rapidly off supercooled droplets onto ice crystals.",te:"మంచుపై తక్కువ ఆవిరి పీడనం మంచు స్ఫటికాలను పెంచుతుంది."}},
+ {code:"Trop ≥27°C · Temp Front",t:{en:"5. Cyclone Core Contrast",te:"5. తుఫాను భేదాలు"},p:{en:"Tropical = warm-core ocean latent heat (>=27°C, Eye); Temperate = cold-core Bjerknes polar front.",te:"ఉష్ణమండల (కన్ను, ≥27°C) vs సమశీతోష్ణ (బ్జెర్క్‌నెస్ ఫ్రంట్)."}},
+ {code:"Ha-86 · Yi-49 · Fl-51 · Ko-58",t:{en:"6. Monsoon Milestone Chain",te:"6. రుతుపవన సిద్ధాంత క్రమం"},p:{en:"Halley 1686 Thermal → Yin 1949 STJ → Flohn 1951 ITCZ → Koteswaram 1958 Tibetan TEJ.",te:"హాలీ → యిన్ (STJ) → ఫ్లోన్ (ITCZ) → కోటేశ్వరం (TEJ)."}},
+ {code:"TN = As · PET = Thorn-48",t:{en:"7. Climate Classification",te:"7. కొప్పెన్ & థోర్న్త్‌వెయిట్"},p:{en:"Köppen 'As' = Coromandel winter rain; Thornthwaite (1948) = Potential Evapotranspiration (PET).",te:"కొప్పెన్ 'As' తమిళనాడు; థోర్న్త్‌వెయిట్ PET సూచిక."}},
+ {code:"+840 m vs -3,800 m",t:{en:"8. Bimodal Hypsographic Curve",te:"8. హిప్సోగ్రాఫిక్ వక్రం"},p:{en:"Continent platform averages +840 m vs ocean basin floor -3,800 m; turbidity currents carve slope canyons.",te:"+840 మీ ఖండ ఎత్తు vs -3,800 మీ సముద్ర లోతు."}},
+ {code:"35 PSU · 20–30° · Arab>BoB",t:{en:"9. Salinity Patterns",te:"9. సముద్ర లవణీయత"},p:{en:"Mean = 35 PSU; peak at 20–30° evaporation belts & Red Sea (~40 PSU); Arabian Sea saltier than BoB.",te:"సగటు 35 PSU; 20–30° & ఎర్రసముద్రంలో గరిష్టం; అరేబియా > బంగాళాఖాతం."}},
+ {code:"WBC Fast-Warm · N.Ind Flip",t:{en:"10. Ocean Gyres & AMOC",te:"10. సముద్ర ప్రవాహ నియమం"},p:{en:"Western boundary = warm/fast (Gulf/Kuroshio); Eastern = cold Ekman deserts; N. Indian reverses biannually.",te:"పశ్చిమం వెచ్చగా వేగంగా; ఉత్తర హిందూ సముద్రం రెండుసార్లు దిశ మారుతుంది."}},
+ {code:"1/r³ Moon · Syz-Spring",t:{en:"11. Tidal Physics",te:"11. పోటుపాట్ల నియమం"},p:{en:"Tidal force ~ 1/r³ (Moon ~2.2× Sun); Syzygy = Spring Tide, Quadrature = Neap; Khambhat ~11 m.",te:"1/r³ చంద్రుని బలం; సిజిగీ = స్ప్రింగ్, క్వాడ్ = నీప్."}},
+ {code:"Da-Sub · Mu-Stand · Daly-Ice",t:{en:"12. 3 Reef Hypotheses",te:"12. 3 పగడపు సిద్ధాంతాలు"},p:{en:"Darwin (Island subsidence), Murray (Standstill bank), Daly (Glacial sea-level); Bleaching loses zooxanthellae.",te:"డార్విన్ మునగడం, ముర్రే స్థిరత, డాలీ హిమయుగం."}},
+ {code:"12–24–200 NM · CIOB",t:{en:"13. UNCLOS & Nodules",te:"13. UNCLOS & CIOB"},p:{en:"12 NM Territorial, 24 NM Contiguous, 200 NM EEZ; CIOB abyss (4–6 km) holds Ni–Cu–Co nodules.",te:"12/24/200 NM EEZ; CIOB లో Ni–Cu–Co నాడ్యూల్స్."}},
+ {code:"El = Weak Trade · +IOD Rescue",t:{en:"14. Bjerknes & ENSO–IOD",te:"14. ENSO & పాజిటివ్ IOD"},p:{en:"Bjerknes links SST + Trade Winds; El Niño weakens monsoon unless Positive IOD warms West IO.",te:"బ్జెర్క్‌నెస్ SST–పవన వలయం; +IOD భారత వర్షాలను కాపాడుతుంది."}},
+ {code:"Solar → Jets → AMOC → ENSO",t:{en:"15. Coupled Earth Synthesis",te:"15. సమగ్ర సముద్ర–వాతావరణం"},p:{en:"Integrate NASA 29/23/48 Heat → Hadley/Jets → AMOC/Salinity → Coupled ENSO–Monsoon answers.",te:"ఉష్ణ బడ్జెట్ → జెట్ స్ట్రీమ్స్ → AMOC → ENSO ను కలిపి రాయండి."}}
+];
+
+/* ═════════ SOUND ═════════ */
+let audioCtx=null;
+function chime(){
+ if(!soundOn)return;
+ try{
+  const AC=window.AudioContext||window.webkitAudioContext;if(!AC)return;
+  if(!audioCtx)audioCtx=new AC();if(audioCtx.state==="suspended")audioCtx.resume();
+  const t=audioCtx.currentTime,o=audioCtx.createOscillator(),g=audioCtx.createGain();
+  o.type="sine";o.frequency.setValueAtTime(660,t);o.frequency.exponentialRampToValueAtTime(880,t+.12);
+  g.gain.setValueAtTime(.08,t);g.gain.exponentialRampToValueAtTime(.001,t+.25);
+  o.connect(g);g.connect(audioCtx.destination);o.start(t);o.stop(t+.26);
+  o.onended=()=>{try{o.disconnect();g.disconnect()}catch(e){}};
+ }catch(e){}
+}
+function setSound(v){soundOn=v;store.set("sound",v);$("#soundBtn").textContent=v?"🔔":"🔕";$("#soundBtn").setAttribute("aria-pressed",v)}
+
+/* ═════════ QUIZ ═════════ */
+let qOrder=QUIZ.map((_,i)=>i),qi=0,qs=0,qAns=false,qWrong=[];
+function renderQ(){
+ const q=QUIZ[qOrder[qi]];qAns=false;$("#qCnt").textContent=`${qi+1} / ${QUIZ.length}`;$("#qBar").style.width=(qi/QUIZ.length*100)+"%";
+ $("#qTxt").innerHTML=bi(q.q);
+ $("#qOpts").innerHTML=q.o.map((o,i)=>`<button class="qo" data-i="${i}"><span class="ql">${"ABCD"[i]}</span><span>${bi(o)}</span></button>`).join("");
+ $("#qEx").className="qex";$("#qEx").innerHTML="";$("#qNext").style.display="none";
+ $$("#qOpts .qo").forEach(b=>b.addEventListener("click",()=>answer(+b.dataset.i)));
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi} answered`;
+}
+function answer(i){
+ if(qAns)return;qAns=true;const q=QUIZ[qOrder[qi]];
+ $$("#qOpts .qo").forEach((b,j)=>{b.disabled=true;if(j===q.a)b.classList.add("ok");else if(j===i)b.classList.add("no")});
+ if(i===q.a){qs++;chime()}else qWrong.push({q:q.q,pick:q.o[i],right:q.o[q.a]});
+ $("#qLive").textContent=qs;$("#qLiveSub").textContent=`of ${QUIZ.length} · ${qi+1} answered`;
+ const ex=$("#qEx");ex.innerHTML=(i===q.a?bi({en:"✅ <b>Correct!</b> ",te:"✅ <b>సరైనది!</b> "}):bi({en:"❌ <b>Not quite.</b> ",te:"❌ <b>సరికాదు.</b> "}))+bi(q.e);ex.classList.add("show");
+ const n=$("#qNext");n.style.display="";n.innerHTML=qi===QUIZ.length-1?bi({en:"🏁 Finish",te:"🏁 ముగించు"}):bi({en:"Next →",te:"తదుపరి →"});
+}
+function nextQ(){if(qi<QUIZ.length-1){qi++;renderQ()}else finishQ()}
+function finishQ(){
+ $("#qPlay").style.display="none";const pct=Math.round(qs/QUIZ.length*100),res=$("#qRes");res.classList.add("show");
+ $("#qrE").textContent=pct>=85?"🏆":pct>=60?"🎯":pct>=40?"📚":"🔁";
+ $("#qrT").textContent=pct>=85?"Excellent — exam ready!":pct>=60?"Good — polish the misses.":pct>=40?"Keep going — review mind maps.":"Revise once, then retry.";
+ $("#qrTt").textContent=pct>=85?"అద్భుతం — పరీక్షకు సిద్ధం!":pct>=60?"బాగుంది — తప్పులు సరిచేయండి.":pct>=40?"కొనసాగించండి — మ్యాప్‌లు మళ్లీ చదవండి.":"పునశ్చరణ తర్వాత మళ్లీ ప్రయత్నించండి.";
+ $("#qrS").innerHTML=`${qs} / ${QUIZ.length} · <b>${pct}%</b>`;
+ requestAnimationFrame(()=>{$("#qrBar").style.width=pct+"%"});
+ $("#qrRev").innerHTML=qWrong.length?`<h4 style="font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)">${bi({en:"Review misses",te:"తప్పుల సమీక్ష"})}</h4>`+qWrong.map(w=>`<div class="qri">${bi(w.q)}<br><b style="color:var(--danger)">✗ ${bi(w.pick)}</b> → ✓ <span style="color:var(--success);font-weight:800">${bi(w.right)}</span></div>`).join(""):"";
+ if(best==null||pct>best){best=pct;store.set("best",pct);toast("🏅 New best score! · కొత్త ఉత్తమ స్కోరు!")}
+ $("#qBest").textContent=best+"%";dash();
+}
+function resetQ(sh){if(sh)qOrder=shuffle(QUIZ.map((_,i)=>i));qi=0;qs=0;qWrong=[];qAns=false;$("#qRes").classList.remove("show");$("#qrBar").style.width="0";$("#qPlay").style.display="";renderQ()}
+
+/* ═════════ FLASHCARDS ═════════ */
+let fcOrder=FC.map((_,i)=>i),fi=0,fFlip=false,fcTimer=null;
+function syncFCKnow(){const isK=known.has(fcOrder[fi]);$("#fcKnow").innerHTML=isK?bi({en:"✓ Known (undo)",te:"✓ తెలిసినది (రద్దు)"}):bi({en:"✓ I know this",te:"✓ నాకు తెలుసు"})}
+function renderFC(){
+ clearTimeout(fcTimer);const c=FC[fcOrder[fi]],card=$("#fcCard"),wasFlipped=fFlip;
+ card.classList.remove("flip");fFlip=false;$("#fcF").innerHTML=bi(c.f);
+ if(wasFlipped){fcTimer=setTimeout(()=>{$("#fcB").innerHTML=bi(c.b)},320)}else{$("#fcB").innerHTML=bi(c.b)}
+ card.classList.toggle("known",known.has(fcOrder[fi]));syncFCKnow();
+ $("#fcCnt").textContent=`${fi+1} / ${FC.length} · ✓ ${known.size}`;
+ $("#fcDots").innerHTML=fcOrder.map((oi,i)=>`<button class="fcd${i===fi?" cur":""}${known.has(oi)?" known":""}" data-fi="${i}" aria-label="Card ${i+1}">${i+1}</button>`).join("");
+ $$(".fcd").forEach(d=>d.addEventListener("click",()=>{fi=+d.dataset.fi;renderFC()}));
+}
+function fcNav(d){fi=(fi+d+FC.length)%FC.length;renderFC()}
+function fcFlip(){fFlip=!fFlip;$("#fcCard").classList.toggle("flip",fFlip)}
+function fcKnow(){const oi=fcOrder[fi];if(known.has(oi)){known.delete(oi);toast("○ Unmarked")}else{known.add(oi);toast("✓ Known! · తెలిసినది!");chime()}store.set("known",[...known]);dash();renderFC();if(known.has(oi))setTimeout(()=>fcNav(1),340)}
+
+/* ═════════ REVISION + DASH + CHROME ═════════ */
+function renderRev(){
+ $("#masterTable tbody").innerHTML=TOPICS.map(t=>`<tr><td style="font-weight:900;color:var(--indigo)">${t.n}</td><td>${bi(t.t)}</td><td>${bi(KEYS[t.id])}</td></tr>`).join("");
+ $("#mnGrid").innerHTML=MN.map((m,i)=>`<div class="mc rv" style="--d:${(i%3*.07).toFixed(2)}s"><h4>${bi(m.t)}</h4><p><span class="code">${m.code}</span><br>${bi(m.p)}</p></div>`).join("");
+}
+function dash(){
+ const p=done.size/TOPICS.length;$("#dRev").textContent=`${done.size} / ${TOPICS.length}`;
+ $("#ringF").style.strokeDashoffset=(163.36*(1-p)).toFixed(2);$("#dMark").textContent=marks.size;
+ $("#dBest").textContent=best==null?"—":best+"%";$("#dKnown").textContent=`${known.size} / ${FC.length}`;$("#qBest").textContent=best==null?"—":best+"%";
+}
+function redrawVisuals(){
+ renderMap("master");renderMap("south");if(mapsPlayed)playLinks();
+ drawMapSvg();selTier(curTier);renderLocChart();if(chartPlayed)playCharts();
+ if(cv)studioSync();
+}
+function applyTheme(){document.documentElement.dataset.theme=theme;$("#themeBtn").textContent=theme==="day"?"🌙":"☀️";redrawVisuals()}
+function applyLang(){document.documentElement.dataset.lang=lang;$$("[data-lb]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.lb===lang));if($("#mapMaster").innerHTML)redrawVisuals()}
+function observers(){
+ if(!("IntersectionObserver" in window)){$$(".rv").forEach(e=>e.classList.add("in"));mapsPlayed=true;playLinks();chartPlayed=true;playCharts();return}
+ const ro=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");ro.unobserve(e.target)}}),{threshold:.08,rootMargin:"0px 0px -4% 0px"});
+ $$(".rv").forEach(e=>ro.observe(e));
+ const mo=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!mapsPlayed){mapsPlayed=true;setTimeout(playLinks,240);mo.disconnect()}}),{threshold:.18});
+ mo.observe($("#maps"));
+ const co=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!chartPlayed){chartPlayed=true;setTimeout(playCharts,200);co.disconnect()}}),{threshold:.15});
+ co.observe($("#locChart"));
+ const ids=["maps","pillars","sector","conflicts","studio","practice","cards","revision"];
+ const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id=e.target.id;
+  $$(".nav a").forEach(a=>a.classList.toggle("active",a.dataset.spy===id));
+  $$("#mPanel a").forEach(a=>a.classList.toggle("active",a.getAttribute("href")==="#"+id))}}),{rootMargin:"-40% 0px -55% 0px"});
+ ids.forEach(id=>{const el=document.getElementById(id);if(el)spy.observe(el)});
+ new IntersectionObserver(es=>es.forEach(e=>cardsInView=e.isIntersecting),{threshold:.15}).observe($("#cards"));
+}
+function chrome(){
+ const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;$("#pbar").style.width=(max>0?h.scrollTop/max*100:0)+"%";$("#fab").classList.toggle("show",h.scrollTop>600)};
+ window.addEventListener("scroll",onScroll,{passive:true});onScroll();
+ $("#fab").addEventListener("click",()=>window.scrollTo({top:0,behavior:"smooth"}));
+ $("#menuBtn").addEventListener("click",()=>{const o=$("#mPanel").classList.toggle("open");$("#menuBtn").setAttribute("aria-expanded",o);$("#menuBtn").textContent=o?"✕":"☰";$("#sRow").classList.remove("open")});
+ $$("#mPanel a").forEach(a=>a.addEventListener("click",()=>{$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false")}));
+ $("#sToggle").addEventListener("click",()=>{const o=$("#sRow").classList.toggle("open");if(o){$("#mPanel").classList.remove("open");$("#menuBtn").textContent="☰";$("#menuBtn").setAttribute("aria-expanded","false");setTimeout(()=>$("#sMob").focus(),200)}});
+ let deb;const onS=v=>{clearTimeout(deb);deb=setTimeout(()=>{term=v.trim().toLowerCase();$("#sMain").value=v;$("#sMob").value=v;applyFilter()},140)};
+ $("#sMain").addEventListener("input",e=>onS(e.target.value));$("#sMob").addEventListener("input",e=>onS(e.target.value));
+ const clr=()=>{term="";$("#sMain").value="";$("#sMob").value="";applyFilter()};
+ $("#cMain").addEventListener("click",clr);$("#cMob").addEventListener("click",clr);
+ window.addEventListener("keydown",e=>{if(e.key==="Escape"&&term)clr()});
+ $$("[data-lb]").forEach(b=>b.addEventListener("click",()=>{lang=b.dataset.lb;store.set("lang",lang);applyLang();toast(lang==="en"?"English mode":lang==="te"?"తెలుగు మోడ్":"Bilingual · ద్విభాషా")}));
+ $("#themeBtn").addEventListener("click",()=>{theme=theme==="day"?"night":"day";store.set("theme",theme);applyTheme();toast(theme==="night"?"🌙 Night mode":"☀️ Daylight mode")});
+ $("#printBtn").addEventListener("click",()=>window.print());
+ $("#soundBtn").addEventListener("click",()=>{setSound(!soundOn);toast(soundOn?"🔔 Sound on":"🔕 Muted · మ్యూట్")});
+ $$("[data-f]").forEach(b=>b.addEventListener("click",()=>{filter=b.dataset.f;$$("[data-f]").forEach(x=>x.classList.toggle("active",x===b));applyFilter()}));
+ $$("[data-dl]").forEach(b=>b.addEventListener("click",()=>dlSvg($(b.dataset.dl==="master"?"#mapMaster":"#mapSouth"),(b.dataset.dl==="master"?"unit29-advanced-climatology":"unit29-advanced-oceanography")+".svg")));
+ // studio controls
+ $("#uPreset").addEventListener("change",e=>{S.preset=e.target.value;studioSync()});
+ $("#uStage").addEventListener("input",e=>{S.stage=+e.target.value;studioSync()});
+ $("#uForce").addEventListener("input",e=>{S.force=+e.target.value;studioSync()});
+ $("#tgGrid").addEventListener("click",()=>{S.grid=!S.grid;studioSync()});
+ $("#tgLabs").addEventListener("click",()=>{S.labs=!S.labs;studioSync()});
+ $("#btnElNino").addEventListener("click",()=>{S.preset="enso_walker";S.stage=84;studioSync();toast("🌡️ El Niño Mode — Warm Pool Shifts East!")});
+ $("#btnMonsoon").addEventListener("click",()=>{S.preset="tricellular";S.stage=100;studioSync();toast("🌧️ Boreal Summer ITCZ Over India (+23°N)!")});
+ $("#studioExport").addEventListener("click",()=>{try{const u=cv.toDataURL("image/png"),a=document.createElement("a");a.href=u;a.download=`unit29-${S.preset}.png`;document.body.appendChild(a);a.click();a.remove();toast("⬇ PNG exported")}catch(e){toast("Export unavailable")}});
+ // quiz & cards
+ $("#qNext").addEventListener("click",nextQ);$("#qRestart").addEventListener("click",()=>resetQ(false));
+ $("#qRetry").addEventListener("click",()=>resetQ(false));$("#qShuf").addEventListener("click",()=>resetQ(true));
+ $("#fcCard").addEventListener("click",fcFlip);
+ $("#fcCard").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();fcFlip()}});
+ $("#fcFlip").addEventListener("click",fcFlip);$("#fcPrev").addEventListener("click",()=>fcNav(-1));
+ $("#fcNext").addEventListener("click",()=>fcNav(1));$("#fcKnow").addEventListener("click",fcKnow);
+ $("#fcShuf").addEventListener("click",()=>{fcOrder=shuffle(FC.map((_,i)=>i));fi=0;renderFC();toast("🔀 Deck shuffled")});
+ window.addEventListener("keydown",e=>{const t=e.target;if(t&&(t.tagName==="INPUT"||t.tagName==="TEXTAREA"||t.tagName==="SELECT"||t.isContentEditable))return;if(!cardsInView)return;
+  if(e.key==="ArrowRight"){e.preventDefault();fcNav(1)}else if(e.key==="ArrowLeft"){e.preventDefault();fcNav(-1)}else if(e.key===" "){e.preventDefault();fcFlip()}});
+ $("#resetAll").addEventListener("click",()=>{
+  if(!confirm("Reset revised cards, bookmarks, known cards and best score?\nపునశ్చరణ, బుక్‌మార్క్‌లు, కార్డ్‌లు, స్కోరు రీసెట్ చేయాలా?"))return;
+  done.clear();marks.clear();known.clear();best=null;store.set("done",[]);store.set("marks",[]);store.set("known",[]);store.set("best",null);
+  syncCards();applyFilter();dash();renderFC();resetQ(false);toast("↺ Progress reset · రీసెట్ అయింది")});
+}
+function init(){
+ applyLang();renderTopics();renderExplorers();renderRev();applyTheme();initStudio();setSound(soundOn);
+ renderQ();renderFC();dash();applyFilter();chrome();observers();
+}
+document.addEventListener("DOMContentLoaded",init);
+</script>
+</body>
+</html>
